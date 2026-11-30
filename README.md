@@ -28,7 +28,7 @@ Dùng chung Worker `hlv-dem` (Cloudflare). Tên trang trong bộ đếm: `gieoma
 
 ## Lên mạng
 1. Settings → Pages → Deploy from a branch → `main` / `(root)`.
-2. Khi DNS ở Cloudflare đã trỏ về GitHub (A 185.199.108–111.153, CNAME www → nguyenducdungvn.github.io, để "DNS only"), thêm tệp `CNAME` chứa `gieomamsuckhoe.com`.
+2. DNS Cloudflare đã trỏ về GitHub (01/12/2026), tệp `CNAME` = gieomamsuckhoe.com.
 3. Cloudflare Web Analytics: thêm trang gieomamsuckhoe.com, dán mã vào chỗ ghi chú `CLOUDFLARE WEB ANALYTICS`.
 
 ## Bản dự phòng
