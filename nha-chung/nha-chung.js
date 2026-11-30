@@ -114,17 +114,17 @@
   }
   function veThoiTiet(box) {
     var noi = noiDaChon();
-    box.innerHTML = '<span class="nha-nhan">Thời tiết · <b class="nha-noi">' + esc(noi.ten) + '</b></span><div class="nha-tt-l">Đang tải…</div>' +
-      '<div class="nha-tt-nut"><button type="button" data-tt="gps">Nơi tôi đang ở</button><button type="button" data-tt="doi" aria-expanded="false">Đổi nơi</button></div>' +
-      '<form class="nha-tt-tim" hidden><input type="search" placeholder="Tên tỉnh, thành phố…" aria-label="Tìm nơi xem thời tiết"><button type="submit">Tìm</button><div class="nha-tt-kq" role="list"></div></form>';
+    box.innerHTML = '<div class="nha-tt-l" title="Thời tiết">Đang tải thời tiết…</div>' +
+      '<form class="nha-tt-tim" hidden><input type="search" placeholder="Tên tỉnh, thành phố…" aria-label="Tìm nơi xem thời tiết"><button type="submit">Tìm</button><button type="button" data-tt="gps">Nơi tôi đang ở</button><div class="nha-tt-kq" role="list"></div></form>';
     var l = $('.nha-tt-l', box), form = $('form', box), kq = $('.nha-tt-kq', box);
     function hien(d) {
       var c = d.current || {}, dy = d.daily || {}, w = WMO[c.weather_code] || ['—', 'may'];
       var mx = dy.temperature_2m_max && dy.temperature_2m_max[0], mn = dy.temperature_2m_min && dy.temperature_2m_min[0], mua = dy.precipitation_probability_max && dy.precipitation_probability_max[0], uv = dy.uv_index_max && dy.uv_index_max[0];
       var tip = loiKhuyen(c.temperature_2m, mua || 0, uv || 0);
-      l.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true">' + ICON[w[1]] + '</svg><b class="nha-do">' + Math.round(c.temperature_2m) + '°</b><span>' + w[0] + '<small>Cảm giác ' + Math.round(c.apparent_temperature) + '° · ' + (mn != null ? Math.round(mn) + '–' + Math.round(mx) + '°' : '') + (mua != null ? ' · mưa ' + mua + '%' : '') + ' · ẩm ' + c.relative_humidity_2m + '%</small></span>' + (tip ? '<em>' + esc(tip) + '</em>' : '');
+      l.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true">' + ICON[w[1]] + '</svg><b class="nha-do">' + Math.round(c.temperature_2m) + '°</b><span class="nha-tt-chu">' + w[0] + (mua >= 40 ? ', mưa ' + mua + '%' : '') + ' · ' + esc(noi.ten) + '</span><button type="button" class="nha-tt-doi" data-tt="doi" aria-expanded="false" aria-label="Đổi nơi xem thời tiết">đổi</button>' + (tip ? '<em>' + esc(tip) + '</em>' : '');
+      l.title = 'Cảm giác ' + Math.round(c.apparent_temperature) + '°, ' + (mn != null ? Math.round(mn) + '–' + Math.round(mx) + '°, ' : '') + 'độ ẩm ' + c.relative_humidity_2m + '%';
     }
-    function tai() { noi = noiDaChon(); $('.nha-noi', box).textContent = noi.ten; l.textContent = 'Đang tải…'; layThoiTiet(noi, hien, function () { l.textContent = 'Chưa lấy được thời tiết (cần mạng).'; }); }
+    function tai() { noi = noiDaChon(); l.textContent = 'Đang tải thời tiết…'; layThoiTiet(noi, hien, function () { l.innerHTML = '<span class="nha-tt-chu">Chưa lấy được thời tiết</span><button type="button" class="nha-tt-doi" data-tt="doi">đổi nơi</button>'; }); }
     function chon(n) { ls.set('nha_noi', JSON.stringify(n)); form.hidden = true; tai(); }
     box.addEventListener('click', function (e) {
       var b = e.target.closest('[data-tt]'); if (b && b.dataset.tt === 'doi') { form.hidden = !form.hidden; b.setAttribute('aria-expanded', !form.hidden); if (!form.hidden) $('input', form).focus(); }
@@ -292,12 +292,18 @@
     $$('a[href^="https://"]').forEach(function (a) { var h = a.getAttribute('href'); map.forEach(function (m) { if (h === m[0] || h.indexOf(m[0] + '/') === 0) a.setAttribute('href', m[1] + (h.slice(m[0].length) || '/')); }); });
   }
 
+  /* ---------- 7. Miễn trừ: <p data-nha="mien-tru"></p>; NHA_CONFIG.mienTru là lời của từng trang.
+     NHA_CONFIG.mienTruPhong = true thì mỗi phòng toả ra tự có một dòng miễn trừ ở cuối. ---------- */
+  function veMienTru(el) { if (!C.mienTru) return; el.classList.add('nha-mien-tru'); el.textContent = C.mienTru; }
+
   /* ---------- Khởi động ---------- */
   function chay() {
     $$('[data-nha="chuoi"]').forEach(veChuoi); $$('[data-nha="ngay"]').forEach(veNgay); $$('[data-nha="dem"]').forEach(veDem);
     $$('[data-nha="thoi-tiet"]').forEach(function (el) { el.classList.add('nha-tt', 'nha-rieng'); veThoiTiet(el); });
     $$('[data-nha="le"]').forEach(function (el) { var h = nextHoliday(vnNow()); if (!h) return; el.classList.add('nha-le', 'nha-rieng'); el.innerHTML = '<span class="nha-nhan">Nghỉ lễ gần nhất</span><b>' + esc(h.ten) + '</b> · ' + ('0' + h.d[0]).slice(-2) + '/' + ('0' + h.d[1]).slice(-2) + '<span class="nha-con">' + (h.con === 0 ? 'Hôm nay' : 'còn ' + h.con + ' ngày') + '</span>' + (h.dot ? '<small>Công chức nghỉ ' + h.dot.tu.slice(8) + '/' + h.dot.tu.slice(5, 7) + ' – ' + h.dot.den.slice(8) + '/' + h.dot.den.slice(5, 7) + '</small>' : ''); });
     $$('[data-nha="tim"]').forEach(veTim); $$('[data-nha="cafe"]').forEach(veCafe);
+    $$('[data-nha="mien-tru"]').forEach(veMienTru);
+    if (C.mienTru && C.mienTruPhong) $$('.nha-phong').forEach(function (p) { if (!p.querySelector('.nha-mien-tru')) { var m = document.createElement('p'); m.className = 'nha-mien-tru'; m.textContent = C.mienTru; p.appendChild(m); } });
     $$('.nha-phong').forEach(function (p) { p.hidden = true; p.setAttribute('role', 'dialog'); p.setAttribute('aria-modal', 'true'); });
     doiLienKetDuPhong(); nutLen(); theoHash();
   }

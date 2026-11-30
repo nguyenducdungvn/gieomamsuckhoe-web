@@ -55,11 +55,13 @@ html.nha-dang-mo{overflow:hidden}
 .nha-mui{opacity:.6}
 .nha-dp{flex:none;margin-left:8px;font-size:12.5px;padding:3px 10px;border-radius:99px;background:#f2a93b;color:#1b1a12;font-weight:700}
 .nha-tt{grid-column:1/-1;border-top:1px dashed var(--nha-line);padding-top:8px}
-.nha-tt-l{display:flex;align-items:center;gap:10px;flex-wrap:wrap;min-height:44px}
-.nha-tt-l svg{width:40px;height:40px;flex:none}
-.nha-do{font-size:30px;font-weight:800;line-height:1}
+.nha-tt-l{display:flex;align-items:center;gap:8px;flex-wrap:wrap;min-height:36px;font-size:14.5px}
+.nha-tt-l svg{width:26px;height:26px;flex:none}
+.nha-do{font-size:19px;font-weight:800;line-height:1}
+.nha-tt-chu{color:var(--nha-mute)}
+.nha-tt-doi{border:0;background:none;color:var(--nha-nhan);font:600 13.5px inherit;font-family:inherit;text-decoration:underline;cursor:pointer;padding:6px 2px;min-height:32px}
 .nha-tt-l small{display:block;color:var(--nha-mute);font-size:13px}
-.nha-tt-l em{flex-basis:100%;font-style:normal;font-size:13.5px;background:color-mix(in srgb,#f2a93b 18%,transparent);border-radius:10px;padding:6px 10px}
+.nha-tt-l em{flex-basis:100%;font-style:normal;font-size:13px;color:var(--nha-mute)}
 .nha-tt-nut{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
 .nha-tt-nut button,.nha-tt-tim button{font:600 13.5px inherit;font-family:inherit;min-height:36px;padding:0 12px;border-radius:99px;border:1px solid var(--nha-line);background:transparent;color:var(--nha-ink);cursor:pointer}
 .nha-tt-tim{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
@@ -67,3 +69,4 @@ html.nha-dang-mo{overflow:hidden}
 .nha-tt-tim input{flex:1;min-width:150px;font:16px inherit;font-family:inherit;padding:8px 12px;border-radius:99px;border:1px solid var(--nha-line);background:var(--nha-card);color:var(--nha-ink)}
 .nha-tt-kq{flex-basis:100%;display:flex;flex-wrap:wrap;gap:6px;font-size:13.5px;color:var(--nha-mute)}
 .nha-rieng{background:var(--nha-card);border:1px solid var(--nha-line);border-radius:16px;padding:10px 14px;color:var(--nha-ink);border-top:1px solid var(--nha-line)}
+.nha-mien-tru{font-size:13.5px;line-height:1.55;color:var(--nha-mute);border-left:3px solid var(--nha-nhan);padding:6px 0 6px 12px;margin:14px 0;max-width:75ch}

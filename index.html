@@ -40,6 +40,7 @@ p{max-width:68ch;margin:0 0 12px}.mute{color:var(--mute)}.s{font-size:14px}
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,380px);gap:20px;align-items:end}
 @media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}}
 .lead{font-size:18.5px}
+.ca-nhan{display:inline-block;font-size:14px;background:var(--card);border:1px solid var(--line);border-radius:99px;padding:6px 14px;margin:0}
 .room{width:100%;height:auto;display:block;border-radius:24px;margin-top:18px;background:var(--wall)}
 .obj{cursor:pointer;outline:none}
 .obj .hl{opacity:0;transition:opacity .2s}
@@ -79,7 +80,7 @@ footer a{display:block;text-decoration:none;padding:3px 0;color:var(--mute)}
 .demo{background:var(--heart);color:#1b1a12;text-align:center;font-size:13.5px;padding:6px 12px}
 </style>
 <script>
-window.NHA_CONFIG={site:'gieomam',counterUrl:'https://hlv-dem.nddzungx.workers.dev',
+window.NHA_CONFIG={site:'gieomam',mienTru:'Gieo Mầm Sức Khỏe là trang cá nhân của Nguyễn Đức Dũng, không phải trang của BS. Trần Văn Phúc và không do bác sĩ duyệt. Các đoạn dẫn lời bác sĩ chỉ là chỉ mục kèm liên kết tới video gốc. Nội dung để tham khảo, không thay thế khám, chẩn đoán và điều trị; không tự dùng thuốc hay vi chất theo trang – hãy hỏi bác sĩ, dược sĩ.',mienTruPhong:true,counterUrl:'https://hlv-dem.nddzungx.workers.dev',
 cafe:{tieuDe:'Mời Dũng một ly cà phê',loi:'Trang và các ứng dụng miễn phí, không quảng cáo. Thấy hữu ích thì mời Dũng một ly nhé.',ten:'NGUYEN DUC DUNG',nganHang:'BIDV',maNH:'BIDV',soTk:'3210256468',noiDung:'Moi Dung ca phe',paypal:'ndd.phateco@gmail.com'}};
 </script>
 <script src="js/daily.js" defer></script>
@@ -94,7 +95,8 @@ cafe:{tieuDe:'Mời Dũng một ly cà phê',loi:'Trang và các ứng dụng mi
 <section class="band" style="padding-bottom:0"><div class="wrap">
 <div class="hero">
 <div><h1>Hiểu từ tế bào đến sức khoẻ toàn diện</h1>
-<p class="lead mute">Chào bạn, căn phòng đã sẵn sàng. Bấm vào một đồ vật: góc đó sẽ mở ra. Hiểu rồi thì sang <a href="https://bepcoky.com">bếp</a> làm, khoẻ rồi thì ra <a href="https://hlvsuckhoe.com/">sân</a> chơi.</p></div>
+<p class="lead mute">Chào bạn, căn phòng đã sẵn sàng. Bấm vào một đồ vật: góc đó sẽ mở ra. Hiểu rồi thì sang <a href="https://bepcoky.com">bếp</a> làm, khoẻ rồi thì ra <a href="https://hlvsuckhoe.com/">sân</a> chơi.</p>
+<p class="ca-nhan">Trang cá nhân của Nguyễn Đức Dũng – <b>không phải trang của BS. Trần Văn Phúc</b>.</p></div>
 <div data-nha="ngay"></div>
 </div>
 <svg class="room" id="room" viewBox="0 0 1200 600" role="group" aria-label="Căn phòng: bấm vào đồ vật để mở từng góc">
@@ -224,6 +226,7 @@ cafe:{tieuDe:'Mời Dũng một ly cà phê',loi:'Trang và các ứng dụng mi
 
 <section class="nha-phong" id="so-tay" aria-labelledby="h-st">
 <p class="kick">Sổ viên thuốc kiến thức</p><h2 id="h-st">Chỉ mục các buổi phát sóng của BS. Trần Văn Phúc</h2>
+<p class="nha-mien-tru" style="font-size:15px">Đây là chỉ mục do Nguyễn Đức Dũng tự lập để tiện tra cứu. Trang này không phải của BS. Trần Văn Phúc, không đại diện cho bác sĩ hay chương trình; mọi lời của bác sĩ hãy nghe trực tiếp ở video gốc.</p>
 <p class="mute">3.111 dòng, 140 tập, 21 chuyên mục – mỗi dòng dẫn đúng phút trong video. Trang chỉ dẫn liên kết, không chép lời.</p>
 <div class="grid">
 <div class="card"><span class="k">Thân · VC02</span><h3>Canxi là “xe ôm công nghệ” của 75.000 tỷ tế bào</h3><a class="more" href="https://www.youtube.com/watch?v=WOUKie_9i38&t=880s">Nghe đoạn này · Tập 2, 14:40 →</a></div>
@@ -256,11 +259,11 @@ cafe:{tieuDe:'Mời Dũng một ly cà phê',loi:'Trang và các ứng dụng mi
 <section class="band" style="padding-top:0"><div class="wrap"><div data-nha="dem"></div></div></section>
 
 <footer class="band"><div class="wrap cols">
-<div><b>Gieo Mầm Sức Khỏe</b><p class="s mute">Kiến thức để tham khảo, không thay thế tư vấn của bác sĩ. Không ghi liều lượng vi chất – hãy hỏi bác sĩ, dược sĩ. Trang độc lập, không phải trang của BS. Trần Văn Phúc.</p></div>
+<div><b>Gieo Mầm Sức Khỏe</b><p class="s mute">Kiến thức để tham khảo, không thay thế tư vấn của bác sĩ. Không ghi liều lượng vi chất – hãy hỏi bác sĩ, dược sĩ. Trang cá nhân của Nguyễn Đức Dũng, không phải trang của BS. Trần Văn Phúc.</p></div>
 <div><b>Góc</b><a href="#than" data-mo="than">Thân khoẻ</a><a href="#tam" data-mo="tam">Tâm an</a><a href="#tri" data-mo="tri">Trí sáng</a><a href="#an-toan" data-mo="an-toan">An toàn trong nhà</a></div>
 <div><b>Ba nhà</b><a href="#">Gieo Mầm – Hiểu</a><a href="https://bepcoky.com">Bếp Cô Kỹ – Làm</a><a href="https://hlvsuckhoe.com/">HLV – Chơi</a></div>
 <div><b>Liên hệ</b><a href="mailto:tin@gieomamsuckhoe.com">tin@gieomamsuckhoe.com</a><span class="s mute">© 2026 Nguyễn Đức Dũng · bản 1.0.0 · Thời tiết: Open-Meteo; vị trí chỉ dùng khi bạn bấm</span></div>
-</div></footer>
+</div><div class="wrap"><p data-nha="mien-tru"></p></div></footer>
 
 <script>
 document.addEventListener('DOMContentLoaded',function(){
