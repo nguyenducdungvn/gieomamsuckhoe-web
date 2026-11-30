@@ -66,3 +66,4 @@ html.nha-dang-mo{overflow:hidden}
 .nha-tt-tim[hidden]{display:none}
 .nha-tt-tim input{flex:1;min-width:150px;font:16px inherit;font-family:inherit;padding:8px 12px;border-radius:99px;border:1px solid var(--nha-line);background:var(--nha-card);color:var(--nha-ink)}
 .nha-tt-kq{flex-basis:100%;display:flex;flex-wrap:wrap;gap:6px;font-size:13.5px;color:var(--nha-mute)}
+.nha-rieng{background:var(--nha-card);border:1px solid var(--nha-line);border-radius:16px;padding:10px 14px;color:var(--nha-ink);border-top:1px solid var(--nha-line)}

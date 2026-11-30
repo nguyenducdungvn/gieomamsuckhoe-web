@@ -9,6 +9,8 @@
      <nav data-nha="chuoi"></nav>  dải ba nhà Hiểu → Làm → Chơi (đánh dấu nhà đang xem)
      <div data-nha="ngay"></div>   ngày dương, âm lịch, nghỉ lễ gần nhất, thời tiết nơi người xem
                                     (thêm data-khong-thoi-tiet để ẩn phần thời tiết)
+     <div data-nha="thoi-tiet"></div>, <div data-nha="le"></div>  dùng riêng thời tiết / nghỉ lễ
+                                    (cho trang đã có tờ lịch riêng, như Bếp Cô Kỹ)
      <div data-nha="dem"></div>    bộ đếm Hôm nay · Cộng dồn · Đang xem
      <div data-nha="tim" data-slug="ten-bai" data-title="Tên bài"></div>
                                     nút thả tim + chia sẻ cho một bài
@@ -293,6 +295,8 @@
   /* ---------- Khởi động ---------- */
   function chay() {
     $$('[data-nha="chuoi"]').forEach(veChuoi); $$('[data-nha="ngay"]').forEach(veNgay); $$('[data-nha="dem"]').forEach(veDem);
+    $$('[data-nha="thoi-tiet"]').forEach(function (el) { el.classList.add('nha-tt', 'nha-rieng'); veThoiTiet(el); });
+    $$('[data-nha="le"]').forEach(function (el) { var h = nextHoliday(vnNow()); if (!h) return; el.classList.add('nha-le', 'nha-rieng'); el.innerHTML = '<span class="nha-nhan">Nghỉ lễ gần nhất</span><b>' + esc(h.ten) + '</b> · ' + ('0' + h.d[0]).slice(-2) + '/' + ('0' + h.d[1]).slice(-2) + '<span class="nha-con">' + (h.con === 0 ? 'Hôm nay' : 'còn ' + h.con + ' ngày') + '</span>' + (h.dot ? '<small>Công chức nghỉ ' + h.dot.tu.slice(8) + '/' + h.dot.tu.slice(5, 7) + ' – ' + h.dot.den.slice(8) + '/' + h.dot.den.slice(5, 7) + '</small>' : ''); });
     $$('[data-nha="tim"]').forEach(veTim); $$('[data-nha="cafe"]').forEach(veCafe);
     $$('.nha-phong').forEach(function (p) { p.hidden = true; p.setAttribute('role', 'dialog'); p.setAttribute('aria-modal', 'true'); });
     doiLienKetDuPhong(); nutLen(); theoHash();
