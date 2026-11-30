@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gieo Mầm Sức Khỏe</title>
+<meta name="description" content="Gieo Mầm Sức Khỏe – hiểu từ tế bào đến sức khoẻ toàn diện. Thân khoẻ, Tâm an, Trí sáng. Căn phòng mỗi ngày của Nguyễn Đức Dũng.">
+<meta name="theme-color" content="#0F8A5F">
+<link rel="canonical" href="https://gieomamsuckhoe.com/">
+<meta property="og:type" content="website"><meta property="og:title" content="Gieo Mầm Sức Khỏe – hiểu từ tế bào đến sức khoẻ toàn diện">
+<meta property="og:description" content="Căn phòng mỗi ngày: Thân khoẻ, Tâm an, Trí sáng. Bài học tế bào, an toàn trong nhà, gia đình, sổ tay viên thuốc kiến thức.">
+<meta property="og:url" content="https://gieomamsuckhoe.com/"><meta property="og:site_name" content="Gieo Mầm Sức Khỏe"><meta property="og:locale" content="vi_VN">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' rx='44' fill='%230F8A5F'/%3E%3Ccircle cx='100' cy='42' r='16' fill='%23fff'/%3E%3Cpath d='M64 34 Q80 62 100 82 Q120 62 136 34' fill='none' stroke='%23fff' stroke-width='15' stroke-linecap='round'/%3E%3Cpath d='M100 82 C100 112 94 138 100 170' fill='none' stroke='%23fff' stroke-width='13' stroke-linecap='round'/%3E%3Cpath transform='translate(100 97) scale(1.12)' d='M0 16 C-20 2 -16 -14 0 -6 C16 -14 20 2 0 16 Z' fill='%23F2A93B'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&family=Nunito:wght@800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="nha-chung/nha-chung.css">
+<style>
+/* VOICE: ấm, chậm – một người bạn mở cửa mời vào nhà.
+   IDEA: căn phòng buổi sáng; mỗi đồ vật là một góc, bấm vào thì góc đó toả ra thành cả căn phòng.
+   PICTURE: căn phòng SVG: cửa sổ (trời đổi theo giờ), ba chậu Thân–Tâm–Trí, kính hiển vi, tủ sơ cứu, ảnh gia đình, tivi, sổ tay, ly cà phê, cửa sang bếp.
+   COLOUR and TYPE: xanh mầm chủ đạo, tim cam nhấn, ba màu trụ; Nunito 900 + Be Vietnam Pro.
+   LAYOUT: dải ba nhà, tiêu đề + tờ lịch, căn phòng đầy dải, rồi danh sách góc, tuần này, bộ đếm, chân trang. */
+:root{color-scheme:light dark;
+--bg:light-dark(#F7F5EE,#0d1a15);--card:light-dark(#fff,#14241d);--ink:light-dark(#12302A,#e6f2ec);--mute:light-dark(#4f6b62,#9bb7ab);--line:light-dark(#dbe7df,#24443a);
+--gm:#0F8A5F;--heart:#F2A93B;--than:light-dark(#0F8A5F,#3fbf8a);--tam:light-dark(#B86A0C,#f0a93f);--tri:light-dark(#4B5FA8,#9aaaf0);
+--wall:light-dark(#e6f2e9,#14302a);--floor:light-dark(#d2e3d6,#10261f);
+--nha-nhan:#0F8A5F;--nha-ink:var(--ink);--nha-card:var(--card);--nha-line:var(--line);--nha-mute:var(--mute);--nha-bg:var(--bg)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.band{padding:clamp(24px,4vw,56px) max(4vw,16px)}.wrap{max-width:1200px;margin:auto}
+h1,h2,h3{font-family:Nunito,"Be Vietnam Pro",sans-serif;font-weight:900;line-height:1.08;text-wrap:balance;margin:0 0 10px}
+h1{font-size:clamp(32px,4.6vw,50px)}h2{font-size:clamp(28px,3.4vw,40px)}h3{font-size:20px}
+p{max-width:68ch;margin:0 0 12px}.mute{color:var(--mute)}.s{font-size:14px}
+.top{display:flex;align-items:center;gap:14px;padding:10px max(4vw,16px);flex-wrap:wrap;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:900 21px Nunito,"Be Vietnam Pro",sans-serif}
+.brand i{font-style:normal;color:var(--heart)}.brand svg{width:40px;height:40px}
+.top [data-nha=chuoi]{flex:1 1 440px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,380px);gap:20px;align-items:end}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}}
+.lead{font-size:18.5px}
+.room{width:100%;height:auto;display:block;border-radius:24px;margin-top:18px;background:var(--wall)}
+.obj{cursor:pointer;outline:none}
+.obj .hl{opacity:0;transition:opacity .2s}
+.obj:hover .hl,.obj:focus-visible .hl{opacity:1}
+.obj:focus-visible .lb rect{stroke:#F2A93B;stroke-width:4}
+.lb rect{fill:#12302A;opacity:.86}.lb text{fill:#fff;font:700 15px "Be Vietnam Pro",sans-serif}
+.go{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.go button,.go a{font:600 15px "Be Vietnam Pro";min-height:44px;padding:0 16px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;gap:8px;text-decoration:none}
+.go .d{width:10px;height:10px;border-radius:50%;background:var(--c,var(--gm))}
+.week{display:grid;gap:18px;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
+@media(max-width:820px){.week{grid-template-columns:minmax(0,1fr)}}
+.series{background:var(--gm);color:#fff;border-radius:24px;padding:24px}
+.series h2{color:#fff}.ep{display:flex;gap:14px;padding:9px 0;border-top:1px solid #ffffff33}.ep b{font:900 20px Nunito;min-width:3.6em;white-space:nowrap}
+.days{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.days li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px;display:grid;grid-template-columns:5.4em minmax(0,1fr);gap:10px}
+.days b{white-space:nowrap}.dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--c);margin-right:6px}
+/* phòng */
+.nha-phong h2{font-size:clamp(30px,4vw,46px)}
+.kick{font-weight:700;color:var(--c,var(--gm));margin:0 0 4px;font-size:15px}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));margin:14px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:6px}
+.card.today{border:2px solid var(--c,var(--gm))}
+.card .k{font-size:13px;font-weight:700;color:var(--c,var(--gm))}
+.card h3{font-size:19px;margin:0}
+.card.post{text-decoration:none;color:inherit}.card.post:hover{border-color:var(--gm)}
+.card .more{margin-top:auto;font-weight:600;color:var(--c,var(--gm));text-decoration:none}
+.card a.more:hover,.card.post:hover h3{text-decoration:underline}
+.yt{display:flex;gap:12px;align-items:center;flex-wrap:wrap;background:var(--ink);color:var(--bg);border-radius:18px;padding:16px 18px;margin:16px 0}
+.yt a{background:#e62117;color:#fff;text-decoration:none;font-weight:700;padding:10px 16px;border-radius:99px;min-height:44px;display:inline-flex;align-items:center}
+.song{display:flex;gap:10px;align-items:center;text-decoration:none}
+.song i{flex:none;width:40px;height:40px;border-radius:10px;background:#e62117;display:grid;place-items:center;color:#fff;font-style:normal}
+details.ans{margin-top:4px}details.ans summary{cursor:pointer;font-weight:600;color:var(--c)}
+.big-ngay [data-nha=ngay]{font-size:18px}
+footer{border-top:1px solid var(--line)}
+footer .cols{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+footer a{display:block;text-decoration:none;padding:3px 0;color:var(--mute)}
+.demo{background:var(--heart);color:#1b1a12;text-align:center;font-size:13.5px;padding:6px 12px}
+</style>
+<script>
+window.NHA_CONFIG={site:'gieomam',counterUrl:'https://hlv-dem.nddzungx.workers.dev',
+cafe:{tieuDe:'Mời Dũng một ly cà phê',loi:'Trang và các ứng dụng miễn phí, không quảng cáo. Thấy hữu ích thì mời Dũng một ly nhé.',ten:'NGUYEN DUC DUNG',nganHang:'BIDV',maNH:'BIDV',soTk:'3210256468',noiDung:'Moi Dung ca phe',paypal:'ndd.phateco@gmail.com'}};
+</script>
+<script src="js/daily.js" defer></script>
+<script src="nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<header class="top">
+<a class="brand" href="#"><svg viewBox="0 0 200 200" aria-hidden="true"><rect width="200" height="200" rx="44" fill="#F7F5EE"/><circle cx="100" cy="40" r="16" fill="#0F8A5F"/><path d="M64 32 Q80 62 100 82 Q120 62 136 32" fill="none" stroke="#0F8A5F" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/><path d="M100 82 C100 112 94 138 100 170" fill="none" stroke="#0F8A5F" stroke-width="13" stroke-linecap="round"/><path transform="translate(98 146) rotate(-22) scale(1.45)" d="M0 0 C6 -14 22 -18 30 -16 C28 -6 18 6 0 0 Z" fill="#3DBE8B"/><path transform="translate(98 160) scale(-1 1) rotate(-18) scale(1.1)" d="M0 0 C6 -14 22 -18 30 -16 C28 -6 18 6 0 0 Z" fill="#9ADBBB"/><path transform="translate(100 97) scale(1.12)" d="M0 16 C-20 2 -16 -14 0 -6 C16 -14 20 2 0 16 Z" fill="#F2A93B" stroke="#F7F5EE" stroke-width="3"/></svg><span>Gieo Mầm <i>Sức Khỏe</i></span></a>
+<nav data-nha="chuoi"></nav>
+</header>
+
+<section class="band" style="padding-bottom:0"><div class="wrap">
+<div class="hero">
+<div><h1>Hiểu từ tế bào đến sức khoẻ toàn diện</h1>
+<p class="lead mute">Chào bạn, căn phòng đã sẵn sàng. Bấm vào một đồ vật: góc đó sẽ mở ra. Hiểu rồi thì sang <a href="https://bepcoky.com">bếp</a> làm, khoẻ rồi thì ra <a href="https://hlvsuckhoe.com/">sân</a> chơi.</p></div>
+<div data-nha="ngay"></div>
+</div>
+<svg class="room" id="room" viewBox="0 0 1200 600" role="group" aria-label="Căn phòng: bấm vào đồ vật để mở từng góc">
+<rect width="1200" height="600" fill="var(--wall)"/>
+<rect y="470" width="1200" height="130" fill="var(--floor)"/><rect y="464" width="1200" height="8" fill="#0F8A5F" opacity=".22"/>
+<!-- cửa sổ: trời theo giờ -->
+<g transform="translate(60 50)"><rect id="sky" width="280" height="220" rx="14" fill="#cfe9f4"/><circle id="sun" cx="200" cy="120" r="40" fill="#F2A93B"/><path d="M0 172 q70 -40 140 -10 t140 -18 v76 h-280z" fill="#3DBE8B" opacity=".75"/><rect width="280" height="220" rx="14" fill="none" stroke="#fff" stroke-width="12"/><line x1="140" y1="0" x2="140" y2="220" stroke="#fff" stroke-width="10"/><line x1="0" y1="110" x2="280" y2="110" stroke="#fff" stroke-width="10"/><rect x="-14" y="216" width="308" height="16" rx="6" fill="#fff"/></g>
+<!-- tờ lịch -->
+<g class="obj" tabindex="0" role="button" aria-label="Tờ lịch – ngày âm dương, ngày lễ" data-mo="lich" transform="translate(372 60)">
+<rect class="hl" x="-10" y="-10" width="110" height="140" rx="12" fill="#F2A93B" opacity=".25"/><rect width="90" height="118" rx="8" fill="#fff" stroke="#d8d1c2" stroke-width="2"/><rect width="90" height="30" rx="8" fill="#c0392b"/><text id="lichSo" x="45" y="88" text-anchor="middle" font-family="Nunito" font-weight="900" font-size="46" fill="#12302A">1</text><text id="lichAm" x="45" y="110" text-anchor="middle" font-size="12" fill="#5b6b63">âm</text>
+<g class="lb" transform="translate(45 148)"><rect x="-38" y="-16" width="76" height="26" rx="13"/><text text-anchor="middle" y="2">Lịch</text></g></g>
+<!-- tủ sơ cứu -->
+<g class="obj" tabindex="0" role="button" aria-label="Tủ sơ cứu – an toàn trong nhà" data-mo="an-toan" transform="translate(500 64)">
+<rect class="hl" x="-12" y="-12" width="134" height="124" rx="14" fill="#c0392b" opacity=".18"/><rect width="110" height="100" rx="10" fill="#fff" stroke="#c0392b" stroke-width="5"/><rect x="44" y="22" width="22" height="56" rx="3" fill="#c0392b"/><rect x="27" y="39" width="56" height="22" rx="3" fill="#c0392b"/>
+<g class="lb" transform="translate(55 130)"><rect x="-56" y="-16" width="112" height="26" rx="13"/><text text-anchor="middle" y="2">An toàn</text></g></g>
+<!-- ảnh gia đình -->
+<g class="obj" tabindex="0" role="button" aria-label="Ảnh gia đình – góc gia đình" data-mo="gia-dinh" transform="translate(660 70)">
+<rect class="hl" x="-12" y="-12" width="174" height="134" rx="12" fill="#F2A93B" opacity=".25"/><rect width="150" height="110" rx="6" fill="#a8743f"/><rect x="10" y="10" width="130" height="90" fill="#fdf3df"/>
+<circle cx="45" cy="48" r="13" fill="#B86A0C"/><rect x="31" y="62" width="28" height="30" rx="10" fill="#B86A0C"/><circle cx="80" cy="44" r="15" fill="#0F8A5F"/><rect x="64" y="60" width="32" height="34" rx="12" fill="#0F8A5F"/><circle cx="112" cy="56" r="10" fill="#4B5FA8"/><rect x="101" y="67" width="22" height="25" rx="8" fill="#4B5FA8"/>
+<g class="lb" transform="translate(75 138)"><rect x="-52" y="-16" width="104" height="26" rx="13"/><text text-anchor="middle" y="2">Gia đình</text></g></g>
+<!-- tivi -->
+<g class="obj" tabindex="0" role="button" aria-label="Tivi – kênh YouTube Gieo Mầm" data-mo="kenh" transform="translate(880 70)">
+<rect class="hl" x="-12" y="-12" width="274" height="190" rx="16" fill="#e62117" opacity=".15"/><rect width="250" height="150" rx="12" fill="#12302A"/><rect x="10" y="10" width="230" height="130" rx="6" fill="#0F8A5F"/><path d="M110 50 l40 25 l-40 25z" fill="#fff"/><rect x="110" y="150" width="30" height="14" fill="#12302A"/>
+<g class="lb" transform="translate(125 190)"><rect x="-72" y="-16" width="144" height="26" rx="13"/><text text-anchor="middle" y="2">Kênh YouTube</text></g></g>
+<!-- bàn -->
+<rect x="100" y="400" width="1000" height="18" rx="8" fill="#a8743f"/><rect x="130" y="416" width="16" height="64" fill="#8a5a2b"/><rect x="1054" y="416" width="16" height="64" fill="#8a5a2b"/>
+<!-- kính hiển vi -->
+<g class="obj" tabindex="0" role="button" aria-label="Kính hiển vi – bài học tế bào" data-mo="te-bao" transform="translate(170 400)">
+<ellipse class="hl" cx="40" cy="-70" rx="80" ry="96" fill="#0F8A5F" opacity=".14"/><rect x="0" y="-14" width="84" height="14" rx="4" fill="#4b5563"/><rect x="34" y="-90" width="14" height="78" rx="4" fill="#6b7280"/><rect x="18" y="-150" width="22" height="70" rx="6" transform="rotate(-22 29 -115)" fill="#374151"/><circle cx="58" cy="-40" r="16" fill="#9ADBBB" stroke="#374151" stroke-width="4"/><circle cx="54" cy="-42" r="4" fill="#0F8A5F"/><circle cx="62" cy="-37" r="3" fill="#F2A93B"/>
+<g class="lb" transform="translate(42 34)"><rect x="-44" y="-16" width="88" height="26" rx="13"/><text text-anchor="middle" y="2">Tế bào</text></g></g>
+<!-- 3 chậu -->
+<g class="obj" tabindex="0" role="button" aria-label="Chậu Thân khoẻ" data-mo="than" transform="translate(400 400)">
+<ellipse class="hl" cx="0" cy="-70" rx="80" ry="100" fill="#0F8A5F" opacity=".16"/><path d="M0 -8 C-4 -60 4 -100 0 -150" stroke="#0b6a49" stroke-width="7" fill="none"/><path d="M0 -70 c-28 -6 -50 -28 -52 -50 c28 0 48 20 52 50z" fill="#3DBE8B"/><path d="M0 -100 c24 -10 46 -34 46 -56 c-26 2 -44 26 -46 56z" fill="#0F8A5F"/><path d="M0 -40 c24 0 42 -18 46 -36 c-24 0 -42 16 -46 36z" fill="#9ADBBB"/><path d="M-44 -12 h88 l-10 58 h-68z" fill="#0F8A5F"/><rect x="-50" y="-16" width="100" height="14" rx="6" fill="#0b6a49"/>
+<g class="lb" transform="translate(0 74)"><rect x="-40" y="-16" width="80" height="26" rx="13"/><text text-anchor="middle" y="2">Thân</text></g></g>
+<g class="obj" tabindex="0" role="button" aria-label="Chậu Tâm an" data-mo="tam" transform="translate(560 400)">
+<ellipse class="hl" cx="0" cy="-70" rx="80" ry="100" fill="#E08A1E" opacity=".18"/><path d="M0 -8 C2 -50 -2 -80 0 -112" stroke="#0b6a49" stroke-width="7" fill="none"/><path d="M0 -60 c-26 -4 -42 -22 -44 -40 c24 0 40 18 44 40z" fill="#3DBE8B"/><path transform="translate(0 -132) scale(2.2)" d="M0 16 C-20 2 -16 -14 0 -6 C16 -14 20 2 0 16 Z" fill="#F2A93B"/><path d="M-44 -12 h88 l-10 58 h-68z" fill="#E08A1E"/><rect x="-50" y="-16" width="100" height="14" rx="6" fill="#b86d10"/>
+<g class="lb" transform="translate(0 74)"><rect x="-40" y="-16" width="80" height="26" rx="13"/><text text-anchor="middle" y="2">Tâm</text></g></g>
+<g class="obj" tabindex="0" role="button" aria-label="Chậu Trí sáng" data-mo="tri" transform="translate(720 400)">
+<ellipse class="hl" cx="0" cy="-70" rx="80" ry="100" fill="#4B5FA8" opacity=".18"/><path d="M0 -8 C-2 -50 2 -90 0 -120" stroke="#0b6a49" stroke-width="7" fill="none"/><path d="M0 -62 c26 -6 44 -26 46 -46 c-26 2 -42 22 -46 46z" fill="#3DBE8B"/><g transform="translate(0 -138)"><circle r="18" fill="#fff6d6" stroke="#4B5FA8" stroke-width="5"/><g stroke="#F2A93B" stroke-width="5" stroke-linecap="round"><line y1="-28" y2="-36"/><line x1="23" y1="-18" x2="29" y2="-24"/><line x1="-23" y1="-18" x2="-29" y2="-24"/></g></g><path d="M-44 -12 h88 l-10 58 h-68z" fill="#4B5FA8"/><rect x="-50" y="-16" width="100" height="14" rx="6" fill="#36468a"/>
+<g class="lb" transform="translate(0 74)"><rect x="-40" y="-16" width="80" height="26" rx="13"/><text text-anchor="middle" y="2">Trí</text></g></g>
+<!-- sổ tay -->
+<g class="obj" tabindex="0" role="button" aria-label="Sổ viên thuốc kiến thức – chỉ mục BS Trần Văn Phúc" data-mo="so-tay" transform="translate(830 380)">
+<rect class="hl" x="-14" y="-24" width="128" height="62" rx="12" fill="#0F8A5F" opacity=".16"/><rect x="0" y="-10" width="100" height="26" rx="4" fill="#0F8A5F" transform="rotate(-4 50 3)"/><rect x="4" y="-14" width="92" height="6" fill="#fff" transform="rotate(-4 50 -11)"/>
+<g class="lb" transform="translate(50 54)"><rect x="-46" y="-16" width="92" height="26" rx="13"/><text text-anchor="middle" y="2">Sổ tay</text></g></g>
+<!-- ly cà phê -->
+<g class="obj" tabindex="0" role="button" aria-label="Ly cà phê – mời Dũng một ly" data-mo="cafe" transform="translate(990 400)">
+<ellipse class="hl" cx="20" cy="-30" rx="50" ry="50" fill="#a8743f" opacity=".2"/><path d="M0 -44 h40 l-5 42 h-30z" fill="#fff" stroke="#a8743f" stroke-width="3"/><path d="M40 -36 q16 2 12 16 q-3 8 -14 8" fill="none" stroke="#a8743f" stroke-width="4"/><path d="M14 -56 q-6 -8 0 -16 M26 -56 q-6 -8 0 -16" stroke="#a8743f" stroke-width="3" fill="none" opacity=".6"/>
+<g class="lb" transform="translate(20 34)"><rect x="-40" y="-16" width="80" height="26" rx="13"/><text text-anchor="middle" y="2">Cà phê</text></g></g>
+<!-- cửa sang bếp -->
+<a href="https://bepcoky.com" aria-label="Cửa sang Bếp Cô Kỹ"><g class="obj" transform="translate(1110 250)"><rect x="0" y="0" width="80" height="220" rx="6" fill="#B5462E"/><circle cx="64" cy="118" r="5" fill="#F2A93B"/><g class="lb" transform="translate(40 -20)"><rect x="-44" y="-16" width="88" height="26" rx="13"/><text text-anchor="middle" y="2">Sang bếp</text></g></g></a>
+</svg>
+<div class="go" aria-label="Đi tới các góc">
+<button data-mo="than" style="--c:var(--than)"><span class="d"></span>Thân khoẻ</button><button data-mo="tam" style="--c:var(--tam)"><span class="d"></span>Tâm an</button><button data-mo="tri" style="--c:var(--tri)"><span class="d"></span>Trí sáng</button><button data-mo="te-bao"><span class="d"></span>Tế bào</button><button data-mo="an-toan" style="--c:#c0392b"><span class="d"></span>An toàn</button><button data-mo="gia-dinh" style="--c:var(--tam)"><span class="d"></span>Gia đình</button><button data-mo="so-tay"><span class="d"></span>Sổ tay BS Phúc</button><a href="#bai-moi"><span class="d" style="--c:#12302A"></span>Kệ bài viết</a><button data-mo="kenh" style="--c:#e62117"><span class="d"></span>Kênh YouTube</button><button data-mo="cafe" style="--c:#a8743f"><span class="d"></span>Mời cà phê</button>
+</div>
+</div></section>
+
+<section class="band" id="bai-moi"><div class="wrap">
+<h2>Kệ bài viết</h2>
+<p class="mute">Bài đọc kỹ, có mô phỏng để tự thử. Mỗi bài là khung cho một video sau này.</p>
+<div class="grid"><a class="card post" href="bai-viet/tho-4-7-8-truoc-khi-ngu.html"><span class="k">Tâm</span><h3>Thở 4–7–8 trước khi ngủ</h3><p class="s mute">Cách làm từng bước, có khung thở 4 vòng ngay trong bài.</p><span class="more">Đọc bài →</span></a><a class="card post" href="bai-viet/no-khi-gas-va-no-binh-gas.html"><span class="k">An toàn</span><h3>Nổ khí gas hay nổ bình gas?</h3><p class="s mute">Hiểu đúng để giữ an toàn căn bếp.</p><span class="more">Đọc bài →</span></a><a class="card post" href="bai-viet/so-cuu-bong-dung-cach.html"><span class="k">An toàn</span><h3>Sơ cứu bỏng đúng cách</h3><p class="s mute">20 phút nước mát và những thứ không được bôi.</p><span class="more">Đọc bài →</span></a><a class="card post" href="bai-viet/thoat-nan-chay-chung-cu.html"><span class="k">An toàn</span><h3>Thoát nạn khi cháy chung cư</h3><p class="s mute">Khói đi đường nào và bạn nên đi đường nào.</p><span class="more">Đọc bài →</span></a><a class="card post" href="bai-viet/binh-chua-chay-trong-nha.html"><span class="k">An toàn</span><h3>Bình chữa cháy trong nhà</h3><p class="s mute">Chọn đúng, dùng đúng, biết lúc nào phải chạy.</p><span class="more">Đọc bài →</span></a><a class="card post" href="bai-viet/ngoi-nha-mo-uoc.html"><span class="k">Gia đình</span><h3>Ngôi nhà mơ ước</h3><p class="s mute">Phong cách, lối sống và những lựa chọn.</p><span class="more">Đọc bài →</span></a><a class="card post" href="bai-viet/vong-xoan-ulam-so-nguyen-to.html"><span class="k">Trí</span><h3>Vòng xoắn Ulam</h3><p class="s mute">Khi con mắt gặp số nguyên tố.</p><span class="more">Đọc bài →</span></a><a class="card post" href="bai-viet/ham-so-hay-quan-so.html"><span class="k">Trí</span><h3>Hàm số hay Quan số?</h3><p class="s mute">Người Việt và người Nhật dịch toán học bằng chữ Hán.</p><span class="more">Đọc bài →</span></a><a class="card post" href="bai-viet/nguoi-gieo-vien-thuoc-hieu-biet.html"><span class="k">Sổ tay</span><h3>Người gieo “viên thuốc hiểu biết”</h3><p class="s mute">Chân dung BS. Trần Văn Phúc và cảm hứng ra đời trang.</p><span class="more">Đọc bài →</span></a></div>
+</div></section>
+
+<!-- ============ CÁC PHÒNG TOẢ RA ============ -->
+<section class="nha-phong" id="than" style="--c:var(--than)" aria-labelledby="h-than">
+<p class="kick">Chậu thứ nhất</p><h2 id="h-than">Thân khoẻ</h2>
+<p class="mute">Vận động, giấc ngủ, dinh dưỡng. Mỗi ngày một động tác nhỏ, làm được ngay trong phòng khách.</p>
+<div class="grid" id="moveBox"></div>
+<p class="s mute">Muốn biết ăn gì cho đủ vi chất? Sang <a href="https://bepcoky.com">Bếp Cô Kỹ</a>. Muốn chơi một môn thể thao? Ra <a href="https://hlvsuckhoe.com/">sân HLV</a>, nhớ đọc bài khởi động.</p>
+<div data-nha="tim" data-slug="gm-than" data-title="Thân khoẻ – Gieo Mầm Sức Khỏe" data-hash="#than"></div>
+</section>
+
+<section class="nha-phong" id="tam" style="--c:var(--tam)" aria-labelledby="h-tam">
+<p class="kick">Chậu thứ hai</p><h2 id="h-tam">Tâm an</h2>
+<p class="mute">Thở, thiền, cảm xúc. Âm nhạc ở đây là âm nhạc để chữa lành; nghệ thuật để thưởng thức thì ở <a href="https://hlvsuckhoe.com/#nha-hat">Nhà hát của tổ hợp HLV</a>.</p>
+<div class="grid">
+<div class="card today"><span class="k">Ba phút hôm nay</span><h3>Ngồi yên một chút</h3><p id="medi"></p></div>
+<div class="card"><span class="k">Bài viết</span><h3>Thở 4–7–8 trước khi ngủ</h3><p class="s mute">Có khung thở 4 vòng ngay trong bài, và lời kiểm lại bằng chứng.</p><a class="more" href="bai-viet/tho-4-7-8-truoc-khi-ngu.html">Đọc bài →</a></div>
+<div class="card"><span class="k">Ứng dụng</span><h3>BreathSync – Hơi thở ý thức</h3><p class="s mute">Tập thở theo nhịp, dùng được khi không có mạng.</p><a class="more" href="https://tho.hlvsuckhoe.com/">Mở ứng dụng →</a></div>
+</div>
+<h3>Nghe để an tâm</h3>
+<div class="grid" id="songBox"></div>
+<p class="s mute">Bài hát của Dũng trên kênh <a href="https://www.youtube.com/@nguyenducdung1977">@nguyenducdung1977</a>. Trang mở YouTube ở thẻ mới, không nhúng sẵn để không đặt cookie.</p>
+<div data-nha="tim" data-slug="gm-tam" data-title="Tâm an – Gieo Mầm Sức Khỏe" data-hash="#tam"></div>
+</section>
+
+<section class="nha-phong" id="tri" style="--c:var(--tri)" aria-labelledby="h-tri">
+<p class="kick">Chậu thứ ba</p><h2 id="h-tri">Trí sáng</h2>
+<p class="mute">Tò mò khoa học, sách hay, câu đố, toán vui và bầu trời đêm.</p>
+<div class="grid">
+<div class="card today"><span class="k">Câu đố hôm nay</span><h3 id="pzQ"></h3><details class="ans"><summary>Xem đáp án</summary><p id="pzA"></p></details></div>
+<div class="card"><span class="k">Sách hôm nay</span><h3 id="bkT"></h3><p class="s mute" id="bkP"></p></div>
+<div class="card"><span class="k">Bầu trời</span><h3 id="mtT">Mưa sao băng sắp tới</h3><p class="s mute" id="mtP"></p><a class="more" href="https://thienvan.hlvsuckhoe.com/">Xưởng kính thiên văn →</a></div>
+<div class="card"><span class="k">Toán vui</span><h3>Vòng xoắn Ulam</h3><p class="s mute">Số nguyên tố xếp hình xoắn ốc lộ ra những đường chéo lạ.</p><a class="more" href="bai-viet/vong-xoan-ulam-so-nguyen-to.html">Đọc bài →</a></div>
+<div class="card"><span class="k">Chữ nghĩa</span><h3>Hàm số hay Quan số?</h3><p class="s mute">Thuật ngữ toán Việt, Nhật, Trung qua chữ Hán.</p><a class="more" href="bai-viet/ham-so-hay-quan-so.html">Đọc bài →</a></div>
+</div>
+<div data-nha="tim" data-slug="gm-tri" data-title="Trí sáng – Gieo Mầm Sức Khỏe" data-hash="#tri"></div>
+</section>
+
+<section class="nha-phong" id="te-bao" aria-labelledby="h-tb">
+<p class="kick">Kính hiển vi</p><h2 id="h-tb">Bài học tế bào</h2>
+<p class="mute">Mỗi ngày một điều cơ thể đang làm ở cấp độ tế bào – gốc của cả ba chậu cây.</p>
+<div class="grid" id="cellBox"></div>
+<div data-nha="tim" data-slug="gm-te-bao" data-title="Bài học tế bào – Gieo Mầm Sức Khỏe" data-hash="#te-bao"></div>
+</section>
+
+<section class="nha-phong" id="an-toan" style="--c:#c0392b" aria-labelledby="h-at">
+<p class="kick">Tủ sơ cứu</p><h2 id="h-at">An toàn trong nhà</h2>
+<p class="mute">Bỏng, cháy, gas – những phút đầu quyết định.</p>
+<div class="grid">
+<div class="card"><span class="k">Sơ cứu</span><h3>Sơ cứu bỏng đúng cách</h3><a class="more" href="bai-viet/so-cuu-bong-dung-cach.html">Đọc bài →</a></div>
+<div class="card"><span class="k">Cháy</span><h3>Thoát nạn khi cháy chung cư</h3><a class="more" href="bai-viet/thoat-nan-chay-chung-cu.html">Đọc bài →</a></div>
+<div class="card"><span class="k">Dụng cụ</span><h3>Bình chữa cháy trong nhà</h3><a class="more" href="bai-viet/binh-chua-chay-trong-nha.html">Đọc bài →</a></div>
+<div class="card"><span class="k">Gas</span><h3>Nổ khí gas hay nổ bình gas?</h3><a class="more" href="bai-viet/no-khi-gas-va-no-binh-gas.html">Đọc bài →</a></div>
+</div>
+<div data-nha="tim" data-slug="gm-an-toan" data-title="An toàn trong nhà – Gieo Mầm Sức Khỏe" data-hash="#an-toan"></div>
+</section>
+
+<section class="nha-phong" id="gia-dinh" style="--c:var(--tam)" aria-labelledby="h-gd">
+<p class="kick">Ảnh gia đình</p><h2 id="h-gd">Gia đình nhiều thế hệ</h2>
+<div class="grid">
+<div class="card today"><span class="k">Việc nhỏ hôm nay</span><h3 id="famT"></h3></div>
+<div class="card"><span class="k">Ứng dụng</span><h3>Tôi &amp; Gia Đình</h3><p class="s mute">Cây gia phả, cách xưng hô theo vai vế, nhắc ngày giỗ âm lịch.</p><a class="more" href="https://giadinh.hlvsuckhoe.com/">Mở ứng dụng →</a></div>
+<div class="card"><span class="k">Bài viết</span><h3>Ngôi nhà mơ ước</h3><p class="s mute">Nhà ở lành cho cả nhà.</p><a class="more" href="bai-viet/ngoi-nha-mo-uoc.html">Đọc bài →</a></div>
+</div>
+<div data-nha="tim" data-slug="gm-gia-dinh" data-title="Gia đình – Gieo Mầm Sức Khỏe" data-hash="#gia-dinh"></div>
+</section>
+
+<section class="nha-phong" id="so-tay" aria-labelledby="h-st">
+<p class="kick">Sổ viên thuốc kiến thức</p><h2 id="h-st">Chỉ mục các buổi phát sóng của BS. Trần Văn Phúc</h2>
+<p class="mute">3.111 dòng, 140 tập, 21 chuyên mục – mỗi dòng dẫn đúng phút trong video. Trang chỉ dẫn liên kết, không chép lời.</p>
+<div class="grid">
+<div class="card"><span class="k">Thân · VC02</span><h3>Canxi là “xe ôm công nghệ” của 75.000 tỷ tế bào</h3><a class="more" href="https://www.youtube.com/watch?v=WOUKie_9i38&t=880s">Nghe đoạn này · Tập 2, 14:40 →</a></div>
+<div class="card"><span class="k">Thân · GN01</span><h3>Ngủ bao nhiêu là đủ?</h3><a class="more" href="https://www.youtube.com/watch?v=NSyC-NbYato&t=310s">Nghe đoạn này · Tập 23, 05:10 →</a></div>
+<div class="card"><span class="k">Trí · LH01</span><h3>Tủy xương – nhà máy đủ tạo máu cho 800 năm</h3><a class="more" href="https://www.youtube.com/watch?v=dsncOjH6uss&t=1680s">Nghe đoạn này · Tập 4, 28:00 →</a></div>
+<div class="card"><span class="k">Câu chuyện</span><h3>Người gieo “viên thuốc hiểu biết”</h3><p class="s mute">Chân dung BS. Trần Văn Phúc và cảm hứng ra đời trang.</p><a class="more" href="bai-viet/nguoi-gieo-vien-thuoc-hieu-biet.html">Đọc bài →</a></div>
+</div>
+<p class="s mute">Bản chính thức sẽ nạp đủ chỉ mục kèm ô tìm.</p>
+<div data-nha="tim" data-slug="gm-so-tay" data-title="Sổ viên thuốc kiến thức – Gieo Mầm" data-hash="#so-tay"></div>
+</section>
+
+<section class="nha-phong" id="kenh" style="--c:#e62117" aria-labelledby="h-k">
+<p class="kick">Tivi</p><h2 id="h-k">Kênh YouTube @gieomamsuckhoe</h2>
+<p class="mute">Kênh đi theo đúng căn phòng: mỗi đồ vật là một danh sách phát – Tế bào, Thân khoẻ, Tâm an, Trí sáng, An toàn trong nhà, Gia đình, Sổ tay. Video đang được chuẩn bị; khi có, mỗi góc trên trang sẽ có nút xem clip tương ứng.</p>
+<div class="yt"><span>Đăng ký trước để được báo khi có video mới</span><a href="https://www.youtube.com/@gieomamsuckhoe?sub_confirmation=1">Mở kênh</a></div>
+<p class="s mute">Trong lúc chờ: các bài hát của Dũng ở góc <a href="#tam" data-mo="tam">Tâm an</a> và các đoạn phát sóng của BS. Trần Văn Phúc ở <a href="#so-tay" data-mo="so-tay">Sổ tay</a>.</p>
+</section>
+
+<section class="nha-phong" id="lich" aria-labelledby="h-l">
+<p class="kick">Tờ lịch</p><h2 id="h-l">Hôm nay</h2>
+<div class="big-ngay"><div data-nha="ngay"></div></div>
+<p class="s mute" style="margin-top:12px">Âm lịch tính theo thuật toán Hồ Ngọc Đức (giờ Việt Nam). Ngày nghỉ lễ theo Bộ luật Lao động, gồm Ngày Văn hóa Việt Nam 24/11; kỳ nghỉ của công chức theo thông báo Bộ Nội vụ.</p>
+</section>
+
+<section class="nha-phong" id="cafe" aria-labelledby="h-c">
+<p class="kick">Ly cà phê</p><h2 id="h-c">Cảm ơn bạn đã ghé phòng</h2>
+<div data-nha="cafe"></div>
+</section>
+
+<section class="band" style="padding-top:0"><div class="wrap"><div data-nha="dem"></div></div></section>
+
+<footer class="band"><div class="wrap cols">
+<div><b>Gieo Mầm Sức Khỏe</b><p class="s mute">Kiến thức để tham khảo, không thay thế tư vấn của bác sĩ. Không ghi liều lượng vi chất – hãy hỏi bác sĩ, dược sĩ. Trang độc lập, không phải trang của BS. Trần Văn Phúc.</p></div>
+<div><b>Góc</b><a href="#than" data-mo="than">Thân khoẻ</a><a href="#tam" data-mo="tam">Tâm an</a><a href="#tri" data-mo="tri">Trí sáng</a><a href="#an-toan" data-mo="an-toan">An toàn trong nhà</a></div>
+<div><b>Ba nhà</b><a href="#">Gieo Mầm – Hiểu</a><a href="https://bepcoky.com">Bếp Cô Kỹ – Làm</a><a href="https://hlvsuckhoe.com/">HLV – Chơi</a></div>
+<div><b>Liên hệ</b><a href="mailto:tin@gieomamsuckhoe.com">tin@gieomamsuckhoe.com</a><span class="s mute">© 2026 Nguyễn Đức Dũng · bản 1.0.0 · Thời tiết: Open-Meteo; vị trí chỉ dùng khi bạn bấm</span></div>
+</div></footer>
+
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+var D=window.HLV_DAILY||{},esc=function(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
+var now=new Date(Date.now()+7*3600000),day=Math.floor(now.getTime()/86400000);
+function pick(a,o){return a&&a.length?a[(day+(o||0))%a.length]:null}
+function set(id,t){var e=document.getElementById(id);if(e)e.textContent=t||''}
+/* tế bào: hôm nay + 5 bài kế */
+var cb=document.getElementById('cellBox');if(cb&&D.cell){var h='';for(var i=0;i<6;i++){var c=pick(D.cell,i);h+='<div class="card'+(i?'':' today')+'"><span class="k">'+(i?'Ngày kế tiếp':'Hôm nay')+'</span><h3>'+esc(c[0])+'</h3><p class="s">'+esc(c[1])+'</p></div>'}cb.innerHTML=h}
+var mb=document.getElementById('moveBox');if(mb&&D.move){var h2='';for(var j=0;j<3;j++){var m=pick(D.move,j);h2+='<div class="card'+(j?'':' today')+'"><span class="k">'+(j?'Thêm một động tác':'Động tác hôm nay')+' · '+esc(m[2]||'')+'</span><h3>'+esc(m[0])+'</h3><p class="s">'+esc(m[1])+'</p></div>'}mb.innerHTML=h2}
+set('medi',pick(D.medi));set('famT',pick(D.family));
+var pz=pick(D.puzzles);if(pz){set('pzQ',pz[0]);set('pzA',pz[1]+' – '+(pz[2]||''))}
+var bk=pick(D.books);if(bk){set('bkT',bk[0]+' · '+bk[1]);set('bkP',bk[2])}
+if(D.meteors){var mo=now.getUTCMonth()+1,dd=now.getUTCDate(),nx=D.meteors.filter(function(x){return x[0]>mo||(x[0]===mo&&x[1]>=dd)})[0]||D.meteors[0];set('mtT',nx[2]+' · '+nx[1]+'/'+nx[0]);set('mtP',nx[3])}
+var S=[["kheo","VtI6BtRhSJE","Thở đi nhẹ một kiếp người","Vui đi để có nụ cười thênh thang"],["kheo","V5P-Joy1Ijs","Tiếng đập của trái tim","Lắng nghe nhịp tim của chính mình"],["kheo","La9AQ3DEC1k","Quên tuổi già đi nhé","Sống trẻ, sống vui mỗi ngày"],["kheo","YSdnwC8Q5y0","Sống để cảm nhận","Chậm lại để thấy cuộc sống đẹp"],["tam","KNAxpNzfKf0","Hồ tâm tỉnh thức","Hợp khi ngồi thiền, tập thở"],["tam","6F7CPCdVhSE","Thảnh thơi giữa cõi hồng trần","Thương người cũng biết thương mình"],["tam","-0W8LDwrTzs","Hạnh phúc ở trong ta","Bình an từ bên trong"],["tam","5OuXsuIBrnE","Định tâm đường","Giữa đời sáng tâm"],["tam","uHCGTpGyv_0","Phép màu tâm trí","Sức mạnh của suy nghĩ tích cực"]];
+var sb=document.getElementById('songBox');if(sb)sb.innerHTML=S.map(function(s){return '<a class="card song" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v='+esc(s[1])+'"><i>▶</i><span><b>'+esc(s[2])+'</b><br><span class="s mute">'+esc(s[3])+'</span></span></a>'}).join('');
+/* tờ lịch + trời theo giờ */
+if(window.NHA){var L=NHA.amLich(now.getUTCDate(),now.getUTCMonth()+1,now.getUTCFullYear());set('lichSo',now.getUTCDate());set('lichAm',L.d+'/'+L.m+' âm lịch')}
+var hr=now.getUTCHours(),sky=document.getElementById('sky'),sun=document.getElementById('sun');
+if(hr<5||hr>=19){sky.setAttribute('fill','#1d2a4a');sun.setAttribute('fill','#f4f1de');sun.setAttribute('r','26')}else if(hr>=17){sky.setAttribute('fill','#f6c99a')}else if(hr<8){sky.setAttribute('fill','#fde3c4')}
+});
+</script>
+<!-- CLOUDFLARE WEB ANALYTICS: dán mã beacon của trang gieomamsuckhoe.com vào đây -->
+</body>
+</html>

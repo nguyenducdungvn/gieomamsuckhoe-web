@@ -1,0 +1,40 @@
+# gieomamsuckhoe.com – Gieo Mầm Sức Khỏe
+
+Nhà thứ nhất trong ba nhà **Hiểu → Làm → Chơi**: hiểu sức khoẻ từ cấp độ tế bào.
+(Làm: Bếp Cô Kỹ – bepcoky.com · Chơi: HLV · Hiểu Luật, Vào Sân – hlvsuckhoe.com)
+
+Trang tĩnh, không cần build. Trang chủ là một **căn phòng**: bấm đồ vật thì góc đó toả ra.
+
+| Đồ vật | Góc | Địa chỉ |
+|---|---|---|
+| Chậu Thân / Tâm / Trí | Thân khoẻ, Tâm an, Trí sáng | `#than`, `#tam`, `#tri` |
+| Kính hiển vi | Bài học tế bào (đổi mỗi ngày) | `#te-bao` |
+| Tủ sơ cứu | An toàn trong nhà | `#an-toan` |
+| Ảnh gia đình | Gia đình nhiều thế hệ | `#gia-dinh` |
+| Sổ tay | Chỉ mục BS. Trần Văn Phúc | `#so-tay` |
+| Tivi | Kênh YouTube @gieomamsuckhoe | `#kenh` |
+| Tờ lịch / Ly cà phê | Ngày, âm lịch, nghỉ lễ, thời tiết / Mời cà phê | `#lich`, `#cafe` |
+
+## Thư mục
+- `index.html` – trang chủ căn phòng.
+- `bai-viet/` – 9 bài chuyển từ hlvsuckhoe.com (giữ nguyên tên tệp nên lượt xem, lượt thích cũ được cộng dồn).
+- `nha-chung/` – **bộ khung dùng chung** cho ba nhà: dải ba nhà, tờ lịch (âm lịch, nghỉ lễ gần nhất, thời tiết nơi người xem), bộ đếm, thả tim + chia sẻ, mời cà phê VietQR + PayPal, phòng toả ra, nút lên đầu trang. Sửa ở đây, chép sang hai nhà kia.
+- `js/daily.js` – kho nội dung đổi mỗi ngày (tế bào, động tác, thiền, gia đình, câu đố, sách, sao băng).
+- `js/guide.js`, `js/guides/`, `js/vendor/three` – khung bài tương tác.
+- `js/config.js` – địa chỉ bộ đếm cho thanh Lượt xem · Thích · Chia sẻ của bài viết.
+
+## Bộ đếm
+Dùng chung Worker `hlv-dem` (Cloudflare). Tên trang trong bộ đếm: `gieomam`. Worker phải có `gieomam` trong danh sách `SITES` và cho phép tên miền `gieomamsuckhoe.com` (bản sửa sẵn ở kho hlvsuckhoe-web, `counter/worker.js`).
+
+## Lên mạng
+1. Settings → Pages → Deploy from a branch → `main` / `(root)`.
+2. Khi DNS ở Cloudflare đã trỏ về GitHub (A 185.199.108–111.153, CNAME www → nguyenducdungvn.github.io, để "DNS only"), thêm tệp `CNAME` chứa `gieomamsuckhoe.com`.
+3. Cloudflare Web Analytics: thêm trang gieomamsuckhoe.com, dán mã vào chỗ ghi chú `CLOUDFLARE WEB ANALYTICS`.
+
+## Bản dự phòng
+Kho `nguyenducdungvn.github.io` tự chép trang này vào thư mục `/gieomam/` mỗi 6 tiếng.
+
+## Phiên bản
+- **1.0.0** (01/12/2026): trang chủ căn phòng 9 đồ vật; 9 bài viết chuyển từ hlvsuckhoe.com; bộ khung chung 1.1.
+
+© 2026 Nguyễn Đức Dũng. Bảo lưu mọi quyền.
