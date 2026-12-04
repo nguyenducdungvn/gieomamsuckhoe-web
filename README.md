@@ -17,6 +17,7 @@ Trang tĩnh, không cần build. Trang chủ là một **căn phòng**: bấm đ
 
 ## Thư mục
 - `index.html` – trang chủ căn phòng.
+- `mam-hieu/` – ứng dụng **Mầm Hiểu** (gieomamsuckhoe.com/mam-hieu/): trang tĩnh, không cần build. Dữ liệu ở `data/` và `lib/`; tính năng AI qua claude.ai chỉ chạy trong bản demo trên claude.ai, trên trang này người dùng dùng key riêng.
 - `bai-viet/` – 9 bài chuyển từ hlvsuckhoe.com (giữ nguyên tên tệp nên lượt xem, lượt thích cũ được cộng dồn).
 - `nha-chung/` – **bộ khung dùng chung** cho ba nhà: dải ba nhà, tờ lịch (âm lịch, nghỉ lễ gần nhất, thời tiết nơi người xem), bộ đếm, thả tim + chia sẻ, mời cà phê VietQR + PayPal, phòng toả ra, nút lên đầu trang. Sửa ở đây, chép sang hai nhà kia.
 - `js/daily.js` – kho nội dung đổi mỗi ngày (tế bào, động tác, thiền, gia đình, câu đố, sách, sao băng).
