@@ -230,7 +230,7 @@ const buildSchedule = p => {
 /* ---------- Khung tab ---------- */
 const TABS = [['hom-nay', 'Hôm nay'], ['tu', 'Tủ vi chất'], ['soi-nhan', 'Soi nhãn lọ'], ['xet-nghiem', 'Xét nghiệm'], ['hieu-dung', 'Đọc xét nghiệm & hiểu lầm'], ['ho-so', 'Hồ sơ sức khoẻ'], ['thu-vien', 'Thư viện'], ['mo-phong', 'Phòng mô phỏng'], ['tra-cuu', 'Tra cứu & nghe lại'], ['lich', 'Lịch & thói quen'], ['ket-noi', 'Kết nối & cài đặt'], ['huong-dan', 'Hướng dẫn sử dụng'], ['gioi-thieu', 'Giới thiệu & mời cà phê']];
 let tab = (location.hash || '').slice(1); if (!TABS.find(t => t[0] === tab)) tab = 'hom-nay';
-const renderTabs = () => { $('#tabs').innerHTML = TABS.map(([k, n]) => `<button role="tab" data-t="${k}" aria-selected="${k === tab}">${n}</button>`).join(''); };
+const renderTabs = () => { $('#tabs').innerHTML = TABS.filter(([k]) => !(window.MH_PUBLIC && k === 'thu-vien')).map(([k, n]) => `<button role="tab" data-t="${k}" aria-selected="${k === tab}">${n}</button>`).join(''); };
 const renderPeople = () => { $('#who').textContent = ME().name + (relatives().length ? ' · nhắc ' + relatives().length + ' người thân' : ''); };
 const go = t => { tab = t; try { history.replaceState(null, '', '#' + t); } catch (e) {} renderTabs(); render(); window.scrollTo(0, 0); };
 document.addEventListener('click', e => { const b = e.target.closest('[data-t]'); if (b) go(b.dataset.t); const h = e.target.closest('[data-hdx]'); if (h) { hdView.mode = h.dataset.hdx === 'pyc' ? 'pyc' : 'xn'; go('hieu-dung'); } });
