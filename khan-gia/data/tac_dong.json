@@ -1,0 +1,166 @@
+{
+ "capNhat": "2026-12-05",
+ "cachDoc": "Mức A ≥10 người khác nhau kể cùng tình trạng và cùng hướng kết quả; B 5–9; C 2–4; D 1. Lời kể tự báo cáo, chưa kiểm chứng, không phải bằng chứng điều trị.",
+ "soLoiKe": 46,
+ "soNguoi": 45,
+ "ketQua": {
+  "tốt hơn": 43,
+  "xấu đi": 2,
+  "lẫn lộn": 1
+ },
+ "nhom": [
+  {
+   "tinhTrang": "mất ngủ",
+   "ketQua": "tốt hơn",
+   "soNguoi": 7,
+   "mucTinCay": "B",
+   "soSo": 3,
+   "coXetNghiem": 3,
+   "dangDieuTriKhac": 0,
+   "noiKhoiHan": 2,
+   "canThiepHayGap": [
+    "7 vi chất",
+    "canxi",
+    "magie",
+    "uống thuốc theo chỉ dẫn bs",
+    "vận động"
+   ]
+  },
+  {
+   "tinhTrang": "chuột rút/co cơ",
+   "ketQua": "tốt hơn",
+   "soNguoi": 3,
+   "mucTinCay": "C",
+   "soSo": 2,
+   "coXetNghiem": 2,
+   "dangDieuTriKhac": 0,
+   "noiKhoiHan": 2,
+   "canThiepHayGap": [
+    "canxi",
+    "7 vi chất",
+    "bổ sung các vi chất",
+    "magie"
+   ]
+  },
+  {
+   "tinhTrang": "trào ngược dạ dày",
+   "ketQua": "tốt hơn",
+   "soNguoi": 3,
+   "mucTinCay": "C",
+   "soSo": 2,
+   "coXetNghiem": 2,
+   "dangDieuTriKhac": 0,
+   "noiKhoiHan": 2,
+   "canThiepHayGap": [
+    "canxi",
+    "magie",
+    "7 vi chất",
+    "làm theo kiến thức của bs"
+   ]
+  },
+  {
+   "tinhTrang": "viêm họng/ốm vặt",
+   "ketQua": "tốt hơn",
+   "soNguoi": 3,
+   "mucTinCay": "C",
+   "soSo": 2,
+   "coXetNghiem": 2,
+   "dangDieuTriKhac": 0,
+   "noiKhoiHan": 2,
+   "canThiepHayGap": [
+    "7 vi chất",
+    "vitamin d3",
+    "coq10"
+   ]
+  },
+  {
+   "tinhTrang": "đau khớp gối",
+   "ketQua": "tốt hơn",
+   "soNguoi": 3,
+   "mucTinCay": "C",
+   "soSo": 3,
+   "coXetNghiem": 3,
+   "dangDieuTriKhac": 0,
+   "noiKhoiHan": 3,
+   "canThiepHayGap": [
+    "7 vi chất",
+    "vitamin d3",
+    "canxi",
+    "magie"
+   ]
+  },
+  {
+   "tinhTrang": "mệt mỏi",
+   "ketQua": "tốt hơn",
+   "soNguoi": 2,
+   "mucTinCay": "C",
+   "soSo": 1,
+   "coXetNghiem": 0,
+   "dangDieuTriKhac": 0,
+   "noiKhoiHan": 0,
+   "canThiepHayGap": [
+    "7 vi chất",
+    "vi chất theo hướng dẫn",
+    "bổ sung vi chất"
+   ]
+  },
+  {
+   "tinhTrang": "thừa cân",
+   "ketQua": "tốt hơn",
+   "soNguoi": 2,
+   "mucTinCay": "C",
+   "soSo": 2,
+   "coXetNghiem": 1,
+   "dangDieuTriKhac": 0,
+   "noiKhoiHan": 1,
+   "canThiepHayGap": [
+    "7 vi chất",
+    "coq10",
+    "bổ sung vi chất",
+    "vận động",
+    "thay đổi ăn uống"
+   ]
+  },
+  {
+   "tinhTrang": "tê bì chân tay",
+   "ketQua": "tốt hơn",
+   "soNguoi": 2,
+   "mucTinCay": "C",
+   "soSo": 2,
+   "coXetNghiem": 2,
+   "dangDieuTriKhac": 0,
+   "noiKhoiHan": 1,
+   "canThiepHayGap": [
+    "7 vi chất",
+    "canxi",
+    "magie"
+   ]
+  }
+ ],
+ "xauDiHoacTacDungPhu": [
+  {
+   "so": "0002",
+   "ketQua": "xấu đi",
+   "noiDung": "giữ nước, sưng phù người",
+   "canThiep": [
+    "thuốc bột nam"
+   ]
+  },
+  {
+   "so": "0141",
+   "ketQua": "lẫn lộn",
+   "noiDung": "Theo chương trình hai năm khỏi vài bệnh; còn đau chân và ngón tay cò súng",
+   "canThiep": [
+    "theo tư vấn của bs"
+   ]
+  },
+  {
+   "so": "0142",
+   "ketQua": "xấu đi",
+   "noiDung": "Mẹ mắc Parkinson rồi Alzheimer, dùng levodopa nhưng bệnh ngày càng nặng",
+   "canThiep": [
+    "levodopa"
+   ]
+  }
+ ]
+}
