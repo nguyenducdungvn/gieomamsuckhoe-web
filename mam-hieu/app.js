@@ -46,7 +46,7 @@ const GROUPS7 = { 1: 'I Magie', 2: 'II Canxi', 3: 'III D3 (+K2)', 4: 'IV Vitamin
 
 /* ---------- Phụ gia, tá dược ---------- */
 const ADD = [
-  { re: /titanium dioxide|titan dioxide|tio2|e\s?171/i, n: 'Titan dioxit (E171)', lv: 'bad', note: 'Một trong 4 “phản diện” tá dược chương trình nêu (0122). EU cấm làm phụ gia thực phẩm từ 2022 vì không loại trừ được độc tính gen (EFSA 2021).' },
+  { re: /titanium dioxide|titan dioxide|tio2|e\s?171/i, n: 'Titan dioxit (E171)', lv: 'warn', villain: true, note: 'Một trong 4 “phản diện” tá dược chương trình nêu (0122). EU cấm làm phụ gia thực phẩm từ 2022 (EFSA 2021), nhưng vẫn cho phép trong thuốc; Mỹ vẫn cho phép. Có lọ tương đương không TiO₂ thì chọn lọ đó; nếu đây là lọ phù hợp nhất bạn mua được thì vẫn có thể dùng, lợi ích bù vi chất thường lớn hơn (xem Cẩm nang, mục Phụ gia).' },
   { re: /\bbha\b|butylated hydroxyanisole|e\s?320/i, n: 'BHA (E320)', lv: 'bad', note: '“Phản diện” chống oxy hoá tổng hợp (0122); IARC xếp nhóm 2B.' },
   { re: /\bbht\b|butylated hydroxytoluene|e\s?321/i, n: 'BHT (E321)', lv: 'bad', note: '“Phản diện” chống oxy hoá tổng hợp (0122).' },
   { re: /tartrazine|e\s?102|sunset yellow|e\s?110|allura|e\s?129|ponceau|e\s?124|quinoline yellow|e\s?104|carmoisine|e\s?122|fd&c|phẩm màu|artificial colou?r/i, n: 'Phẩm màu tổng hợp', lv: 'bad', note: '“Phản diện” (0122). EU buộc ghi cảnh báo ảnh hưởng hành vi trẻ em với 6 màu nhóm Southampton.' },
@@ -379,13 +379,14 @@ const evalBottle = b => {
   add(badF.length ? 'bad' : midF.length > fr.length / 2 ? 'warn' : 'ok', 'Dạng hoạt động / đồng phân phù hợp', fr.map(x => NUT[x.i.k].n + ': ' + x.msg).join(' · ') || '—');
   const adds = ADD.filter(a => a.re.test(b.other + ' ' + b.name));
   const villains = adds.filter(a => a.lv === 'bad');
-  add(villains.length ? 'bad' : adds.some(a => a.lv === 'warn') ? 'warn' : 'ok', 'Tá dược sạch (không có 4 “phản diện”)', villains.length ? 'Có: ' + villains.map(a => a.n).join(', ') : adds.some(a => a.lv === 'warn') ? 'Không có “phản diện”, có chất nên cân nhắc.' : 'Không thấy titan dioxit, BHA/BHT, phẩm màu, đường hoá học.');
+  const softV = adds.filter(a => a.villain && a.lv === 'warn'), warnA = adds.filter(a => a.lv === 'warn');
+  add(villains.length ? 'bad' : warnA.length ? 'warn' : 'ok', 'Tá dược sạch (không có 4 “phản diện”)', villains.length ? 'Có: ' + villains.map(a => a.n).join(', ') : softV.length ? 'Có ' + softV.map(a => a.n).join(', ') + ': nên cân nhắc, không bắt buộc loại nếu lọ đạt các tiêu chí khác.' : warnA.length ? 'Không có “phản diện”, có chất nên cân nhắc: ' + warnA.map(a => a.n).join(', ') + '.' : 'Không thấy titan dioxit, BHA/BHT, phẩm màu, đường hoá học.');
   const over = b.ing.filter(i => NUT[i.k].ul && unitOk(i) && ulApplies(i) && i.amt > NUT[i.k].ul);
   add(over.length ? 'bad' : 'ok', 'Mỗi khẩu phần không vượt mức trần y văn (UL)', over.length ? over.map(i => NUT[i.k].n + ' ' + i.amt + ' ' + i.unit + ' > UL ' + NUT[i.k].ul + ' ' + NUT[i.k].u).join('; ') : 'Trong mức trần.');
   const fda = /fda approved/i.test(b.claims);
   add(fda ? 'bad' : b.certs ? 'ok' : 'warn', 'Kiểm định độc lập tra được', fda ? '“FDA approved” trên vi chất là dấu hiệu đáng ngờ: FDA không phê duyệt thực phẩm bổ sung.' : b.certs ? 'Có ' + b.certs + ': hãy tra mã trên danh bạ của tổ chức đó.' : 'Không thấy logo USP/NSF/IFOS.');
   const om = b.ing.find(i => i.k === 'omega3');
-  if (om) { const r = om.fat ? (om.epa + om.dha) / om.fat : null; add(r == null ? 'warn' : r >= 0.7 ? 'ok' : 'bad', 'Omega-3: (EPA+DHA) ÷ Total Fat ≥ 0,7', r == null ? 'Thiếu Total Fat để tính.' : 'Tỉ lệ ' + r.toFixed(2).replace('.', ',') + (om.epa >= om.dha ? ' · EPA ≥ DHA' : ' · DHA > EPA') + ' (quy ước của chương trình, 0122).'); }
+  if (om) { const r = om.fat ? (om.epa + om.dha) / om.fat : null; add(r == null ? 'warn' : r >= 0.7 ? 'ok' : r >= 0.3 ? 'warn' : 'bad', 'Omega-3: (EPA+DHA) ÷ tổng, mục tiêu ≥ 0,7', r == null ? 'Thiếu Total Fat / Total Fish Oil để tính. Dùng máy tính omega-3 trong Cẩm nang bên dưới.' : 'Tỉ lệ ' + r.toFixed(2).replace('.', ',') + (r >= 0.7 ? ' (đạt mục tiêu)' : r >= 0.3 ? ' (trên mức tối thiểu 0,3, chưa tới 0,7)' : ' (dưới 0,3)') + (om.epa >= om.dha ? ' · EPA ≥ DHA' : ' · DHA > EPA') + '. Quy ước của chương trình (0091, 0141).'); }
   if (b.ing.some(i => ['d3', 'omega3', 'e', 'a', 'coq10', 'k2'].includes(i.k))) add(b.clear ? 'bad' : 'ok', 'Bao bì chắn sáng', b.clear ? 'Lọ trong suốt: chương trình dặn không mua lọ trong suốt cho D3, dầu.' : 'Không phải lọ trong suốt.');
   const pass = C.filter(c => c.ok === 'ok').length;
   return { C, pass, total: C.length, adds, fr };
@@ -403,7 +404,7 @@ let draft = null;
 const vLabel = v => {
   v.innerHTML = `
   <h1>Soi nhãn lọ vi chất</h1>
-  <p class="lede">Dán chữ trên mặt sau của lọ (bảng Supplement Facts và Other ingredients), hoặc chụp ảnh nhãn để AI đọc. Ứng dụng chấm theo 7 điểm soi nhãn của chương trình (0122, 0141), dò phụ gia nên cân nhắc và so với mức trần y văn.</p>
+  <p class="lede">Dán chữ trên mặt sau của lọ (bảng Supplement Facts và Other ingredients), hoặc chụp ảnh nhãn để AI đọc. Ứng dụng chấm theo 7 điểm soi nhãn của chương trình (0122, 0141), dò phụ gia nên cân nhắc và so với mức trần y văn. Bên dưới là <a href="#cam-nang-soi-nhan" data-snj="sn-buoc">Cẩm nang soi nhãn</a>: các bước kiểm tra, tiêu chí, từng vi chất, phụ gia, máy tính omega-3 và thứ tự mua theo ngân sách.</p>
   <div class="grid2">
    <div class="card">
      <label for="lbtxt">Chữ trên nhãn</label>
@@ -418,7 +419,10 @@ const vLabel = v => {
      <label class="inl"><input type="checkbox" id="lbclear"> Lọ trong suốt (không chắn sáng)</label>
    </div>
    <div id="lbres"><div class="card plain"><h3>Kết quả sẽ hiện ở đây</h3><p class="note">Bấm “Dùng nhãn mẫu” rồi “Chấm nhãn” để xem ví dụ. Chấm xong có nút đưa lọ vào tủ.</p></div></div>
-  </div>`;
+  </div>
+  <div id="sncn"></div>`;
+  snGuide($('#sncn', v));
+  const lj = $('.lede [data-snj]', v); if (lj) lj.onclick = e => { e.preventDefault(); const d = $('#sn-buoc', v); if (d) d.open = true; const h = $('#cam-nang-soi-nhan', v); if (h) h.scrollIntoView({ behavior: 'smooth', block: 'start' }); };
   $('#lbsample').onclick = () => { $('#lbtxt').value = SAMPLE_LABEL; };
   $('#lbgo').onclick = () => { const t = $('#lbtxt').value.trim(); if (!t) { $('#lbstat').textContent = 'Chưa có chữ trên nhãn.'; return; } draft = parseLabel(t); draft.clear = $('#lbclear').checked; showDraft(); };
   $('#lbimg').onchange = async e => {
@@ -451,6 +455,255 @@ const showDraft = () => {
     <label>Ai bắt đầu dùng lọ này</label>${S.people.map(p => `<label class="inl"><input type="checkbox" data-u="${esc(p.id)}" ${p.id === S.active ? 'checked' : ''}> ${esc(p.name)}</label>`).join('')}
     <div class="row" style="margin-top:10px"><button class="btn" id="dadd">Thêm vào tủ</button></div><p class="note">Số viên mỗi ngày được tính trong Tủ vi chất từ lượng cần mỗi ngày mà người dùng nhập; chưa nhập thì theo khẩu phần trên nhãn.</p></div>`);
   $('#dadd').onclick = () => { draft.name = $('#dname').value; draft.count = +$('#dcount').value || draft.count; document.querySelectorAll('[data-u]').forEach(i => { if (i.checked) { const pp = S.people.find(x => x.id === i.dataset.u); pp.use = pp.use || {}; pp.use[draft.id] = { on: true, start: todayKey() }; } }); S.bottles.push(draft); save(); draft = null; go('tu'); };
+};
+
+/* ================= Bản 12: CẨM NANG SOI NHÃN (05/12/2026) =================
+   Nội dung theo quan điểm Bs. Phúc (0122, 0141, 0139, 0142, 0091, 0093…) kèm mốc phút,
+   có đối chiếu y văn. Chỉ để tham khảo. Ghép vào app.js ngay trước "TỦ VI CHẤT". */
+const SN_CLIP = c => { const x = CLIPS.find(k => k.c === c); if (!x || !/^https:\/\//.test(x.u)) return ''; const t = (x.m || '').split(/\s*[–-]\s*/)[0]; return `<a class="play sm" href="${esc(x.u)}" target="_blank" rel="noopener" title="${esc(x.t)}">▶ Số ${esc(+c.slice(0, 4))}, ${esc(t)}</a>`; };
+const SN_SRC = cs => cs && cs.length ? `<div class="row snsrc">${cs.map(SN_CLIP).join('')}</div>` : '';
+
+/* 1. Quy trình kiểm tra một lọ (9 bước) */
+const SN_STEPS = [
+  ['Mặt trước: tìm đúng chữ pháp lý, bỏ qua số to', 'Mặt trước là “lời tỏ tình” của marketing, mặt sau mới là “lời thú tội”. Hàng Mỹ phải có chữ “Dietary Supplement”, hàng châu Âu “Food Supplement”, hàng Việt Nam “Thực phẩm bảo vệ sức khoẻ”. Không có các chữ này thường là hàng nhỏ lẻ, xách tay, thị trường ngách.', ['0142-TD05', '0122-VC04']],
+  ['Khẩu phần (Serving Size)', 'Mọi con số trong bảng tính cho một khẩu phần, không phải một viên. “144 mg magie” có thể là cho 3 viên, tức 48 mg mỗi viên.', ['0122-TO01', '0141-TD03']],
+  ['Hợp chất hay nguyên tố', 'Số lớn là khối lượng cả hợp chất (muối), số nhỏ là nguyên tố. Lượng cần luôn tính theo nguyên tố: 470 mg magie lactat dihydrat chỉ có khoảng 48 mg magie. Nhãn tốt ghi cả hai; tự kiểm tra con số để đánh giá nhà sản xuất (dùng máy tính nguyên tố bên dưới).', ['0141-TD02', '0118-TD01', '0076-TD01']],
+  ['Tên hoá học chuẩn và dạng hoạt chất', 'Hãng tốt ghi tên theo danh pháp quốc tế, cụ thể từng dạng (methylcobalamin, pyridoxal-5-phosphat, magie bisglycinat…). Chỉ ghi “vitamin B6”, “vitamin B12” là dấu hiệu hàng phổ thông. Ghi lẫn chữ và công thức (“Mg L… · 2H₂O”) là dấu hiệu nhà sản xuất kém.', ['0141-TD06', '0139-TD02']],
+  ['Hàng trộn: hữu cơ “độn” vô cơ', 'Đọc kỹ ngoặc đơn “(from …)”. Magie hữu cơ có lẫn magie oxit, magie sulfat; canxi hữu cơ có lẫn canxi cacbonat, vỏ sò, xương mà không ghi hàm lượng từng loại là hàng trộn: giá cao, ngấm kém.', ['0122-VC09', '0122-VC10']],
+  ['Ô tá dược (Other ingredients)', 'Càng ngắn, càng rõ càng tốt. Dò 4 “phản diện”: titan dioxit (E171), BHA/BHT, phẩm màu, đường hoá học (xem mục Phụ gia). Ô tá dược dài dằng dặc thường là hàng cấp thấp.', ['0122-VC05', '0122-VC06', '0140-TD02']],
+  ['Chất “ẩn” và cộng dồn', 'Vitamin D, kẽm, B6, A thường có mặt ở nhiều lọ cùng lúc (viên tổng hợp, viên D3, viên kẽm). Cộng tổng tất cả các lọ rồi so với mức trần. Tab Tủ vi chất làm việc này tự động.', ['0141-VC06']],
+  ['Kiểm định độc lập tra được', 'Logo USP, NSF, IFOS, Informed Choice… chỉ có giá trị khi tra được đúng tên sản phẩm trên danh bạ của chính tổ chức đó (usp.org, nsf.org, nutrasource.ca cho IFOS). “FDA approved” trên vi chất là dấu hiệu đáng ngờ vì FDA không phê duyệt thực phẩm bổ sung. Ký hiệu ® và ™ chỉ là nhãn hiệu thương mại, không phải dấu chất lượng.', ['0122-VC07', '0141-TD07']],
+  ['Nơi bán, bảo quản, số lô', 'Mua ở nhà thuốc đạt chuẩn hoặc website chính hãng; xem số lô, hạn dùng, tem. Vi chất sợ ánh sáng, ẩm, không khí: không mua lọ trong suốt cho D3 và dầu, không mua hàng bày dưới nắng; viên nén không để tủ lạnh.', ['0122-VC04', '0141-TD08']]
+];
+
+/* 2. Bảng tiêu chí đánh giá */
+const SN_CRIT = [
+  ['Nhãn đủ thông tin', 'Có khẩu phần, hàm lượng từng chất, không “proprietary blend”', 'Thiếu một vài hàm lượng', 'Có “hỗn hợp độc quyền” che hàm lượng'],
+  ['Dạng hoạt chất', 'Dạng hữu cơ, chelate, dạng hoạt động ghi rõ', 'Dạng phổ thông nhưng có bằng chứng (cyanocobalamin, axit folic, canxi cacbonat)', 'Dạng kém cho mục đích bổ sung (magie oxit), hoặc hàng trộn không ghi tỉ lệ'],
+  ['Liều so với mức trần', 'Trong mức trần y văn (UL), kể cả khi cộng các lọ', 'Gần UL, cần theo dõi', 'Vượt UL mà không có bác sĩ theo dõi'],
+  ['Tá dược', 'Ngắn, chỉ tá dược cơ bản', 'Có một chất nên cân nhắc (ví dụ TiO₂ ở lớp bao)', 'Nhiều phẩm màu, đường hoá học, dầu hydro hoá'],
+  ['Kiểm định', 'Logo độc lập tra được trên danh bạ', 'Chỉ có GMP, không có logo độc lập', '“FDA approved”, logo lạ không tra được'],
+  ['Hãng', 'Nhóm một: tự sản xuất, có bằng sáng chế, thử nghiệm lâm sàng', 'Nhóm hai: thuê gia công, nhãn rõ ràng', 'Nhóm ba: chỉ dán nhãn, nhãn mơ hồ'],
+  ['Bao bì, bảo quản', 'Lọ tối, kín, có túi hút ẩm', 'Vỉ nhôm, hộp giấy', 'Lọ trong suốt cho D3, dầu cá; bày dưới nắng']
+];
+
+/* 3. Từng vi chất */
+const SN_NUT = [
+  { k: 'magie', h: 'Magie: “vi chất số một”', tier: 'Nên mua hãng nhóm một (0139)', ul: 'Mức trần 350 mg/ngày từ viên (NIH ODS). Bs. Phúc hay nói 400–600 mg: ý kiến lâm sàng, vượt mức trần cần bác sĩ theo dõi. Người suy thận phải hỏi bác sĩ.',
+    forms: [['Magie lactat dihydrat', 'good', 'Loại nền dùng hằng ngày, giá rẻ; hợp chuột rút, mỏi cơ. 470 mg hợp chất ≈ 48 mg magie.'], ['Magie L-threonat', 'good', 'Cho não, giấc ngủ, tâm trạng, kỳ ôn thi. Hàm lượng nguyên tố thấp (2.000 mg ≈ 144 mg magie).'], ['Magie glycinat / bisglycinat, malat, taurat', 'good', 'Magie hữu cơ, dịu dạ dày; glycinat hay dùng cho ngủ, lo âu.'], ['Magie citrat', 'mid', 'Táo bón, làm sạch ruột; theo chương trình dùng từng đợt, không quá khoảng 6 tuần.'], ['Magie oxit', 'bad', 'Ngấm rất ít, chủ yếu nhuận tràng; không dùng để bổ sung.'], ['Magie sulfat', 'bad', 'Còn kém hơn oxit khi uống; hay bị “độn” trong hàng trộn.']],
+    tips: ['Bs. Phúc khuyên có sẵn 4 loại và đổi chỗ theo mục đích: lactat cho cơ, threonat cho não, citrat cho ruột.', 'Chia liều; một phần uống khoảng 40 phút trước ngủ.', 'Đổi sang magie hữu cơ mà đi ngoài phân xanh, phân sống: thường do nhu động ruột thay đổi, giảm liều rồi tăng dần (0141-HD03).'],
+    yv: 'Dạng hữu cơ nhìn chung hấp thu tốt hơn oxit; bằng chứng riêng cho từng dạng (threonat cho trí nhớ, malat cho mệt mỏi) còn ít.', src: ['0122-VC09', '0141-VC01', '0141-VC02', '0141-TD02'] },
+  { k: 'canxi', h: 'Canxi', tier: 'Nhóm hai chọn kỹ vẫn được; có tiền thì nâng lên nhóm một (0139, 0141)', ul: 'Mức trần 2.000–2.500 mg/ngày mọi nguồn; mỗi lần không quá 500 mg nguyên tố.',
+    forms: [['Canxi hữu cơ, canxi cacbonat vô định hình', 'good', 'Loại dùng thường xuyên theo chương trình.'], ['Canxi citrat (21% nguyên tố)', 'good', 'Uống lúc nào cũng được, không cần axit dạ dày; hợp người sỏi thận, người lớn tuổi, người dùng thuốc giảm axit.'], ['Canxi cacbonat (40% nguyên tố)', 'mid', 'Rẻ, nhiều nguyên tố nhưng cần axit dạ dày: uống cùng bữa. Người đầy hơi, trào ngược, táo bón khi uống thì đổi loại.'], ['Vỏ sò, vỏ hàu, san hô, bột xương', 'mid', 'Bản chất là cacbonat hoặc phosphat; chỉ dùng khi có kiểm định kim loại nặng (chì).']],
+    tips: ['Chia liều nhỏ: 9 giờ sáng, 3 giờ chiều, 9 giờ tối (lịch của chương trình).', 'Canxi hữu cơ có lẫn cacbonat mà không ghi tỉ lệ là hàng trộn.', 'Người cơ địa dị ứng chọn sản phẩm cao cấp, ít tá dược.'],
+    yv: 'Y văn: thời điểm trong ngày không quan trọng bằng chia liều ≤ 500 mg. Lo ngại citrat làm tích nhôm chủ yếu ở người suy thận hoặc uống cùng thuốc dạ dày chứa nhôm.', src: ['0122-VC10', '0141-VC04', '0076-TD01', '0088-VC02'] },
+  { k: 'd3', h: 'Vitamin D3 (+K2)', tier: 'Nhóm hai của nước phát triển là được (0139)', ul: 'Mức trần 4.000 UI/ngày. 1 mcg = 40 UI. Mục tiêu 50–70 ng/mL là quan điểm chương trình; y văn coi 20–30 ng/mL là đủ.',
+    forms: [['Cholecalciferol (D3)', 'good', 'Dạng nên chọn.'], ['Ergocalciferol (D2)', 'mid', 'Kém bền, kém hiệu quả hơn D3.'], ['K2 dạng MK-7 (menaquinone-7)', 'good', 'Thời gian bán huỷ dài; chương trình khuyên mua D3 + K2.'], ['K2 dạng MK-4', 'mid', 'Phải uống nhiều lần trong ngày.']],
+    tips: ['Viên nén bền hơn viên dầu; viên dầu ngấm tốt nhưng dễ hỏng, mua về nên để 2–8 °C (theo bác sĩ).', 'Không mua lọ trong suốt; tránh hàng bày dưới nắng.', 'Cộng cả D “ẩn” trong viên tổng hợp, canxi D3.', 'Người dùng thuốc chống đông warfarin không tự dùng K2.'],
+    yv: 'Endocrine Society 2024: người khoẻ dưới 75 tuổi không cần xét nghiệm D thường quy.', src: ['0141-TD05', '0139-TD04', '0099-VC02'] },
+  { k: 'b', h: 'Vitamin tổng hợp và nhóm B', tier: 'Bắt buộc hãng nhóm một, đọc kỹ dạng (0139, 0141)', ul: 'B6: EFSA 2023 đặt mức trần 12 mg/ngày (Mỹ 100 mg); folic acid 1.000 mcg; niacin 35 mg (nicotinamid khác niacin).',
+    forms: [['B1: thiamin pyrophosphat (TPP), benfotiamin', 'good', 'TPP dùng thường; benfotiamin bác sĩ gợi ý cho người mỡ máu (y văn chủ yếu ở biến chứng thần kinh do đái tháo đường).'], ['B2: riboflavin-5-phosphat (R5P), FAD', 'good', ''], ['B3: nicotinamid', 'good', 'Không gây đỏ bừng như niacin.'], ['B5: D-pantothenat', 'good', 'Dạng nào cũng được, ghi rõ D- tốt hơn.'], ['B6: pyridoxal-5-phosphat (P5P)', 'good', 'Người dùng levodopa phải hỏi bác sĩ thần kinh.'], ['B7: D-biotin', 'good', 'Liều cao làm sai xét nghiệm tuyến giáp, tim: ngưng trước khi lấy máu.'], ['B9: 5-MTHF (L-methylfolat)', 'good', 'Axit folic vẫn có nhiều bằng chứng nhất, vẫn hợp lý.'], ['B12: methylcobalamin, adenosylcobalamin', 'good', 'Cyanocobalamin bền, rẻ, nhiều bằng chứng, vẫn dùng được.']],
+    tips: ['Viên tổng hợp nên đủ 13 vitamin; nếu lượng nhóm B trong viên chưa đủ thì mua thêm nhóm B riêng.', 'Chỉ ghi “vitamin B1, B2…” mà không có tên hoá học là hàng phổ thông.', 'Uống buổi sáng.'],
+    yv: 'Dạng hoạt động là lựa chọn hợp lý, không bắt buộc với người khoẻ.', src: ['0141-TD06', '0117-TD01', '0141-VC05', '0128-VC02'] },
+  { k: 'c', h: 'Vitamin C', tier: 'Nhóm hai được, viên rẻ cũng tốt (0139, 0034)', ul: 'Mức trần 2.000 mg/ngày.',
+    forms: [['L-ascorbic acid', 'good', 'Tự nhiên hay tổng hợp đều là một phân tử.'], ['Muối ascorbat (natri, canxi ascorbat)', 'good', 'Dịu dạ dày hơn.'], ['Viên nhai, viên sủi có đường, đường hoá học', 'mid', 'Đường ẩn; viên sủi nhiều natri.']],
+    tips: ['Lọ 5.000 đồng và hộp 398.000 đồng: hoạt chất như nhau, khác là tá dược và đường (0034).', 'Bs. Phúc muốn nhãn ghi đủ “L-ascorbic acid”; nhãn thiếu chữ L không có nghĩa là hàng giả.'],
+    yv: '', src: ['0034-TD01', '0034-TD02', '0141-TD06'] },
+  { k: 'kem', h: 'Kẽm', tier: 'Nên mua hãng nhóm một (0139)', ul: 'Mức trần 40 mg/ngày; thừa kẽm lâu ngày gây thiếu đồng.',
+    forms: [['Kẽm gluconat, picolinat, bisglycinat, citrat', 'good', 'Kẽm hữu cơ chương trình ưu tiên.'], ['Kẽm oxit, kẽm sulfat', 'mid', 'Vô cơ, rẻ; sulfat dễ cồn cào dạ dày.']],
+    tips: ['Có thể dùng theo đợt; cộng kẽm “ẩn” trong viên tổng hợp.', 'Uống cách canxi, sắt khoảng 2 giờ.'],
+    yv: '', src: ['0141-VC06'] },
+  { k: 'omega3', h: 'Omega-3', tier: 'Bắt buộc nhóm một, logo kiểm định (0139, 0141)', ul: 'Liều cao EPA + DHA (trên khoảng 2–3 g/ngày) chỉ dùng khi bác sĩ chỉ định; người dùng thuốc chống đông hỏi bác sĩ.',
+    forms: [['rTG (re-esterified triglyceride)', 'good', 'Vừa tinh chế vừa chuyển về dạng TG: khó ôi, ngấm tốt. Ưu tiên của chương trình.'], ['EE (ethyl ester)', 'mid', 'Đã tinh chế, khó ôi nhưng ngấm kém hơn; nên uống cùng bữa có chất béo.'], ['TG tự nhiên', 'mid', 'Dễ ngấm nhưng tỉ lệ EPA + DHA thường ≤ 0,3, dễ ôi, nhiều tạp chất.']],
+    tips: ['Bốn bước: hãng nhóm một → logo kiểm định độc lập tra được → tính (EPA + DHA) ÷ tổng → dạng rTG.', 'Mỡ máu, gan, tim: chương trình ưu tiên EPA ≥ DHA.', 'Viên có mùi ôi, tanh mạnh là dầu đã oxy hoá.', 'Dùng máy tính omega-3 bên dưới.'],
+    yv: 'Phép chia cho biết độ cô đặc; hiệu quả còn tuỳ tổng EPA + DHA mỗi ngày. Các ngưỡng 0,3 – 0,5 – 0,7 là quy ước của chương trình. Chuẩn ngành còn xét chỉ số oxy hoá (TOTOX) và kim loại nặng.', src: ['0141-TD07', '0091-TD01', '0142-MH03', '0137-VC02'] },
+  { k: 'nangcap', h: 'Nhóm nâng cấp (chỉ khi nền đã đủ)', tier: 'Sau bảy nhóm cơ bản (0133)', ul: '',
+    forms: [['Sắt bisglycinat', 'good', 'Chỉ bổ sung khi xét nghiệm (ferritin, sắt, CRP) cho thấy thiếu; dễ ngộ độc ở trẻ.'], ['CoQ10: ubiquinone / ubiquinol', 'good', 'Ubiquinone đủ nếu ruột khoẻ; ubiquinol cho người lớn tuổi, ruột kém (đừng “ném tiền qua cửa sổ”).'], ['Creatine monohydrate', 'good', 'Đi cùng tập kháng lực; làm creatinin máu tăng nhẹ.'], ['NAC (N-acetyl-L-cystein)', 'good', 'Tên ghi đủ chữ L, nhóm cao cấp, kiểm định độc lập, lọ tối.'], ['NMN, NR', 'mid', 'Thị trường “ma trận”: khảo sát 14/22 sản phẩm dưới 1% so với nhãn. Không cần thiết khi chưa đủ nền.'], ['Silic, bo', 'mid', 'Silic nguồn tự nhiên, bo hữu cơ; dùng theo nhãn, không hiệu quả thì dừng.']],
+    tips: ['Mỗi lần chỉ thêm một thứ, theo dõi 4–8 tuần (lộ trình 12 tuần của chương trình).'],
+    yv: '', src: ['0105-VC05', '0137-VC03', '0136-VC01', '0140-TD06', '0139-TD06', '0133-VC07'] }
+];
+
+/* 4. Phụ gia, tá dược */
+const SN_ADD = [
+  ['avoid', 'Nên tránh khi có lựa chọn khác', [
+    ['Titan dioxit (TiO₂, E171)', 'Chất làm trắng lớp bao viên canxi, magie. Xem khung cân nhắc bên dưới: không phải lúc nào cũng tránh được.'],
+    ['BHA (E320), BHT (E321)', 'Chất chống oxy hoá tổng hợp, hay gặp ở viên vitamin A, D, dầu. Thay thế tốt hơn: tocopherol hỗn hợp, chiết xuất hương thảo.'],
+    ['Phẩm màu tổng hợp (E102, E110, E129, “FD&C”…)', 'Không có tác dụng gì cho sức khoẻ; EU buộc ghi cảnh báo ảnh hưởng hành vi trẻ em với 6 màu nhóm Southampton.'],
+    ['Đường hoá học (sucralose, aspartame, acesulfame K, saccharin)', 'Bs. Phúc: “không phải tránh quá mức” nhưng là dấu hiệu hàng không cao cấp, hay gặp ở kẹo dẻo cho trẻ.'],
+    ['Dầu hydro hoá', 'Có thể chứa chất béo trans.']]],
+  ['warn', 'Cân nhắc', [
+    ['Đường cồn (sorbitol, maltitol, xylitol…)', 'Vẫn có năng lượng; nhiều dễ đầy hơi, nhuận tràng (0018, 0082).'],
+    ['Đường, siro glucose (viên dẻo gummy)', '“Đường ẩn”: vài viên mỗi ngày cộng dồn đáng kể.'],
+    ['Talc, carrageenan (E407), polysorbate 80', 'Còn tranh luận; ưu tiên sản phẩm không dùng nếu giá tương đương.'],
+    ['Đậu nành, lactose, gluten, gelatin cá', 'Chỉ quan trọng với người dị ứng, ăn chay.']]],
+  ['ok', 'Thường vô hại (tá dược kỹ thuật)', [
+    ['Cellulose vi tinh thể (MCC)', '“Xi măng” kết dính viên canxi, magie.'],
+    ['Magie stearat, silic dioxit', '“Dầu nhớt” chống dính khuôn, giữ đúng hàm lượng.'],
+    ['Croscarmellose natri', '“Kíp nổ” giúp viên rã trong dạ dày.'],
+    ['HPMC (vỏ nang thực vật), gelatin, glycerin, lecithin hướng dương', 'Vỏ nang, chất nhũ hoá thông dụng.'],
+    ['Tocopherol hỗn hợp, chiết xuất hương thảo', 'Chống oxy hoá tự nhiên cho dầu, thay cho BHA/BHT.']]]
+];
+
+/* 5. Thứ tự ưu tiên theo ngân sách */
+const SN_BUDGET = [
+  { n: 0, h: 'Chưa có ngân sách', items: ['Ăn đa dạng: rau lá xanh, đậu, hạt (magie); tôm cua cá nhỏ, rau (canxi); cá béo 2 bữa/tuần (omega-3); trứng, gan (B, kẽm).', 'Nắng sáng ngoài trời (nắng không xuyên kính) cho vitamin D.', 'Ngủ đủ, vận động, bớt đường và rượu: “NMN miễn phí” theo lời bác sĩ.'], why: 'Không có tiền thì điều chỉnh lối sống trước (0139); “hiểu biết trước, sản phẩm sau”.', src: ['0139-TD08'] },
+  { n: 1, h: 'Chỉ mua được MỘT lọ', items: ['Vitamin nhóm B dạng hoạt động (hãng nhóm một).'], why: 'Bác sĩ nói nếu chỉ chọn một sản phẩm thì chọn nhóm B, vì canxi còn vay được từ xương, magie và D còn “lay lắt” từ ăn và nắng (0141).', src: ['0141-VC05'] },
+  { n: 2, h: 'Ngân sách hạn chế: bộ khởi đầu', items: ['Magie (lactat dihydrat làm nền; hãng nhóm một).', 'Canxi (hữu cơ hoặc cacbonat vô định hình; nhóm hai chọn kỹ).', 'Vitamin D3 + K2 (nhóm hai của nước phát triển, viên nén).'], why: '“Tam giác vàng” là gợi ý bắt đầu cho người ít tiền (0141, 0093).', src: ['0141-VC05', '0108-VC01'] },
+  { n: 3, h: 'Mở rộng bước 1', items: ['Vitamin tổng hợp và/hoặc nhóm B riêng dạng hoạt động.'], why: 'Sau tam giác vàng phải là nhóm B (0141).', src: ['0141-VC05'] },
+  { n: 4, h: 'Đủ bảy nhóm nền', items: ['Vitamin C (viên L-ascorbic acid rẻ là đủ).', 'Kẽm hữu cơ (có thể theo đợt).', 'Omega-3 (nhóm một, tỉ lệ ≥ 0,3, mục tiêu 0,7, dạng rTG).'], why: 'Bảy nhóm cơ bản, gom thành 18 sản phẩm (0141).', src: ['0141-MH06', '0141-VC06', '0141-TD07'] },
+  { n: 5, h: 'Có điều kiện: nâng chất lượng', items: ['Đổi sang hàng cao cấp theo thứ tự: omega-3 → magie → nhóm B → kẽm → canxi sau cùng.', 'Magie: có đủ 4 loại để đổi theo mục đích. Canxi: thêm canxi citrat.'], why: 'Thứ tự “nâng cấp” ở số 122: omega-3 trước vì mua sai thì uống mà hiệu quả thấp; canxi nâng sau vì dễ mua, có nguồn ăn và vay được từ xương. Số 139: magie, omega-3, nhóm B, kẽm ưu tiên hàng đầu; canxi, D3, C dùng nhóm hai được.', src: ['0122-VC08', '0139-TD04'] },
+  { n: 6, h: 'Nâng cấp theo nhu cầu riêng', items: ['K2 riêng, CoQ10, creatine, NAC, chất xơ, silic – bo; sắt chỉ khi xét nghiệm thiếu.'], why: 'Chỉ khi nền đã đủ (0133), mỗi lần thêm một thứ.', src: ['0137-VC03', '0136-VC01', '0105-VC05'] }
+];
+
+/* 6. Tỉ lệ nguyên tố gần đúng (% khối lượng) */
+const SN_ELEM = [
+  ['Magie lactat dihydrat', 'Mg', 10.2], ['Magie L-threonat', 'Mg', 7.2], ['Magie bisglycinat', 'Mg', 14.1], ['Magie citrat (trimagie)', 'Mg', 16.2], ['Magie malat', 'Mg', 15.5], ['Magie taurat', 'Mg', 8.9], ['Magie oxit', 'Mg', 60.3], ['Magie clorua hexahydrat', 'Mg', 12.0],
+  ['Canxi cacbonat', 'Ca', 40.0], ['Canxi citrat (tetrahydrat)', 'Ca', 21.1], ['Canxi lactat', 'Ca', 13.0], ['Canxi gluconat', 'Ca', 9.3],
+  ['Kẽm gluconat', 'Zn', 14.3], ['Kẽm picolinat', 'Zn', 20.0], ['Kẽm bisglycinat', 'Zn', 27.0], ['Kẽm citrat', 'Zn', 31.0], ['Kẽm sulfat monohydrat', 'Zn', 36.4], ['Kẽm oxit', 'Zn', 80.3],
+  ['Sắt bisglycinat', 'Fe', 20.0], ['Sắt fumarat', 'Fe', 32.9], ['Sắt sulfat heptahydrat', 'Fe', 20.1], ['Sắt gluconat', 'Fe', 12.0]
+];
+
+const snOmegaTier = r => r >= .9 ? ['ok', 'Rất tốt (≥ 0,9)'] : r >= .7 ? ['ok', 'Tốt: đạt mục tiêu 0,7 của chương trình'] : r >= .6 ? ['warn', 'Khá (0,6): bắt đầu cải thiện nhiều bệnh theo bác sĩ'] : r >= .5 ? ['warn', 'Trung bình (0,5)'] : r >= .3 ? ['warn', 'Tối thiểu (0,3): dầu cá tự nhiên tốt nhất chỉ tới mức này'] : ['bad', 'Dưới 0,3: tạp chất và axit béo không quan trọng còn nhiều; uống thử và theo dõi'];
+const fmtVN = (x, d = 2) => (+x).toFixed(d).replace('.', ',');
+
+const snGuide = box => {
+  const PUB = !!window.MH_PUBLIC;
+  box.innerHTML = `
+  <h2 id="cam-nang-soi-nhan" style="margin-top:28px">Cẩm nang soi nhãn: kiểm tra, tìm hiểu và đánh giá</h2>
+  <p class="note">Tổng hợp theo quan điểm Bs. Trần Văn Phúc trên chương trình (chủ yếu các số 122, 141, 139, 142, 91), có ghi chú đối chiếu y văn. Chỉ để tham khảo, không thay lời khuyên của bác sĩ điều trị; người có bệnh nền, đang dùng thuốc, mang thai hãy hỏi bác sĩ trước khi dùng. Bấm ▶ để nghe đúng đoạn bác sĩ nói.</p>
+  <div class="chips sntoc">${[['sn-buoc', '1. Các bước kiểm tra'], ['sn-tieuchi', '2. Tiêu chí đánh giá'], ['sn-tim', '3. Tìm hiểu về hãng'], ['sn-vichat', '4. Từng vi chất, dạng hoạt chất'], ['sn-phugia', '5. Phụ gia nên tránh'], ['sn-omega', '6. Tính % omega-3'], ['sn-nguyento', '7. Đổi hợp chất ra nguyên tố'], ['sn-ngansach', '8. Ưu tiên theo ngân sách']].map(([id, t]) => `<a class="chip sm" href="#${id}" data-snj="${id}">${t}</a>`).join('')}</div>
+
+  <details id="sn-buoc" open><summary>1. Chín bước kiểm tra một lọ vi chất</summary>
+   <ol class="snsteps">${SN_STEPS.map(([h, d, s]) => `<li><b>${esc(h)}</b><p class="note">${esc(d)}</p>${SN_SRC(s)}</li>`).join('')}</ol>
+  </details>
+
+  <details id="sn-tieuchi"><summary>2. Tiêu chí đánh giá: đạt, cân nhắc, loại</summary>
+   <div class="scroll"><table class="sntbl"><thead><tr><th>Tiêu chí</th><th class="ok">✓ Đạt</th><th class="warn">! Cân nhắc</th><th class="bad">✕ Loại</th></tr></thead><tbody>${SN_CRIT.map(r => `<tr><td><b>${esc(r[0])}</b></td><td>${esc(r[1])}</td><td>${esc(r[2])}</td><td>${esc(r[3])}</td></tr>`).join('')}</tbody></table></div>
+   <p class="note">Cách dùng: một ô “Loại” ở các dòng Nhãn, Liều, Kiểm định là đủ để bỏ qua sản phẩm. Ô “Cân nhắc” thì so với sản phẩm khác cùng giá: lọ đạt nhiều tiêu chí quan trọng hơn vẫn đáng mua. Ô chấm nhãn ở trên chấm tự động các tiêu chí này.</p>
+  </details>
+
+  <details id="sn-tim"><summary>3. Tìm hiểu về hãng: ba nhóm và ba câu hỏi</summary>
+   <div class="grid3 snfam">
+    <div class="card plain"><h3>Nhóm một: cao cấp</h3><p class="note">Tự sản xuất, có trang trại nguyên liệu, bằng sáng chế, thử nghiệm lâm sàng. Bán ở nhà thuốc đạt chuẩn, website chính hãng. Nhãn ghi tên hoá học cụ thể, tá dược rất ngắn.</p></div>
+    <div class="card plain"><h3>Nhóm hai: thương mại</h3><p class="note">Thuê nhà máy bên thứ ba gia công. Bán khắp nơi: siêu thị, sàn thương mại điện tử. Có hàng rẻ mà tốt, nhưng phải có kiến thức mới chọn được.</p></div>
+    <div class="card plain"><h3>Nhóm ba: “logistics”</h3><p class="note">Mua nguyên liệu thô về dán nhãn, hay trộn hàng rẻ, tá dược dài, nhãn chung chung. Trôi nổi ở mọi nơi.</p></div>
+   </div>
+   <p><b>Câu hỏi gửi trí tuệ nhân tạo</b> (theo số 122, đã thêm yêu cầu dẫn nguồn):</p>
+   <pre class="snprompt" id="snprompt">Tôi đang muốn mua sản phẩm vi chất của hãng "TÊN HÃNG". Bạn hãy đóng vai bên kiểm định độc lập thứ ba, cấm quảng cáo, và làm rõ ba nội dung sau, mỗi ý kèm đường link nguồn:
+1. Hãng này tự sản xuất (công ty gốc, nhà máy riêng) hay thuê bên thứ ba sản xuất?
+2. Hãng này có bằng sáng chế, công nghệ độc quyền hay nghiên cứu thử nghiệm lâm sàng trên sản phẩm không?
+3. Sản phẩm thuộc phân khúc nào: đại chúng hay tinh khiết cao cấp? Sản phẩm có tên trong danh bạ của USP, NSF hay IFOS không?
+Nếu không tìm được thông tin, hãy nói rõ là không tìm được, không suy đoán.</pre>
+   <div class="row"><button class="btn sm" id="sncopy">Chép câu hỏi</button><span class="note" id="sncopyst"></span></div>
+   <div class="corr"><b>Đối chiếu:</b> trí tuệ nhân tạo có thể bịa; luôn mở đường link để kiểm. Ký hiệu ® và ™ chỉ là nhãn hiệu, không chứng minh chất lượng (Sổ đính chính 0142, nhóm A). Hãng tốt chưa chắc hợp với bạn: còn tuỳ bệnh nền, thuốc đang dùng. Bs. Phúc: “nhóm một chỉ là điều kiện cần, kiến thức mới là điều kiện đủ”.</div>
+   ${SN_SRC(['0122-VC02', '0122-VC03', '0142-TD04', '0139-TD04', '0141-TD04'])}
+  </details>
+
+  <details id="sn-vichat"><summary>4. Từng vi chất: dạng hoạt chất, ứng dụng, mẹo đọc nhãn</summary>
+   <div class="chips" id="snnutchips">${SN_NUT.map((x, i) => `<button class="chip ${i === 0 ? 'on' : ''}" data-snn="${i}">${esc(x.h.split(':')[0])}</button>`).join('')}</div>
+   <div id="snnut"></div>
+  </details>
+
+  <details id="sn-phugia"><summary>5. Phụ gia, tá dược: nên tránh, cân nhắc, vô hại</summary>
+   ${SN_ADD.map(([lv, h, arr]) => `<h3 class="snadd ${lv}">${esc(h)}</h3><ul class="snlist">${arr.map(([a, b]) => `<li><b>${esc(a)}</b>: ${esc(b)}</li>`).join('')}</ul>`).join('')}
+   <div class="card plain sntio2"><h3>Titan dioxit (E171): biết rủi ro, nhưng không cần cực đoan</h3>
+    <p><b>Vì sao bị cảnh báo:</b> năm 2021 EFSA không còn coi E171 là an toàn khi làm phụ gia thực phẩm, vì chưa loại trừ được nguy cơ độc tính gen; EU cấm trong thực phẩm từ 2022, gồm cả thực phẩm bổ sung bán tại EU. Bs. Phúc xếp nó vào 4 “phản diện” của ô tá dược (0122).</p>
+    <p><b>Mặt bên kia:</b> EU vẫn cho phép TiO₂ trong thuốc vì chưa có chất thay thế tương đương (Uỷ ban châu Âu xác nhận lại năm 2025); Mỹ vẫn cho phép trong thực phẩm ở mức ≤ 1% khối lượng. Lượng trong lớp bao một viên rất nhỏ so với tổng phơi nhiễm từ kẹo, bánh, kem đánh răng.</p>
+    <p><b>Cách quyết định:</b> có hai lọ tương đương thì chọn lọ không có TiO₂. Nhưng nếu lọ phù hợp nhất mà bạn mua được (đúng dạng, đủ hàm lượng, có kiểm định, vừa túi tiền) chỉ có TiO₂ ở lớp bao, vẫn có thể dùng: lợi ích của việc bù thiếu vi chất thường lớn hơn nguy cơ từ lượng phụ gia rất nhỏ này. Thuốc bác sĩ kê có TiO₂ thì không tự ý bỏ thuốc.</p>
+    <p class="note">Nguồn: EFSA Journal 2021;19(5):6585; Quy định (EU) 2022/63; EMA và Uỷ ban châu Âu về TiO₂ trong thuốc (2024–2025); FDA 21 CFR 73.575.</p>
+   </div>
+   ${SN_SRC(['0122-VC05', '0122-VC06', '0140-TD02'])}
+  </details>
+
+  <details id="sn-omega"><summary>6. Tính % tinh khiết omega-3 (EPA + DHA ÷ tổng)</summary>
+   <p class="note">Một nhãn omega-3 đầy đủ có năm con số lồng nhau, từ nhỏ đến lớn: <b>DHA</b> &lt; <b>DHA + EPA</b> &lt; <b>tổng omega-3</b> (Total Omega-3) &lt; <b>tổng dầu cá</b> (Total Fish Oil) &lt; <b>tổng chất béo</b> (Total Fat). Lỗi hay gặp nhất là chia cho tổng omega-3: con số đẹp nhưng sai.</p>
+   <div class="grid2">
+    <div class="card">
+     <div class="f2"><div><label for="om-epa">EPA (mg)</label><input id="om-epa" type="number" inputmode="decimal" placeholder="690"></div><div><label for="om-dha">DHA (mg)</label><input id="om-dha" type="number" inputmode="decimal" placeholder="310"></div></div>
+     <div class="f2"><div><label for="om-o3">Tổng omega-3 (không bắt buộc)</label><input id="om-o3" type="number" inputmode="decimal" placeholder="1055"></div><div><label for="om-fo">Total Fish Oil (mg)</label><input id="om-fo" type="number" inputmode="decimal" placeholder="1250"></div></div>
+     <div class="f2"><div><label for="om-fat">Total Fat</label><input id="om-fat" type="number" inputmode="decimal" placeholder="1.5"></div><div><label for="om-fatu">Đơn vị Total Fat</label><select id="om-fatu"><option value="g">g</option><option value="mg">mg</option></select></div></div>
+     <label for="om-org">Nguồn gốc</label><select id="om-org"><option value="us">Mỹ (Dietary Supplement)</option><option value="eu">Châu Âu (Food Supplement)</option><option value="khac">Khác</option></select>
+     <div class="row" style="margin-top:10px"><button class="btn" id="om-go">Tính</button><button class="btn ghost" id="om-ex">Ví dụ của số 142</button></div>
+    </div>
+    <div id="om-res" class="card plain"><h3>Kết quả</h3><p class="note">Nhập số trên nhãn rồi bấm Tính.</p></div>
+   </div>
+   <ul class="snlist">
+    <li><b>Hàng Mỹ:</b> bắt buộc có Total Fat → công thức “phổ biến” (EPA + DHA) ÷ Total Fat. Nếu nhãn có thêm Total Fish Oil thì dùng công thức “chính xác” (EPA + DHA) ÷ Total Fish Oil.</li>
+    <li><b>Hàng châu Âu:</b> dùng (EPA + DHA) ÷ Total Fish Oil; Total Fat chỉ để tham khảo.</li>
+    <li><b>Total Fat được làm tròn</b> (Mỹ theo bậc 0,5 g; châu Âu một số thập phân) nên phép chia cho Total Fat chỉ là tương đối. Total Fat nhỏ hơn hẳn Total Fish Oil là nhãn có vấn đề.</li>
+    <li><b>Thang của chương trình:</b> ≥ 0,3 tối thiểu · 0,5 · 0,6 cải thiện nhiều bệnh · 0,7 mục tiêu cho người Việt · 0,9 rất tốt.</li>
+   </ul>
+   <div class="corr"><b>Đối chiếu:</b> tỉ lệ cho biết độ cô đặc. Hiệu quả còn phụ thuộc tổng EPA + DHA bạn uống mỗi ngày (số viên × EPA + DHA mỗi viên) và độ tươi của dầu. Các ngưỡng là quy ước riêng của chương trình (Sổ đính chính 0091, nhóm C). Quy định ghi nhãn thực tế mềm hơn lời bác sĩ: Mỹ ghi Total Fat khi có lượng đáng kể, EU không bắt buộc ghi Total Fish Oil (0142, nhóm B).</div>
+   ${SN_SRC(['0091-TD02', '0142-MH02', '0142-MH03', '0142-TD06', '0142-TD03', '0093-TD03'])}
+  </details>
+
+  <details id="sn-nguyento"><summary>7. Đổi hợp chất ra nguyên tố</summary>
+   <p class="note">Dùng khi nhãn chỉ ghi khối lượng hợp chất. Tỉ lệ là gần đúng theo công thức hoá học; nhãn đã ghi nguyên tố thì lấy số trên nhãn.</p>
+   <div class="f2"><div><label for="el-f">Dạng trên nhãn</label><select id="el-f">${SN_ELEM.map((e, i) => `<option value="${i}">${esc(e[0])} (~${fmtVN(e[2], 1)}% ${e[1]})</option>`).join('')}</select></div><div><label for="el-mg">Khối lượng hợp chất mỗi viên (mg)</label><input id="el-mg" type="number" inputmode="decimal" value="470"></div></div>
+   <div class="f2"><div><label for="el-n">Số viên mỗi ngày</label><input id="el-n" type="number" value="1" min="1"></div><div><label>&nbsp;</label><div id="el-res" class="alert g" style="margin:0"></div></div></div>
+   ${SN_SRC(['0141-TO01', '0122-TO01'])}
+  </details>
+
+  <details id="sn-ngansach" open><summary>8. Mua gì trước khi tài chính hạn chế, mở rộng ra sao</summary>
+   <p class="note">Kéo thanh để chọn mức ngân sách; danh sách cộng dồn từ trên xuống (riêng mức 1 là lựa chọn khi chỉ mua được một lọ; từ mức 2 trở đi nhóm B vào ở mức 3). Thứ tự “mua gì trước” (0141) khác với thứ tự “nâng hạng chất lượng” (0122): mức 5 nói về việc đổi sang hàng tốt hơn.</p>
+   <label for="bg-r">Mức ngân sách: <b id="bg-l"></b></label><input type="range" id="bg-r" min="0" max="6" value="2" style="width:100%">
+   <div id="bg-out"></div>
+   <div class="corr"><b>Đối chiếu:</b> người ăn uống đủ chất, khoẻ mạnh có thể không cần bổ sung nhiều. Nên xét nghiệm trước khi bổ sung sắt, vitamin D liều cao. Thứ tự trên là quan điểm của chương trình, không phải khuyến cáo của hội chuyên môn.</div>
+  </details>`;
+
+  // nhảy tới mục
+  box.querySelectorAll('[data-snj]').forEach(a => a.onclick = e => { e.preventDefault(); const d = box.querySelector('#' + a.dataset.snj); if (d) { d.open = true; d.scrollIntoView({ behavior: 'smooth', block: 'start' }); } });
+  // câu hỏi AI
+  $('#sncopy', box).onclick = async () => { try { await navigator.clipboard.writeText($('#snprompt', box).textContent); $('#sncopyst', box).textContent = 'Đã chép. Thay TÊN HÃNG rồi dán vào trợ lý AI.'; } catch (e) { $('#sncopyst', box).textContent = 'Không chép được, hãy bôi đen và chép tay.'; } };
+  // từng vi chất
+  const LV = { good: ['ok', '✓'], mid: ['warn', '!'], bad: ['bad', '✕'] };
+  const showNut = i => {
+    const x = SN_NUT[i];
+    $('#snnut', box).innerHTML = `<div class="card plain"><h3>${esc(x.h)}</h3><p><span class="sntier">Theo Bs. Phúc: ${esc(x.tier.charAt(0).toLowerCase() + x.tier.slice(1))}</span></p>
+      <ul class="crit">${x.forms.map(([f, lv, d]) => `<li><span class="ic ${LV[lv][0]}">${LV[lv][1]}</span><div><b>${esc(f)}</b>${d ? `<br><span class="note">${esc(d)}</span>` : ''}</div></li>`).join('')}</ul>
+      ${x.tips.length ? `<h3 style="margin-top:12px">Mẹo đọc nhãn, cách dùng</h3><ul class="snlist">${x.tips.map(t => `<li>${esc(t)}</li>`).join('')}</ul>` : ''}
+      ${x.ul ? `<p class="note"><b>Mức trần, an toàn:</b> ${esc(x.ul)}</p>` : ''}
+      ${x.yv ? `<div class="corr"><b>Đối chiếu y văn:</b> ${esc(x.yv)}</div>` : ''}
+      ${SN_SRC(x.src)}</div>`;
+    box.querySelectorAll('[data-snn]').forEach(b => b.classList.toggle('on', +b.dataset.snn === i));
+  };
+  box.querySelectorAll('[data-snn]').forEach(b => b.onclick = () => showNut(+b.dataset.snn));
+  showNut(0);
+  // omega-3
+  const num = id => { const v = String($(id, box).value).replace(',', '.').trim(); return v === '' ? null : +v; };
+  const omCalc = () => {
+    const epa = num('#om-epa') || 0, dha = num('#om-dha') || 0, o3 = num('#om-o3'), fo = num('#om-fo'); let fat = num('#om-fat'); const org = $('#om-org', box).value;
+    if (fat != null && $('#om-fatu', box).value === 'g') fat *= 1000;
+    const out = $('#om-res', box), s = epa + dha, warn = [];
+    if (!s) { out.innerHTML = '<h3>Kết quả</h3><p class="note">Cần ít nhất EPA hoặc DHA.</p>'; return; }
+    const rows = [];
+    if (fat) rows.push(['(EPA + DHA) ÷ Total Fat', s / fat, org === 'eu' ? 'tham khảo với hàng châu Âu' : 'công thức phổ biến']);
+    if (fo) rows.push(['(EPA + DHA) ÷ Total Fish Oil', s / fo, 'công thức chính xác']);
+    if (!rows.length) { out.innerHTML = '<h3>Kết quả</h3><p class="note">Nhập Total Fat (hàng Mỹ) hoặc Total Fish Oil (hàng châu Âu) để chia. Không chia cho tổng omega-3.</p>'; return; }
+    const main = rows.find(r => /Fish/.test(r[0])) || rows[0];
+    if (o3 != null && o3 < s) warn.push('Tổng omega-3 nhỏ hơn EPA + DHA: có lẽ đã chép nhầm dòng (như ví dụ bạn K. ở số 142).');
+    if (o3 != null && fo && fo < o3) warn.push('Total Fish Oil nhỏ hơn tổng omega-3: kiểm tra lại nhãn.');
+    if (fat && fo && fat < fo * 0.9) warn.push('Total Fat nhỏ hơn hẳn Total Fish Oil: có thể do làm tròn, nếu chênh nhiều là nhãn có vấn đề.');
+    if (org === 'us' && !fat) warn.push('Hàng Mỹ thường phải ghi Total Fat; thiếu là điểm trừ.');
+    if (org === 'eu' && !fo) warn.push('Hàng châu Âu nên có Total Fish Oil; đang tạm chia cho Total Fat.');
+    if (rows.some(r => r[1] > 1)) warn.push('Tỉ lệ vượt 1: chắc chắn có số nhập sai đơn vị (g và mg).');
+    const [lv, txt] = snOmegaTier(main[1]);
+    const wrong = o3 ? `<p class="note">Nếu chia nhầm cho tổng omega-3 sẽ ra ${fmtVN(s / o3)}: con số “đẹp” nhưng không dùng để đánh giá.</p>` : '';
+    out.innerHTML = `<h3>Kết quả</h3>
+      <p style="font-size:30px;margin:4px 0"><b>${fmtVN(main[1])}</b> <span class="note">(${fmtVN(main[1] * 100, 0)}%)</span></p>
+      <p><span class="sntag ${lv}">${esc(txt)}</span></p>
+      <ul class="snlist">${rows.map(r => `<li>${esc(r[0])} = <b>${fmtVN(r[1])}</b> <span class="note">(${esc(r[2])})</span></li>`).join('')}<li>EPA ${epa >= dha ? '≥' : '<'} DHA${epa >= dha ? ': hợp mục tiêu mỡ máu, gan, tim theo chương trình' : ''}.</li><li>EPA + DHA mỗi khẩu phần: <b>${s.toLocaleString('vi-VN')} mg</b>.</li></ul>
+      ${wrong}${warn.map(w => `<div class="corr hi">${esc(w)}</div>`).join('')}`;
+  };
+  $('#om-go', box).onclick = omCalc;
+  $('#om-ex', box).onclick = () => { $('#om-epa', box).value = 690; $('#om-dha', box).value = 310; $('#om-o3', box).value = 1055; $('#om-fo', box).value = 1250; $('#om-fat', box).value = 1.5; $('#om-fatu', box).value = 'g'; $('#om-org', box).value = 'us'; omCalc(); };
+  // nguyên tố
+  const elCalc = () => { const e = SN_ELEM[+$('#el-f', box).value], mg = num('#el-mg') || 0, n = num('#el-n') || 1, per = mg * e[2] / 100; $('#el-res', box).innerHTML = `≈ <b>${fmtVN(per, 0)} mg ${e[1]}</b> mỗi viên · <b>${fmtVN(per * n, 0)} mg</b>/ngày`; };
+  ['#el-f', '#el-mg', '#el-n'].forEach(id => $(id, box).oninput = elCalc); elCalc();
+  // ngân sách
+  const bg = () => { const lv = +$('#bg-r', box).value; $('#bg-l', box).textContent = SN_BUDGET[lv].h;
+    $('#bg-out', box).innerHTML = SN_BUDGET.filter(b => b.n <= lv && (lv === 1 || b.n !== 1)).map(b => `<div class="snbud ${b.n === lv ? 'cur' : ''}"><span class="rn">${b.n}</span><div><b>${esc(b.h)}</b><ul class="snlist">${b.items.map(t => `<li>${esc(t)}</li>`).join('')}</ul><p class="note">${esc(b.why)}</p>${SN_SRC(b.src)}</div></div>`).join(''); };
+  $('#bg-r', box).oninput = bg; bg();
 };
 
 /* ================= TỦ VI CHẤT ================= */
@@ -1602,7 +1855,7 @@ const GUIDE2 = [
   ['bat-dau', 'Bắt đầu trong 3 phút', null, ['Vào “Kết nối & cài đặt”, sửa dòng đầu thành tên, năm sinh, giới, cân nặng của bạn. Thêm người thân nếu muốn nhắc bố mẹ.', 'Vào “Soi nhãn lọ”, chụp nhãn từng lọ đang có; lọ đạt tiêu chí thì bấm thêm vào tủ.', 'Vào “Tủ vi chất”, tích những lọ đang uống; chọn Cách 1 (tự đặt số viên) hoặc Cách 2 (nhập lượng cần, ứng dụng tính số viên).', 'Mở “Hôm nay”: bấm “Đã uống” mỗi lần uống. Bấm “Bật nhắc trên máy này”, hoặc tải lịch .ics ở tab “Lịch & thói quen” để điện thoại tự nhắc.']],
   ['hom-nay', 'Hôm nay', 'hom-nay', ['Mỗi lần uống hiện giờ, số viên, lọ và lượng từng chất; vòng tròn bên phải đếm số viên đã uống.', 'Quá giờ 30 phút chưa uống: hiện “Uống bù bây giờ” hoặc “Bỏ lần này” kèm lời khuyên (gần lần sau, gần giờ ngủ thì nên bỏ, không uống gộp).', 'Uống muộn thì các lần canxi, sắt, kẽm, magie sau đó tự dời giờ để giữ khoảng cách 2–3 giờ; dòng “↻ dời” ghi rõ lý do.', 'Mục “Nhắc người thân” để nhắc bố mẹ khi ở cạnh.']],
   ['tu', 'Tủ vi chất', 'tu', ['Mỗi lọ hiện số tiêu chí đạt, số viên còn, thời gian đã dùng, nhắc đổi loại khi dùng lâu.', 'Bảng tổng lượng: Thừa, Thấp, Cân nhắc hay Chấp nhận so với khuyến nghị theo tuổi, giới và mức trần (UL).', 'Cách 2: nhập lượng cần mỗi ngày, ứng dụng tính ngược số viên ở từng lọ đang có để bạn tích chọn.', 'Cuối trang: lưu ý bảo quản, sử dụng, vận chuyển từng loại.']],
-  ['soi-nhan', 'Soi nhãn lọ', 'soi-nhan', ['Chụp mặt “Supplement Facts” hoặc dán chữ trên nhãn; AI hoặc bộ đọc có sẵn tách hoạt chất, dạng muối, hàm lượng, tá dược.', 'Mười tiêu chí của chương trình (khẩu phần, dạng hoạt động, tá dược “phản diện”, mức trần, kiểm định độc lập, omega-3…) chấm đạt hay chưa.']],
+  ['soi-nhan', 'Soi nhãn lọ', 'soi-nhan', ['Chụp mặt “Supplement Facts” hoặc dán chữ trên nhãn; AI hoặc bộ đọc có sẵn tách hoạt chất, dạng muối, hàm lượng, tá dược.', 'Mười tiêu chí của chương trình (khẩu phần, dạng hoạt động, tá dược “phản diện”, mức trần, kiểm định độc lập, omega-3…) chấm đạt hay chưa.', 'Cẩm nang soi nhãn ở cuối trang: 9 bước kiểm tra, bảng tiêu chí, ba câu hỏi về hãng, từng vi chất và dạng hoạt chất, phụ gia nên tránh, máy tính % omega-3, đổi hợp chất ra nguyên tố, thứ tự mua theo ngân sách.']],
   ['xet-nghiem', 'Xét nghiệm', 'xet-nghiem', ['Chụp hoặc tải phiếu; AI đọc các chỉ số, vẽ biểu đồ theo thời gian, nhắc ngày làm lại và việc cần chuẩn bị.', 'Muốn hiểu từng chỉ số: mở tab “Đọc xét nghiệm & hiểu lầm”.']],
   ['ho-so', 'Hồ sơ sức khoẻ', 'ho-so', ['Mục “Tình trạng của tôi”: ghi cảm nhận, triệu chứng (0–3), cân nặng, huyết áp, giấc ngủ trước khi bắt đầu uống vi chất, rồi 4 tuần một lần; biểu đồ và bảng so sánh trước – gần nhất.', 'Mục “Xuất hồ sơ”: tải Excel 7 trang tính hoặc in, lưu PDF để gửi chương trình, bác sĩ.', 'Chọn “Hồ sơ của tôi” hoặc từng người thân ở hàng trên cùng; bấm vào ảnh tròn để tải ảnh và cắt khung.', 'Điền hồ sơ theo mục của chuyên mục “Sức khoẻ của bạn” rồi bấm “Chạy tư vấn thử” để có bản nhận xét tham khảo.', 'Kho hồ sơ: tải phiếu, đơn thuốc, giấy ra viện; AI nhận dạng và ghi số liệu vào Google Sheet, tệp gốc vào Drive (bản độc lập).', 'Cuối trang: 32 hồ sơ ẩn danh đã được phân tích trên chương trình để tham khảo cách đọc.']],
   ['hieu-dung', 'Đọc xét nghiệm & hiểu lầm', 'hieu-dung', ['Bảy quy tắc đọc phiếu, mười một nhóm xét nghiệm (công thức máu, bộ tứ sắt, đường huyết, mỡ máu, men gan, thận, giáp, vitamin, khoáng chất, viêm, huyết áp), công cụ đọc bộ sắt và đổi đơn vị.', 'Hơn 80 hiểu lầm hay gặp đã được bác sĩ giải đáp, lọc theo chủ đề, có nhãn đối chiếu y văn và nút nghe lại.', 'Phiếu yêu cầu xét nghiệm: chọn bộ tối thiểu theo chương trình, khám định kỳ, vi chất hoặc “theo tủ vi chất của tôi”; in A4, lưu PDF, mở chữ lớn đưa nhân viên xem hoặc chép gửi Zalo. Có sẵn lời dặn chuẩn bị (nhịn ăn, biotin, sắt). Phiếu tự lập, không phải chỉ định của bác sĩ.']],
