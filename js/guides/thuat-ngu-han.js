@@ -64,7 +64,7 @@ window.GUIDE = {
   ], challenge: [
     '<p>Chơi đoán đủ 8 câu “tiếng Việt theo ai” và ghi lại điểm. Lần sau quay lại thử phá kỷ lục.</p>',
     '<p>Tìm ba thuật ngữ trong sách toán của con hoặc của bạn (ví dụ “tiệm cận”, “đồng biến”), tra chữ Hán và so với tiếng Nhật.</p>',
-    '<p>Chọn một thuật ngữ tầng đại học (ví dụ “đa tạp”, “tô pô”) và thử truy xem nó xuất hiện lần đầu trong sách tiếng Việt nào. Gửi kết quả cho mình qua lienhe@hlvsuckhoe.com.</p>'
+    '<p>Chọn một thuật ngữ tầng đại học (ví dụ “đa tạp”, “tô pô”) và thử truy xem nó xuất hiện lần đầu trong sách tiếng Việt nào. Gửi kết quả cho mình qua nddzungx@gmail.com.</p>'
   ] },
   warn: '<p><b>Lưu ý khi đọc bài</b></p><ul><li>Cột “tiếng Việt theo ai” là suy luận từ việc so chữ Hán, không phải ghi chép của người đặt từ. Vài từ (như “hội tụ”, “định thức”, “ma trận”) chưa tìm được nguồn ghi rõ ai đặt, năm nào.</li><li>Chữ Hán trong ngoặc của từ Việt là gốc Hán Việt phổ biến, không phải cách viết chính thức. Ý kiến “ma trận = 魔陣” là phỏng đoán của Wiktionary.</li><li>Tiếng đọc là giọng tổng hợp có sẵn trong máy của bạn, không phải bản thu người thật; máy chưa cài giọng tiếng Nhật hay tiếng Trung thì có thể đọc sai hoặc im lặng. Phiên âm in trên thẻ là chuẩn để đối chiếu.</li></ul>',
   next: [

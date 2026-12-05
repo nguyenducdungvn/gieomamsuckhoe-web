@@ -72,7 +72,7 @@
         : '<button type="button" class="btn ghost" data-go-tier="1">Về Tầng 1 · ' + esc(TIERS[0]) + '</button>') + '</div>';
     if (tier === 3 && G.next) {
       h += '<p class="g-q2">Bạn đã tới tầng sâu nhất. Ba chuyên đề có thể viết tiếp – muốn đọc bài nào trước, hãy nhắn cho mình:</p><div class="g-next">' +
-        G.next.map(function (t) { return '<a href="mailto:lienhe@hlvsuckhoe.com?subject=' + encodeURIComponent('Muốn đọc: ' + t[0]) + '"><b>' + esc(t[0]) + '</b><span>' + t[1] + '</span><i>Bỏ phiếu bài này →</i></a>'; }).join('') + '</div>';
+        G.next.map(function (t) { return '<a href="mailto:nddzungx@gmail.com?subject=' + encodeURIComponent('Muốn đọc: ' + t[0]) + '"><b>' + esc(t[0]) + '</b><span>' + t[1] + '</span><i>Bỏ phiếu bài này →</i></a>'; }).join('') + '</div>';
     }
     h += '</div>';
     root.innerHTML = h;

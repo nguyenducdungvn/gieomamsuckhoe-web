@@ -13,12 +13,13 @@ Trang tĩnh, không cần build. Trang chủ là một **căn phòng**: bấm đ
 | Ảnh gia đình | Gia đình nhiều thế hệ | `#gia-dinh` |
 | Sổ tay | Chỉ mục BS. Trần Văn Phúc | `#so-tay` |
 | Tivi | Kênh YouTube @gieomamsuckhoe | `#kenh` |
+| Bảng ghim Mầm Hiểu (giữa sàn) | Mở ứng dụng Mầm Hiểu; bài ghim ngay dưới phòng | `mam-hieu/`, `#ghim-mam-hieu` |
 | Tờ lịch / Ly cà phê | Ngày, âm lịch, nghỉ lễ, thời tiết / Mời cà phê | `#lich`, `#cafe` |
 
 ## Thư mục
 - `index.html` – trang chủ căn phòng.
 - `mam-hieu/` – ứng dụng **Mầm Hiểu** (gieomamsuckhoe.com/mam-hieu/): trang tĩnh, không cần build. Dữ liệu ở `data/` và `lib/`; tính năng AI qua claude.ai chỉ chạy trong bản demo trên claude.ai, trên trang này người dùng dùng key riêng.
-- `bai-viet/` – 9 bài chuyển từ hlvsuckhoe.com (giữ nguyên tên tệp nên lượt xem, lượt thích cũ được cộng dồn).
+- `bai-viet/` – 10 bài (9 bài chuyển từ hlvsuckhoe.com (giữ nguyên tên tệp nên lượt xem, lượt thích cũ được cộng dồn; thêm bài ghim Mầm Hiểu).
 - `nha-chung/` – **bộ khung dùng chung** cho ba nhà: dải ba nhà, tờ lịch (âm lịch, nghỉ lễ gần nhất, thời tiết nơi người xem), bộ đếm, thả tim + chia sẻ, mời cà phê VietQR + PayPal, phòng toả ra, nút lên đầu trang. Sửa ở đây, chép sang hai nhà kia.
 - `js/daily.js` – kho nội dung đổi mỗi ngày (tế bào, động tác, thiền, gia đình, câu đố, sách, sao băng).
 - `js/guide.js`, `js/guides/`, `js/vendor/three` – khung bài tương tác.
@@ -36,6 +37,7 @@ Dùng chung Worker `hlv-dem` (Cloudflare). Tên trang trong bộ đếm: `gieoma
 Kho `nguyenducdungvn.github.io` tự chép trang này vào thư mục `/gieomam/` mỗi 6 tiếng.
 
 ## Phiên bản
+- **1.1.0** (05/12/2026): bảng ghim Mầm Hiểu trong căn phòng, bài ghim giới thiệu `bai-viet/mam-hieu-vien-thuoc-hieu-biet.html`.
 - **1.0.0** (01/12/2026): trang chủ căn phòng 9 đồ vật; 9 bài viết chuyển từ hlvsuckhoe.com; bộ khung chung 1.1.
 
 © 2026 Nguyễn Đức Dũng. Bảo lưu mọi quyền.
