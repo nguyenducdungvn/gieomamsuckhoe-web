@@ -36,6 +36,19 @@ python3 tools/cap_nhat_so_lieu.py --kiem-tra  # chỉ báo trang nào còn lệc
 
 Script đếm từ `mam-hieu/data/videos.json`, `clips.json`, `matrix.json`, `sims.js`, `app.js`, rồi thay chữ trong mọi phần tử có `data-so="khoa"` và dựng lại `content` của thẻ có `data-so-mau="mẫu {so}…"`. Thêm con số mới vào trang nào thì gắn `data-so` cho nó. Trong Mầm Hiểu, phần Hướng dẫn tự đếm khi chạy.
 
+## Chỉ mục Google và Facebook
+- `robots.txt` cho phép mọi trang và trỏ tới `sitemap.xml`.
+- Mọi trang có `description`, `canonical`, thẻ Open Graph (ảnh 1200×630 trong `img/og/`) và thẻ Twitter, để chia sẻ lên Facebook, Zalo, Messenger hiện ảnh và tiêu đề.
+- Dữ liệu cấu trúc JSON-LD: trang chủ `WebSite`, Mầm Hiểu `WebApplication`, Khán giả `CollectionPage`, mỗi bài `Article`.
+- Thêm bài mới vào `bai-viet/` (có sẵn thẻ og và dòng chú thích ngày `(dd/mm/yyyy)` ở đầu tệp) rồi chạy:
+
+```
+python3 tools/seo.py             # ghi JSON-LD + dựng lại sitemap.xml
+python3 tools/seo.py --kiem-tra  # báo trang nào thiếu thẻ, thiếu JSON-LD, chưa có trong sitemap
+```
+
+Sau khi gộp: Google Search Console (thuộc tính `gieomamsuckhoe.com`, xác minh qua Cloudflare DNS) → Sơ đồ trang web → gửi `sitemap.xml`; Facebook Sharing Debugger → dán địa chỉ → *Scrape Again*.
+
 ## Bộ đếm
 Dùng chung Worker `hlv-dem` (Cloudflare). Tên trang trong bộ đếm: `gieomam`. Worker phải có `gieomam` trong danh sách `SITES` và cho phép tên miền `gieomamsuckhoe.com` (bản sửa sẵn ở kho hlvsuckhoe-web, `counter/worker.js`).
 
@@ -48,6 +61,7 @@ Dùng chung Worker `hlv-dem` (Cloudflare). Tên trang trong bộ đếm: `gieoma
 Kho `nguyenducdungvn.github.io` tự chép trang này vào thư mục `/gieomam/` mỗi 6 tiếng.
 
 ## Phiên bản
+- **1.4.0** (05/12/2026): chỉ mục Google/Facebook: ảnh chia sẻ cho trang chủ, Mầm Hiểu, Khán giả; JSON-LD cho mọi trang; `tools/seo.py` dựng sitemap và kiểm tra thẻ.
 - **1.3.0** (05/12/2026): số liệu giới thiệu tự lấy từ dữ liệu (`tools/cap_nhat_so_lieu.py`), cập nhật đến số 143; Mầm Hiểu thêm 6 mô phỏng (thalassemia, sỏi canxi oxalat, bốn men gan, bốn khâu B12, magie nguyên tố, đồng hồ khung ăn), tổng 38.
 - **1.2.0** (05/12/2026): trang `khan-gia/` (Khán giả hỏi – Bác sĩ đáp, Tác động thực tế), liên kết từ trang chủ và Mầm Hiểu.
 - **1.1.0** (05/12/2026): bảng ghim Mầm Hiểu trong căn phòng, bài ghim giới thiệu `bai-viet/mam-hieu-vien-thuoc-hieu-biet.html`.
