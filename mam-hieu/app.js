@@ -1,5 +1,5 @@
 {
-/* ================= Mầm Hiểu – bản demo ================= */
+/* ================= Mầm Hiểu ================= */
 const $ = (s, r = document) => r.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const norm = s => String(s ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'D').toLowerCase();
@@ -105,7 +105,7 @@ const BUY_TIP = {
   7: 'Omega-3: logo kiểm định tra được, (EPA+DHA) ÷ Total Fat ≥ 0,7, dạng rTG > EE > TG (0122).'
 };
 
-/* ---------- Trạng thái (bản demo lưu trong trình duyệt; bản thật đồng bộ Google Sheet) ---------- */
+/* ---------- Trạng thái (lưu trong trình duyệt; khi kết nối thì đồng bộ Google Sheet) ---------- */
 const KEY = 'hieukhoe.v3';
 const daysAgo = n => { const d = new Date(); d.setDate(d.getDate() - n); return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); };
 const seed = () => ({
@@ -228,7 +228,7 @@ const buildSchedule = p => {
 };
 
 /* ---------- Khung tab ---------- */
-const TABS = [['hom-nay', 'Hôm nay'], ['tu', 'Tủ vi chất'], ['soi-nhan', 'Soi nhãn lọ'], ['xet-nghiem', 'Xét nghiệm'], ['hieu-dung', 'Đọc xét nghiệm & hiểu lầm'], ['ho-so', 'Hồ sơ sức khoẻ'], ['thu-vien', 'Thư viện'], ['mo-phong', 'Phòng mô phỏng'], ['chan-dung', 'Chân dung Bs. Phúc'], ['phuong-trinh', 'Phương trình'], ['ban-do', 'Bản đồ bệnh'], ['tra-cuu', 'Tra cứu & nghe lại'], ['lich', 'Lịch & thói quen'], ['ket-noi', 'Kết nối & cài đặt'], ['huong-dan', 'Hướng dẫn sử dụng'], ['gioi-thieu', 'Giới thiệu & mời cà phê']];
+const TABS = [['hom-nay', 'Hôm nay'], ['tu', 'Tủ vi chất'], ['soi-nhan', 'Soi nhãn lọ'], ['xet-nghiem', 'Xét nghiệm'], ['hieu-dung', 'Đọc xét nghiệm & hiểu lầm'], ['ho-so', 'Hồ sơ sức khoẻ'], ['thu-vien', 'Thư viện'], ['mo-phong', 'Phòng mô phỏng'], ['chan-dung', 'Chân dung Bs. Phúc'], ['giao-duc', 'Giáo dục'], ['phuong-trinh', 'Phương trình'], ['ban-do', 'Bản đồ bệnh'], ['tra-cuu', 'Tra cứu & nghe lại'], ['lich', 'Lịch & thói quen'], ['ket-noi', 'Kết nối & cài đặt'], ['huong-dan', 'Hướng dẫn sử dụng'], ['gioi-thieu', 'Giới thiệu & mời cà phê']];
 let tab = (location.hash || '').slice(1); if (tab.startsWith('mo-phong/')) { window.__simDeep = decodeURIComponent(tab.slice(9)); tab = 'mo-phong'; } if (!TABS.find(t => t[0] === tab)) tab = 'hom-nay';
 const renderTabs = () => { $('#tabs').innerHTML = TABS.filter(([k]) => !(window.MH_PUBLIC && k === 'thu-vien')).map(([k, n]) => `<button role="tab" data-t="${k}" aria-selected="${k === tab}">${n}</button>`).join(''); };
 const renderPeople = () => { $('#who').textContent = ME().name + (relatives().length ? ' · nhắc ' + relatives().length + ' người thân' : ''); };
@@ -238,7 +238,7 @@ window.addEventListener('hashchange', () => { const t = location.hash.slice(1); 
 
 let sample = null, downloads = null;
 let simCleanup = null;
-const render = () => { const v = $('#view'); if (!KB) return; if (simCleanup) { try { simCleanup(); } catch (e) {} simCleanup = null; } ({ 'hom-nay': vToday, 'soi-nhan': vLabel, 'tu': vCabinet, 'xet-nghiem': vLabs, 'lich': vSchedule, 'ho-so': vProfile, 'tra-cuu': vSearch, 'thu-vien': vLibrary, 'mo-phong': vSim, 'ket-noi': vSettings, 'gioi-thieu': vAbout, 'hieu-dung': vHieuDung, 'huong-dan': vGuide, 'chan-dung': vPortrait, 'phuong-trinh': vEquations, 'ban-do': vMatrix })[tab](v); };
+const render = () => { const v = $('#view'); if (!KB) return; if (simCleanup) { try { simCleanup(); } catch (e) {} simCleanup = null; } ({ 'hom-nay': vToday, 'soi-nhan': vLabel, 'tu': vCabinet, 'xet-nghiem': vLabs, 'lich': vSchedule, 'ho-so': vProfile, 'tra-cuu': vSearch, 'thu-vien': vLibrary, 'mo-phong': vSim, 'ket-noi': vSettings, 'gioi-thieu': vAbout, 'hieu-dung': vHieuDung, 'huong-dan': vGuide, 'chan-dung': vPortrait, 'giao-duc': vEducation, 'phuong-trinh': vEquations, 'ban-do': vMatrix })[tab](v); };
 
 /* ================= HÔM NAY ================= */
 const vToday = v => {
@@ -985,13 +985,13 @@ const toB64 = blob => new Promise(r => { const fr = new FileReader(); fr.onload 
 const driveUpload = async (o, st) => {
   const url = S.settings.sheetUrl; if (!/^https:\/\/script\.google\.com\//.test(url)) { st.textContent = 'Chưa có URL Apps Script trong tab Kết nối, nên tệp mới lưu trên máy này.'; return; }
   try { await fetch(url, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain' }, body: JSON.stringify({ file: { name: o.date + ' ' + o.type + ' - ' + o.name, type: o.mime, data: await toB64(o.blob) } }) }); o.drive = 'đã gửi'; await idb.put(o); st.textContent = 'Đã gửi ' + o.name + ' lên thư mục “Mầm Hiểu – Hồ sơ” trong Drive của bạn.'; }
-  catch (e) { st.textContent = 'Trang demo trên claude.ai không được gửi tệp ra ngoài; bản độc lập sẽ lưu vào Drive. Tệp đang được giữ trên máy này.'; }
+  catch (e) { st.textContent = 'Chưa gửi được tệp lên Drive; tệp đang được giữ trên máy này.'; }
 };
 const fileVault = async box => {
   let files = []; try { files = await idb.all(); } catch (e) { files = S.filesMeta || []; }
   files.sort((a, b) => b.date.localeCompare(a.date));
   box.innerHTML = `<div class="card"><h3>Kho hồ sơ sức khoẻ</h3>
-   <p class="note">Tải lên phiếu xét nghiệm, phim chụp, đơn thuốc, giấy ra viện… Mỗi tệp lưu vào thư mục “Mầm Hiểu – Hồ sơ” trên Google Drive của chính bạn (bản độc lập); bản demo giữ tạm trên máy này.</p>
+   <p class="note">Tải lên phiếu xét nghiệm, phim chụp, đơn thuốc, giấy ra viện… Mỗi tệp lưu vào thư mục “Mầm Hiểu – Hồ sơ” trên Google Drive của chính bạn ; khi chưa kết nối Drive, tệp được giữ tạm trên máy này.</p>
    <div class="f2"><div><label for="vt">Loại hồ sơ</label><select id="vt">${DOCTYPES.map(t => `<option>${t}</option>`).join('')}</select></div><div><label for="vn">Ghi chú</label><input id="vn" placeholder="Bệnh viện, bác sĩ…"></div></div>
    <label class="drop" for="vf"><b>Chọn hoặc chụp tệp</b><span class="note">Ảnh, PDF; chọn được nhiều tệp</span></label><input type="file" id="vf" multiple accept="image/*,application/pdf" class="hide">
    <p class="note" id="vst"></p>
@@ -1138,16 +1138,16 @@ const vProfile = v => {
   <div class="pwho" role="tablist" aria-label="Chọn hồ sơ">${S.people.map((x, i) => `<button class="chip ${x === p ? 'on' : ''}" data-who="${esc(x.id)}" aria-selected="${x === p}">${avatarHTML(x, 26)} ${i ? esc(x.name) : 'Hồ sơ của tôi'}</button>`).join('')}<button class="chip ghost" data-t="ket-noi">+ Thêm người thân</button></div>
   <div class="phead"><button class="avabtn" id="avab" title="Bấm để tải ảnh và cắt khung">${avatarHTML(p, 84)}<span class="avaedit">Đổi ảnh</span></button><input type="file" id="avaf" accept="image/*" class="hide">
    <div><h1 style="margin:0">${mine ? 'Hồ sơ sức khoẻ của tôi' : 'Hồ sơ sức khoẻ của ' + esc(p.name)}</h1><p class="note" style="margin:4px 0 0">${esc(p.name)}${p.birth ? ' · sinh ' + esc(p.birth) : ''}${p.sex ? ' · ' + esc(p.sex) : ''}. Bấm vào ảnh tròn để tải ảnh lên và cắt khung.${(S.avatars || {})[p.id] ? ' <button class="btn ghost sm" id="avax">Bỏ ảnh</button>' : ''}</p></div></div>
-  <p class="lede">Hồ sơ theo đúng các mục mà chuyên mục “Sức khoẻ của bạn” thường đọc: thông tin cá nhân, chỉ số cơ thể, xét nghiệm, bệnh sử, lối sống và câu chuyện. Bản nhận xét đi theo khung của chương trình: chỉ số cơ thể → xét nghiệm → Thân – Tâm – Trí và bảy nhóm vi chất.</p>
-  <div class="alert o"><b>Chỉ để tham khảo.</b> Bản nhận xét do ứng dụng tạo từ bộ tri thức tổng hợp, không phải lời Bs. Phúc, không thay khám bệnh, không chẩn đoán, không kê liều, không khuyên bỏ hay đổi thuốc.</div>
+  <p class="lede">Hồ sơ theo đúng các mục mà chuyên mục “Sức khoẻ của bạn” thường đọc: thông tin cá nhân, chỉ số cơ thể, xét nghiệm, bệnh sử, lối sống và câu chuyện. ${window.MH_PUBLIC ? 'Hồ sơ lưu trên máy của bạn để tự theo dõi và xuất ra khi cần gửi bác sĩ.' : 'Bản nhận xét đi theo khung của chương trình: chỉ số cơ thể → xét nghiệm → Thân – Tâm – Trí và bảy nhóm vi chất.'}</p>
+  <div class="alert o"><b>Chỉ để tham khảo.</b> ${window.MH_PUBLIC ? 'Hồ sơ do bạn tự lập, không thay khám bệnh. Ứng dụng không chẩn đoán, không kê liều, không khuyên bỏ hay đổi thuốc.' : 'Bản nhận xét do ứng dụng tạo từ bộ tri thức tổng hợp, không phải lời Bs. Phúc, không thay khám bệnh, không chẩn đoán, không kê liều, không khuyên bỏ hay đổi thuốc.'}</div>
   <div>
    <form class="card" id="pform">
      <div class="row"><button type="button" class="btn ghost sm" id="pfill">Điền hồ sơ mẫu</button><button type="button" class="btn ghost sm" id="ptpl">Tải hồ sơ mẫu (.csv) để điền</button><label class="btn ghost sm" for="pup" style="margin:0;display:inline-flex;align-items:center">Tải hồ sơ đã điền lên</label><input type="file" id="pup" accept=".csv,.json,text/csv" class="hide"></div>
      <p class="note" id="pst">Hồ sơ của ${esc(p.name)}. Tệp mẫu mở được bằng Excel, Google Sheets: điền cột “gia_tri” rồi tải lên. Xét nghiệm đã lưu ở tab Xét nghiệm được điền sẵn.</p>
      ${PF.map(([sec, fs], si) => si === 1 ? `<details open><summary>${sec}</summary>${bodyFigure(f)}<button type="button" class="btn ghost sm" id="bsave">Lưu số đo hôm nay vào lịch sử</button><span class="note" id="bst"></span></details>` : `<details ${si < 2 ? 'open' : ''}><summary>${sec}</summary><div class="f2">${fs.map(([k, n, t]) => t === 'area' ? `<div style="grid-column:1/-1"><label for="f-${k}">${n}</label><textarea id="f-${k}" name="${k}" style="min-height:70px">${esc(f[k] ?? '')}</textarea></div>` : t.startsWith('sel:') ? `<div><label for="f-${k}">${n}</label><select id="f-${k}" name="${k}">${t.slice(4).split('|').map(o => `<option ${f[k] === o ? 'selected' : ''}>${o}</option>`).join('')}</select></div>` : `<div><label for="f-${k}">${n}</label><input id="f-${k}" name="${k}" type="${t}" step="any" value="${esc(f[k] ?? '')}"></div>`).join('')}</div></details>`).join('')}
-     <div class="row" style="margin-top:12px"><button class="btn" type="submit">Chạy tư vấn thử</button></div>
+     <div class="row" style="margin-top:12px"><button class="btn" type="submit">${window.MH_PUBLIC ? 'Lưu hồ sơ' : 'Chạy tư vấn thử'}</button>${window.MH_PUBLIC ? '<span class="note" id="psaved" style="margin-left:8px"></span>' : ''}</div>
    </form>
-   <div id="rep" style="margin-top:16px">${S.reports[p.id] ? S.reports[p.id] : '<div class="card plain"><h3>Bản nhận xét sẽ hiện ở đây</h3><p class="note">Bấm “Điền hồ sơ mẫu” rồi “Chạy tư vấn thử” để xem ví dụ.</p></div>'}</div>
+   <div id="rep" style="margin-top:16px">${window.MH_PUBLIC ? '' : S.reports[p.id] ? S.reports[p.id] : '<div class="card plain"><h3>Bản nhận xét sẽ hiện ở đây</h3><p class="note">Bấm “Điền hồ sơ mẫu” rồi “Chạy tư vấn thử” để xem ví dụ.</p></div>'}</div>
   </div>
   <div id="statusbox" style="margin-top:20px"></div><div id="exportbox" style="margin-top:20px"></div><div id="vault" style="margin-top:20px"></div>
   <div id="anonbox" style="margin-top:20px"></div>`;
@@ -1170,8 +1170,8 @@ const vProfile = v => {
   if (!$('#f-h').value && p.h) $('#f-h').value = p.h;
   if (!$('#f-w').value && p.w) $('#f-w').value = p.w;
   bodyKPI();
-  $('#pform').onsubmit = e => { e.preventDefault(); const fd = new FormData(e.target), o = {}; fd.forEach((val, k) => o[k] = val); S.profiles[p.id] = o; const html = localReport(o, p); S.reports[p.id] = html; save(); $('#rep').innerHTML = html; bindReport(o, p); $('#rep').scrollIntoView({ behavior: 'smooth', block: 'start' }); };
-  if (S.reports[p.id]) bindReport(f, p);
+  $('#pform').onsubmit = e => { e.preventDefault(); const fd = new FormData(e.target), o = {}; fd.forEach((val, k) => o[k] = val); S.profiles[p.id] = o; if (window.MH_PUBLIC) { save(); $('#psaved').textContent = 'Đã lưu hồ sơ trên máy này.'; return; } const html = localReport(o, p); S.reports[p.id] = html; save(); $('#rep').innerHTML = html; bindReport(o, p); $('#rep').scrollIntoView({ behavior: 'smooth', block: 'start' }); };
+  if (S.reports[p.id] && !window.MH_PUBLIC) bindReport(f, p);
 };
 
 const parseCSV = t => { const rows = []; let r = [], f = '', q = false; for (let i = 0; i < t.length; i++) { const c = t[i]; if (q) { if (c === '"' && t[i + 1] === '"') { f += '"'; i++; } else if (c === '"') q = false; else f += c; } else if (c === '"') q = true; else if (c === ',') { r.push(f); f = ''; } else if (c === '\n' || c === '\r') { if (c === '\r' && t[i + 1] === '\n') i++; r.push(f); rows.push(r); r = []; f = ''; } else f += c; } if (f || r.length) { r.push(f); rows.push(r); } return rows; };
@@ -1357,7 +1357,7 @@ const vSettings = v => {
   const st = S.settings;
   v.innerHTML = `
   <h1>Kết nối & cài đặt</h1>
-  <p class="lede">Dữ liệu của mỗi người nằm trên Google Sheet của chính họ. AI dùng API key do chủ ứng dụng cấp hoặc key riêng của người dùng. Bản demo này lưu tạm trong trình duyệt.</p>
+  <p class="lede">Dữ liệu của mỗi người nằm trên Google Sheet của chính họ. AI dùng API key do chủ ứng dụng cấp hoặc key riêng của người dùng. Khi chưa kết nối, mọi thứ lưu trong trình duyệt của máy này.</p>
   <div class="grid2">
    <div>
     <div class="card"><h3>Tôi và người thân cần nhắc</h3><p class="note">Dòng đầu là bạn. Người thân có ứng dụng riêng; ở đây chỉ để nhắc họ uống.</p>
@@ -1367,7 +1367,7 @@ const vSettings = v => {
       <button class="btn ghost sm" id="padd" style="margin-top:8px">+ Thêm người thân cần nhắc</button>
     </div>
     <div class="card" style="margin-top:14px"><h3>Trí tuệ nhân tạo (đọc nhãn, phiếu xét nghiệm, hồ sơ)</h3>
-      <label class="inl"><input type="radio" name="ai" value="claude" ${st.ai !== 'key' ? 'checked' : ''}> Claude trong claude.ai (dùng ngay trong bản demo, không cần key)</label>
+      <label class="inl"><input type="radio" name="ai" value="claude" ${st.ai !== 'key' ? 'checked' : ''}> Claude trong claude.ai (chỉ chạy khi mở Mầm Hiểu bên trong claude.ai, không cần key)</label>
       <label class="inl"><input type="radio" name="ai" value="key" ${st.ai === 'key' ? 'checked' : ''}> API Anthropic (bản độc lập trên web, điện thoại)</label>
       <div id="keybox" ${st.ai === 'key' ? '' : 'hidden'}>
         <div class="chips"><button class="chip ${st.keyMode !== 'own' ? 'on' : ''}" data-km="owner">Dùng key của chủ ứng dụng</button><button class="chip ${st.keyMode === 'own' ? 'on' : ''}" data-km="own">Dùng key riêng của tôi</button></div>
@@ -1422,7 +1422,7 @@ const vSettings = v => {
     const url = $('#sheet').value.trim(); if (!/^https:\/\/script\.google\.com\//.test(url)) { $('#syncst').textContent = 'URL phải bắt đầu bằng https://script.google.com/'; return; }
     $('#syncst').textContent = 'Đang gửi…';
     try { for (const [table, rows] of Object.entries(tables())) await fetch(url, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain' }, body: JSON.stringify({ table, rows, replace: true }) }); $('#syncst').textContent = 'Đã gửi 6 bảng. Mở Sheet để kiểm tra.'; }
-    catch (e) { $('#syncst').textContent = 'Trang demo trên claude.ai không được gửi dữ liệu ra ngoài, nên chưa đồng bộ được. Bản độc lập sẽ đồng bộ bằng URL này; tạm thời dùng “Xuất CSV”.'; }
+    catch (e) { $('#syncst').textContent = 'Chưa gửi được dữ liệu nên chưa đồng bộ. Kiểm tra lại URL; tạm thời dùng “Xuất CSV”.'; }
   };
   $('#csv').onclick = async () => { const t = tables(); for (const [n, rows] of Object.entries(t)) { if (rows.length) await saveFile('hieukhoe-' + n + '.csv', toCSV(rows), $('#syncst')); } };
   $('#reset').onclick = () => { const b = $('#reset'); if (!b.dataset.sure) { b.dataset.sure = 1; b.textContent = 'Bấm lần nữa để xoá hết'; return; } S = seed(); save(); renderPeople(); go('hom-nay'); };
@@ -1484,7 +1484,7 @@ const syncQueue = async st => {
   if (!/^https:\/\/script\.google\.com\//.test(url)) { st && (st.textContent = q.length + ' dòng đang chờ. Dán URL Apps Script ở tab Kết nối để đồng bộ.'); return; }
   const by = {}; q.forEach(x => (by[x.table] = by[x.table] || []).push(x.row));
   try { for (const [table, rows] of Object.entries(by)) await fetch(url, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain' }, body: JSON.stringify({ table, rows }) }); S.sheetQueue = []; save(); st && (st.textContent = 'Đã gửi ' + q.length + ' dòng lên Google Sheet.'); }
-  catch (e) { st && (st.textContent = 'Trang demo trên claude.ai không được gửi dữ liệu ra ngoài; ' + q.length + ' dòng vẫn chờ, bản độc lập sẽ tự gửi.'); }
+  catch (e) { st && (st.textContent = 'Chưa gửi được dữ liệu; ' + q.length + ' dòng vẫn chờ, sẽ gửi lại lần sau.'); }
 };
 
 /* ---------- Kho hồ sơ: AI đọc, nhận dạng, lưu số liệu ---------- */
@@ -1516,7 +1516,7 @@ const fileVault2 = async (box, pid) => {
   files = files.filter(f => (f.pid || ME().id) === pid).sort((a, b) => (b.docDate || b.date).localeCompare(a.docDate || a.date));
   const q = (S.sheetQueue || []).length;
   box.innerHTML = `<div class="card"><h3>Kho hồ sơ sức khoẻ</h3>
-   <p class="note">Tải lên phiếu xét nghiệm, phim chụp, đơn thuốc, giấy ra viện. AI đọc và nhận dạng loại giấy, ngày, các chỉ số, thuốc; số liệu ghi vào Google Sheet của bạn (bảng XetNghiem, DonThuoc, HoSoTep), tệp gốc vào thư mục “Mầm Hiểu – Hồ sơ” trên Drive. Bản demo giữ tệp trên máy này và xếp số liệu vào hàng chờ.</p>
+   <p class="note">Tải lên phiếu xét nghiệm, phim chụp, đơn thuốc, giấy ra viện. AI đọc và nhận dạng loại giấy, ngày, các chỉ số, thuốc; số liệu ghi vào Google Sheet của bạn (bảng XetNghiem, DonThuoc, HoSoTep), tệp gốc vào thư mục “Mầm Hiểu – Hồ sơ” trên Drive. Khi chưa kết nối, tệp giữ trên máy này và số liệu xếp vào hàng chờ.</p>
    <div class="vflow"><span><b>1</b> Tải tệp</span><span><b>2</b> AI đọc, nhận dạng</span><span><b>3</b> Số liệu → Google Sheet</span><span><b>4</b> Tệp gốc → Drive</span></div>
    <div class="f2"><div><label for="vt">Loại hồ sơ (AI tự nhận nếu để “Tự nhận dạng”)</label><select id="vt"><option>Tự nhận dạng</option>${DOCTYPES.map(t => `<option>${t}</option>`).join('')}</select></div><div><label for="vn">Ghi chú</label><input id="vn" placeholder="Bệnh viện, bác sĩ…"></div></div>
    <label class="drop" for="vf"><b>Chọn hoặc chụp tệp</b><span class="note">Ảnh, PDF; chọn được nhiều tệp</span></label><input type="file" id="vf" multiple accept="image/*,application/pdf" class="hide">
@@ -1722,7 +1722,7 @@ const vAbout = v => {
      <p>Sổ tay sức khoẻ gia đình giúp bạn hiểu và dùng vi chất đúng cách: soi nhãn lọ, xếp lịch uống, theo dõi xét nghiệm, lưu hồ sơ, và đọc lại kiến thức từ chương trình của Bác sĩ Trần Văn Phúc.</p>
      <p>Mầm Hiểu là một ứng dụng của <a href="https://gieomamsuckhoe.com" target="_blank" rel="noopener">Gieo Mầm Sức Khỏe</a>, theo tinh thần “Gieo – Chăm – Lớn”: mỗi ngày hiểu thêm một chút về cơ thể mình, từ tế bào đến sức khoẻ toàn diện (Thân khỏe · Tâm an · Trí sáng).</p>
      <p class="note">Ứng dụng tổng hợp từ ${KB.episodes.length} số phát sóng công khai, có đối chiếu y văn và sổ đính chính. Ứng dụng không phải sản phẩm chính thức của Bs. Phúc hay chương trình, không thay khám bệnh, không chẩn đoán, không kê liều.</p>
-     <p class="note">Phiên bản demo · bộ tri thức ${esc(KB.version)} · cập nhật ${esc(KB.updated)} · <b>đủ ${KB.stats?.withCard ?? KB.episodes.length}/${KB.episodes.length} số</b> (0001–${esc(KB.episodes[KB.episodes.length - 1].id)}), số mới được bổ sung hằng tuần.</p><p class="note">Người làm ứng dụng: ${OWNER.name} · <a href="mailto:${OWNER.email}">${OWNER.email}</a></p></div>${legalHTML()}
+     <p class="note">${window.MH_PUBLIC ? 'Bản rút gọn' : 'Bản đầy đủ'} · bộ tri thức ${esc(KB.version)} · cập nhật ${esc(KB.updated)} · <b>đủ ${KB.stats?.withCard ?? KB.episodes.length}/${KB.episodes.length} số</b> (0001–${esc(KB.episodes[KB.episodes.length - 1].id)}), số mới được bổ sung hằng tuần.</p><p class="note">Người làm ứng dụng: ${OWNER.name} · <a href="mailto:${OWNER.email}">${OWNER.email}</a></p></div>${legalHTML()}
     ${coffeeCardHTML()}
    </div>
    <div class="card"><div class="row" style="justify-content:space-between"><h3 style="margin:0">Hướng dẫn nhanh</h3><button class="btn sm" data-t="huong-dan">Xem hướng dẫn đầy đủ</button></div>${GUIDE.map(([h, items], i) => `<details ${i === 0 ? 'open' : ''}><summary>${esc(h)}</summary><ol class="simy">${items.map(t => `<li>${esc(t)}</li>`).join('')}</ol></details>`).join('')}</div>
@@ -2019,7 +2019,7 @@ const LEGAL = [
   ['Phiếu và báo cáo do bạn tự lập', 'Phiếu yêu cầu xét nghiệm, bản nhận xét thử, hồ sơ xuất ra Excel hoặc PDF là tài liệu người dùng tự chuẩn bị, không phải chỉ định hay kết luận y khoa.'],
   ['Khi nào phải đi khám ngay', 'Đau ngực, khó thở, yếu liệt, nói khó, lú lẫn, co giật, nôn ra máu, đi ngoài phân đen, sốt cao kéo dài, phản ứng dị ứng nặng… hãy gọi 115 hoặc đến cơ sở y tế gần nhất, không chờ tra cứu.'],
   ['Thực phẩm bảo vệ sức khoẻ không phải là thuốc', 'Không có tác dụng thay thế thuốc chữa bệnh. Phụ nữ có thai, cho con bú, trẻ em, người bệnh gan, thận, tim mạch hoặc đang dùng thuốc cần hỏi bác sĩ trước khi dùng.'],
-  ['Dữ liệu của bạn ở lại với bạn', 'Bản demo lưu trên trình duyệt của máy này; bản đồng bộ ghi vào Google Sheet và Drive của chính bạn. Người làm ứng dụng không thu thập hồ sơ sức khoẻ. Khi gửi hồ sơ cho chương trình hay bác sĩ, bạn tự quyết định gửi gì.'],
+  ['Dữ liệu của bạn ở lại với bạn', 'Mầm Hiểu lưu trên trình duyệt của máy này; bản đồng bộ ghi vào Google Sheet và Drive của chính bạn. Người làm ứng dụng không thu thập hồ sơ sức khoẻ. Khi gửi hồ sơ cho chương trình hay bác sĩ, bạn tự quyết định gửi gì.'],
   ['Video và trích dẫn', 'Ứng dụng dẫn link về đúng giây trên YouTube thay vì sao chép video. Bản quyền video, hình ảnh và lời nói thuộc chương trình và bác sĩ.']
 ];
 const legalHTML = () => `<div class="card" id="mien-tru"><h3>Lưu ý và miễn trừ trách nhiệm</h3><ol class="legal">${LEGAL.map(([t, d]) => `<li><b>${t}.</b> ${d}</li>`).join('')}</ol>
@@ -2402,6 +2402,93 @@ const vMatrix = async v => {
   v.querySelectorAll('[data-mxa]').forEach(b => b.onclick = () => { mxView.a = b.dataset.mxa; mxView.b = null; vMatrix(v); });
   v.querySelectorAll('[data-mxc]').forEach(b => b.onclick = () => { const [a, c] = b.dataset.mxc.split('|'); mxView.a = a; mxView.b = c; vMatrix(v).then(() => $('#mxcell')?.scrollIntoView({ block: 'start', behavior: 'smooth' })); });
 };
+
+/* ================= Bản 13: GIÁO DỤC QUA LỜI BS. PHÚC (05/12/2026) =================
+   Chữ trên trang là lời người biên tập tóm lại từ các đoạn bác sĩ kể; bấm ▶ để nghe đúng lời gốc. */
+(() => { if (document.getElementById('edu-css')) return; const s = document.createElement('style'); s.id = 'edu-css'; s.textContent = `
+.edugrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(17em,1fr));gap:12px;margin:10px 0}
+.educ{border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:var(--panel)}
+.educ h4{margin:0 0 4px;font-size:16px}.educ p{margin:4px 0;font-size:15px}
+.educ .flag{display:inline-block;font-size:12px;font-weight:700;color:#fff;background:var(--g);border-radius:20px;padding:1px 9px;margin-bottom:4px}
+.edunote{border-left:4px solid var(--o);padding:6px 10px;margin:6px 0;font-size:14px;background:var(--chip);border-radius:0 10px 10px 0}
+.eduidea{margin:0;padding-left:20px}.eduidea li{margin:10px 0}.eduidea li p{margin:3px 0}
+.edutoc{gap:6px;margin:6px 0 10px}.edutoc .chip{text-decoration:none}`; document.head.appendChild(s); })();
+
+const EDU_LIFECAT = { hoc: ['Cậu học trò', '#c98a2b'], gs: ['Gia sư thời sinh viên', '#3a7bd5'], lop: ['Đứng lớp', '#0F8A5F'], nha: ['Dạy con, dạy cháu', '#8e44ad'], ythay: ['Thầy của bác sĩ trẻ', '#c0392b'] };
+/* [mốc, nhóm, tiêu đề, tóm tắt của người biên tập, mã đoạn] */
+const EDU_LIFE = [
+  ['Cấp 1', 'hoc', 'Lời cô giáo và cái giá của “học sinh giỏi nhất trường”', 'Một câu khen của cô giáo cấp một khiến cậu bé phấn đấu suốt những năm phổ thông, trở thành học sinh giỏi nhất trường; nhưng ông kể tuổi thơ đã phải trả giá vì quá căng thẳng, nếu được quay lại sẽ sống là chính mình nhiều hơn.', '0013-CD02'],
+  ['1985', 'hoc', 'Chiếc cặp nhựa phần thưởng học sinh giỏi toán', 'Phần thưởng học sinh giỏi toán thành phố năm 1985 là một chiếc cặp nhựa, quý đến mức không dám dùng.', '0062-CD02'],
+  ['Phổ thông', 'hoc', 'Đêm chép sách và chuyến đạp xe trong mưa rét', 'Mượn thầy cuốn sách toán có nguyên lý Dirichlet, cậu học trò thức gần trắng đêm chép cho xong rồi đạp xe trong mưa rét để trả đúng hẹn: bài học giữ chữ tín với thầy.', '0099-CD01'],
+  ['Lớp 10', 'hoc', 'Học lớp 10 đã dạy ôn thi đại học cho anh chị', 'Các anh chị lớp 11, 12 trong xã đến nhà nhờ cậu học trò lớp 10 dạy ôn thi đại học. Từ đó ông rút ra: một trong những cách học tốt nhất là đi dạy người khác, và khi hỏi thi thì hỏi điều mình chưa biết.', '0088-CD02'],
+  ['Sinh viên Y', 'gs', 'Đi gia sư để kiếm sống: bài văn tả mẹ', 'Ông nói mình “không thích làm thầy” nhưng ra Hà Nội học Y phải đi gia sư để sống. Cậu học trò ghét môn văn được hướng dẫn tả mẹ qua hình ảnh con sông Hồng bên nhà: giáo dục phải xuất phát từ đời sống thật.', '0075-VH02'],
+  ['Sinh viên Y', 'gs', 'Dạy trung tâm ôn thi đại học, “dạy toán hay mà làm thơ cũng hay”', 'Một học trò cũ viết rằng thời sinh viên ông dạy toán rất hay, lại giỏi văn; ông đáp các môn ấy bổ trợ cho nghề y, và “thiếu kiến thức cũng là một căn bệnh”.', '0039-KG01'],
+  ['Sinh viên Y', 'gs', 'Ba câu chuyện cho hai học trò nhà giàu', 'Gia sư cho hai cháu nhà giàu, ông dạy bằng ba câu chuyện: chép sách trả thầy, anh em nhà Wright nhìn đàn ngỗng bay, con đại bàng lớn lên trong chuồng gà.', '0099-VH01'],
+  ['Sinh viên Y', 'gs', 'Chiếc máy tính “bằng một ngôi nhà”', 'Thấy người gia sư trẻ đọc tiểu sử Bill Gates khi chờ học trò giải bài, ông chủ nhà tặng một chiếc máy tính có ổ cứng, đáng giá gần bằng một ngôi nhà ở Hà Nội thời đó.', '0099-CD02'],
+  ['Năm thứ tư', 'lop', 'Đứng lớp giúp ở vùng núi: 103 cái quần, mỗi cái 97 nghìn', 'Đứng lớp thay cô giáo vùng cao, ông bắt đầu từ bài toán tính tiền hàng cho mẹ để học sinh lớp 7 tự tìm ra hằng đẳng thức a² − b² = (a + b)(a − b) và nhẩm 103 × 97.', '0075-TO01'],
+  ['Năm thứ tư', 'lop', 'Con suối dẫn tới con sông Ngàn Phố', 'Học sinh lớp 4 miền núi chưa thấy sông nên không hiểu “con đò”. Ông đi từ con suối các em lội qua mỗi ngày tới dòng sông và chuyến đò đi xa: giáo dục là truyền cảm hứng.', '0075-VH03'],
+  ['Làm bố', 'nha', 'Bài văn tả “con mèo sắt”', 'Đứa con nuôi ở thành phố chưa từng thấy con mèo nên tả con mèo sắt và bị một điểm vì lạc đề. Ông đặt câu hỏi: sao bắt trẻ tả thứ trẻ chưa được sờ, được chơi cùng?', '0098-CD04'],
+  ['Làm bố', 'nha', 'Ngôi nhà đồ chơi nhỏ và phép cộng không cần dạy', 'Thay vì mua đồ chơi đắt tiền, ông chơi cùng con gái với ngôi nhà nhỏ và vài con thú bằng đầu ngón tay; các phép cộng trong phạm vi 10 đến qua câu chuyện sinh nhật, mua quà.', '0098-CD05'],
+  ['Nghề y', 'ythay', 'Lớp chẩn đoán hình ảnh: không “há miệng chờ sung”', 'Dạy bác sĩ trẻ, ông rất nghiêm: giao ban bằng ca khó hôm trước, trình bày từ mô học tới điều trị, tự tìm tài liệu mới và kiểm tra độ tin cậy của nguồn.', '0117-CD02'],
+  ['Nghề y', 'ythay', 'Dạy – học và ba chữ T: tay, tâm, trí', 'Mỗi bài học có ba mục tiêu: tay (làm được gì), tâm (chia sẻ được gì với người khác), trí (rút ra điều gì cho mình); đọc xong thì viết tay lại để nhớ lâu.', '0135-VH01']
+];
+/* giáo dục ở các nước qua lời kể */
+const EDU_WORLD = [
+  { f: 'Thuỵ Điển', t: 'Buổi học đầu tiên của lớp 1', d: 'Ông xin dự buổi học đầu năm của lớp 1: một giáo sư kể chuyện con chuột đi tìm “thủ phạm” bãi phân rơi trúng đầu, rồi mới dạy chữ, sau đó trao quyền chủ động cho học sinh.', c: ['0075-CD03'] },
+  { f: 'Thuỵ Điển, Đan Mạch', t: 'Lớp 4 học dãy số tự nhiên', d: 'Ông kể một lớp 4 được để thảo luận cả những câu hỏi tưởng như “ngớ ngẩn” về thứ tự các số, đối lập với lối nhồi công thức và chạy theo thành tích mà ông cho là triệt tiêu sáng tạo.', c: ['0085-CD01'] },
+  { f: 'Phương Tây và Đông Á', t: '“Giáo dục hạnh phúc” và chữ dictator', d: 'Ở cùng hai gia đình Thuỵ Điển có con đi học, ông gọi giáo dục Bắc Âu, Hà Lan, Phần Lan… là “giáo dục hạnh phúc”, còn Việt Nam, Trung Quốc, Nhật Bản, Hàn Quốc nặng học thuộc lòng: chữ dictator vừa là đọc chép chính tả, vừa là áp đặt.', c: ['0098-GD01'] },
+  { f: 'Mỹ', t: 'Học trước: lợi thế đảo chiều ở lớp 3, lớp 4', d: 'Ông dẫn một nghiên cứu ở Mỹ (theo lời kể là 175 gia đình): trẻ được dạy chữ, dạy toán sớm từ mẫu giáo lúc đầu vượt trội, nhưng đến lớp 3, lớp 4 thì nhóm được chơi, học đúng tuổi lại vượt lên.', c: ['0098-GD02'], n: 'Bác sĩ không nêu tên nghiên cứu nên người biên tập chưa đối chiếu được con số 175 gia đình. Hiện tượng lợi thế học sớm “phai dần” sau vài năm (fade-out) có được ghi nhận trong nhiều nghiên cứu giáo dục, nhưng mức độ và nguyên nhân vẫn còn tranh luận.' },
+  { f: 'Trung Quốc, Nhật Bản, Hàn Quốc, Singapore', t: 'Học để “cắt cỏ” hay học để thành nhà khoa học', d: 'Ông cho rằng phương Tây dạy dễ nếu chỉ cần học để làm việc phổ thông, nhưng con đường thành nhà khoa học ở đâu cũng rất khó; Trung Quốc, Nhật Bản, Hàn Quốc, Singapore áp lực học rất lớn và trình độ học sinh cao.', c: ['0079-VH01'], n: 'Quan điểm cá nhân về giáo dục. So sánh “toán lớp 11–12 phương Tây bằng lớp 6–7 Việt Nam” là khái quát hoá (ghi chú biên tập của Thư viện).' },
+  { f: 'Nhật Bản', t: 'Truyện tranh “Khi tế bào làm việc” và chiếc ghế trên xe buýt', d: 'Ông giới thiệu bộ truyện tranh giúp học sinh Nhật hiểu hệ miễn dịch, và kể người cao tuổi Nhật thường từ chối ghế được nhường: phải có kiến thức thì mới đổi được văn hoá sống.', c: ['0085-AN01', '0033-VH01'] },
+  { f: 'Các nước phát triển', t: 'Dạy hồi sức tim phổi từ mẫu giáo', d: 'Trong lộ trình đưa máy sốc điện tới cộng đồng, bước đầu tiên ông đề xuất là dạy hồi sức tim phổi, giáo dục “chuỗi sự sống” ngay từ mẫu giáo.', c: ['0077-YT03'] }
+];
+/* những ý giáo dục bác sĩ hay nhắc */
+const EDU_IDEAS = [
+  ['Ba lứa tuổi định hình một con người', 'Trước 7 tuổi cần người mẹ (tình thương), 8–12 tuổi cần người bố (mở ra thế giới), 13–18 tuổi cần cả gia đình và nhà trường định hướng; cha mẹ nên dành đủ thời gian để bữa cơm không thành “ba thứ ngôn ngữ”.', ['0019-GD01', '0019-GD02']],
+  ['Đừng vội gắn mác “học dốt”', 'Ngoài bệnh thực thể thần kinh, học kém trước hết do gia đình chưa hiểu con, rồi đến nhà trường, cuối cùng mới là nội lực của trẻ; hãy tìm nguyên nhân trước khi dán nhãn.', ['0078-HD01']],
+  ['Học từ đời sống thật', 'Tả mẹ qua dòng sông, tả con vật mình được sờ, đi từ con suối tới con đò: kiến thức phải bắt rễ từ trải nghiệm của chính đứa trẻ.', ['0075-VH02', '0098-CD04', '0075-VH03']],
+  ['Trẻ cần được chơi', 'Thế hệ trước học một buổi, chiều về chơi và làm việc nhà; trẻ thành phố nay học cả ngày, thiếu chỗ chơi, áp lực học đường dễ thành trầm cảm.', ['0118-YT01', '0098-GD02']],
+  ['Dạy người khác là cách học tốt nhất', 'Người thầy giỏi lên nhờ hỏi thi học trò; muốn nhớ thì giảng lại cho người khác và viết tay ra giấy.', ['0088-CD02', '0135-VH01']],
+  ['Gia đình và nhà trường: hai tiêu điểm của một hình elip', 'Ông mượn hình elip để nói đứa trẻ chuyển động quanh hai điểm tựa là gia đình và nhà trường; thiếu một tiêu điểm thì quỹ đạo lệch.', ['0091-TO03']],
+  ['Hơi thở, chánh niệm trong trường học', 'Trả lời một bạn lớp 7 muốn học tốt, ông đề xuất dạy thở chậm và sống chú tâm trong trường, thay vì chỉ chạy theo điểm số.', ['0121-YT01', '0121-HD01']],
+  ['Muốn học tốt, trước hết chăm thân thể', 'Ông kể tuổi thơ suy dinh dưỡng của mình, khuyên học sinh ăn uống đúng, bớt calo rỗng, ngủ đủ và đọc mỗi ngày.', ['0135-CD01']],
+  ['Uốn cây từ thuở còn non', 'Thói quen rèn trước khoảng 10 tuổi sẽ thành tự nhiên, sau đó phải ép mới làm; ông lấy ví dụ dạy con trai đi tiểu ngồi từ nhỏ.', ['0021-VH02'], 'tieungoi']
+];
+const EDU_KG = [['Cô giáo sinh hoá đưa bài giảng của bác sĩ vào lớp', '0092-KG01'], ['Giáo viên hoá học dùng nội dung chương trình làm tư liệu', '0097-KG02'], ['Cô giáo nghe mỗi video ba lần để truyền cho học trò', '0115-KG01'], ['Hai cô giáo sinh học 74 tuổi lan toả kiến thức vi chất', '0107-KG02'], ['Hai cô giáo dạy toán gắn đời sống: “1 + 1 = 3”', '0087-KG02'], ['Viên thuốc kiến thức được nhân lên qua cô giáo, chị bán gạo', '0140-KG01']];
+
+const vEducation = v => {
+  v.innerHTML = `<h1>Giáo dục qua lời Bs. Phúc</h1>
+   <p class="lede">Bác sĩ nhiều lần kể chuyện làm gia sư, đứng lớp, dạy con và những lớp học ông thấy ở nước ngoài. Trang này gom các đoạn đó. Chữ trên trang là lời người biên tập tóm lại; bấm ▶ để nghe đúng lời gốc trên YouTube. Đây là trải nghiệm và quan điểm cá nhân của bác sĩ, không phải ý kiến chuyên gia giáo dục.</p>
+   <div class="row edutoc"><a class="chip" href="#edu-thay">Người thầy bất đắc dĩ</a><a class="chip" href="#edu-nuoc">Lớp học ở các nước</a><a class="chip" href="#edu-y">Những ý hay nhắc</a><a class="chip" href="#edu-kg">Thầy cô trong khán giả</a></div>
+   <div class="card" id="edu-thay"><h3>Người thầy bất đắc dĩ</h3><p class="note">“Tôi không thích làm thầy giáo… nhưng dường như số phận cứ bắt tôi phải làm” (số 75). Từ cậu học trò lớp 10 dạy ôn thi cho anh chị, đến gia sư thời sinh viên và người thầy của các bác sĩ trẻ.</p>
+    <div class="chips">${[['', 'Tất cả']].concat(Object.entries(EDU_LIFECAT).map(([k, [n]]) => [k, n])).map(([k, n]) => `<button class="chip ${eduView.cat === k ? 'on' : ''}" data-ec="${k}">${k ? `<i class="dot" style="background:${EDU_LIFECAT[k][1]}"></i>` : ''}${esc(n)}</button>`).join('')}</div>
+    <ol class="life">${EDU_LIFE.filter(x => !eduView.cat || x[1] === eduView.cat).map(([y, c, t, d, code]) => `<li style="--lc:${EDU_LIFECAT[c][1]}"><div class="ly">${esc(y)}</div><div class="lb"><span class="lk">${esc(EDU_LIFECAT[c][0])}</span><b>${esc(t)}</b><p>${esc(d)}</p>${SRC(code)}</div></li>`).join('')}</ol>
+   </div>
+   <div class="card" id="edu-nuoc"><h3>Lớp học ở các nước qua lời kể</h3><p class="note">Những điều bác sĩ tận mắt thấy (Thuỵ Điển, Đan Mạch) hoặc đọc được, đặt cạnh cách học ở Việt Nam.</p>
+    <div class="edugrid">${EDU_WORLD.map(x => `<div class="educ"><span class="flag">${esc(x.f)}</span><h4>${esc(x.t)}</h4><p>${esc(x.d)}</p>${x.n ? `<div class="edunote"><b>Ghi chú biên tập.</b> ${esc(x.n)}</div>` : ''}${SRC(...x.c)}</div>`).join('')}</div>
+   </div>
+   <div class="card" id="edu-y"><h3>Những ý giáo dục bác sĩ hay nhắc</h3>
+    <ol class="eduidea">${EDU_IDEAS.map(([h, d, cs, sim]) => `<li><b>${esc(h)}</b><p>${esc(d)}</p>${SRC(...cs)}${sim ? ` <button class="lnk sm" data-simgo="${sim}">Mô phỏng: ${esc(SIMSHORT[sim] || sim)}</button>` : ''}</li>`).join('')}</ol>
+    <div class="edunote"><b>Ghi chú biên tập.</b> Mục “ba dấu hiệu nên đưa trẻ đi khám tâm lý” (đái dầm kéo dài, đốt phá, tàn ác với động vật, số 19) là lời khuyên thận trọng hợp lý; y văn hiện nay cho rằng bộ ba này không dự báo chắc chắn hành vi bạo lực về sau, nhưng mỗi dấu hiệu, nhất là tàn ác với động vật, vẫn đáng được chuyên gia đánh giá. ${SRC('0019-GD03')}</div>
+   </div>
+   <div class="card" id="edu-kg"><h3>Thầy cô trong khán giả</h3><p class="note">Nhiều thầy cô giáo nghe chương trình và đưa kiến thức vào lớp học (tên đã ẩn).</p>
+    <ul class="eduidea">${EDU_KG.map(([t, c]) => `<li><b>${esc(t)}</b> ${SRC(c)}</li>`).join('')}</ul>
+   </div>`;
+  v.querySelectorAll('[data-ec]').forEach(b => b.onclick = () => { eduView.cat = b.dataset.ec; vEducation(v); });
+  v.querySelectorAll('[data-simgo]').forEach(b => b.onclick = () => openSim(b.dataset.simgo));
+  v.querySelectorAll('.edutoc a').forEach(a => a.onclick = e => { e.preventDefault(); $(a.getAttribute('href'))?.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
+  fillSrc(v);
+};
+let eduView = { cat: '' };
+
+/* mô phỏng mới (sims_tieungoi.js) và mục hướng dẫn cho tab Giáo dục */
+Object.assign(SIMSHORT, { tieungoi: 'Đi tiểu đứng hay ngồi' });
+Object.assign(SIMICON, { tieungoi: 'M18 6a4 4 0 1 0 .1 0M18 12v14M18 26h10v14M12 40h22M30 18c4 2 8 2 12 0M36 22v6' });
+(() => {
+  const i = GUIDE2.findIndex(g => g[0] === 'chan-dung'), at = i < 0 ? GUIDE2.length : i + 1;
+  GUIDE2.splice(at, 0, ['giao-duc', 'Giáo dục', 'giao-duc', ['Những lần bác sĩ kể chuyện làm gia sư, đứng lớp miền núi, dạy con, và các lớp học ở Thuỵ Điển, Mỹ, Nhật Bản…; mỗi mục có ▶ nghe đúng mốc phút.', 'Phần “Những ý hay nhắc”: ba lứa tuổi, đừng gắn mác học dốt, học từ đời sống, dạy người khác là cách học tốt nhất.', 'Có ghi chú biên tập ở chỗ bác sĩ dẫn nghiên cứu chưa rõ nguồn.']]);
+  if (window.MH_PUBLIC) { const g = GUIDE2.find(x => x[0] === 'ho-so'); if (g) g[3] = g[3].filter(s => !/tư vấn thử/.test(s)).concat(['Điền hồ sơ theo mục của chuyên mục “Sức khoẻ của bạn” rồi bấm “Lưu hồ sơ”; hồ sơ nằm trên máy của bạn, xuất Excel hoặc PDF khi cần gửi bác sĩ.']); }
+})();
 
 /* ---------- Khởi động ---------- */
 renderTabs(); renderPeople();
