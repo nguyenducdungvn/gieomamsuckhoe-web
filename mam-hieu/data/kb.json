@@ -1,8 +1,8 @@
 {
  "schema": "bs-phuc-kb/2.0",
- "version": "2.1.0",
- "updated": "2026-12-04",
- "title": "Bộ tri thức Bác sĩ Trần Văn Phúc (số 0001–0142)",
+ "version": "2.2.0",
+ "updated": "2026-12-05",
+ "title": "Bộ tri thức Bác sĩ Trần Văn Phúc (số 0001–0143)",
  "owner": "anh Dũng (chủ kho)",
  "disclaimer": "Tài liệu tổng hợp để học và tra cứu, không thay chẩn đoán hay đơn thuốc. Không ghi liều như chỉ định, không khuyên bỏ hay đổi thuốc. Nhận định đối chiếu y văn là của người biên tập/Claude, không phải lời Bs. Phúc.",
  "labels": {
@@ -41,15 +41,15 @@
   "MH": "Minh hoạ – mô phỏng"
  },
  "stats": {
-  "episodes": 142,
-  "withCard": 142,
+  "episodes": 143,
+  "withCard": 143,
   "corrections": {
-   "A": 74,
+   "A": 90,
    "B": 151,
-   "C": 107,
+   "C": 113,
    "D": 11
   },
-  "topics": 332
+  "topics": 340
  },
  "episodes": [
   {
@@ -19115,6 +19115,268 @@
      "status": "chua_du_bang_chung"
     }
    ]
+  },
+  {
+   "id": "0143",
+   "title": "Sống lành mạnh vẫn mang \"siêu thị bệnh\" – hai sát thủ vô hình",
+   "subtitle": "HAI SÁT THỦ VÔ HÌNH – BẪY OXY HOÁ VÀ VIÊM MẠN TÍNH CẤP ĐỘ THẤP – vì sao người sống rất kỷ luật vẫn mang \"siêu thị bệnh\"",
+   "airDate": "2026-12-05",
+   "corePoints": [
+    {
+     "text": "Hai \"sát thủ vô hình\" đứng sau rất nhiều bệnh tuổi trung niên: stress oxy hoá (gốc tự do tấn công quá sức chống đỡ) và viêm mạn tính cấp độ thấp (viêm âm ỉ kéo dài, không sưng đau rõ). Cả hai đều có thật và liên quan đến nhiều bệnh mạn tính. Mức độ \"là nguồn gốc của hầu hết bệnh tật\" là cách nhìn của bác sĩ.",
+     "labels": [
+      "yvan",
+      "quandiem"
+     ]
+    },
+    {
+     "text": "Oxy là con dao hai lưỡi. Sự sống cần oxy, nhưng chính oxy từng làm cả hành tinh suýt chết trong Sự kiện Đại oxy hoá. Trong tế bào, \"lò\" ti thể đốt thức ăn bằng oxy và luôn rò ra một ít gốc tự do.",
+     "labels": [
+      "yvan"
+     ]
+    },
+    {
+     "text": "Cơ thể có cả một \"quân đội\" chống oxy hoá: ba enzyme dọn dẹp (SOD, CAT, GSH-Px), dây chuyền cứu thương vitamin E → vitamin C → glutathione → NADPH, và bốn cấp phòng thủ: ngăn chặn – bắt trực tiếp – dọn dẹp – sửa chữa.",
+     "labels": [
+      "yvan"
+     ]
+    },
+    {
+     "text": "Viêm cấp là \"viêm tốt\" (lên rồi xuống, bảo vệ cơ thể). Viêm thành có hại khi bùng vượt giới hạn, hoặc khi không dứt mà \"lăn tăn\" kéo dài. Đó là viêm mạn tính cấp độ thấp.",
+     "labels": [
+      "yvan"
+     ]
+    },
+    {
+     "text": "Ba nguồn nuôi viêm mạn theo chương trình: gốc tự do, mất cân bằng omega-3/omega-6, và đường ruột tổn thương (\"rò rỉ ruột\").",
+     "labels": [
+      "yvan"
+     ]
+    },
+    {
+     "text": "Căng thẳng là mắt xích chung: thức khuya, lo âu, cầu toàn làm tăng cortisol, làm ti thể bắn ra nhiều gốc tự do hơn và làm ruột \"ốm\". Theo bác sĩ Phúc, căng thẳng \"không gọi được tên\" là lý do người sống rất kỷ luật vẫn mang \"siêu thị bệnh\".",
+     "labels": [
+      "yvan"
+     ]
+    },
+    {
+     "text": "Kỷ luật là để chăm sóc, không phải để trừng phạt. Ăn đủ bảy nhóm chất, cân đối dầu mỡ, chăm ruột bằng chất xơ, ngủ đủ, vận động vừa sức, sống chậm lại. Theo dõi y tế đúng hẹn, không thừa không thiếu.",
+     "labels": [
+      "yvan"
+     ]
+    }
+   ],
+   "actionsToday": [
+    "Đêm nay đi ngủ trước 23 giờ, tắt màn hình trước đó ít nhất 30 phút. Ngủ đủ là liều \"chống oxy hoá\" rẻ nhất.",
+    "Thay một bữa có đồ chiên rán bằng một bữa cá (hoặc đậu phụ, trứng) với rau xanh và một nắm hạt nhỏ; dùng ít dầu thực vật hơn và luân phiên các loại dầu.",
+    "Dành 30 phút cho \"thế giới thứ ba\" của riêng mình: đi bộ, cà phê, âm nhạc, một người bạn. Không mang theo điện thoại."
+   ],
+   "cardStatus": "bo_sung_2026-12-05",
+   "pillars": [
+    "than",
+    "tam",
+    "tri"
+   ],
+   "topics": [
+    "stress oxy hoá",
+    "gốc tự do",
+    "ti thể",
+    "chống oxy hoá",
+    "glutathione",
+    "Nrf2",
+    "NF-κB",
+    "viêm mạn tính",
+    "omega-3",
+    "omega-6",
+    "rò rỉ ruột",
+    "LPS",
+    "căng thẳng",
+    "cortisol",
+    "Sự kiện Đại oxy hoá",
+    "tiểu đêm"
+   ],
+   "summary": "Hai sát thủ vô hình đứng sau nhiều bệnh tuổi trung niên: stress oxy hoá và viêm mạn tính cấp độ thấp. Oxy là con dao hai lưỡi (Sự kiện Đại oxy hoá); ti thể luôn rò gốc tự do, nhất là ở phức hợp I và III. Cơ thể chống lại bằng enzyme SOD – CAT – GSH-Px, dây chuyền vitamin E → C → glutathione → NADPH, bốn cấp phòng thủ và các đường tín hiệu Nrf2, NF-κB, MAPK, PI3K/Akt. Viêm mạn được nuôi bởi gốc tự do, mất cân bằng omega-3/6 và rò rỉ ruột (LPS – CD14 – TLR4). Căng thẳng là mắt xích chung: người sống rất kỷ luật nhưng quá lo vẫn có thể mang 'siêu thị bệnh'. Oxy hoá châm lửa, viêm mạn giữ lửa, căng thẳng thổi lửa.",
+   "labs": [
+    "crp",
+    "hba1c",
+    "triglyceride",
+    "ldl",
+    "vitd",
+    "calcium",
+    "ferritin"
+   ],
+   "nutrients": [
+    "omega-3",
+    "vitamin E",
+    "vitamin C",
+    "glutathione",
+    "magie",
+    "vitamin nhóm B",
+    "selen",
+    "kẽm"
+   ],
+   "redFlags": [
+    "Mệt, sụt cân, sốt nhẹ kéo dài – đi khám tìm nguyên nhân, không tự coi là 'viêm mạn do oxy hoá'",
+    "Đau ngực, khó thở kéo dài – gọi cấp cứu ngay; tái thông mạch càng sớm càng tốt",
+    "Nhịp tim chậm kèm chóng mặt, choáng, muốn ngã – khám tim mạch",
+    "Đi ngoài ra máu, phân đen, nuốt nghẹn",
+    "Đang dùng thuốc huyết áp, đường huyết, mỡ máu, corticoid: không tự ngừng; giảm thuốc chỉ dưới theo dõi bác sĩ",
+    "Suy thận, đang điều trị ung thư: bàn với bác sĩ điều trị trước khi dùng vi chất, chất chống oxy hoá",
+    "HP dương tính: điều trị tiệt trừ theo bác sĩ tiêu hoá"
+   ],
+   "stories": [
+    "Sự kiện Đại oxy hoá khoảng 2,4 tỷ năm trước: tảo lam thải oxy, 'mưa sắt' tạo mỏ sắt, metan mất dần khiến Trái Đất thành 'quả cầu băng' – oxy vừa nuôi sống vừa suýt giết sự sống.",
+    "Hồ sơ chị T. (ẩn danh): sống chuẩn như robot – tập luyện, ăn kiêng, 18 loại vi chất, xét nghiệm liên tục – vẫn mang nhiều khối u lành và chỉ số lệch; bác sĩ đọc gốc rễ là căng thẳng 'không gọi được tên' và quá lo.",
+    "Omega-6 'đập để sửa' ngôi nhà, omega-3 'khoá tay' – hai anh dùng chung một enzyme."
+   ],
+   "general": [
+    {
+     "subject": "sinh",
+     "fact": "Phức hợp IV của chuỗi hô hấp tiêu thụ O₂ (tạo nước), không sinh oxy; gốc tự do rò chủ yếu ở phức hợp I và III."
+    },
+    {
+     "subject": "hoa",
+     "fact": "SOD chuyển superoxide thành H₂O₂; catalase phân huỷ H₂O₂ thành nước và O₂; GSH-Px khử H₂O₂ thành nước nhờ glutathione."
+    },
+    {
+     "subject": "dia",
+     "fact": "Sự kiện Đại oxy hoá diễn ra khoảng 2,4–2,1 tỷ năm trước; Trái Đất khoảng 4,54 tỷ năm tuổi."
+    },
+    {
+     "subject": "hoa",
+     "fact": "Dầu ô liu chủ yếu là axit oleic (omega-9), không phải nguồn omega-6 chính."
+    }
+   ],
+   "evidence": "trung_binh",
+   "keyPoints": [
+    "Hai \"sát thủ vô hình\" đứng sau rất nhiều bệnh tuổi trung niên: stress oxy hoá (gốc tự do tấn công quá sức chống đỡ) và viêm mạn tính cấp độ thấp (viêm âm ỉ kéo dài, không sưng đau rõ). Cả hai đều có thật và liên quan đến nhiều bệnh mạn tính. Mức độ \"là nguồn gốc của hầu hết bệnh tật\" là cách nhìn của bác sĩ.",
+    "Oxy là con dao hai lưỡi. Sự sống cần oxy, nhưng chính oxy từng làm cả hành tinh suýt chết trong Sự kiện Đại oxy hoá. Trong tế bào, \"lò\" ti thể đốt thức ăn bằng oxy và luôn rò ra một ít gốc tự do.",
+    "Cơ thể có cả một \"quân đội\" chống oxy hoá: ba enzyme dọn dẹp (SOD, CAT, GSH-Px), dây chuyền cứu thương vitamin E → vitamin C → glutathione → NADPH, và bốn cấp phòng thủ: ngăn chặn – bắt trực tiếp – dọn dẹp – sửa chữa.",
+    "Viêm cấp là \"viêm tốt\" (lên rồi xuống, bảo vệ cơ thể). Viêm thành có hại khi bùng vượt giới hạn, hoặc khi không dứt mà \"lăn tăn\" kéo dài. Đó là viêm mạn tính cấp độ thấp.",
+    "Ba nguồn nuôi viêm mạn theo chương trình: gốc tự do, mất cân bằng omega-3/omega-6, và đường ruột tổn thương (\"rò rỉ ruột\").",
+    "Căng thẳng là mắt xích chung: thức khuya, lo âu, cầu toàn làm tăng cortisol, làm ti thể bắn ra nhiều gốc tự do hơn và làm ruột \"ốm\". Theo bác sĩ Phúc, căng thẳng \"không gọi được tên\" là lý do người sống rất kỷ luật vẫn mang \"siêu thị bệnh\".",
+    "Kỷ luật là để chăm sóc, không phải để trừng phạt. Ăn đủ bảy nhóm chất, cân đối dầu mỡ, chăm ruột bằng chất xơ, ngủ đủ, vận động vừa sức, sống chậm lại. Theo dõi y tế đúng hẹn, không thừa không thiếu."
+   ],
+   "actions": [
+    "Đêm nay đi ngủ trước 23 giờ, tắt màn hình trước đó ít nhất 30 phút. Ngủ đủ là liều \"chống oxy hoá\" rẻ nhất.",
+    "Thay một bữa có đồ chiên rán bằng một bữa cá (hoặc đậu phụ, trứng) với rau xanh và một nắm hạt nhỏ; dùng ít dầu thực vật hơn và luân phiên các loại dầu.",
+    "Dành 30 phút cho \"thế giới thứ ba\" của riêng mình: đi bộ, cà phê, âm nhạc, một người bạn. Không mang theo điện thoại."
+   ],
+   "phucViews": [
+    "Hai \"sát thủ vô hình\" đứng sau rất nhiều bệnh tuổi trung niên: stress oxy hoá (gốc tự do tấn công quá sức chống đỡ) và viêm mạn tính cấp độ thấp (viêm âm ỉ kéo dài, không sưng đau rõ). Cả hai đều có thật và liên quan đến nhiều bệnh mạn tính. Mức độ \"là nguồn gốc của hầu hết bệnh tật\" là cách nhìn của bác sĩ."
+   ],
+   "corrections": [
+    {
+     "claim": "[Vi chất ở người suy thận, ung thư] khen khán giả tự cho mẹ suy thận độ 3 uống vi chất dù bác sĩ dặn không, hướng dẫn em rể ung thư đại tràng tự uống: \"một bài học chứng minh cực kỳ tốt\"",
+     "evidence": "bệnh thận mạn giảm thải magie, kali, phospho, vitamin A – nguy cơ tích luỹ; chất chống oxy hoá có thể tương tác hoá trị, xạ trị; phải bàn với bác sĩ thận, ung bướu (KDIGO 2024). (rủi ro cao)",
+     "status": "dinh_chinh"
+    },
+    {
+     "claim": "[HP \"mặc kệ\"] \"HP mặc kệ nó… sống vui vẻ đi một thời gian hết thôi\"",
+     "evidence": "Maastricht VI/Kyoto – điều trị tiệt trừ mọi trường hợp nhiễm HP đã xác định; kiểm tra lại sau điều trị; HP là tác nhân gây ung thư nhóm 1. (rủi ro cao)",
+     "status": "dinh_chinh"
+    },
+    {
+     "claim": "[Thông mạch \"cần thời gian trễ\"] thông tim nhồi máu cơ tim \"cần một khoảng thời gian trễ… không phải đánh vèo một cái là xong\"",
+     "evidence": "ESC 2023, ACC/AHA – tái thông càng sớm càng tốt; hậu điều hoà, trì hoãn đặt stent không khuyến cáo thường quy (DANAMI-3). (rủi ro cao)",
+     "status": "dinh_chinh"
+    },
+    {
+     "claim": "[Cắt hết thuốc] ca nam \"cắt hết thuốc\" chỉ số về bình thường; khán giả 69 tuổi \"không dùng thuốc nào\" – không nhắc theo dõi",
+     "evidence": "giảm, ngừng thuốc mỡ máu, đường huyết, huyết áp chỉ dưới theo dõi của bác sĩ điều trị. (rủi ro cao)",
+     "status": "dinh_chinh"
+    },
+    {
+     "claim": "[Corticoid và nhược cơ] corticoid \"cuối cùng gặp thảm hoạ\", ngay sau thư khán giả nhược cơ",
+     "evidence": "corticoid là điều trị chuẩn nhược cơ; ngừng đột ngột gây suy thượng thận cấp, cơn nhược cơ; giảm liều theo bác sĩ. (rủi ro cao)",
+     "status": "dinh_chinh"
+    },
+    {
+     "claim": "[Nhịp chậm có triệu chứng] nhịp 41–46 có lúc chao đảo là \"huy hiệu trái tim vận động viên\"",
+     "evidence": "nhịp chậm kèm chóng mặt, choáng cần khám tim mạch, Holter (ESC 2021). (rủi ro cao)",
+     "status": "dinh_chinh"
+    },
+    {
+     "claim": "[Canxi thấp dù vitamin D cao] canxi 2,07 do \"cơ thể chưa sẵn sàng hấp thu\"",
+     "evidence": "cần canxi hiệu chỉnh/ion, PTH, magie, phospho, chức năng thận. (rủi ro cao)",
+     "status": "dinh_chinh"
+    },
+    {
+     "claim": "[Cam kết kết quả] \"tôi đảm bảo rằng sau một năm đường huyết, mỡ máu giảm\"",
+     "evidence": "không cam kết kết quả cá nhân; theo dõi 3–6 tháng với bác sĩ. (rủi ro cao)",
+     "status": "dinh_chinh"
+    },
+    {
+     "claim": "[GSH-Px] GSH-Px tạo \"H₂O và oxy\"; SOD \"dọn H₂O₂\"",
+     "evidence": "GSH-Px: H₂O₂ + 2 GSH → 2 H₂O + GSSG; SOD tạo H₂O₂; CAT tạo O₂.",
+     "status": "dinh_chinh"
+    },
+    {
+     "claim": "[TLR4] \"TLR4 là một loại đại thực bào\"",
+     "evidence": "TLR4 là thụ thể nhận diện LPS (cùng MD-2, CD14) trên đại thực bào và nhiều tế bào.",
+     "status": "dinh_chinh"
+    },
+    {
+     "claim": "[Dầu ô liu] dầu ô liu nhiều omega-6",
+     "evidence": "chủ yếu axit oleic (omega-9).",
+     "status": "dinh_chinh"
+    },
+    {
+     "claim": "[Đa niệu về đêm] đa niệu khi nước tiểu đêm ≥ 50%",
+     "evidence": "ICS 2019 – > 20% (trẻ), > 33% (cao tuổi).",
+     "status": "dinh_chinh"
+    },
+    {
+     "claim": "[Mốc Đại oxy hoá] \"5 tỷ",
+     "evidence": "2,4 tỷ năm\" → Y văn: khoảng 2,4–2,1 tỷ năm trước; Trái Đất 4,54 tỷ năm.",
+     "status": "dinh_chinh"
+    },
+    {
+     "claim": "[Phức hợp IV] có cụm Fe–S; \"trạm 4 sinh oxy\"",
+     "evidence": "heme a, a₃ và đồng; tiêu thụ O₂.",
+     "status": "dinh_chinh"
+    },
+    {
+     "claim": "[Metan] \"gấp 10 lần CO₂\"",
+     "evidence": "khoảng 27–30 lần (100 năm, IPCC AR6).",
+     "status": "dinh_chinh"
+    },
+    {
+     "claim": "[Na Uy] cấm học sinh dưới 13 tuổi dùng AI, máy tính, mạng xã hội",
+     "evidence": "đề xuất luật giới hạn tuổi mạng xã hội (15, sau đó 16).",
+     "status": "dinh_chinh"
+    },
+    {
+     "claim": "Omega-3 \"thần kỳ\"",
+     "evidence": "Chỉ vững với triglycerid (VITAL, ASCEND, Cochrane 2020).",
+     "status": "chua_du_bang_chung"
+    },
+    {
+     "claim": "Lectin và ngũ cốc nguyên hạt",
+     "evidence": "Nấu kỹ bất hoạt lectin; WHO khuyến khích ngũ cốc nguyên hạt, đậu đỗ.",
+     "status": "chua_du_bang_chung"
+    },
+    {
+     "claim": "LPS và nhân giáp, nhân vú",
+     "evidence": "Giả thuyết, chưa có bằng chứng nhân quả.",
+     "status": "chua_du_bang_chung"
+    },
+    {
+     "claim": "Khối u do cảm xúc dồn nén",
+     "evidence": "Chưa có bằng chứng.",
+     "status": "chua_du_bang_chung"
+    },
+    {
+     "claim": "Uống nước trước ngủ phòng nhồi máu",
+     "evidence": "Chưa có bằng chứng thử nghiệm.",
+     "status": "chua_du_bang_chung"
+    },
+    {
+     "claim": "Bốn báu vật giảm 50%/75%",
+     "evidence": "Mô hình minh hoạ; toán hàm mũ cho khoảng 65% ở tuổi 50.",
+     "status": "chua_du_bang_chung"
+    }
+   ]
   }
  ],
  "corrections": [
@@ -19782,6 +20044,150 @@
    "groupKey": "dinh_chinh",
    "claim": "Định nghĩa alpha/beta \"trái phía với CH₂OH là beta\" (ngược); alpha \"kém bền → glycogen\", beta \"bền → ATP, duy trì đường huyết\"",
    "evidence": "Haworth: beta là OH C1 cùng phía CH₂OH. Hai anomer chuyển hoá lẫn nhau tự do trong máu; (từ Góp ý 0142, xếp 04/12/2026)",
+   "risk": null
+  },
+  {
+   "episode": "0143",
+   "episodeTitle": "Sống lành mạnh vẫn mang “siêu thị bệnh” (bẫy oxy hoá, viêm mạn)",
+   "group": "A",
+   "groupKey": "dinh_chinh",
+   "claim": "[Vi chất ở người suy thận, ung thư] khen khán giả tự cho mẹ suy thận độ 3 uống vi chất dù bác sĩ dặn không, hướng dẫn em rể ung thư đại tràng tự uống: \"một bài học chứng minh cực kỳ tốt\"",
+   "evidence": "bệnh thận mạn giảm thải magie, kali, phospho, vitamin A – nguy cơ tích luỹ; chất chống oxy hoá có thể tương tác hoá trị, xạ trị; phải bàn với bác sĩ thận, ung bướu (KDIGO 2024). (rủi ro cao)",
+   "risk": "cao"
+  },
+  {
+   "episode": "0143",
+   "episodeTitle": "Sống lành mạnh vẫn mang “siêu thị bệnh” (bẫy oxy hoá, viêm mạn)",
+   "group": "A",
+   "groupKey": "dinh_chinh",
+   "claim": "[HP \"mặc kệ\"] \"HP mặc kệ nó… sống vui vẻ đi một thời gian hết thôi\"",
+   "evidence": "Maastricht VI/Kyoto – điều trị tiệt trừ mọi trường hợp nhiễm HP đã xác định; kiểm tra lại sau điều trị; HP là tác nhân gây ung thư nhóm 1. (rủi ro cao)",
+   "risk": "cao"
+  },
+  {
+   "episode": "0143",
+   "episodeTitle": "Sống lành mạnh vẫn mang “siêu thị bệnh” (bẫy oxy hoá, viêm mạn)",
+   "group": "A",
+   "groupKey": "dinh_chinh",
+   "claim": "[Thông mạch \"cần thời gian trễ\"] thông tim nhồi máu cơ tim \"cần một khoảng thời gian trễ… không phải đánh vèo một cái là xong\"",
+   "evidence": "ESC 2023, ACC/AHA – tái thông càng sớm càng tốt; hậu điều hoà, trì hoãn đặt stent không khuyến cáo thường quy (DANAMI-3). (rủi ro cao)",
+   "risk": "cao"
+  },
+  {
+   "episode": "0143",
+   "episodeTitle": "Sống lành mạnh vẫn mang “siêu thị bệnh” (bẫy oxy hoá, viêm mạn)",
+   "group": "A",
+   "groupKey": "dinh_chinh",
+   "claim": "[Cắt hết thuốc] ca nam \"cắt hết thuốc\" chỉ số về bình thường; khán giả 69 tuổi \"không dùng thuốc nào\" – không nhắc theo dõi",
+   "evidence": "giảm, ngừng thuốc mỡ máu, đường huyết, huyết áp chỉ dưới theo dõi của bác sĩ điều trị. (rủi ro cao)",
+   "risk": "cao"
+  },
+  {
+   "episode": "0143",
+   "episodeTitle": "Sống lành mạnh vẫn mang “siêu thị bệnh” (bẫy oxy hoá, viêm mạn)",
+   "group": "A",
+   "groupKey": "dinh_chinh",
+   "claim": "[Corticoid và nhược cơ] corticoid \"cuối cùng gặp thảm hoạ\", ngay sau thư khán giả nhược cơ",
+   "evidence": "corticoid là điều trị chuẩn nhược cơ; ngừng đột ngột gây suy thượng thận cấp, cơn nhược cơ; giảm liều theo bác sĩ. (rủi ro cao)",
+   "risk": "cao"
+  },
+  {
+   "episode": "0143",
+   "episodeTitle": "Sống lành mạnh vẫn mang “siêu thị bệnh” (bẫy oxy hoá, viêm mạn)",
+   "group": "A",
+   "groupKey": "dinh_chinh",
+   "claim": "[Nhịp chậm có triệu chứng] nhịp 41–46 có lúc chao đảo là \"huy hiệu trái tim vận động viên\"",
+   "evidence": "nhịp chậm kèm chóng mặt, choáng cần khám tim mạch, Holter (ESC 2021). (rủi ro cao)",
+   "risk": "cao"
+  },
+  {
+   "episode": "0143",
+   "episodeTitle": "Sống lành mạnh vẫn mang “siêu thị bệnh” (bẫy oxy hoá, viêm mạn)",
+   "group": "A",
+   "groupKey": "dinh_chinh",
+   "claim": "[Canxi thấp dù vitamin D cao] canxi 2,07 do \"cơ thể chưa sẵn sàng hấp thu\"",
+   "evidence": "cần canxi hiệu chỉnh/ion, PTH, magie, phospho, chức năng thận. (rủi ro cao)",
+   "risk": "cao"
+  },
+  {
+   "episode": "0143",
+   "episodeTitle": "Sống lành mạnh vẫn mang “siêu thị bệnh” (bẫy oxy hoá, viêm mạn)",
+   "group": "A",
+   "groupKey": "dinh_chinh",
+   "claim": "[Cam kết kết quả] \"tôi đảm bảo rằng sau một năm đường huyết, mỡ máu giảm\"",
+   "evidence": "không cam kết kết quả cá nhân; theo dõi 3–6 tháng với bác sĩ. (rủi ro cao)",
+   "risk": "cao"
+  },
+  {
+   "episode": "0143",
+   "episodeTitle": "Sống lành mạnh vẫn mang “siêu thị bệnh” (bẫy oxy hoá, viêm mạn)",
+   "group": "A",
+   "groupKey": "dinh_chinh",
+   "claim": "[GSH-Px] GSH-Px tạo \"H₂O và oxy\"; SOD \"dọn H₂O₂\"",
+   "evidence": "GSH-Px: H₂O₂ + 2 GSH → 2 H₂O + GSSG; SOD tạo H₂O₂; CAT tạo O₂.",
+   "risk": null
+  },
+  {
+   "episode": "0143",
+   "episodeTitle": "Sống lành mạnh vẫn mang “siêu thị bệnh” (bẫy oxy hoá, viêm mạn)",
+   "group": "A",
+   "groupKey": "dinh_chinh",
+   "claim": "[TLR4] \"TLR4 là một loại đại thực bào\"",
+   "evidence": "TLR4 là thụ thể nhận diện LPS (cùng MD-2, CD14) trên đại thực bào và nhiều tế bào.",
+   "risk": null
+  },
+  {
+   "episode": "0143",
+   "episodeTitle": "Sống lành mạnh vẫn mang “siêu thị bệnh” (bẫy oxy hoá, viêm mạn)",
+   "group": "A",
+   "groupKey": "dinh_chinh",
+   "claim": "[Dầu ô liu] dầu ô liu nhiều omega-6",
+   "evidence": "chủ yếu axit oleic (omega-9).",
+   "risk": null
+  },
+  {
+   "episode": "0143",
+   "episodeTitle": "Sống lành mạnh vẫn mang “siêu thị bệnh” (bẫy oxy hoá, viêm mạn)",
+   "group": "A",
+   "groupKey": "dinh_chinh",
+   "claim": "[Đa niệu về đêm] đa niệu khi nước tiểu đêm ≥ 50%",
+   "evidence": "ICS 2019 – > 20% (trẻ), > 33% (cao tuổi).",
+   "risk": null
+  },
+  {
+   "episode": "0143",
+   "episodeTitle": "Sống lành mạnh vẫn mang “siêu thị bệnh” (bẫy oxy hoá, viêm mạn)",
+   "group": "A",
+   "groupKey": "dinh_chinh",
+   "claim": "[Mốc Đại oxy hoá] \"5 tỷ",
+   "evidence": "2,4 tỷ năm\" → Y văn: khoảng 2,4–2,1 tỷ năm trước; Trái Đất 4,54 tỷ năm.",
+   "risk": null
+  },
+  {
+   "episode": "0143",
+   "episodeTitle": "Sống lành mạnh vẫn mang “siêu thị bệnh” (bẫy oxy hoá, viêm mạn)",
+   "group": "A",
+   "groupKey": "dinh_chinh",
+   "claim": "[Phức hợp IV] có cụm Fe–S; \"trạm 4 sinh oxy\"",
+   "evidence": "heme a, a₃ và đồng; tiêu thụ O₂.",
+   "risk": null
+  },
+  {
+   "episode": "0143",
+   "episodeTitle": "Sống lành mạnh vẫn mang “siêu thị bệnh” (bẫy oxy hoá, viêm mạn)",
+   "group": "A",
+   "groupKey": "dinh_chinh",
+   "claim": "[Metan] \"gấp 10 lần CO₂\"",
+   "evidence": "khoảng 27–30 lần (100 năm, IPCC AR6).",
+   "risk": null
+  },
+  {
+   "episode": "0143",
+   "episodeTitle": "Sống lành mạnh vẫn mang “siêu thị bệnh” (bẫy oxy hoá, viêm mạn)",
+   "group": "A",
+   "groupKey": "dinh_chinh",
+   "claim": "[Na Uy] cấm học sinh dưới 13 tuổi dùng AI, máy tính, mạng xã hội",
+   "evidence": "đề xuất luật giới hạn tuổi mạng xã hội (15, sau đó 16).",
    "risk": null
   },
   {
@@ -22107,6 +22513,60 @@
    "risk": null
   },
   {
+   "episode": "0143",
+   "episodeTitle": "Sống lành mạnh vẫn mang “siêu thị bệnh” (bẫy oxy hoá, viêm mạn)",
+   "group": "C",
+   "groupKey": "chua_du_bang_chung",
+   "claim": "Omega-3 \"thần kỳ\"",
+   "evidence": "Chỉ vững với triglycerid (VITAL, ASCEND, Cochrane 2020).",
+   "risk": null
+  },
+  {
+   "episode": "0143",
+   "episodeTitle": "Sống lành mạnh vẫn mang “siêu thị bệnh” (bẫy oxy hoá, viêm mạn)",
+   "group": "C",
+   "groupKey": "chua_du_bang_chung",
+   "claim": "Lectin và ngũ cốc nguyên hạt",
+   "evidence": "Nấu kỹ bất hoạt lectin; WHO khuyến khích ngũ cốc nguyên hạt, đậu đỗ.",
+   "risk": null
+  },
+  {
+   "episode": "0143",
+   "episodeTitle": "Sống lành mạnh vẫn mang “siêu thị bệnh” (bẫy oxy hoá, viêm mạn)",
+   "group": "C",
+   "groupKey": "chua_du_bang_chung",
+   "claim": "LPS và nhân giáp, nhân vú",
+   "evidence": "Giả thuyết, chưa có bằng chứng nhân quả.",
+   "risk": null
+  },
+  {
+   "episode": "0143",
+   "episodeTitle": "Sống lành mạnh vẫn mang “siêu thị bệnh” (bẫy oxy hoá, viêm mạn)",
+   "group": "C",
+   "groupKey": "chua_du_bang_chung",
+   "claim": "Khối u do cảm xúc dồn nén",
+   "evidence": "Chưa có bằng chứng.",
+   "risk": null
+  },
+  {
+   "episode": "0143",
+   "episodeTitle": "Sống lành mạnh vẫn mang “siêu thị bệnh” (bẫy oxy hoá, viêm mạn)",
+   "group": "C",
+   "groupKey": "chua_du_bang_chung",
+   "claim": "Uống nước trước ngủ phòng nhồi máu",
+   "evidence": "Chưa có bằng chứng thử nghiệm.",
+   "risk": null
+  },
+  {
+   "episode": "0143",
+   "episodeTitle": "Sống lành mạnh vẫn mang “siêu thị bệnh” (bẫy oxy hoá, viêm mạn)",
+   "group": "C",
+   "groupKey": "chua_du_bang_chung",
+   "claim": "Bốn báu vật giảm 50%/75%",
+   "evidence": "Mô hình minh hoạ; toán hàm mũ cho khoảng 65% ở tuổi 50.",
+   "risk": null
+  },
+  {
    "episode": "0043",
    "episodeTitle": "Vợ magie, chồng canxi: cặp đôi vi chất",
    "group": "D",
@@ -22207,6 +22667,9 @@
   }
  ],
  "topicIndex": {
+  "LPS": [
+   "0143"
+  ],
   "NAC": [
    "0140"
   ],
@@ -22214,14 +22677,23 @@
    "0138",
    "0139"
   ],
+  "NF-κB": [
+   "0143"
+  ],
   "NMN": [
    "0139"
   ],
   "NR": [
    "0139"
   ],
+  "Nrf2": [
+   "0143"
+  ],
   "Parkinson": [
    "0142"
+  ],
+  "Sự kiện Đại oxy hoá": [
+   "0143"
   ],
   "alzheimer": [
    "0015"
@@ -22411,7 +22883,8 @@
   ],
   "chống oxy hoá": [
    "0138",
-   "0140"
+   "0140",
+   "0143"
   ],
   "chống oxy hóa": [
    "0135",
@@ -22422,6 +22895,9 @@
   ],
   "corticoid": [
    "0108"
+  ],
+  "cortisol": [
+   "0143"
   ],
   "cà chua": [
    "0036"
@@ -22450,7 +22926,8 @@
    "0106",
    "0108",
    "0117",
-   "0118"
+   "0118",
+   "0143"
   ],
   "cơ bắp": [
    "0136"
@@ -22596,7 +23073,8 @@
    "0029"
   ],
   "glutathione": [
-   "0140"
+   "0140",
+   "0143"
   ],
   "gà công nghiệp": [
    "0057"
@@ -22612,7 +23090,8 @@
   ],
   "gốc tự do": [
    "0135",
-   "0140"
+   "0140",
+   "0143"
   ],
   "hiến máu": [
    "0004"
@@ -22936,10 +23415,12 @@
   "omega-3": [
    "0070",
    "0091",
-   "0093"
+   "0093",
+   "0143"
   ],
   "omega-6": [
-   "0071"
+   "0071",
+   "0143"
   ],
   "phan tả diệp": [
    "0142"
@@ -22966,6 +23447,9 @@
   "rau quả": [
    "0038",
    "0040"
+  ],
+  "rò rỉ ruột": [
+   "0143"
   ],
   "răng miệng": [
    "0010",
@@ -23004,6 +23488,9 @@
   ],
   "solanin": [
    "0036"
+  ],
+  "stress oxy hoá": [
+   "0143"
   ],
   "sàn chậu": [
    "0021",
@@ -23121,7 +23608,8 @@
   ],
   "ti thể": [
    "0065",
-   "0138"
+   "0138",
+   "0143"
   ],
   "tim mạch": [
    "0005",
@@ -23185,6 +23673,9 @@
   ],
   "tiền liệt tuyến": [
    "0021"
+  ],
+  "tiểu đêm": [
+   "0143"
   ],
   "tiểu đường": [
    "0018",
@@ -23399,7 +23890,8 @@
   ],
   "viêm mạn tính": [
    "0098",
-   "0116"
+   "0116",
+   "0143"
   ],
   "vảy nến": [
    "0075"

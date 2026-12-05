@@ -1425,8 +1425,98 @@ SIMS.push({
     return stop;
   }
 });
+/* ================= Bản 11 (số 0143): hai sát thủ vô hình, ngôi nhà omega ================= */
+SIMS.push({
+  id: 'haisatthu', dim: '2D', cat: 'Cách nhìn bệnh', title: 'Hai sát thủ vô hình: oxy hoá châm lửa, viêm mạn giữ lửa, căng thẳng thổi lửa',
+  sub: 'Chỉnh bốn thói quen hằng ngày và xem ba thứ thay đổi theo: lượng gốc tự do so với sức chống đỡ, “bức tường ruột”, và đốm than viêm âm ỉ. Đường dưới cùng là cường độ viêm theo thời gian: viêm cấp lên rồi xuống là viêm tốt; “lăn tăn” mãi không về là viêm mạn cấp độ thấp.',
+  y: ['Số 143 gọi stress oxy hoá và viêm mạn tính cấp độ thấp là “hai sát thủ vô hình” đứng sau “siêu thị bệnh” tuổi trung niên. Gốc tự do sinh ra liên tục ở ti thể; khi vượt sức chống đỡ của hệ enzyme (SOD, CAT, GSH-Px) và dây chuyền vitamin E → C → glutathione → NADPH thì thành stress oxy hoá (0143).', 'Bác sĩ nêu ba nguồn nuôi viêm mạn: gốc tự do, mất cân bằng omega-3/omega-6 và đường ruột tổn thương để “túi rác” LPS lọt vào máu. Căng thẳng, thiếu ngủ là mắt xích chung, nên người sống rất kỷ luật nhưng quá lo vẫn có thể mang “siêu thị bệnh” (0143).', 'Ghi chú biên tập: mô phỏng là hình ảnh ẩn dụ, con số không phải số đo thật và không dùng để tự chẩn đoán. Mệt, sụt cân, sốt nhẹ kéo dài, đau khớp sưng nóng, phân đen hay tức ngực cần đi khám tìm nguyên nhân cụ thể, không tự coi là “viêm mạn do oxy hoá”.'],
+  build(root, P) {
+    root.innerHTML = `<div class="simctl">${H.range('hs', 'Căng thẳng, lo âu, thiếu ngủ', 0, 10, 1, 6, '/10')}${H.range('hr', 'Tỉ lệ omega-6 : omega-3 trong bữa ăn', 1, 20, 1, 15, ': 1')}${H.range('hf', 'Chất xơ mỗi ngày', 0, 40, 5, 10, 'g')}${H.range('hv', 'Rau quả nhiều màu mỗi ngày', 0, 8, 1, 2, 'phần')}${H.toggle('hx', 'Hút thuốc hoặc uống rượu thường xuyên', false)}<div class="sctl"><button class="btn sm" id="hbtn" type="button">Gây một đợt viêm cấp (vết thương, cảm cúm)</button></div></div><div class="simread" id="hrd"></div><div class="simview" id="hvw"></div>`;
+    const cv = H.canvas(root.querySelector('#hvw'), W => W < 560 ? 1.15 : .56, 360, 560), ctx = cv.ctx;
+    const gs = H.bindRange(root, 'hs', '/10'), gr = H.bindRange(root, 'hr', ': 1'), gf = H.bindRange(root, 'hf', 'g'), gv = H.bindRange(root, 'hv', 'phần');
+    let ros = .4, gut = .8, inf = .15, acute = 0, hist = [], tt = 0, embers = [];
+    root.querySelector('#hbtn').onclick = () => { acute = 1; };
+    for (let i = 0; i < 40; i++) embers.push({ a: Math.random() * 6.28, r: Math.random(), s: .4 + Math.random() });
+    const meter = (x, y, w, lab, v, col, note) => { H.text(ctx, lab, x, y, P.ink, 12, 700); ctx.fillStyle = P.line; H.rrect(ctx, x, y + 6, w, 10, 5); ctx.fill(); ctx.fillStyle = col; H.rrect(ctx, x, y + 6, Math.max(6, w * H.clamp(v, 0, 1)), 10, 5); ctx.fill(); H.text(ctx, note, x, y + 32, P.mute, 11, 500); };
+    const stop = H.anim(dt => {
+      const { W, H: Hh } = cv; ctx.clearRect(0, 0, W, Hh); tt += dt;
+      const s = gs() / 10, ratio = gr(), fib = gf(), veg = gv(), smk = root.querySelector('#hx').checked;
+      // nguồn sinh gốc tự do và sức chống đỡ (chỉ là mô hình minh hoạ)
+      const src = .25 + .45 * s + (smk ? .3 : 0);
+      const cap = .3 + .08 * veg + .25 * (1 - s) * .8;
+      const exc = Math.max(0, src - cap);
+      ros += (H.clamp(exc * 1.6, 0, 1) - ros) * dt * .8;
+      // bức tường ruột: chất xơ vá lại, căng thẳng, rượu làm hở
+      const gutT = H.clamp(.35 + fib / 40 * .6 - .3 * s - (smk ? .15 : 0), .05, 1);
+      gut += (gutT - gut) * dt * .5;
+      const omg = H.clamp((ratio - 4) / 16, 0, 1);
+      const drive = .05 + .35 * ros + .3 * omg + .3 * (1 - gut) + .15 * s;
+      inf += (H.clamp(drive, 0, 1) - inf) * dt * .35;
+      acute = Math.max(0, acute - dt * (.35 - .2 * omg));
+      const total = H.clamp(inf + acute * .7, 0, 1.2);
+      hist.push(total); if (hist.length > 420) hist.shift();
+      const nar = W < 560;
+      // khối 1: ba đồng hồ
+      const mx = 16, mw = nar ? W - 32 : W * .42;
+      meter(mx, 22, mw, 'Gốc tự do vượt sức chống đỡ', ros, P.r, ros < .25 ? 'Hệ chống oxy hoá đang theo kịp' : ros < .55 ? 'Bắt đầu “hoen gỉ”: stress oxy hoá' : 'Stress oxy hoá rõ: màng, ADN, đạm bị đốt');
+      meter(mx, 72, mw, '“Bức tường ruột” còn kín', gut, P.g, gut > .7 ? 'Kín: ít “túi rác” LPS lọt vào máu' : gut > .45 ? 'Bắt đầu hở: LPS lọt vào, CD14 – TLR4 báo động' : 'Hở nhiều: viêm được tiếp lửa liên tục');
+      meter(mx, 122, mw, 'Omega-6 lấn át omega-3', omg, P.o, ratio <= 4 ? 'Cân bằng: omega-3 “khoá tay” kịp' : ratio <= 10 ? 'Lệch: omega-6 “đập” nhiều hơn “khoá”' : 'Lệch nặng (khẩu phần hiện đại 15–20:1)');
+      // khối 2: đốm than hồng
+      const ex = nar ? W / 2 : W * .74, ey = nar ? 232 : 110, er = nar ? 54 : Math.min(84, Hh * .18);
+      ctx.fillStyle = P.dark ? 'rgba(120,120,120,.25)' : 'rgba(150,150,150,.25)'; ctx.beginPath(); ctx.ellipse(ex, ey + er * .55, er * 1.25, er * .45, 0, 0, 7); ctx.fill();
+      embers.forEach(e => { e.a += dt * e.s * .6; const rr = er * (.2 + .8 * e.r), x = ex + Math.cos(e.a) * rr, y = ey + er * .45 + Math.sin(e.a) * rr * .3; const glow = H.clamp(total * (.6 + .4 * Math.sin(tt * 3 * e.s + e.r * 6)), 0, 1);
+        ctx.fillStyle = `rgba(${200 + 55 * glow | 0},${70 + 60 * glow | 0},40,${.15 + .75 * glow})`; ctx.beginPath(); ctx.arc(x, y, 3 + 4 * glow, 0, 7); ctx.fill(); });
+      if (total > .45) { const fl = (total - .45) * 2; for (let k = 0; k < 5; k++) { const fx = ex - er * .6 + k * er * .3, fh = er * fl * (.6 + .4 * Math.sin(tt * 6 + k)); ctx.fillStyle = 'rgba(240,120,40,.35)'; ctx.beginPath(); ctx.moveTo(fx - 8, ey + er * .45); ctx.quadraticCurveTo(fx, ey + er * .45 - fh * 1.4, fx + 8, ey + er * .45); ctx.fill(); } }
+      H.text(ctx, total < .3 ? 'Than đã nguội' : total < .5 ? 'Đốm than âm ỉ dưới tro' : 'Lửa viêm bùng lên', ex, ey - er * .55, total < .3 ? P.g : P.r, 13, 700, 'center');
+      // khối 3: đồ thị cường độ viêm
+      const cy0 = nar ? 300 : 186, ch = Hh - cy0 - 34;
+      H.chart(ctx, 44, cy0, W - 60, ch, { pal: P, x0: 0, x1: 420, y0: 0, y1: 1.2, yt: [0, .3, .6, .9], ylab: 'Cường độ viêm', lines: [{ d: hist.map((v, k) => [k, v]), c: P.r, w: 2.5 }], bands: [{ lo: 0, hi: .3, c: P.g2 }] });
+      H.text(ctx, 'vùng xanh: nền yên ổn', W - 20, cy0 + ch - 6, P.g, 11, 600, 'right');
+      const lv = inf < .3 ? 'yên ổn' : inf < .5 ? 'viêm mạn cấp độ thấp (âm ỉ)' : 'viêm mạn rõ';
+      const tip = s > .6 ? 'Căng thẳng đang “thổi lửa” cho cả hai sát thủ: ngủ đủ, 30 phút cho riêng mình mỗi ngày có tác dụng ở cả ba đồng hồ.' : ratio > 10 ? 'Dầu mỡ lệch về omega-6: bớt chiên rán, thêm cá 2–3 bữa/tuần, luân phiên các loại dầu.' : fib < 20 ? 'Ruột đang thiếu “vữa” vá tường: tăng chất xơ từ từ lên 25–30 g/ngày.' : veg < 4 ? 'Thêm rau quả nhiều màu để hệ chống oxy hoá theo kịp.' : 'Ba nguồn tiếp lửa đều được kiểm soát: viêm cấp lên rồi tự về, đúng là “viêm tốt”.';
+      root.querySelector('#hrd').innerHTML = `Nền viêm hiện tại: <b>${lv}</b> (${Math.round(inf * 100)}%).${acute > .05 ? ' Đang có đợt viêm cấp: xem nó có quay về vùng xanh không.' : ''} ${tip}`;
+    });
+    return stop;
+  }
+});
+
+SIMS.push({
+  id: 'omega', dim: '2D', cat: 'Vi chất', title: 'Ngôi nhà đang hỏng: omega-6 “đập để sửa”, omega-3 “khoá tay”',
+  sub: 'Một ngôi nhà (tế bào) bị gốc tự do làm hỏng. Thợ omega-6 đến đập phần hỏng (gây viêm), thợ omega-3 đến “khoá tay” để việc đập dừng đúng lúc và dọn dẹp. Hai nhóm thợ dùng chung một bộ dụng cụ (enzyme), ai đông hơn thì giành được dụng cụ.',
+  y: ['Bác sĩ ví cơ thể như ngôi nhà đang bị tấn công: omega-6 có nhiệm vụ “đập” phần hỏng để sửa (tạo chất gây viêm), omega-3 “khoá tay” để việc đập không kéo dài; hai “anh” dùng chung một enzyme nên tỉ lệ giữa chúng quyết định viêm dừng hay âm ỉ (0143).', 'Tỉ lệ omega-6 : omega-3 thời xưa khoảng 1–4 : 1, khẩu phần hiện đại nhiều dầu thực vật lên 15–20 : 1 (0143, 0071).', 'Ghi chú biên tập: y văn xác nhận omega-6 (axit arachidonic) và omega-3 (EPA, DHA) cạnh tranh enzyme COX, LOX; omega-3 còn tạo các chất giúp kết thúc viêm (resolvin). Lợi ích của viên omega-3 vững nhất với triglycerid cao; mô phỏng không nói lên liều dùng.'],
+  build(root, P) {
+    root.innerHTML = `<div class="simctl">${H.range('or', 'Omega-6 : omega-3', 1, 20, 1, 15, ': 1')}${H.toggle('od', 'Có tổn thương mới (gốc tự do tấn công)', true)}</div><div class="simread" id="ord"></div><div class="simview" id="ovw"></div>`;
+    const cv = H.canvas(root.querySelector('#ovw'), W => W < 560 ? .95 : .5, 320, 480), ctx = cv.ctx, gr = H.bindRange(root, 'or', ': 1');
+    let dmg = .6, fire = 0, tt = 0; const workers = [];
+    const stop = H.anim(dt => {
+      const { W, H: Hh } = cv; ctx.clearRect(0, 0, W, Hh); tt += dt;
+      const r = gr(), hit = root.querySelector('#od').checked;
+      const p6 = r / (r + 1), p3 = 1 - p6;
+      if (workers.length < 30 && Math.random() < dt * 8) workers.push({ t: Math.random() < p6 ? 6 : 3, x: Math.random() < .5 ? -10 : W + 10, y: Hh * .55 + Math.random() * Hh * .3, ph: Math.random() * 6 });
+      if (hit) dmg = Math.min(1, dmg + dt * .05);
+      const n6 = workers.filter(w => w.t === 6).length, n3 = workers.length - n6;
+      fire += ((dmg > .05 ? (n6 / 30) * 1.3 : 0) - (n3 / 30) * 1.1 - fire * .2) * dt; fire = H.clamp(fire, 0, 1);
+      dmg = Math.max(0, dmg - dt * (n6 / 30) * .08 * (1 + (n3 / 30)));
+      const hx = W / 2, hy = Hh * .2, hw = Math.min(260, W * .5), hh = Hh * .3;
+      ctx.fillStyle = P.panel; ctx.strokeStyle = P.ink; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(hx - hw / 2, hy + hh * .35); ctx.lineTo(hx, hy); ctx.lineTo(hx + hw / 2, hy + hh * .35); ctx.lineTo(hx + hw / 2, hy + hh); ctx.lineTo(hx - hw / 2, hy + hh); ctx.closePath(); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = 'rgba(208,60,60,' + (.15 + .6 * dmg) + ')'; H.rrect(ctx, hx - hw * .3, hy + hh * .45, hw * .6 * Math.max(.1, dmg), hh * .4, 6); ctx.fill();
+      H.text(ctx, 'Tế bào – "ngôi nhà"', hx, hy + hh + 18, P.mute, 12, 600, 'center');
+      if (fire > .1) for (let k = 0; k < 6; k++) { const fx = hx - hw / 2 + 20 + k * (hw - 40) / 5, fh = 30 * fire * (.7 + .3 * Math.sin(tt * 7 + k)); ctx.fillStyle = 'rgba(240,110,40,.45)'; ctx.beginPath(); ctx.moveTo(fx - 7, hy + hh * .36); ctx.quadraticCurveTo(fx, hy + hh * .36 - fh, fx + 7, hy + hh * .36); ctx.fill(); }
+      for (let i = workers.length - 1; i >= 0; i--) { const w = workers[i]; const tx = hx + (w.t === 6 ? -1 : 1) * (hw * .2 + 20 * Math.sin(w.ph + tt));
+        w.x += (tx - w.x) * dt * 1.2; if (Math.random() < dt * .08) { workers.splice(i, 1); continue; }
+        ctx.fillStyle = w.t === 6 ? P.o : P.blue; ctx.beginPath(); ctx.arc(w.x, w.y, 7, 0, 7); ctx.fill(); H.text(ctx, w.t === 6 ? '6' : '3', w.x, w.y + 4, '#fff', 10, 800, 'center');
+        if (w.t === 6) { ctx.strokeStyle = P.o; ctx.lineWidth = 2; const a = Math.sin(tt * 10 + w.ph) * .6; ctx.beginPath(); ctx.moveTo(w.x + 5, w.y - 4); ctx.lineTo(w.x + 5 + 12 * Math.cos(-1 + a), w.y - 4 + 12 * Math.sin(-1 + a)); ctx.stroke(); } }
+      H.text(ctx, '● omega-6: đập để sửa', 16, Hh - 30, P.o, 12, 700); H.text(ctx, '● omega-3: khoá tay, dọn dẹp', 16, Hh - 12, P.blue, 12, 700);
+      const bw = Math.min(200, W * .4); H.text(ctx, 'Lửa viêm', W - bw - 16, Hh - 30, P.ink, 12, 700); ctx.fillStyle = P.line; H.rrect(ctx, W - bw - 16, Hh - 24, bw, 10, 5); ctx.fill(); ctx.fillStyle = P.r; H.rrect(ctx, W - bw - 16, Hh - 24, Math.max(5, bw * fire), 10, 5); ctx.fill();
+      root.querySelector('#ord').innerHTML = `Thợ đang làm: <b>${n6}</b> omega-6, <b>${n3}</b> omega-3. ${r <= 4 ? 'Tỉ lệ gần với khẩu phần xưa: đập xong là được khoá tay, viêm tắt đúng lúc.' : r <= 10 ? 'Omega-6 đông hơn: viêm kéo dài hơn mức cần.' : 'Omega-6 áp đảo như khẩu phần nhiều dầu chiên rán: ngôi nhà bị đập mãi, viêm âm ỉ không tắt.'}${!hit && dmg < .05 ? ' Hết tổn thương: thợ omega-6 không còn việc, lửa tắt dần.' : ''}`;
+    });
+    return stop;
+  }
+});
+
 /* ---------- gắn các bài Minh hoạ trong thư viện với mô phỏng ---------- */
 const CODES = {"capdo": ["0140-MH08", "0140-CD02"], "goctudo": ["0140-MH01", "0140-MH02", "0140-MH05", "0140-MH07"], "pellagra": ["0114-TO04", "0114-CD02"], "trung": ["0025-TD05", "0042-LH01", "0042-MH01"], "nuoc": ["0009-MH01", "0006-MH01"], "hap": ["0103-MH02", "0103-MH01", "0103-MH03", "0026-MH01"], "domo": ["0068-MH02", "0068-MH01", "0061-MH01"], "lactose": ["0038-MH01"], "tho": ["0117-MH01", "0117-MH02", "0117-MH03", "0108-MH01"], "bacua": ["0134-MH01", "0105-MH01", "0141-MH04"], "than": ["0006-MH01", "0006-MH02", "0009-MH01", "0076-MH02", "0101-MH02"], "vitd": ["0075-MH01", "0075-MH02", "0078-MH01", "0079-MH02", "0090-MH01", "0093-MH02", "0094-MH03"], "canxi": ["0002-MH01", "0045-MH01", "0059-MH01", "0079-MH02", "0112-MH02"], "insulin": ["0032-MH01", "0032-MH02", "0060-MH01", "0092-MH01", "0095-MH02", "0134-MH02"], "tithe": ["0019-MH01", "0061-MH01", "0065-MH04", "0067-MH01", "0068-MH01", "0087-MH01", "0114-MH02", "0115-MH02", "0118-MH02", "0137-MH01", "0137-MH02", "0137-MH03", "0138-MH01", "0138-MH02", "0139-MH02", "0139-MH03", "0140-MH03", "0140-MH06", "0140-MH09"], "tim": ["0026-MH01", "0026-MH02", "0054-MH02", "0077-MH02", "0077-MH04", "0103-MH01", "0103-MH02", "0141-MH01", "0141-MH02"], "mg": ["0045-MH01", "0079-MH01", "0079-MH02", "0084-MH01", "0141-MH04", "0141-MH02"], "lipo": ["0031-MH02", "0064-MH01", "0096-MH02", "0096-MH03", "0127-MH01"], "sot": ["0012-MH01", "0012-MH02", "0083-MH01"], "sat": ["0105-MH01", "0105-MH02", "0134-MH01", "0072-MH02"], "lectin": ["0116-MH01", "0116-MH02", "0116-MH03", "0081-MH02"], "uric": ["0037-MH01", "0048-MH01", "0048-MH02", "0049-MH01"], "gl": ["0032-MH01", "0032-MH02", "0060-MH01", "0095-MH01"], "diadem": ["0033-MH01", "0033-MH02", "0033-MH03", "0133-MH02"], "goi": ["0016-MH01", "0016-MH02", "0124-MH01", "0124-MH02", "0126-MH01", "0126-MH02"], "nhiptim": ["0041-MH01", "0041-MH02", "0041-MH03", "0041-MH04", "0049-MH02"], "cortisol": ["0108-MH01", "0108-MH02", "0117-MH01", "0120-MH01"], "thamchieu": ["0093-MH03", "0072-MH03", "0121-MH01", "0093-MH01"], "phu": ["0076-MH01", "0076-MH02", "0009-MH01"], "daday": ["0086-MH01", "0088-MH01", "0089-MH01", "0063-MH01"]};
 const CAT0 = {"than": "Thận, nước", "vitd": "Vi chất", "canxi": "Vi chất", "insulin": "Đường huyết, chuyển hoá", "tithe": "Năng lượng tế bào", "tim": "Tim mạch", "mg": "Vi chất", "lipo": "Mỡ máu"};
+Object.assign(CODES, {"haisatthu": ["0143-MH06", "0143-MH03", "0143-MH05"], "omega": ["0143-MH06", "0070-MH01", "0071-MH01"], "goctudo": ["0140-MH01", "0140-MH02", "0140-MH05", "0140-MH07", "0143-MH04", "0143-MH05"]});
 SIMS.forEach(s => { s.codes = CODES[s.id] || []; s.cat = s.cat || CAT0[s.id] || 'Khác'; });
 })();
