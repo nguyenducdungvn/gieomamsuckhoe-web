@@ -1,0 +1,2877 @@
+{
+ "capNhat": "2026-12-05",
+ "ghiChu": "Câu hỏi gom từ bình luận YouTube (đã viết lại thành câu chung, ẩn danh). Trả lời tóm từ đoạn bác sĩ nói, kèm link đúng phút; không phải lời khuyên y tế cá nhân.",
+ "faq": [
+  {
+   "cauHoi": "Uống canxi mỗi ngày bao nhiêu là đủ?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0002"
+   ],
+   "thich": 11,
+   "chuDe": [
+    "canxi"
+   ],
+   "nhom": "Canxi – magie",
+   "traLoi": "Bác sĩ Phúc hướng dẫn cách đọc nhãn canxi cacbonat và tính lượng canxi nguyên tố để biết thực uống bao nhiêu mỗi ngày.",
+   "nguon": [
+    {
+     "ma": "0076-TD01",
+     "tieuDe": "Đọc nhãn canxi: canxi hợp chất và canxi nguyên tố",
+     "moc": "1:02:13 – 1:03:41",
+     "link": "https://www.youtube.com/watch?v=MA8FnGChmGY&t=3733s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Đau lưng, mệt mỏi thì uống canxi magie thế nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0002"
+   ],
+   "thich": 10,
+   "chuDe": [
+    "đau lưng",
+    "canxi",
+    "magie"
+   ],
+   "nhom": "Canxi – magie",
+   "traLoi": "Bác sĩ giải thích thiếu magie gây mệt vì tế bào thiếu năng lượng ATP, và magie không phải 'thuốc tiên'. Ông cũng kể trải nghiệm vẫn đau khớp dù đã uống canxi, magie, với vitamin D 28 ng/ml.",
+   "nguon": [
+    {
+     "ma": "0008-LH01",
+     "tieuDe": "Magie, ATP và năng lượng tế bào – vì sao thiếu magie lại mệt",
+     "moc": "22:38–28:27",
+     "link": "https://www.youtube.com/watch?v=tDGan-oGBHM&t=1358s"
+    },
+    {
+     "ma": "0090-CD01",
+     "tieuDe": "Câu chuyện của chính bác sĩ: vì sao uống canxi, magie vẫn đau khớp?",
+     "moc": "2:04:25 – 2:08:09",
+     "link": "https://www.youtube.com/watch?v=iIbIbD0jrEg&t=7465s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Sỏi thận nên ăn hay kiêng canxi?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0002"
+   ],
+   "thich": 6,
+   "chuDe": [
+    "sỏi thận",
+    "canxi"
+   ],
+   "nhom": "Thận – tiết niệu",
+   "traLoi": "Bác sĩ cho rằng kiêng canxi tuyệt đối không ngăn sỏi tái phát, bác bỏ ba lời đồn về canxi, và nêu canxi citrat phù hợp hơn cho người sỏi thận.",
+   "nguon": [
+    {
+     "ma": "0035-VC01",
+     "tieuDe": "KIÊNG CANXI MÀ SỎI VẪN QUAY LẠI: BA LỜI ĐỒN",
+     "moc": "26:27 – 30:48",
+     "link": "https://www.youtube.com/watch?v=jjIqQVf7QFk&t=1587s"
+    },
+    {
+     "ma": "0088-VC02",
+     "tieuDe": "Canxi citrat – ưu tiên cho người sỏi thận",
+     "moc": "2:49:16 – 2:51:59",
+     "link": "https://www.youtube.com/watch?v=4dW_jEnXyaI&t=10156s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Mất ngủ, mề đay, đau khớp nên mua vi chất nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0142"
+   ],
+   "thich": 2,
+   "chuDe": [
+    "mất ngủ",
+    "mề đay",
+    "đau khớp"
+   ],
+   "nhom": "Giấc ngủ",
+   "traLoi": "Bác sĩ khuyên người mất ngủ chọn dạng B6 và B12 phù hợp (P5P, methyl- và adenosylcobalamin). Ông cũng kể trải nghiệm đau khớp dù đã uống canxi, magie, với vitamin D 28 ng/ml.",
+   "nguon": [
+    {
+     "ma": "0114-HD03",
+     "tieuDe": "CHỌN DẠNG B6 VÀ B12 CHO NGƯỜI MẤT NGỦ",
+     "moc": "1:37:52 – 1:41:07",
+     "link": "https://www.youtube.com/watch?v=OGRBwN4Guhc&t=5872s"
+    },
+    {
+     "ma": "0090-CD01",
+     "tieuDe": "Câu chuyện của chính bác sĩ: vì sao uống canxi, magie vẫn đau khớp?",
+     "moc": "2:04:25 – 2:08:09",
+     "link": "https://www.youtube.com/watch?v=iIbIbD0jrEg&t=7465s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Bệnh ngón tay cò súng nên dùng sản phẩm nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0141"
+   ],
+   "thich": 1,
+   "chuDe": [
+    "ngón tay cò súng",
+    "đau khớp"
+   ],
+   "nhom": "Xương khớp",
+   "traLoi": "Bác sĩ cho rằng ngón tay cò súng chủ yếu do thiếu vi chất, và bổ sung sớm giúp giữ sức lao động của hai bàn tay.",
+   "nguon": [
+    {
+     "ma": "0128-BT01",
+     "tieuDe": "NGÓN TAY CÒ SÚNG VÀ SỨC LAO ĐỘNG CỦA MƯỜI NGÓN TAY",
+     "moc": "1:23:41 – 1:26:40",
+     "link": "https://www.youtube.com/watch?v=FWayrdg-jdk&t=5021s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Đang uống sản phẩm vi chất nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0142"
+   ],
+   "thich": 1,
+   "chuDe": [
+    "vi chất"
+   ],
+   "nhom": "Mua và chọn sản phẩm",
+   "traLoi": "Bác sĩ trình bày bảng bảy nhóm vi chất với 18 sản phẩm chương trình khuyên dùng và các bước nâng cấp.",
+   "nguon": [
+    {
+     "ma": "0141-MH06",
+     "tieuDe": "Bảng “bảy nhóm vi chất – 18 sản phẩm” và những bước nâng cấp",
+     "moc": "6:13:20–6:14:14; 7:11:42–7:12:08; 7:13:31–7:14:20",
+     "link": "https://www.youtube.com/watch?v=vHRAykrRjhk&t=22400s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Uống sữa tươi không đường có được không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0002"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "sữa",
+    "canxi"
+   ],
+   "nhom": "Dinh dưỡng",
+   "traLoi": "Bác sĩ giải thích cơ chế không dung nạp lactose khiến uống sữa bị đau bụng, tiêu chảy, và nêu ba cách vẫn uống được sữa.",
+   "nguon": [
+    {
+     "ma": "0038-HD02",
+     "tieuDe": "UỐNG SỮA BỊ TIÊU CHẢY – KHÔNG DUNG NẠP LACTOSE HAY DỊ ỨNG CASEIN?",
+     "moc": "21:06 – 29:52",
+     "link": "https://www.youtube.com/watch?v=rlCBSG8I-To&t=1266s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Nên mua loại canxi hoặc magie nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0002"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "canxi",
+    "magie"
+   ],
+   "nhom": "Mua và chọn sản phẩm",
+   "traLoi": "Bác sĩ hướng dẫn đọc nhãn canxi: loại canxi, hàm lượng và magie đi kèm, cùng các lưu ý thực tế khi mua và dùng.",
+   "nguon": [
+    {
+     "ma": "0093-TD02",
+     "tieuDe": "Mua canxi: đọc loại canxi, hàm lượng và magie đi kèm",
+     "moc": "2:12:32 – 2:13:20",
+     "link": "https://www.youtube.com/watch?v=PtkpJndBQiE&t=7952s"
+    },
+    {
+     "ma": "0088-TD03",
+     "tieuDe": "Bốn lưu ý khi mua và dùng canxi",
+     "moc": "3:29:40 – 3:33:53",
+     "link": "https://www.youtube.com/watch?v=4dW_jEnXyaI&t=12580s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Người có sỏi thận uống canxi được không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0002"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "sỏi thận",
+    "canxi"
+   ],
+   "nhom": "Thận – tiết niệu",
+   "traLoi": "Bác sĩ nêu canxi citrat là lựa chọn ưu tiên cho người sỏi thận, khác với việc kiêng canxi.",
+   "nguon": [
+    {
+     "ma": "0088-VC02",
+     "tieuDe": "Canxi citrat – ưu tiên cho người sỏi thận",
+     "moc": "2:49:16 – 2:51:59",
+     "link": "https://www.youtube.com/watch?v=4dW_jEnXyaI&t=10156s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Mất ngủ ngày càng trẻ hóa thì bổ sung vi chất nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0141"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "mất ngủ",
+    "vi chất"
+   ],
+   "nhom": "Giấc ngủ",
+   "traLoi": "Bác sĩ giải thích vì sao đã uống canxi, magie mà vẫn mất ngủ, do các nguyên nhân khác của mất ngủ; ông không nêu một vi chất cụ thể trong đoạn này.",
+   "nguon": [
+    {
+     "ma": "0059-HD03",
+     "tieuDe": "Đã uống canxi magie, vì sao vẫn mất ngủ?",
+     "moc": "2:07:05 – 2:30:28",
+     "link": "https://www.youtube.com/watch?v=svkk5YiVcKY&t=7625s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "7 vi chất mà kênh khuyến nghị gồm những gì?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0141"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "vi chất"
+   ],
+   "nhom": "7 vi chất",
+   "traLoi": "Bác sĩ nhắc lại danh mục 18 vi chất xếp trong 7 nhóm.",
+   "nguon": [
+    {
+     "ma": "0121-VC01",
+     "tieuDe": "Bộ 18 vi chất trong 7 nhóm",
+     "moc": "1:41:38 – 1:46:45",
+     "link": "https://www.youtube.com/watch?v=hkP4Heyobuc&t=6098s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Mệt mỏi, xanh xao, đau nhức toàn thân kéo dài thì làm gì?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0141"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "mệt mỏi kéo dài",
+    "đau nhức toàn thân"
+   ],
+   "nhom": "Khác",
+   "traLoi": "Bác sĩ nêu năm nguyên nhân làm NAD+ suy giảm, khiến mệt mỏi kéo dài dù xét nghiệm bình thường.",
+   "nguon": [
+    {
+     "ma": "0138-BT01",
+     "tieuDe": "Năm nguyên nhân khiến tế bào \"sập nguồn\"",
+     "moc": "3:55:00 – 4:11:40",
+     "link": "https://www.youtube.com/watch?v=94hTe-MX_ko&t=14100s"
+    }
+   ]
+  }
+ ],
+ "chuaCoTraLoi": [
+  {
+   "cauHoi": "Vi chất mua ở đâu?",
+   "soNguoiHoi": 2,
+   "soSo": [
+    "0142"
+   ],
+   "thich": 5,
+   "chuDe": [
+    "vi chất"
+   ],
+   "nhom": "Mua và chọn sản phẩm",
+   "lyDo": "hỏi nơi mua – kênh không bán hàng; ứng viên không nêu nơi mua"
+  },
+  {
+   "cauHoi": "CoQ10 mua ở đâu?",
+   "soNguoiHoi": 2,
+   "soSo": [
+    "0141"
+   ],
+   "thich": 3,
+   "chuDe": [
+    "coq10"
+   ],
+   "nhom": "Mua và chọn sản phẩm",
+   "lyDo": "hỏi nơi mua sản phẩm – kênh không bán hàng; ứng viên không nêu nơi mua CoQ10"
+  },
+  {
+   "cauHoi": "Người làm kênh có học vị gì?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0002"
+   ],
+   "thich": 815,
+   "chuDe": [
+    "sức khỏe chung"
+   ],
+   "nhom": "Khác",
+   "lyDo": "chưa có đoạn nói về học vị của người làm kênh"
+  },
+  {
+   "cauHoi": "Con bị Crohn có ổ viêm quanh hậu môn thì làm gì?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0142"
+   ],
+   "thich": 47,
+   "chuDe": [
+    "bệnh crohn",
+    "viêm ruột"
+   ],
+   "nhom": "Tiêu hoá",
+   "lyDo": "chưa có đoạn nói về ổ viêm quanh hậu môn ở bệnh Crohn; 0137-HD01 chỉ nói việc dừng thuốc ức chế miễn dịch"
+  },
+  {
+   "cauHoi": "Thừa canxi gây nguy hiểm gì, cơ chế ra sao?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0002"
+   ],
+   "thich": 41,
+   "chuDe": [
+    "canxi",
+    "sỏi thận"
+   ],
+   "nhom": "Canxi – magie",
+   "lyDo": "chỉ có đoạn chung về uống thừa vitamin; chưa có đoạn nói riêng về thừa canxi và cơ chế"
+  },
+  {
+   "cauHoi": "Uống vi chất bao lâu thì đỡ tóc bạc?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0142"
+   ],
+   "thich": 36,
+   "chuDe": [
+    "vi chất",
+    "tóc bạc"
+   ],
+   "nhom": "Khác",
+   "lyDo": "chưa có đoạn nói thời gian uống vi chất để đỡ bạc tóc; 0102-BT05 chỉ nói cơ chế bạc tóc"
+  },
+  {
+   "cauHoi": "Người lớn tuổi thiếu canxi thì cải thiện thế nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0002"
+   ],
+   "thich": 21,
+   "chuDe": [
+    "thiếu canxi"
+   ],
+   "nhom": "Canxi – magie",
+   "lyDo": "chưa có đoạn hướng dẫn cách cải thiện khi thiếu canxi ở người lớn tuổi; ứng viên chỉ nói về xét nghiệm, răng, chuột rút"
+  },
+  {
+   "cauHoi": "Bổ sung vi chất cho trẻ bị động kinh thế nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0141"
+   ],
+   "thich": 21,
+   "chuDe": [
+    "động kinh",
+    "vi chất"
+   ],
+   "nhom": "Khác",
+   "lyDo": "chưa có đoạn về bổ sung vi chất cho trẻ động kinh; các đoạn kể chung không nói về bệnh này"
+  },
+  {
+   "cauHoi": "Liệu pháp chuông xoay chữa mất ngủ có ảnh hưởng gì?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0002"
+   ],
+   "thich": 14,
+   "chuDe": [
+    "mất ngủ",
+    "vi chất"
+   ],
+   "nhom": "Giấc ngủ",
+   "lyDo": "chưa có đoạn nói về liệu pháp chuông xoay"
+  },
+  {
+   "cauHoi": "Mỗi độ tuổi nên bổ sung vi chất nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0142"
+   ],
+   "thich": 9,
+   "chuDe": [
+    "vi chất",
+    "nhịp sinh học"
+   ],
+   "nhom": "7 vi chất",
+   "lyDo": "chưa có đoạn hướng dẫn vi chất theo từng độ tuổi; 0008-VC04 chỉ có bảng nhu cầu magie theo tuổi"
+  },
+  {
+   "cauHoi": "Mua vi chất chính hãng ở đâu, tránh hàng giả?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0142"
+   ],
+   "thich": 7,
+   "chuDe": [
+    "vi chất"
+   ],
+   "nhom": "Mua và chọn sản phẩm",
+   "lyDo": "hỏi nơi mua chính hãng – kênh không bán hàng; 0142-TD02 chỉ nói chung về kiến thức khi mua, không nêu nơi mua"
+  },
+  {
+   "cauHoi": "Uống canxi magie lâu dài có ảnh hưởng tiểu đường không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0002"
+   ],
+   "thich": 5,
+   "chuDe": [
+    "tiểu đường",
+    "canxi",
+    "magie"
+   ],
+   "nhom": "Tiểu đường",
+   "lyDo": "chưa có đoạn nói trực tiếp về tác động của canxi, magie lâu dài đến tiểu đường"
+  },
+  {
+   "cauHoi": "Viêm loét dạ dày uống canxi thế nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0002"
+   ],
+   "thich": 4,
+   "chuDe": [
+    "canxi",
+    "viêm loét dạ dày"
+   ],
+   "nhom": "Dạ dày – tiêu hoá",
+   "lyDo": "chỉ có đoạn về phản ứng canxi cacbonat với axit dạ dày; chưa có hướng dẫn uống cho người viêm loét"
+  },
+  {
+   "cauHoi": "Nên mua canxi magie loại nào không có titan?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0142"
+   ],
+   "thich": 4,
+   "chuDe": [
+    "canxi",
+    "magie"
+   ],
+   "nhom": "Mua và chọn sản phẩm",
+   "lyDo": "chưa có đoạn nói về titan trong sản phẩm canxi, magie; 0079-LH01 nói titan như vật liệu làm xương"
+  },
+  {
+   "cauHoi": "Phòng khám của bác sĩ ở đâu?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0002"
+   ],
+   "thich": 3,
+   "chuDe": [
+    "khám trực tiếp"
+   ],
+   "nhom": "Khám và liên hệ",
+   "lyDo": "chưa có đoạn nói địa chỉ phòng khám; các ứng viên không trả lời"
+  },
+  {
+   "cauHoi": "Đang dùng thuốc huyết áp có uống canxi được không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0002"
+   ],
+   "thich": 3,
+   "chuDe": [
+    "cao huyết áp",
+    "canxi"
+   ],
+   "nhom": "Tim mạch – huyết áp",
+   "lyDo": "chưa có đoạn nói canxi khi đang dùng thuốc huyết áp; 0099-HD02 nói về thuốc kháng vitamin K"
+  },
+  {
+   "cauHoi": "Người lớn tuổi nên mua các loại vi chất nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0142"
+   ],
+   "thich": 3,
+   "chuDe": [
+    "vi chất"
+   ],
+   "nhom": "7 vi chất",
+   "lyDo": "chưa có đoạn khuyến nghị vi chất cho người lớn tuổi; ứng viên là kinh nghiệm cá nhân hoặc nói về trẻ em"
+  },
+  {
+   "cauHoi": "Đau đầu gối do đâu, uống vitamin D3 có khỏi không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0141"
+   ],
+   "thich": 1,
+   "chuDe": [
+    "đau khớp gối",
+    "vitamin d"
+   ],
+   "nhom": "Xương khớp",
+   "lyDo": "chưa có đoạn nói về nguyên nhân đau đầu gối hoặc vitamin D3 với đau khớp gối"
+  },
+  {
+   "cauHoi": "Mua sản phẩm này ở đâu?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0002"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "vi chất"
+   ],
+   "nhom": "Mua và chọn sản phẩm",
+   "lyDo": "hỏi nơi mua một sản phẩm cụ thể – kênh không bán hàng; ứng viên không nêu nơi mua"
+  },
+  {
+   "cauHoi": "Uống các vi chất thế nào và nên bắt đầu từ đâu?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0002"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "vi chất"
+   ],
+   "nhom": "7 vi chất",
+   "lyDo": "chưa có đoạn hướng dẫn cách uống và thứ tự bắt đầu; ứng viên chỉ phân loại sản phẩm, nêu danh mục hoặc kể kinh nghiệm"
+  },
+  {
+   "cauHoi": "Dùng 7 vi chất như thế nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0142"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "vi chất"
+   ],
+   "nhom": "7 vi chất",
+   "lyDo": "chưa có đoạn hướng dẫn cách dùng 7 vi chất; ứng viên chỉ liệt kê nhóm, phân loại sản phẩm hoặc kể kinh nghiệm"
+  },
+  {
+   "cauHoi": "Nhàu ngâm thế nào và dùng ra sao cho người mất ngủ?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0142"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "mất ngủ",
+    "thảo dược"
+   ],
+   "nhom": "Giấc ngủ",
+   "lyDo": "chưa có đoạn nói về nhàu; các ứng viên chỉ nói về mất ngủ nói chung"
+  },
+  {
+   "cauHoi": "Dùng vi chất nào để hết trào ngược dạ dày?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0142"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "trào ngược dạ dày",
+    "vi chất"
+   ],
+   "nhom": "Dạ dày – tiêu hoá",
+   "lyDo": "chưa có đoạn nói vi chất nào giúp hết trào ngược; ứng viên chỉ mô tả triệu chứng, cơ chế hoặc vitamin C với đau dạ dày"
+  },
+  {
+   "cauHoi": "Uống vi chất bao lâu thì có hiệu quả?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0142"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "vi chất"
+   ],
+   "nhom": "Khác",
+   "lyDo": "chưa có đoạn nêu thời gian để thấy hiệu quả; 0138-HD03 chỉ nói khác biệt đáp ứng giữa vợ và chồng"
+  }
+ ],
+ "bacSiDaTraLoi": [
+  {
+   "ma": "0009-HD01",
+   "tieuDe": "Khán giả hỏi: con vật đâu cần uống nhiều nước?",
+   "moc": "29:16–35:18",
+   "link": "https://www.youtube.com/watch?v=yH7xY3mNxWw&t=1756s",
+   "tomTat": "Trả lời bình luận \"con vật không cần uống nhiều nước, ăn thực dưỡng thì không cần uống\": bài thơ con bò của Phạm Hổ, ký ức chăn trâu bò, sư tử, ngựa; con vật chỉ \"quen chịu khát\"; quả thận và tuổi thọ."
+  },
+  {
+   "ma": "0009-KG01",
+   "tieuDe": "\"Tay bác sĩ đẹp hơn tay thiếu nữ\" – bình luận khán giả về chương trình",
+   "moc": "00:00–04:23",
+   "link": "https://www.youtube.com/watch?v=yH7xY3mNxWw&t=0s",
+   "tomTat": "BTV Khánh Lành đọc lại những bình luận khán giả: khen tay bác sĩ đẹp, góp ý người dẫn nói nhiều; chia sẻ áp lực khi khán giả là những người uyên bác."
+  },
+  {
+   "ma": "0012-HD01",
+   "tieuDe": "Câu hỏi đề thi: chườm khăn mát hay khăn ấm?",
+   "moc": "00:00–05:44",
+   "link": "https://www.youtube.com/watch?v=lYOiZ7maMxQ&t=0s",
+   "tomTat": "Câu hỏi của một học sinh lớp 8 (và đề thi học sinh giỏi Sinh ngày 01/04/2023): vì sao người sốt này chườm khăn mát, người kia chườm khăn ấm; bác sĩ nêu hai sai lầm – sốt là tìm ngay kháng sinh, thuốc hạ sốt, và cứ sốt là chườm."
+  },
+  {
+   "ma": "0012-HD02",
+   "tieuDe": "Sốt có \"đốt não\" không?",
+   "moc": "35:42–38:49",
+   "link": "https://www.youtube.com/watch?v=lYOiZ7maMxQ&t=2142s",
+   "tomTat": "Câu hỏi khán giả: sốt có đốt não không? Bác sĩ giải thích mất nước ở não, nhầm rét run với co giật, và các nghiên cứu uy tín chưa thấy sốt cao co giật ảnh hưởng trí tuệ về sau."
+  },
+  {
+   "ma": "0012-HD03",
+   "tieuDe": "Sốt có lợi, sao vẫn dùng thuốc hạ sốt?",
+   "moc": "1:06:05–1:10:11",
+   "link": "https://www.youtube.com/watch?v=lYOiZ7maMxQ&t=3965s",
+   "tomTat": "Câu hỏi khán giả: sốt có lợi sao vẫn kê thuốc hạ sốt? Cân nhắc lợi – hại theo giai đoạn sốt; paracetamol dùng theo hướng dẫn, các thuốc khác cần bác sĩ; quan điểm hạn chế thuốc tối đa của bác sĩ."
+  },
+  {
+   "ma": "0014-HD01",
+   "tieuDe": "Nhân lành tính: khi nào phải mổ?",
+   "moc": "1:09:41–1:13:46",
+   "link": "https://www.youtube.com/watch?v=8HXSUShdMIA&t=4181s",
+   "tomTat": "Câu hỏi khán giả: vì sao nhân lành vẫn phải mổ? Bác sĩ Phúc: chỉ can thiệp khi nhân gây chèn ép, rối loạn nội tiết, tăng chức năng; ưu tiên đốt sóng cao tần, chỉ mổ khi nhân quá to."
+  },
+  {
+   "ma": "0014-HD02",
+   "tieuDe": "Bao lâu khám tuyến giáp một lần?",
+   "moc": "1:27:24–1:29:05",
+   "link": "https://www.youtube.com/watch?v=8HXSUShdMIA&t=5244s",
+   "tomTat": "Người bình thường 1–2 năm một lần; TI-RADS 1–2 mỗi năm; TI-RADS 3–5 dưới ngưỡng chọc hút khoảng 6 tháng một lần."
+  },
+  {
+   "ma": "0024-HD01",
+   "tieuDe": "Ngồi bệ toilet công cộng có lây bệnh tình dục? Da liễu và hoa liễu",
+   "moc": "21:24 – 24:38",
+   "link": "https://www.youtube.com/watch?v=ZBrJWjK9Ms8&t=1284s",
+   "tomTat": "Câu hỏi của BTV từ bình luận khán giả và lời bác sĩ phân biệt bệnh da liễu với bệnh lây truyền qua đường tình dục."
+  },
+  {
+   "ma": "0029-HD01",
+   "tieuDe": "Có thể hoàn toàn không dùng bột ngọt?",
+   "moc": "1:19:54 – 1:26:31",
+   "link": "https://www.youtube.com/watch?v=RqNd-_IXKnA&t=4794s",
+   "tomTat": "Không thêm bột ngọt là lựa chọn cá nhân, nhưng không bao giờ \"tuyệt đối\" vì glutamat có sẵn trong xương hầm, rau củ; khác nhau ở tự tạo hay lấy từ gói."
+  },
+  {
+   "ma": "0033-HD01",
+   "tieuDe": "Khán giả tập yoga, bơi lội vẫn bị thoát vị đĩa đệm",
+   "moc": "1:17:13 – 1:19:57",
+   "link": "https://www.youtube.com/watch?v=KlyX4-6u4VU&t=4633s",
+   "tomTat": "Một khán giả tập yoga, bơi đều vẫn bị đau cấp do thoát vị, còn tê chân phải; bác sĩ cảnh báo tỉ lệ chấn thương do tập yoga sai."
+  },
+  {
+   "ma": "0034-HD01",
+   "tieuDe": "\"NƯỚC TIỂU ĐẮT TIỀN\": UỐNG VITAMIN CÓ LÃNG PHÍ?",
+   "moc": "1:25:52 – 1:30:10",
+   "link": "https://www.youtube.com/watch?v=rhS4YeH7cLc&t=5152s",
+   "tomTat": "Trả lời câu hỏi khán giả: nước tiểu vàng sau khi uống vitamin có phải lãng phí, và đâu mới là lãng phí thật sự."
+  },
+  {
+   "ma": "0034-HD02",
+   "tieuDe": "\"ÔNG BÀ TÔI THỌ TRĂM TUỔI ĐÂU CẦN THUỐC BỔ\"",
+   "moc": "33:39 – 36:15",
+   "link": "https://www.youtube.com/watch?v=rhS4YeH7cLc&t=2019s",
+   "tomTat": "Khánh Lành nêu thắc mắc \"người xưa không uống thuốc bổ vẫn sống thọ\", bác sĩ trả lời về việc không quảng cáo và thừa nhận đây là câu hỏi chính đáng."
+  },
+  {
+   "ma": "0034-KG01",
+   "tieuDe": "BẢY NĂM MẤT NGỦ VÀ LỜI CẢM ƠN CỦA MỘT KHÁN GIẢ",
+   "moc": "05:35 – 07:18",
+   "link": "https://www.youtube.com/watch?v=rhS4YeH7cLc&t=335s",
+   "tomTat": "Khán giả 50 tuổi kể 7 năm mất ngủ, dùng an thần, tốn nhiều tiền, rồi thấy ngủ ngon hơn sau khi bổ sung canxi – magie."
+  },
+  {
+   "ma": "0036-HD01",
+   "tieuDe": "HO CŨNG THOÁT VỊ ĐĨA ĐỆM? – CHUYỆN NHỎ MÀ KHÔNG NHỎ",
+   "moc": "10:11 – 15:49",
+   "link": "https://www.youtube.com/watch?v=5yh9pbISrm8&t=611s",
+   "tomTat": "Bác sĩ trả lời bình luận \"ho cũng thoát vị đĩa đệm\": ho, hắt hơi quá mức có thể gây bục vết mổ, vỡ cơ hoành, tràn khí và làm nặng thoát vị."
+  },
+  {
+   "ma": "0036-HD02",
+   "tieuDe": "ĐAU DẠ DÀY CÓ UỐNG ĐƯỢC VITAMIN C?",
+   "moc": "26:05 – 39:40",
+   "link": "https://www.youtube.com/watch?v=5yh9pbISrm8&t=1565s",
+   "tomTat": "Bác sĩ giải thích người đau dạ dày vẫn cần vitamin C và một viên vitamin C nhỏ không làm thay đổi đáng kể độ chua của dạ dày."
+  },
+  {
+   "ma": "0036-HD03",
+   "tieuDe": "TRỨNG NẤU VỚI CÀ CHUA CÓ ĐỘC KHÔNG?",
+   "moc": "1:00:48 – 1:12:00",
+   "link": "https://www.youtube.com/watch?v=5yh9pbISrm8&t=3648s",
+   "tomTat": "Bác sĩ giải oan món trứng nấu cà chua: không độc mà còn bổ trợ nhau về chất béo và chất chống oxy hóa."
+  },
+  {
+   "ma": "0037-HD01",
+   "tieuDe": "VÌ SAO MÔI DƯỚI HAY NỨT NẺ?",
+   "moc": "11:02 – 22:44",
+   "link": "https://www.youtube.com/watch?v=XRaMER9StGI&t=662s",
+   "tomTat": "Bác sĩ giải thích ba đặc điểm giải phẫu khiến môi dưới dễ khô nứt, các yếu tố cộng thêm và bài tập môi bằng chiếc thìa."
+  },
+  {
+   "ma": "0037-HD02",
+   "tieuDe": "SIÊU ÂM THẤY SỎI, X-QUANG KHÔNG THẤY – LÀ SỎI GÌ?",
+   "moc": "22:44 – 31:27",
+   "link": "https://www.youtube.com/watch?v=XRaMER9StGI&t=1364s",
+   "tomTat": "Vì sao phải chụp X-quang dù siêu âm đã thấy sỏi, vì sao có sỏi không cản quang và sỏi cystin do gen lặn."
+  },
+  {
+   "ma": "0038-HD01",
+   "tieuDe": "CON CHÍN TUỔI VẪN ĐÁI DẦM – TẬP ĐI TIỂU VÀ CHỮA TÁO BÓN",
+   "moc": "06:11 – 21:06",
+   "link": "https://www.youtube.com/watch?v=rlCBSG8I-To&t=371s",
+   "tomTat": "Bác sĩ trả lời phụ huynh có con 9 tuổi đái dầm kèm táo bón: cách huấn luyện đi tiểu, vai trò của táo bón và các nguyên nhân cần đi khám."
+  },
+  {
+   "ma": "0038-HD02",
+   "tieuDe": "UỐNG SỮA BỊ TIÊU CHẢY – KHÔNG DUNG NẠP LACTOSE HAY DỊ ỨNG CASEIN?",
+   "moc": "21:06 – 29:52",
+   "link": "https://www.youtube.com/watch?v=rlCBSG8I-To&t=1266s",
+   "tomTat": "Cơ chế không dung nạp lactose, vì sao gây đau bụng, tiêu chảy, đầy hơi và ba cách để vẫn uống được sữa."
+  },
+  {
+   "ma": "0038-HD03",
+   "tieuDe": "\"CHƯƠNG TRÌNH QUÁ DÀI\" – VÌ SAO SỨC KHỎE KHÔNG ĐI TẮT ĐƯỢC",
+   "moc": "29:52 – 35:35",
+   "link": "https://www.youtube.com/watch?v=rlCBSG8I-To&t=1792s",
+   "tomTat": "Trả lời khán giả chê chương trình dài: câu chuyện người thầy khám một bệnh nhân cả ngày và lý do không làm video ngắn."
+  },
+  {
+   "ma": "0039-HD01",
+   "tieuDe": "UỐNG NƯỚC LÁ \"TIÊU NHÂN TUYẾN GIÁP\" THAY NƯỚC LỌC?",
+   "moc": "13:45 – 30:41",
+   "link": "https://www.youtube.com/watch?v=Pzw9s2tit08&t=825s",
+   "tomTat": "Bác sĩ trả lời khán giả mua lá bồ công anh, hạ khô thảo nấu uống thay nước lọc để \"tiêu nhân tuyến giáp\": không có cơ chế, không thay được nước lọc."
+  },
+  {
+   "ma": "0039-HD02",
+   "tieuDe": "BỆNH NHÂN UNG THƯ CÓ NÊN ĂN TRỨNG?",
+   "moc": "1:06:32 – 1:09:05",
+   "link": "https://www.youtube.com/watch?v=Pzw9s2tit08&t=3992s",
+   "tomTat": "Bác sĩ trả lời: người bệnh ung thư không nên sợ axit sialic trong trứng; trứng là nguồn bồi bổ quan trọng khi cơ thể suy kiệt."
+  },
+  {
+   "ma": "0039-HD03",
+   "tieuDe": "MỖI NGÀY NÊN ĂN BAO NHIÊU QUẢ TRỨNG?",
+   "moc": "1:26:49 – 1:42:41",
+   "link": "https://www.youtube.com/watch?v=Pzw9s2tit08&t=5209s",
+   "tomTat": "Bác sĩ trả lời các khán giả hỏi mỗi ngày ăn mấy quả trứng, mỡ máu cao có ăn được không, người tập gym ăn 10 quả có sao không."
+  },
+  {
+   "ma": "0039-KG01",
+   "tieuDe": "\"THIẾU KIẾN THỨC CŨNG LÀ MỘT CĂN BỆNH\"",
+   "moc": "30:41 – 34:37",
+   "link": "https://www.youtube.com/watch?v=Pzw9s2tit08&t=1841s",
+   "tomTat": "Một học trò cũ nhớ bác sĩ Phúc thời sinh viên dạy toán, làm thơ hay; bác sĩ trả lời: các môn ấy bổ trợ cho nghề y."
+  },
+  {
+   "ma": "0040-HD01",
+   "tieuDe": "Mua rau về chưa dùng vội có được không?",
+   "moc": "59:55 – 1:01:29",
+   "link": "https://www.youtube.com/watch?v=xGzltIzg7gA&t=3595s",
+   "tomTat": "Trả lời câu hỏi của một khán giả: để rau nơi thoáng gió, không cất ngay tủ lạnh; chần, nấu kỹ để giảm dư lượng."
+  },
+  {
+   "ma": "0041-HD01",
+   "tieuDe": "\"Vận động viên chết hết à?\" – Thể thao là nghề, thể dục là cho mọi người",
+   "moc": "37:33 – 39:17",
+   "link": "https://www.youtube.com/watch?v=zyl54SZ7vIk&t=2253s",
+   "tomTat": "Trả lời bình luận phản bác, bác sĩ phân biệt thể thao (nghề, cần tố chất) với thể dục (bình dân, cho mọi người)."
+  },
+  {
+   "ma": "0041-HD02",
+   "tieuDe": "Nhịp tim chậm: khi nào đáng lo, khi nào là \"tim vận động viên\"?",
+   "moc": "45:14 – 49:11",
+   "link": "https://www.youtube.com/watch?v=zyl54SZ7vIk&t=2714s",
+   "tomTat": "Nhịp dưới 60 kèm mệt, chóng mặt phải khám tim mạch; vận động viên có nhịp xoang chậm 35 lần/phút mà vẫn khoẻ."
+  },
+  {
+   "ma": "0041-KG01",
+   "tieuDe": "\"Bác sĩ ơi, hãy cho tôi một đơn thuốc\"",
+   "moc": "00:00 – 00:40",
+   "link": "https://www.youtube.com/watch?v=zyl54SZ7vIk&t=0s",
+   "tomTat": "Bình luận xin bác sĩ kê đơn thuốc mở ra chủ đề: bác sĩ chỉ kê \"đơn thuốc tập thể dục\"."
+  },
+  {
+   "ma": "0042-HD01",
+   "tieuDe": "Trứng gà có trống có bổ hơn?",
+   "moc": "44:21–58:55",
+   "link": "https://www.youtube.com/watch?v=DGiw0yijWn8&t=2661s",
+   "tomTat": "Ba câu hỏi về trứng có trống, trang trại và thụ tinh nhân tạo cho gà."
+  },
+  {
+   "ma": "0042-HD02",
+   "tieuDe": "Bệnh gan, sỏi mật, bệnh thận có được ăn trứng?",
+   "moc": "58:55–1:09:02",
+   "link": "https://www.youtube.com/watch?v=DGiw0yijWn8&t=3535s",
+   "tomTat": "Trả lời các tin đồn kiêng trứng ở người bệnh gan, sỏi mật, bệnh thận."
+  },
+  {
+   "ma": "0042-HD03",
+   "tieuDe": "Trứng kho tàu và trứng để qua đêm",
+   "moc": "1:09:02–1:12:34",
+   "link": "https://www.youtube.com/watch?v=DGiw0yijWn8&t=4142s",
+   "tomTat": "Giá trị dinh dưỡng trứng kho tàu và cách xử lý trứng chín còn thừa."
+  },
+  {
+   "ma": "0043-HD01",
+   "tieuDe": "Viên magie 470 mg chứa bao nhiêu magie?",
+   "moc": "15:27 – 20:30",
+   "link": "https://www.youtube.com/watch?v=cTRZXSrOn80&t=927s",
+   "tomTat": "Khán giả hỏi viên magie lactat 470 mg có làm thừa magie không."
+  },
+  {
+   "ma": "0045-HD01",
+   "tieuDe": "Vì sao ngày xưa không uống canxi vẫn khoẻ?",
+   "moc": "26:24–30:13",
+   "link": "https://www.youtube.com/watch?v=azM4n4GTgV8&t=1584s",
+   "tomTat": "Khán giả hỏi vì sao người xưa không uống canxi; bác sĩ giải thích bằng nông nghiệp thâm canh."
+  },
+  {
+   "ma": "0050-HD01",
+   "tieuDe": "Tiêm vắc xin cúm tháng 9, có cần tiêm nhắc lại?",
+   "moc": "39:20 (hỏi) – 1:11:55 (đáp)",
+   "link": "https://www.youtube.com/watch?v=-mBE1o4B71o&t=4315s",
+   "tomTat": "Khán giả 72 tuổi có bệnh nền hỏi về tiêm nhắc lại; bác sĩ trả lời mỗi năm tiêm một lần, tiêm tháng 9 là phù hợp."
+  },
+  {
+   "ma": "0050-HD02",
+   "tieuDe": "Vừa tiêm vắc xin xong đã mắc cúm A – vì sao?",
+   "moc": "39:50 (hỏi) – 1:12:55 (đáp)",
+   "link": "https://www.youtube.com/watch?v=-mBE1o4B71o&t=4375s",
+   "tomTat": "Một người mẹ hỏi vì sao con vừa tiêm đã sốt cao, dương tính cúm A; bác sĩ giải thích cần 2–4 tuần mới có kháng thể, bé đã nhiễm từ trước."
+  },
+  {
+   "ma": "0051-HD01",
+   "tieuDe": "Vì sao người đen bạc, người trắng bạc",
+   "moc": "16:57 – 19:45",
+   "link": "https://www.youtube.com/watch?v=PMTSxQAe4vc&t=1017s",
+   "tomTat": "Bác sĩ giải thích màu đồng bạc phụ thuộc lưu huỳnh và độ chua của mồ hôi, không phải độc tố."
+  },
+  {
+   "ma": "0051-KG01",
+   "tieuDe": "Tối nào cũng cạo gió lòng bàn chân, bạc đen như mực",
+   "moc": "04:58 – 06:05",
+   "link": "https://www.youtube.com/watch?v=PMTSxQAe4vc&t=298s",
+   "tomTat": "Khán giả hỏi đồng bạc đen sau khi cạo lòng bàn chân có phải là độc tố và có nên cạo hằng ngày."
+  },
+  {
+   "ma": "0053-KG01",
+   "tieuDe": "Khán giả cảnh báo trang giả mạo \"tư vấn 24/24\"",
+   "moc": "1:21:34 – 1:22:39",
+   "link": "https://www.youtube.com/watch?v=2scrCIXK64s&t=4894s",
+   "tomTat": "Một khán giả báo tin có trang mạng mượn hình ảnh bác sĩ Phúc để \"tư vấn 24/24\", có nguy cơ làm người tin theo mất tiền."
+  },
+  {
+   "ma": "0056-HD01",
+   "tieuDe": "Trứng gà lá mơ lông – khán giả hỏi, bác sĩ đáp",
+   "moc": "1:31:28 – 1:36:37",
+   "link": "https://www.youtube.com/watch?v=KYnMhvzgjEQ&t=5488s",
+   "tomTat": "Món trứng gà lá mơ lông hấp – món ăn quen của tuổi thơ khi đau bụng."
+  },
+  {
+   "ma": "0058-KG01",
+   "tieuDe": "Tin nhắn của một người bạn: \"mẹ và các o đã tìm được một kênh uy tín\"",
+   "moc": "1:10:00 – 1:11:23",
+   "link": "https://www.youtube.com/watch?v=ijr12JEWIKQ&t=4200s",
+   "tomTat": "BTV Khánh Lành đọc tin nhắn của một người bạn có mẹ và các o thường xem kênh, và nhắc lại tôn chỉ của chương trình."
+  },
+  {
+   "ma": "0059-HD01",
+   "tieuDe": "\"Uống canxi magie bao lâu thì nghỉ?\"",
+   "moc": "24:03 – 28:14",
+   "link": "https://www.youtube.com/watch?v=svkk5YiVcKY&t=1443s",
+   "tomTat": "Câu hỏi quen thuộc \"uống canxi magie bao lâu thì nghỉ\" và cách bác sĩ Phúc phân biệt khoáng đa lượng với vi lượng."
+  },
+  {
+   "ma": "0059-HD02",
+   "tieuDe": "Vì sao vợ loãng xương mà chồng thì không?",
+   "moc": "1:04:55 – 1:34:00",
+   "link": "https://www.youtube.com/watch?v=svkk5YiVcKY&t=3895s",
+   "tomTat": "Cặp vợ chồng cùng tuổi, ăn cùng mâm: chồng uống canxi magie thì khỏe, vợ vẫn loãng xương – bác sĩ Phúc giải thích và gợi ý ba việc cần làm."
+  },
+  {
+   "ma": "0059-HD03",
+   "tieuDe": "Đã uống canxi magie, vì sao vẫn mất ngủ?",
+   "moc": "2:07:05 – 2:30:28",
+   "link": "https://www.youtube.com/watch?v=svkk5YiVcKY&t=7625s",
+   "tomTat": "Một khán giả đã bổ sung vi chất mà vẫn mất ngủ; bác sĩ Phúc giải thích các nguyên nhân khác của mất ngủ."
+  },
+  {
+   "ma": "0065-HD01",
+   "tieuDe": "\"Quan trọng nhất\" chứ không phải \"duy nhất\"",
+   "moc": "39:50 – 41:10",
+   "link": "https://www.youtube.com/watch?v=lCP0Z5VFEPM&t=2390s",
+   "tomTat": "Một người bạn hỏi: có phải giảm béo chỉ có một cách duy nhất là ăn ít hơn tiêu hao? Bác sĩ Phúc sửa lại một chữ."
+  },
+  {
+   "ma": "0065-KG01",
+   "tieuDe": "Khán giả ghi lại những lời hứa của bác sĩ",
+   "moc": "43:12 – 45:00",
+   "link": "https://www.youtube.com/watch?v=lCP0Z5VFEPM&t=2592s",
+   "tomTat": "Bác sĩ nhắc \"khế ước mười năm\" làm chương trình; biên tập viên kể về một khán giả đã tập hợp lại mọi lời hứa của bác sĩ từ số đầu tiên."
+  },
+  {
+   "ma": "0066-HD01",
+   "tieuDe": "Nhựa PET và PP có \"như nhau\" không?",
+   "moc": "15:20 (hỏi) – 25:12 – 27:06 (đáp)",
+   "link": "https://www.youtube.com/watch?v=Rh7AVJf66lc&t=920s",
+   "tomTat": "Một khán giả hỏi lại nhận định PET và PP \"như nhau\"; bác sĩ xác nhận khán giả nói đúng và giải thích ông xếp tương đương về mức an toàn khi dùng đúng cách."
+  },
+  {
+   "ma": "0066-HD02",
+   "tieuDe": "Nhựa số 7 là gì, có an toàn không?",
+   "moc": "16:20 (hỏi) – 42:29 – 45:23 (đáp)",
+   "link": "https://www.youtube.com/watch?v=Rh7AVJf66lc&t=980s",
+   "tomTat": "Khán giả hỏi về nhựa số 7; bác sĩ giải thích đây là nhóm \"nhựa khác\" gồm PC, Tritan… và so sánh với PP."
+  },
+  {
+   "ma": "0066-HD03",
+   "tieuDe": "Phủ màng bọc thực phẩm khi quay lò vi sóng có sao không?",
+   "moc": "49:38 (hỏi) – 56:08 – 56:54 (đáp)",
+   "link": "https://www.youtube.com/watch?v=Rh7AVJf66lc&t=2978s",
+   "tomTat": "Khán giả hỏi về việc bọc màng lên bát thức ăn khi quay lò vi sóng; bác sĩ khuyên không nên vì màng mỏng, dễ chảy và giải phóng hạt nhựa."
+  },
+  {
+   "ma": "0066-HD04",
+   "tieuDe": "Quả ổi bọc túi, trái cây đựng hộp xốp có nhiễm vi nhựa không?",
+   "moc": "1:01:52 (hỏi) – 1:06:56 – 1:10:12 (đáp)",
+   "link": "https://www.youtube.com/watch?v=Rh7AVJf66lc&t=3712s",
+   "tomTat": "Hai khán giả hỏi về quả bọc túi trên cây và trái cây đựng hộp xốp; bác sĩ trả lời khoa học chưa có nghiên cứu, chỉ mới có dữ liệu trên lá rau diếp."
+  },
+  {
+   "ma": "0066-HD05",
+   "tieuDe": "Uống viên nang có phải là uống nhựa?",
+   "moc": "1:11:32 – 1:15:11",
+   "link": "https://www.youtube.com/watch?v=Rh7AVJf66lc&t=4292s",
+   "tomTat": "Hai khán giả lo viên nang, viên dầu cá là \"bọc nhựa\"; bác sĩ giải thích vỏ nang làm từ gelatin, tinh bột và các tá dược an toàn."
+  },
+  {
+   "ma": "0066-KG01",
+   "tieuDe": "Những câu hỏi khán giả còn để ngỏ về nhựa",
+   "moc": "1:26:30 – 1:27:44",
+   "link": "https://www.youtube.com/watch?v=Rh7AVJf66lc&t=5190s",
+   "tomTat": "Khánh Lành điểm các câu hỏi khán giả gửi về chưa kịp trả lời: ống nước và trần nhựa PVC, vải sợi tổng hợp, máy lọc nước, bàn chải, ABS, silicon, dụng cụ y tế."
+  },
+  {
+   "ma": "0068-HD01",
+   "tieuDe": "Xét nghiệm nào để biết thiếu canxi?",
+   "moc": "06:00 – 20:40",
+   "link": "https://www.youtube.com/watch?v=Y-j4gNUqj_s&t=360s",
+   "tomTat": "Khán giả hỏi xét nghiệm nào chẩn đoán thiếu canxi; bác sĩ Phúc trả lời: xét nghiệm canxi, magie máu không dùng để đánh giá khẩu phần, mà dựa vào chế độ ăn và triệu chứng."
+  },
+  {
+   "ma": "0069-HD01",
+   "tieuDe": "Uống vi chất rồi bị ngứa, nổi mụn: dị ứng do đâu?",
+   "moc": "05:52 – 11:58",
+   "link": "https://www.youtube.com/watch?v=bGf8pwmkGUQ&t=352s",
+   "tomTat": "Khán giả hỏi vì sao uống thêm kẽm, omega, vitamin B thì nổi ngứa; bác sĩ Phúc cho rằng thủ phạm thường là tá dược."
+  },
+  {
+   "ma": "0070-KG01",
+   "tieuDe": "\"Bà cháu nói to nhất nhà\": lời cảm ơn của một khán giả sau mổ tuyến giáp",
+   "moc": "13:55 – 17:23",
+   "link": "https://www.youtube.com/watch?v=Zs5wzWwmZpY&t=835s",
+   "tomTat": "Một khán giả kể đã lấy lại giọng nói sau mổ tuyến giáp và đưa hai cháu đến cảm ơn bác sĩ."
+  },
+  {
+   "ma": "0071-HD01",
+   "tieuDe": "Uống hai loại canxi một ngày có được không? Cách tính canxi nguyên tố",
+   "moc": "07:20 – 18:20",
+   "link": "https://www.youtube.com/watch?v=i-ozu8c6GX0&t=440s",
+   "tomTat": "Khán giả hỏi uống hai loại canxi một ngày có được không; bác sĩ Phúc hướng dẫn tính canxi nguyên tố trên nhãn."
+  },
+  {
+   "ma": "0072-KG01",
+   "tieuDe": "Bình luận khán giả: \"Sống lâu quá thì đất đâu mà ở?\"",
+   "moc": "08:52 – 10:16",
+   "link": "https://www.youtube.com/watch?v=b_bCSwWjQ3Q&t=532s",
+   "tomTat": "Một khán giả hỏi nếu con người sống tới 175 tuổi thì lấy đâu đất ở và lương thực."
+  },
+  {
+   "ma": "0073-KG01",
+   "tieuDe": "Khen và chê đều có giá trị: một khán giả thất vọng khi đi khám",
+   "moc": "03:42 – 35:36",
+   "link": "https://www.youtube.com/watch?v=ven_MpkBPZQ&t=222s",
+   "tomTat": "Bình luận phàn nàn của một khán giả không được tư vấn và câu trả lời của bác sĩ Phúc."
+  },
+  {
+   "ma": "0074-KG01",
+   "tieuDe": "Góp ý \"chương trình quá dài\" và phổ tuổi khán giả",
+   "moc": "06:08 – 16:08",
+   "link": "https://www.youtube.com/watch?v=yXXYlA4GnoQ&t=368s",
+   "tomTat": "Bình luận góp ý chương trình dài và câu trả lời về phổ tuổi khán giả."
+  },
+  {
+   "ma": "0075-KG01",
+   "tieuDe": "Bức thư mùa thu của khán giả \"Thật là dễ thương\"",
+   "moc": "03:39 – 11:16",
+   "link": "https://www.youtube.com/watch?v=DsmG1_k3uPU&t=219s",
+   "tomTat": "Khánh Lành đọc thư của một khán giả nhiều năm ốm đau không rõ nguyên nhân, xét nghiệm vitamin D chỉ 7 ng/mL, hồi phục sau khi được điều trị và bổ sung vi chất."
+  },
+  {
+   "ma": "0075-KG02",
+   "tieuDe": "Bình luận của một cô giáo: hồng cầu và nỗi nuối tiếc",
+   "moc": "26:38 – 31:14",
+   "link": "https://www.youtube.com/watch?v=DsmG1_k3uPU&t=1598s",
+   "tomTat": "Một cô giáo nghỉ hưu viết rằng nhờ bài giảng của bác sĩ mới hiểu cấu tạo kỳ diệu của hồng cầu; bác sĩ đáp lời và đề nghị lần sau chọn cả bình luận chê."
+  },
+  {
+   "ma": "0076-HD01",
+   "tieuDe": "Nuôi con tuổi dậy thì: mâm cơm, các giai đoạn tâm lý và sống bầy đàn",
+   "moc": "42:30 – 51:52",
+   "link": "https://www.youtube.com/watch?v=MA8FnGChmGY&t=2550s",
+   "tomTat": "Bác sĩ Phúc trả lời câu hỏi nuôi dạy con tuổi dậy thì qua các giai đoạn tâm lý lứa tuổi."
+  },
+  {
+   "ma": "0076-KG01",
+   "tieuDe": "Bình luận của một người mẹ có con tuổi dậy thì",
+   "moc": "41:42 – 42:30",
+   "link": "https://www.youtube.com/watch?v=MA8FnGChmGY&t=2502s",
+   "tomTat": "Một người mẹ đề nghị chương trình làm số về tuổi dậy thì."
+  },
+  {
+   "ma": "0077-KG01",
+   "tieuDe": "Cảm nhận của khán giả về ca khúc \"Trái tim\"",
+   "moc": "10:00 – 12:25",
+   "link": "https://www.youtube.com/watch?v=ipA6CTwL2Ik&t=600s",
+   "tomTat": "Khánh Lành đọc bình luận của một khán giả cảm nhận ca khúc \"Trái tim\" của nhạc sĩ – bác sĩ Trần Văn Phúc: buồn vời vợi, với hình ảnh cánh bướm tả tơi và nỗi khao khát tình yêu."
+  },
+  {
+   "ma": "0077-KG02",
+   "tieuDe": "Lời ghi nhận của một bác sĩ khán giả",
+   "moc": "1:12:35 – 1:13:40",
+   "link": "https://www.youtube.com/watch?v=ipA6CTwL2Ik&t=4355s",
+   "tomTat": "Khánh Lành đọc bình luận của một bác sĩ (tài khoản \"Dr. H.\") đánh giá chương trình bổ ích cho cả giới nghề y."
+  },
+  {
+   "ma": "0078-HD01",
+   "tieuDe": "Học sinh lớp 10 quên diện tích tam giác – đừng vội gắn mác \"học dốt\"",
+   "moc": "1:04:30 – 1:06:39 và 1:46:36 – 1:47:35",
+   "link": "https://www.youtube.com/watch?v=gu897Ay6ARQ&t=3870s",
+   "tomTat": "Trả lời câu hỏi của khán giả, bác sĩ cho rằng học kém do gia đình, nhà trường rồi mới đến nội lực của trẻ, và kêu gọi tìm nguyên nhân trước khi gắn mác \"học dốt\"."
+  },
+  {
+   "ma": "0078-KG01",
+   "tieuDe": "Lời nhắn khán giả: lan toả kiến thức và cảnh giác video cắt ghép",
+   "moc": "08:39 – 13:29",
+   "link": "https://www.youtube.com/watch?v=gu897Ay6ARQ&t=519s",
+   "tomTat": "Khánh Lành đọc các bình luận khán giả chia sẻ kênh tới người thân, học cách sống, hỏi cách uống vi chất và cảnh báo có người cắt ghép video của bác sĩ để tư vấn."
+  },
+  {
+   "ma": "0078-KG02",
+   "tieuDe": "Lời nhắn về chuyện học của con",
+   "moc": "1:01:26 – 1:04:30",
+   "link": "https://www.youtube.com/watch?v=gu897Ay6ARQ&t=3686s",
+   "tomTat": "Một người vợ mong bác sĩ nói về chuyện chồng mắng con vì điểm thấp; một thầy giáo hoá cảm ơn chương trình; một khán giả hỏi bác sĩ có \"đỡ nổi\" học sinh lớp 10 quên diện tích tam giác."
+  },
+  {
+   "ma": "0079-KG01",
+   "tieuDe": "Vì sao xương làm từ canxi mà không phải vàng – năm lý do của một khán giả",
+   "moc": "03:36 – 09:50",
+   "link": "https://www.youtube.com/watch?v=BP4g6DPxMuE&t=216s",
+   "tomTat": "Một khán giả trả lời câu đố của bác sĩ bằng năm lý do (độ phổ biến, hoá học, khối lượng, sinh lý, nguyên tắc tiến hoá); bác sĩ khen \"khá chính xác và khá hay\" dù chấm vui 1/10 điểm."
+  },
+  {
+   "ma": "0079-KG02",
+   "tieuDe": "Hai bình luận về chuyện học của trẻ",
+   "moc": "2:25:47 – 2:28:59",
+   "link": "https://www.youtube.com/watch?v=BP4g6DPxMuE&t=8747s",
+   "tomTat": "Một khán giả kể cháu sinh non 32 tuần nay học toán giỏi; một khán giả khác hỏi về con trai hiếu động, mất tập trung."
+  },
+  {
+   "ma": "0080-KG01",
+   "tieuDe": "Khán giả \"thích nghe chương trình dài\" và người ủng hộ giải toán",
+   "moc": "04:38 – 05:49",
+   "link": "https://www.youtube.com/watch?v=jvoM_7wc0wg&t=278s",
+   "tomTat": "Bình luận khán giả trung thành thích chương trình dài và phần giải toán."
+  },
+  {
+   "ma": "0080-KG02",
+   "tieuDe": "\"Bà nội\" P.Q. và cháu gái ôn thi đại học",
+   "moc": "05:49 – 10:49",
+   "link": "https://www.youtube.com/watch?v=jvoM_7wc0wg&t=349s",
+   "tomTat": "Bình luận học sinh ôn thi và lời chúc mùa thi của bác sĩ."
+  },
+  {
+   "ma": "0081-KG01",
+   "tieuDe": "Em lại dần lấy lại niềm tin vào ngành y",
+   "moc": "04:41–05:33",
+   "link": "https://www.youtube.com/watch?v=KHY-LJZPktA&t=281s",
+   "tomTat": "Khán giả kể lấy lại niềm tin vào đạo đức ngành y sau khi gặp bác sĩ."
+  },
+  {
+   "ma": "0081-KG02",
+   "tieuDe": "Magie khoai sắn, magie xôi thịt, magie nhà giàu",
+   "moc": "05:33–07:43",
+   "link": "https://www.youtube.com/watch?v=KHY-LJZPktA&t=333s",
+   "tomTat": "Một người mẹ kể ba lần đi khám và nhớ ngay cách phân loại magie."
+  },
+  {
+   "ma": "0081-KG03",
+   "tieuDe": "Người cha và cậu con trai 30 tuổi",
+   "moc": "07:43–10:02",
+   "link": "https://www.youtube.com/watch?v=KHY-LJZPktA&t=463s",
+   "tomTat": "Một khán giả kể con trai ngủ tốt, tập trung hơn sau bổ sung vi chất."
+  },
+  {
+   "ma": "0081-KG04",
+   "tieuDe": "Lời của một dược sĩ",
+   "moc": "10:29–11:16",
+   "link": "https://www.youtube.com/watch?v=KHY-LJZPktA&t=629s",
+   "tomTat": "Một dược sĩ mong có video hướng dẫn bổ sung vi chất chi tiết."
+  },
+  {
+   "ma": "0082-HD01",
+   "tieuDe": "Fructose có hại thì có nên ăn trái cây nữa không?",
+   "moc": "1:12:39 – 2:00:15",
+   "link": "https://www.youtube.com/watch?v=060PaZS3MF4&t=4359s",
+   "tomTat": "Câu hỏi khán giả về fructose trong trái cây và câu trả lời của bác sĩ."
+  },
+  {
+   "ma": "0082-HD02",
+   "tieuDe": "Giảm cân bằng nước ép hoa quả: bốn lý do không nên",
+   "moc": "2:00:15 – 2:04:37",
+   "link": "https://www.youtube.com/watch?v=060PaZS3MF4&t=7215s",
+   "tomTat": "Vì sao không nên giảm cân bằng các liệu trình nước ép."
+  },
+  {
+   "ma": "0082-HD03",
+   "tieuDe": "Đường nâu có tốt hơn đường tinh?",
+   "moc": "2:41:09 – 2:55:42",
+   "link": "https://www.youtube.com/watch?v=060PaZS3MF4&t=9669s",
+   "tomTat": "Hỏi đáp về đường nâu và lời đồn chữa tiểu đường."
+  },
+  {
+   "ma": "0082-KG01",
+   "tieuDe": "Lá thư tay của cụ bà 82 tuổi ở vùng than Quảng Ninh",
+   "moc": "41:40 – 44:08",
+   "link": "https://www.youtube.com/watch?v=060PaZS3MF4&t=2500s",
+   "tomTat": "Cảm nhận của bác sĩ về lá thư tay của một khán giả cao tuổi."
+  },
+  {
+   "ma": "0083-KG01",
+   "tieuDe": "Cả nhà bị tuyến giáp và bảy vi chất",
+   "moc": "10:21–12:13",
+   "link": "https://www.youtube.com/watch?v=Kfuut7Y68kA&t=621s",
+   "tomTat": "Khán giả kể cả nhà bớt ốm vặt, con học tốt hơn sau khi bổ sung vi chất."
+  },
+  {
+   "ma": "0083-KG02",
+   "tieuDe": "Giấc ngủ của người nhà và cháu lớp sáu",
+   "moc": "12:13–13:42",
+   "link": "https://www.youtube.com/watch?v=Kfuut7Y68kA&t=733s",
+   "tomTat": "Khán giả kể người nhà và cháu ngủ sâu hơn, cháu học tốt hơn."
+  },
+  {
+   "ma": "0084-HD01",
+   "tieuDe": "Hỏi đáp: bổ sung kẽm như thế nào cho đủ mà không thừa?",
+   "moc": "2:38:50 – 2:55:04",
+   "link": "https://www.youtube.com/watch?v=3ei2dG0xlWc&t=9530s",
+   "tomTat": "Câu hỏi về xét nghiệm, cách bổ sung kẽm và cặp kẽm – đồng."
+  },
+  {
+   "ma": "0084-KG01",
+   "tieuDe": "Khán giả yêu toán đề xuất \"mỗi tuần một câu đố\"",
+   "moc": "04:04 – 06:30",
+   "link": "https://www.youtube.com/watch?v=3ei2dG0xlWc&t=244s",
+   "tomTat": "Bình luận khán giả yêu toán đề xuất chương trình ra câu đố hằng tuần."
+  },
+  {
+   "ma": "0084-KG02",
+   "tieuDe": "Khán giả vùng bão lũ vẫn quay lại xem chương trình",
+   "moc": "2:56:30 – 2:58:00",
+   "link": "https://www.youtube.com/watch?v=3ei2dG0xlWc&t=10590s",
+   "tomTat": "Lời cảm ơn khán giả vùng bão lũ vẫn theo dõi chương trình."
+  },
+  {
+   "ma": "0085-KG01",
+   "tieuDe": "Rất thích xem bác sĩ giải toán",
+   "moc": "06:43–08:38",
+   "link": "https://www.youtube.com/watch?v=CzktPTUwsuU&t=403s",
+   "tomTat": "Khán giả thích phần giải toán; BTV chia sẻ quan điểm \"vắc-xin kiến thức\"."
+  },
+  {
+   "ma": "0085-KG02",
+   "tieuDe": "Thư của một người mẹ 52 tuổi",
+   "moc": "08:38–10:55",
+   "link": "https://www.youtube.com/watch?v=CzktPTUwsuU&t=518s",
+   "tomTat": "Một người mẹ kể con thi tốt nghiệp 27 điểm và trải nghiệm bổ sung vi chất của gia đình."
+  },
+  {
+   "ma": "0085-KG03",
+   "tieuDe": "Cô Lành có áp lực không",
+   "moc": "11:19–13:36",
+   "link": "https://www.youtube.com/watch?v=CzktPTUwsuU&t=679s",
+   "tomTat": "Bình luận của một cậu bé 14 tuổi và tâm sự của BTV Khánh Lành."
+  },
+  {
+   "ma": "0085-KG04",
+   "tieuDe": "Bác sĩ Phúc giỏi đấy",
+   "moc": "13:36–15:45",
+   "link": "https://www.youtube.com/watch?v=CzktPTUwsuU&t=816s",
+   "tomTat": "Khán giả gần 70 tuổi kể trải nghiệm sau bổ sung bảy vi chất."
+  },
+  {
+   "ma": "0085-KG05",
+   "tieuDe": "Đến tận bệnh viện để gặp ân nhân",
+   "moc": "16:10–17:26",
+   "link": "https://www.youtube.com/watch?v=CzktPTUwsuU&t=970s",
+   "tomTat": "Một khán giả kể hành trình bổ sung vi chất và lần gặp bác sĩ."
+  },
+  {
+   "ma": "0086-KG01",
+   "tieuDe": "Con trai lớp 4 giải bài toán cân và cắt bánh",
+   "moc": "05:55–07:38",
+   "link": "https://www.youtube.com/watch?v=WhY0M0pSW04&t=355s",
+   "tomTat": "Bình luận của một người mẹ có con trai lớp 4 giải bài toán cân và cắt bánh."
+  },
+  {
+   "ma": "0086-KG02",
+   "tieuDe": "Khán giả trẻ: sức khoẻ người mẹ là gốc của giáo dục",
+   "moc": "51:21–56:57",
+   "link": "https://www.youtube.com/watch?v=WhY0M0pSW04&t=3081s",
+   "tomTat": "Khán giả trẻ cho rằng sức khoẻ người mẹ quyết định việc giáo dục con và môi trường xã hội."
+  },
+  {
+   "ma": "0087-KG01",
+   "tieuDe": "\"Người bạn hiện lên trong đầu mỗi ngày\"",
+   "moc": "05:47 – 07:02",
+   "link": "https://www.youtube.com/watch?v=x7JId6LrRlg&t=347s",
+   "tomTat": "Khán giả kể chương trình trở thành \"người bạn đồng hành\" trong sinh hoạt hằng ngày."
+  },
+  {
+   "ma": "0087-KG02",
+   "tieuDe": "Cô giáo lớp 4 và phép cộng \"1 + 1 = 3\"",
+   "moc": "09:00 – 11:32",
+   "link": "https://www.youtube.com/watch?v=x7JId6LrRlg&t=540s",
+   "tomTat": "Hai cô giáo kể việc dạy toán gắn đời sống cho học sinh tiểu học."
+  },
+  {
+   "ma": "0088-HD01",
+   "tieuDe": "Câu hỏi khán giả: mỗi năm mất 1% canxi – có bù lại được không?",
+   "moc": "2:19:18 – 2:35:14",
+   "link": "https://www.youtube.com/watch?v=4dW_jEnXyaI&t=8358s",
+   "tomTat": "Hỏi đáp về mất canxi theo tuổi và nguyên nhân loãng xương."
+  },
+  {
+   "ma": "0088-KG01",
+   "tieuDe": "Bình luận về ca khúc \"Heo may chiều\": khi nghệ thuật cũng lây lan",
+   "moc": "04:23 – 08:08",
+   "link": "https://www.youtube.com/watch?v=4dW_jEnXyaI&t=263s",
+   "tomTat": "Bình luận khán giả về ca khúc Heo may chiều và \"tính lây lan\" của nghệ thuật."
+  },
+  {
+   "ma": "0088-KG02",
+   "tieuDe": "Bình luận khán giả: vì sao xương là hydroxyapatit, vỏ tôm cua là CaCO3",
+   "moc": "11:20 – 16:50",
+   "link": "https://www.youtube.com/watch?v=4dW_jEnXyaI&t=680s",
+   "tomTat": "Khán giả giải thích sự khác nhau giữa xương hydroxyapatit và vỏ canxi cacbonat."
+  },
+  {
+   "ma": "0089-KG01",
+   "tieuDe": "Sau mổ bắc cầu mạch vành, đi tập dân vũ một mình",
+   "moc": "02:42–04:19",
+   "link": "https://www.youtube.com/watch?v=LPvAfKf3ZLE&t=162s",
+   "tomTat": "Một khán giả sau mổ bắc cầu mạch vành kể hành trình tự đi lại được."
+  },
+  {
+   "ma": "0089-KG02",
+   "tieuDe": "Hai mươi năm \"siêu thị bệnh\" tiêu hoá",
+   "moc": "04:19–08:45",
+   "link": "https://www.youtube.com/watch?v=LPvAfKf3ZLE&t=259s",
+   "tomTat": "Một khán giả kể hai mươi năm chạy chữa bệnh tiêu hoá và lo âu."
+  },
+  {
+   "ma": "0089-KG03",
+   "tieuDe": "Những bình luận về toán học",
+   "moc": "52:40–55:43",
+   "link": "https://www.youtube.com/watch?v=LPvAfKf3ZLE&t=3160s",
+   "tomTat": "Khán giả bày tỏ sự yêu thích toán học trong chương trình sức khoẻ."
+  },
+  {
+   "ma": "0090-HD01",
+   "tieuDe": "Người mẹ không thuyết phục được con – niềm tin cần kiến thức",
+   "moc": "03:32 – 10:53",
+   "link": "https://www.youtube.com/watch?v=iIbIbD0jrEg&t=212s",
+   "tomTat": "Thư của một người mẹ và lời bác sĩ về niềm tin dựa trên kiến thức."
+  },
+  {
+   "ma": "0090-HD02",
+   "tieuDe": "Suy tuyến thượng thận có làm tăng canxi máu?",
+   "moc": "2:38:56 – 2:40:25",
+   "link": "https://www.youtube.com/watch?v=iIbIbD0jrEg&t=9536s",
+   "tomTat": "Suy thượng thận, canxi máu và vì sao phải xét nghiệm trước khi kết luận."
+  },
+  {
+   "ma": "0090-KG01",
+   "tieuDe": "\"Siêu khán giả\" – bác sĩ về hưu tự nhận là học trò trên kênh",
+   "moc": "02:49 – 05:02",
+   "link": "https://www.youtube.com/watch?v=iIbIbD0jrEg&t=169s",
+   "tomTat": "Bình luận của khán giả trung thành, một bác sĩ về hưu tự nhận là học trò."
+  },
+  {
+   "ma": "0090-KG02",
+   "tieuDe": "Nhờ môn Toán mà hiểu chu trình Krebs và hệ miễn dịch",
+   "moc": "05:02 – 06:52",
+   "link": "https://www.youtube.com/watch?v=iIbIbD0jrEg&t=302s",
+   "tomTat": "Khán giả cảm ơn vì nhờ toán và khoa học cơ bản mà hiểu được y khoa."
+  },
+  {
+   "ma": "0091-HD01",
+   "tieuDe": "Ăn nhiều cá có giúp trí não thông minh hơn?",
+   "moc": "1:21:01 – 1:50:21",
+   "link": "https://www.youtube.com/watch?v=q7uDJG8YQ5c&t=4861s",
+   "tomTat": "Câu hỏi khán giả về cá, DHA và trí thông minh."
+  },
+  {
+   "ma": "0091-HD02",
+   "tieuDe": "Ăn cá hồi thường xuyên có cần bổ sung omega-3 nữa không?",
+   "moc": "2:43:31 – 2:45:28",
+   "link": "https://www.youtube.com/watch?v=q7uDJG8YQ5c&t=9811s",
+   "tomTat": "Câu hỏi về cá hồi nuôi và nhu cầu bổ sung omega-3."
+  },
+  {
+   "ma": "0091-KG01",
+   "tieuDe": "Cả nhà tìm lại sức khoẻ và sự kết nối gia đình",
+   "moc": "03:15 – 04:56",
+   "link": "https://www.youtube.com/watch?v=q7uDJG8YQ5c&t=195s",
+   "tomTat": "Lời cảm ơn của một khán giả cùng thế hệ với bác sĩ."
+  },
+  {
+   "ma": "0091-KG02",
+   "tieuDe": "Phim \"Nỗi đau người thầy thuốc\" và lời của một bác sĩ đồng nghiệp",
+   "moc": "04:56 – 07:20",
+   "link": "https://www.youtube.com/watch?v=q7uDJG8YQ5c&t=296s",
+   "tomTat": "Hai bình luận về tuổi thơ và đạo đức nghề nghiệp của bác sĩ."
+  },
+  {
+   "ma": "0091-KG03",
+   "tieuDe": "Đề xuất thêm thơ ca, văn học, lịch sử vào chương trình",
+   "moc": "07:20 – 08:43",
+   "link": "https://www.youtube.com/watch?v=q7uDJG8YQ5c&t=440s",
+   "tomTat": "Góp ý của khán giả về nội dung chương trình."
+  },
+  {
+   "ma": "0092-KG01",
+   "tieuDe": "Cô giáo sinh hoá đưa bài giảng của bác sĩ vào lớp học",
+   "moc": "08:23 – 09:35",
+   "link": "https://www.youtube.com/watch?v=zfSr42paMLI&t=503s",
+   "tomTat": "Một giáo viên sinh hoá kể đã đưa bài giảng của kênh vào giảng dạy."
+  },
+  {
+   "ma": "0092-KG02",
+   "tieuDe": "Người mẹ bật to video để các con cùng nghe",
+   "moc": "09:35 – 11:40",
+   "link": "https://www.youtube.com/watch?v=zfSr42paMLI&t=575s",
+   "tomTat": "Một người mẹ kiên nhẫn đưa kiến thức sức khoẻ về gia đình."
+  },
+  {
+   "ma": "0092-KG03",
+   "tieuDe": "Hai mẹ con áp dụng – và hơn chục người thân làm theo",
+   "moc": "12:52 – 14:40",
+   "link": "https://www.youtube.com/watch?v=zfSr42paMLI&t=772s",
+   "tomTat": "Câu chuyện lan toả kiến thức sức khoẻ trong một gia đình khó khăn."
+  },
+  {
+   "ma": "0092-KG04",
+   "tieuDe": "\"Gia đình như cây mía\" – bình luận của bác H.C.",
+   "moc": "14:40 – 15:22",
+   "link": "https://www.youtube.com/watch?v=zfSr42paMLI&t=880s",
+   "tomTat": "Khán giả tâm đắc ẩn dụ gia đình như cây mía."
+  },
+  {
+   "ma": "0093-KG01",
+   "tieuDe": "Tôi không sợ chương trình dài, chỉ sợ bác sĩ không chịu nói nhiều",
+   "moc": "01:35 – 04:14",
+   "link": "https://www.youtube.com/watch?v=PtkpJndBQiE&t=95s",
+   "tomTat": "Một khán giả thuyết phục gia đình tin vào kiến thức của chương trình."
+  },
+  {
+   "ma": "0093-KG02",
+   "tieuDe": "Tiếng nói của các đồng nghiệp áo trắng",
+   "moc": "04:14 – 07:14",
+   "link": "https://www.youtube.com/watch?v=PtkpJndBQiE&t=254s",
+   "tomTat": "Bình luận ủng hộ của các bác sĩ đồng nghiệp."
+  },
+  {
+   "ma": "0093-KG03",
+   "tieuDe": "\"Vitamin kiến thức\" – toán học và cuộc sống",
+   "moc": "08:35 – 09:28",
+   "link": "https://www.youtube.com/watch?v=PtkpJndBQiE&t=515s",
+   "tomTat": "Khái niệm \"vitamin kiến thức\" và cách dạy toán gắn với đời sống."
+  },
+  {
+   "ma": "0093-KG04",
+   "tieuDe": "Bài thơ \"Vẻ đẹp của người bác sĩ\" của khán giả Q.Th.",
+   "moc": "3:26:00 – 3:28:26",
+   "link": "https://www.youtube.com/watch?v=PtkpJndBQiE&t=12360s",
+   "tomTat": "Bình luận và bài thơ tri ân của một khán giả."
+  },
+  {
+   "ma": "0094-HD01",
+   "tieuDe": "Vì sao xét nghiệm vitamin D \"không chịu lên\"?",
+   "moc": "3:16:53 – 3:20:40",
+   "link": "https://www.youtube.com/watch?v=OuMy63SomTs&t=11813s",
+   "tomTat": "Bác sĩ đọc kết quả xét nghiệm vitamin D của một khán giả."
+  },
+  {
+   "ma": "0094-HD02",
+   "tieuDe": "Làm sao đưa kiến thức vào cuộc sống?",
+   "moc": "3:31:20 – 3:55:30",
+   "link": "https://www.youtube.com/watch?v=OuMy63SomTs&t=12680s",
+   "tomTat": "Lộ trình lan toả kiến thức sức khoẻ từ gia đình ra xã hội."
+  },
+  {
+   "ma": "0094-KG01",
+   "tieuDe": "Người 65 tuổi đi qua mùa lũ vẫn khoẻ",
+   "moc": "09:25 – 12:10",
+   "link": "https://www.youtube.com/watch?v=OuMy63SomTs&t=565s",
+   "tomTat": "Một khán giả cao tuổi kể sức khoẻ thay đổi sau hơn một năm theo dõi kênh."
+  },
+  {
+   "ma": "0094-KG02",
+   "tieuDe": "Bình luận của hai bác sĩ: \"nay mới học được\"",
+   "moc": "12:33 – 15:40",
+   "link": "https://www.youtube.com/watch?v=OuMy63SomTs&t=753s",
+   "tomTat": "Đồng nghiệp ghi nhận chương trình và gợi ý chủ đề vi chất cho thai phụ."
+  },
+  {
+   "ma": "0094-KG03",
+   "tieuDe": "Cô giáo toán năm 1980 bỏ việc nhà nông để nghe giảng",
+   "moc": "15:33 – 16:40",
+   "link": "https://www.youtube.com/watch?v=OuMy63SomTs&t=933s",
+   "tomTat": "Một khán giả từng dạy toán tìm lại niềm vui học tập."
+  },
+  {
+   "ma": "0094-KG04",
+   "tieuDe": "Lỗ Tấn và \"liều thuốc\" kiến thức",
+   "moc": "58:16 – 1:00:41",
+   "link": "https://www.youtube.com/watch?v=OuMy63SomTs&t=3496s",
+   "tomTat": "Bình luận mở đầu phần \"sức khoẻ toàn diện là gì\"."
+  },
+  {
+   "ma": "0094-KG05",
+   "tieuDe": "\"Mẹ quên idol của mẹ rồi\"",
+   "moc": "3:29:13 – 3:31:48",
+   "link": "https://www.youtube.com/watch?v=OuMy63SomTs&t=12553s",
+   "tomTat": "Câu chuyện hai mẹ con cùng học kiến thức sức khoẻ."
+  },
+  {
+   "ma": "0095-KG01",
+   "tieuDe": "Lời tri ân và những \"vitamin tri thức\"",
+   "moc": "1:04:40 – 1:07:25",
+   "link": "https://www.youtube.com/watch?v=0lBz7h3y_IA&t=3880s",
+   "tomTat": "Một khán giả 50 tuổi tri ân vì kiến thức trở nên sống động, gần đời sống."
+  },
+  {
+   "ma": "0095-KG02",
+   "tieuDe": "Một bác sĩ nghỉ hưu giới thiệu kênh cho bệnh nhân",
+   "moc": "1:07:25 – 1:08:30",
+   "link": "https://www.youtube.com/watch?v=0lBz7h3y_IA&t=4045s",
+   "tomTat": "Một đồng nghiệp nghỉ hưu lan toả kênh tới bệnh nhân."
+  },
+  {
+   "ma": "0095-KG03",
+   "tieuDe": "Dùng vi chất \"lung tung\" – và bài học học lại từ đầu",
+   "moc": "1:14:30 – 1:15:30",
+   "link": "https://www.youtube.com/watch?v=0lBz7h3y_IA&t=4470s",
+   "tomTat": "Kinh nghiệm tự dùng vi chất sai cách của một khán giả."
+  },
+  {
+   "ma": "0095-KG04",
+   "tieuDe": "\"Hôm nay tôi mới hiểu ứng dụng của logarit\"",
+   "moc": "1:15:30 – 1:16:47",
+   "link": "https://www.youtube.com/watch?v=0lBz7h3y_IA&t=4530s",
+   "tomTat": "Khán giả khám phá lại toán học qua chương trình."
+  },
+  {
+   "ma": "0096-HD01",
+   "tieuDe": "Hỏi đáp: tá dược, chất bảo quản trong viên vi chất có hại không?",
+   "moc": "1:14:19 – 1:44:10",
+   "link": "https://www.youtube.com/watch?v=wlaW6BiGCAA&t=4459s",
+   "tomTat": "Câu hỏi khán giả về tá dược, chất bảo quản và lời khuyên đọc nhãn."
+  },
+  {
+   "ma": "0096-KG01",
+   "tieuDe": "Những đồng nghiệp y, dược tuổi hưu quay lại \"đi học\"",
+   "moc": "09:24 – 13:23",
+   "link": "https://www.youtube.com/watch?v=wlaW6BiGCAA&t=564s",
+   "tomTat": "Các bác sĩ, dược sĩ khán giả chia sẻ việc học lại kiến thức qua chương trình."
+  },
+  {
+   "ma": "0097-KG01",
+   "tieuDe": "Ngồi nghe trọn một video hơn 4 giờ",
+   "moc": "42:38 – 45:26",
+   "link": "https://www.youtube.com/watch?v=loUFahItFho&t=2558s",
+   "tomTat": "Khán giả chia sẻ trải nghiệm xem trọn video hơn 4 giờ của chương trình."
+  },
+  {
+   "ma": "0097-KG02",
+   "tieuDe": "Một giáo viên hoá học đưa kiến thức chương trình vào bài dạy",
+   "moc": "45:52 – 46:39",
+   "link": "https://www.youtube.com/watch?v=loUFahItFho&t=2752s",
+   "tomTat": "Giáo viên hoá học dùng nội dung chương trình làm tư liệu dạy học."
+  },
+  {
+   "ma": "0098-HD01",
+   "tieuDe": "Xét nghiệm kẽm, canxi máu bình thường – có phải là đủ?",
+   "moc": "58:09; 1:40:56 – 1:47:53",
+   "link": "https://www.youtube.com/watch?v=Td3ze_X38Nk&t=6056s",
+   "tomTat": "Bác sĩ giải thích vì sao xét nghiệm canxi, kẽm máu bình thường chưa chắc đã đủ."
+  },
+  {
+   "ma": "0098-KG01",
+   "tieuDe": "Chê chương trình dài – và “những người bỏ ta đi”",
+   "moc": "12:34 – 21:26",
+   "link": "https://www.youtube.com/watch?v=Td3ze_X38Nk&t=754s",
+   "tomTat": "Bác sĩ trả lời bình luận chê chương trình dài, nhiều toán."
+  },
+  {
+   "ma": "0098-KG02",
+   "tieuDe": "Những bình luận đáng suy nghĩ",
+   "moc": "50:27 – 56:41",
+   "link": "https://www.youtube.com/watch?v=Td3ze_X38Nk&t=3027s",
+   "tomTat": "Chuỗi bình luận khán giả về thái độ, học toán và vi chất."
+  },
+  {
+   "ma": "0098-KG03",
+   "tieuDe": "Những trái ngọt sau một năm",
+   "moc": "56:41 – 1:02:16",
+   "link": "https://www.youtube.com/watch?v=Td3ze_X38Nk&t=3401s",
+   "tomTat": "Thư cảm ơn của khán giả sau một năm bổ sung vi chất."
+  },
+  {
+   "ma": "0099-HD01",
+   "tieuDe": "Đàn ông có nên bổ sung canxi?",
+   "moc": "1:42:53 – 2:11:13",
+   "link": "https://www.youtube.com/watch?v=V9pX8BXNB1Q&t=6173s",
+   "tomTat": "Trả lời về việc nam giới bổ sung canxi (kèm đối chiếu y văn)."
+  },
+  {
+   "ma": "0099-HD02",
+   "tieuDe": "Canxi cho người đang dùng thuốc kháng vitamin K – câu hỏi của một bác sĩ",
+   "moc": "2:18:41 – 2:24:20",
+   "link": "https://www.youtube.com/watch?v=V9pX8BXNB1Q&t=8321s",
+   "tomTat": "Câu hỏi về canxi, K2 ở bệnh nhân dùng thuốc chống đông (kèm cảnh báo)."
+  },
+  {
+   "ma": "0099-KG01",
+   "tieuDe": "Một lập trình viên 38 tuổi và \"cuộc cách mạng về sức khỏe và tri thức\"",
+   "moc": "05:20 – 10:20",
+   "link": "https://www.youtube.com/watch?v=V9pX8BXNB1Q&t=320s",
+   "tomTat": "Bình luận của một lập trình viên về toán học và cảm hứng học lại."
+  },
+  {
+   "ma": "0099-KG02",
+   "tieuDe": "Một nữ bác sĩ nha khoa nghỉ hưu và nỗi lo \"đàn ông uống canxi\"",
+   "moc": "53:20 – 55:04",
+   "link": "https://www.youtube.com/watch?v=V9pX8BXNB1Q&t=3200s",
+   "tomTat": "Câu hỏi của một nha sĩ về canxi và vôi hóa mạch vành ở nam giới."
+  },
+  {
+   "ma": "0099-KG03",
+   "tieuDe": "Lời nhắn của một bác sĩ nhãn khoa",
+   "moc": "2:36:30 – 2:37:17",
+   "link": "https://www.youtube.com/watch?v=V9pX8BXNB1Q&t=9390s",
+   "tomTat": "Lời cảm ơn và cách lan tỏa kiến thức của một bác sĩ nhãn khoa."
+  },
+  {
+   "ma": "0101-KG01",
+   "tieuDe": "Cô con gái hết đau bụng kinh, hết nghỉ học",
+   "moc": "26:36 – 28:26",
+   "link": "https://www.youtube.com/watch?v=H3etuuZNclA&t=1596s",
+   "tomTat": "Một khán giả kể con gái thiếu máu, đau bụng kinh đến mức nghỉ học, đã cải thiện sau khi gia đình thay đổi ăn uống và bổ sung vi chất."
+  },
+  {
+   "ma": "0101-KG02",
+   "tieuDe": "Chín năm với những cơn co thắt không tên",
+   "moc": "28:26 – 34:01",
+   "link": "https://www.youtube.com/watch?v=H3etuuZNclA&t=1706s",
+   "tomTat": "Khán giả 44 tuổi kể chín năm với các cơn co thắt, tức ngực, khó thở phải đi cấp cứu, tự xử lý bằng ăn kẹo, sau đó cải thiện khi bổ sung vi chất."
+  },
+  {
+   "ma": "0102-HD01",
+   "tieuDe": "Sinh viên y rụng tóc: \"em sắp thành sư rồi\"",
+   "moc": "59:30 – 2:35:44",
+   "link": "https://www.youtube.com/watch?v=353QEKs9A6Q&t=3570s",
+   "tomTat": "Thư sinh viên y bị rụng tóc và ý trả lời chính của bác sĩ về DHT."
+  },
+  {
+   "ma": "0102-HD02",
+   "tieuDe": "Gừng tươi, vừng đen có giúp mọc tóc?",
+   "moc": "2:35:44 – 2:48:31",
+   "link": "https://www.youtube.com/watch?v=353QEKs9A6Q&t=9344s",
+   "tomTat": "Các mẹo dân gian gừng, vừng đen không có căn cứ chữa rụng tóc."
+  },
+  {
+   "ma": "0102-KG01",
+   "tieuDe": "Hai bác sĩ khán giả \"học lại\" y khoa qua kênh",
+   "moc": "50:53 – 56:38",
+   "link": "https://www.youtube.com/watch?v=353QEKs9A6Q&t=3053s",
+   "tomTat": "Hai bác sĩ khán giả kể việc học lại kiến thức y khoa nền tảng qua kênh."
+  },
+  {
+   "ma": "0102-KG02",
+   "tieuDe": "Khán giả mất ngủ nhiều năm tìm thấy \"ánh sáng đường đi\"",
+   "moc": "56:38 – 59:30",
+   "link": "https://www.youtube.com/watch?v=353QEKs9A6Q&t=3398s",
+   "tomTat": "Khán giả mất ngủ kéo dài kể cải thiện giấc ngủ, kèm lưu ý không tự ngừng thuốc."
+  },
+  {
+   "ma": "0103-HD01",
+   "tieuDe": "Lực đập của tim mạnh như thế nào? – câu hỏi của khán giả nhí",
+   "moc": "1:12:03 – 1:18:35",
+   "link": "https://www.youtube.com/watch?v=HIWHmMZPr6E&t=4323s",
+   "tomTat": "Câu hỏi của một khán giả nhí 9 tuổi về lực bơm của tim; bác sĩ bàn về nghệ thuật đặt câu hỏi, trí tuệ nhân tạo và công suất 1,5 W của tim."
+  },
+  {
+   "ma": "0103-KG01",
+   "tieuDe": "Bình luận khán giả: hệ sinh thái tri thức",
+   "moc": "18:57 – 25:49",
+   "link": "https://www.youtube.com/watch?v=HIWHmMZPr6E&t=1137s",
+   "tomTat": "Bốn bình luận của khán giả (giáo viên dạy văn, người vợ bác sĩ, người làm khoa Đông y, người mong học toán) về chương trình."
+  },
+  {
+   "ma": "0104-HD01",
+   "tieuDe": "Con sưng hai đầu ngón tay và thói quen cắn móng tay",
+   "moc": "59:06 – 1:02:56",
+   "link": "https://www.youtube.com/watch?v=rtkuzyFsI8c&t=3546s",
+   "tomTat": "Câu hỏi của một phụ huynh về con sưng đầu ngón tay do cắn móng."
+  },
+  {
+   "ma": "0104-KG01",
+   "tieuDe": "Những dòng tâm tình giá trị hơn một đơn thuốc",
+   "moc": "08:53; 24:31 – 29:46",
+   "link": "https://www.youtube.com/watch?v=rtkuzyFsI8c&t=533s",
+   "tomTat": "Những bình luận tri ân của khán giả gửi bác sĩ trong tháng sinh nhật."
+  },
+  {
+   "ma": "0105-KG01",
+   "tieuDe": "Học sức khỏe như một hành trình giải đố",
+   "moc": "17:49 – 27:00",
+   "link": "https://www.youtube.com/watch?v=YntkZpSaC_E&t=1069s",
+   "tomTat": "Những bình luận tri ân về cách học sức khỏe tận gốc rễ."
+  },
+  {
+   "ma": "0106-HD01",
+   "tieuDe": "Bài toán hạnh phúc của chị khán giả lập nghiệp ở Pháp",
+   "moc": "51:45 – 1:05:26",
+   "link": "https://www.youtube.com/watch?v=M1C4uEsHCvo&t=3105s",
+   "tomTat": "Lời giải bằng hàm số cho băn khoăn của một chị khán giả về sự sòng phẳng trong hôn nhân."
+  },
+  {
+   "ma": "0106-KG01",
+   "tieuDe": "Bác giáo viên toán về hưu và toán học – ngôn ngữ của vũ trụ",
+   "moc": "34:28 – 38:50",
+   "link": "https://www.youtube.com/watch?v=M1C4uEsHCvo&t=2068s",
+   "tomTat": "Bình luận của một bác giáo viên toán về hưu và lời đáp của bác sĩ."
+  },
+  {
+   "ma": "0106-KG02",
+   "tieuDe": "Những kết quả ngọt ngào: người mẹ 75 tuổi và đôi môi hồng",
+   "moc": "1:11:37 – 1:15:15",
+   "link": "https://www.youtube.com/watch?v=M1C4uEsHCvo&t=4297s",
+   "tomTat": "Hai bình luận khán giả kể kết quả sau khi bổ sung vi chất."
+  },
+  {
+   "ma": "0107-HD01",
+   "tieuDe": "Mỗi bữa 200 g rau và 250 g đạm có hợp lý không",
+   "moc": "30:49 – 33:41; 45:57 – 57:59",
+   "link": "https://www.youtube.com/watch?v=mhu2-xNA5L8&t=1849s",
+   "tomTat": "Bác sĩ chỉnh khẩu phần 200 g rau – 250 g đạm của khán giả theo đĩa ăn cân đối."
+  },
+  {
+   "ma": "0107-KG01",
+   "tieuDe": "Bài thơ Chiều tháng Ba cất giữ mười năm",
+   "moc": "06:09 – 08:49",
+   "link": "https://www.youtube.com/watch?v=mhu2-xNA5L8&t=369s",
+   "tomTat": "Khán giả tặng bác sĩ bài thơ \"Chiều tháng Ba\" cất giữ mười năm."
+  },
+  {
+   "ma": "0107-KG02",
+   "tieuDe": "Hai cô giáo sinh học tuổi 74 được sinh ra lần thứ hai",
+   "moc": "26:56 – 29:10",
+   "link": "https://www.youtube.com/watch?v=mhu2-xNA5L8&t=1616s",
+   "tomTat": "Hai cô giáo 74 tuổi tri ân và kể việc lan toả kiến thức vi chất."
+  },
+  {
+   "ma": "0107-KG03",
+   "tieuDe": "Lời di chúc của một bác sĩ",
+   "moc": "29:10 – 30:49",
+   "link": "https://www.youtube.com/watch?v=mhu2-xNA5L8&t=1750s",
+   "tomTat": "Bình luận của một bác sĩ về việc bỏ quên vi chất cơ bản."
+  },
+  {
+   "ma": "0108-HD01",
+   "tieuDe": "Nọng cằm ở tuổi ngoài 30",
+   "moc": "2:41:52 – 2:43:02",
+   "link": "https://www.youtube.com/watch?v=73aRPOk1ysE&t=9712s",
+   "tomTat": "Câu hỏi về nọng cằm, mặt tròn và gợi ý của bác sĩ về cortisol."
+  },
+  {
+   "ma": "0108-KG01",
+   "tieuDe": "Lời tự sự của người giữ lửa và phản hồi của bác sĩ",
+   "moc": "16:07 – 21:12",
+   "link": "https://www.youtube.com/watch?v=73aRPOk1ysE&t=967s",
+   "tomTat": "Bình luận của một khán giả về bài thơ chồng tặng và lời hồi âm của bác sĩ."
+  },
+  {
+   "ma": "0108-KG02",
+   "tieuDe": "Bốn lát cắt từ góc chợ quê",
+   "moc": "1:02:14 – 1:08:06",
+   "link": "https://www.youtube.com/watch?v=73aRPOk1ysE&t=3734s",
+   "tomTat": "Bốn bình luận khán giả, kèm lưu ý về các lời kể mang tính cam kết chữa bệnh."
+  },
+  {
+   "ma": "0109-KG01",
+   "tieuDe": "Tâm thư của một đồng nghiệp ngành y dược",
+   "moc": "32:55 – 36:14",
+   "link": "https://www.youtube.com/watch?v=1tMUMkesEB4&t=1975s",
+   "tomTat": "Khán giả H. T. C. N., người trong ngành y dược, kể sự đồng điệu với tuổi thơ bác sĩ và việc áp dụng bảy vi chất."
+  },
+  {
+   "ma": "0109-KG02",
+   "tieuDe": "Siêu thị bệnh sau đại dịch Covid",
+   "moc": "1:40:36 – 1:43:20",
+   "link": "https://www.youtube.com/watch?v=1tMUMkesEB4&t=6036s",
+   "tomTat": "Khán giả T. U. kể nhiều bệnh sau Covid, cải thiện sau 7 tháng dùng vi chất."
+  },
+  {
+   "ma": "0109-KG03",
+   "tieuDe": "Vượt qua hạn tuổi 49",
+   "moc": "1:43:20 – 1:46:19",
+   "link": "https://www.youtube.com/watch?v=1tMUMkesEB4&t=6200s",
+   "tomTat": "Khán giả H. A. (khoảng 50 tuổi) kể cải thiện tiêu hoá, giấc ngủ, đường huyết sau một năm thay đổi lối sống và dùng vi chất."
+  },
+  {
+   "ma": "0109-KG04",
+   "tieuDe": "Sỏi thận và cơn ho kéo dài",
+   "moc": "1:46:19 – 1:47:28",
+   "link": "https://www.youtube.com/watch?v=1tMUMkesEB4&t=6379s",
+   "tomTat": "Khán giả T. H. kể sỏi thận nhỏ không còn thấy trên siêu âm và chồng hết ho kéo dài."
+  },
+  {
+   "ma": "0109-KG05",
+   "tieuDe": "Bài học chọn omega-3 có kiểm định",
+   "moc": "1:47:28 – 1:49:45",
+   "link": "https://www.youtube.com/watch?v=1tMUMkesEB4&t=6448s",
+   "tomTat": "Khán giả H. Y. kể đổi sang omega-3 có kiểm định độc lập và kết quả xét nghiệm cải thiện."
+  },
+  {
+   "ma": "0110-HD01",
+   "tieuDe": "Mụn và trễ kinh sau vitamin D liều cao",
+   "moc": "1:04:44 – 1:23:33",
+   "link": "https://www.youtube.com/watch?v=xE_Fwvgpc68&t=3884s",
+   "tomTat": "Bác sĩ giải thích mụn, rối loạn kinh nguyệt của một khán giả sau vitamin D liều cao."
+  },
+  {
+   "ma": "0110-KG01",
+   "tieuDe": "Bình luận của khán giả H.T. sau bốn tháng theo dõi kênh",
+   "moc": "33:18 – 40:00",
+   "link": "https://www.youtube.com/watch?v=xE_Fwvgpc68&t=1998s",
+   "tomTat": "Khán giả tri ân bác sĩ và ê-kíp sau bốn tháng theo dõi kênh."
+  },
+  {
+   "ma": "0111-KG01",
+   "tieuDe": "Lò gạch của bố, trận lũ 1969 và bản lĩnh đại bàng",
+   "moc": "59:48 – 1:07:08",
+   "link": "https://www.youtube.com/watch?v=zPfio5dAOak&t=3588s",
+   "tomTat": "Những bình luận ký ức thời bao cấp và chiến tranh của khán giả."
+  },
+  {
+   "ma": "0112-HD01",
+   "tieuDe": "Vì sao ông bà \"đụng đầu giường là có\", con cháu lại hiếm muộn?",
+   "moc": "44:08 – 1:03:00 (lược 46:49 – 55:00)",
+   "link": "https://www.youtube.com/watch?v=MnfFQTo4kYo&t=2648s",
+   "tomTat": "Bác sĩ giải thích hiếm muộn bằng hình ảnh hạt giống và đất gieo."
+  },
+  {
+   "ma": "0112-KG01",
+   "tieuDe": "Bình luận đầu tháng Năm: tuyến giáp, hiếm muộn, cụ bà 98 tuổi",
+   "moc": "20:26 – 27:06",
+   "link": "https://www.youtube.com/watch?v=MnfFQTo4kYo&t=1226s",
+   "tomTat": "Các bình luận khán giả kể trải nghiệm sau khi bổ sung vi chất."
+  },
+  {
+   "ma": "0112-KG02",
+   "tieuDe": "Thư khán giả: gặp bác sĩ bằng xương bằng thịt",
+   "moc": "27:06 – 33:00",
+   "link": "https://www.youtube.com/watch?v=MnfFQTo4kYo&t=1626s",
+   "tomTat": "Thư khán giả kể buổi gặp bác sĩ và mong muốn được tư vấn nhóm nhỏ."
+  },
+  {
+   "ma": "0113-KG01",
+   "tieuDe": "Thư khán giả: tan máu bẩm sinh, huyết sắc tố từ 8,5 lên 10,2",
+   "moc": "35:08 – 36:37; 50:20 – 52:16",
+   "link": "https://www.youtube.com/watch?v=1NQn3GxcmIs&t=2108s",
+   "tomTat": "Thư khán giả tan máu bẩm sinh có Hb tăng từ 8,5 lên 10,2 g/dL và nhận xét của bác sĩ."
+  },
+  {
+   "ma": "0113-KG02",
+   "tieuDe": "Bình luận: 16 tháng bổ sung vi chất và chuyện \"bỏ hết thuốc\"",
+   "moc": "36:37 – 37:40",
+   "link": "https://www.youtube.com/watch?v=1NQn3GxcmIs&t=2197s",
+   "tomTat": "Bình luận khán giả về 16 tháng bổ sung vi chất; có chi tiết tự bỏ thuốc cần cảnh báo."
+  },
+  {
+   "ma": "0113-KG03",
+   "tieuDe": "Cháu bé 10 tuổi nghe chương trình cùng mẹ",
+   "moc": "37:40 – 38:11; 45:41 – 47:30",
+   "link": "https://www.youtube.com/watch?v=1NQn3GxcmIs&t=2260s",
+   "tomTat": "Bình luận của cháu bé 10 tuổi và cảm xúc của bác sĩ Phúc về những thay đổi \"vỡ oà\"."
+  },
+  {
+   "ma": "0113-KG04",
+   "tieuDe": "Bình luận: viêm gan B mạn và thuốc kháng virus",
+   "moc": "38:11 – 38:56",
+   "link": "https://www.youtube.com/watch?v=1NQn3GxcmIs&t=2291s",
+   "tomTat": "Bình luận viêm gan B mạn cho rằng vi chất giúp bỏ thuốc kháng virus – cần đính chính."
+  },
+  {
+   "ma": "0113-KG05",
+   "tieuDe": "Khán giả sinh năm 1947: \"càng nghe càng thấy hay\"",
+   "moc": "38:56 – 41:11",
+   "link": "https://www.youtube.com/watch?v=1NQn3GxcmIs&t=2336s",
+   "tomTat": "Thư khán giả cao tuổi về hành trình nghe chương trình và thay đổi sức khoẻ."
+  },
+  {
+   "ma": "0114-HD01",
+   "tieuDe": "B12 TĂNG KHI XÉT NGHIỆM: CÓ ĐÁNG LO?",
+   "moc": "1:24:56 – 1:31:07",
+   "link": "https://www.youtube.com/watch?v=OGRBwN4Guhc&t=5096s",
+   "tomTat": "Khán giả trên 70 tuổi hỏi cách hạ B12 máu cao; bác sĩ trấn an và giải thích."
+  },
+  {
+   "ma": "0114-HD02",
+   "tieuDe": "VITAMIN D LIỀU CAO HAY LIỀU THẤP: \"BÔNG LÚA CÚI ĐẦU\"",
+   "moc": "1:31:30 – 1:37:52",
+   "link": "https://www.youtube.com/watch?v=OGRBwN4Guhc&t=5490s",
+   "tomTat": "Khán giả 42 tuổi từng dùng vitamin D liều rất cao; bác sĩ khuyên đi từ từ với liều thấp."
+  },
+  {
+   "ma": "0114-HD03",
+   "tieuDe": "CHỌN DẠNG B6 VÀ B12 CHO NGƯỜI MẤT NGỦ",
+   "moc": "1:37:52 – 1:41:07",
+   "link": "https://www.youtube.com/watch?v=OGRBwN4Guhc&t=5872s",
+   "tomTat": "Bác sĩ khuyên chuyển từ pyridoxine, cyanocobalamin sang P5P, methyl- và adenosylcobalamin."
+  },
+  {
+   "ma": "0114-KG01",
+   "tieuDe": "LÁ THƯ CỦA MỘT LẬP TRÌNH VIÊN 38 TUỔI",
+   "moc": "36:12 – 40:34",
+   "link": "https://www.youtube.com/watch?v=OGRBwN4Guhc&t=2172s",
+   "tomTat": "Khán giả lập trình viên kể cách nghe chương trình và ước mơ viết phần mềm cá thể hoá sức khoẻ."
+  },
+  {
+   "ma": "0114-KG02",
+   "tieuDe": "NĂM BÌNH LUẬN KHÁN GIẢ: \"NĂM BẢN GIAO HƯỞNG CỦA SỰ HỒI PHỤC\"",
+   "moc": "1:09:10 – 1:20:46",
+   "link": "https://www.youtube.com/watch?v=OGRBwN4Guhc&t=4150s",
+   "tomTat": "Năm khán giả (đã viết tắt tên) kể trải nghiệm bổ sung vi chất và đặt câu hỏi."
+  },
+  {
+   "ma": "0115-HD01",
+   "tieuDe": "VÌ SAO CANXI, MAGIE CẦN HẰNG NGÀY CÒN KẼM NGHỈ VÀI HÔM KHÔNG SAO?",
+   "moc": "24:26 – 26:16",
+   "link": "https://www.youtube.com/watch?v=1Ft9vsq3QG4&t=1466s",
+   "tomTat": "Bác sĩ khen lời giải thích của một cô giáo: canxi, magie đa lượng cần mỗi ngày; kẽm vi lượng, \"bán huỷ 280 ngày\"."
+  },
+  {
+   "ma": "0115-HD02",
+   "tieuDe": "NGƯỜI CHỒNG NGHE TIẾNG NÓI TRONG ĐẦU VÀ \"VIÊN THUỐC CỦA TÌNH YÊU\"",
+   "moc": "37:02 – 1:13:35",
+   "link": "https://www.youtube.com/watch?v=1Ft9vsq3QG4&t=2222s",
+   "tomTat": "Thư hỏi cách giúp người chồng 74 tuổi bị tâm thần phân liệt chịu uống vi chất; bác sĩ khuyên dùng tình thương, cùng uống, cùng chia sẻ."
+  },
+  {
+   "ma": "0115-KG01",
+   "tieuDe": "CÔ GIÁO GIEO CHỮ VÀ NGƯỜI ĐỒNG NGHIỆP NGÀNH Y",
+   "moc": "09:50 – 15:33",
+   "link": "https://www.youtube.com/watch?v=1Ft9vsq3QG4&t=590s",
+   "tomTat": "Hai bình luận: cô giáo nghe mỗi video ba lần để truyền cho học trò; nữ đồng nghiệp ngành y từ \"tua nhanh\" đến say mê."
+  },
+  {
+   "ma": "0115-KG02",
+   "tieuDe": "BA BÌNH LUẬN VỀ HÀNH TRÌNH SỨC KHOẺ VÀ NIỀM TIN TRƯỜNG THỌ",
+   "moc": "31:20 – 38:21",
+   "link": "https://www.youtube.com/watch?v=1Ft9vsq3QG4&t=1880s",
+   "tomTat": "Khán giả kể hết chảy máu chân răng, giãn tĩnh mạch, bạch biến; giáo sư 87 tuổi dùng 18 vi chất; thư về người chồng thương binh."
+  },
+  {
+   "ma": "0116-HD01",
+   "tieuDe": "Người ung thư bạch cầu lympho mạn có dùng được B1, B12?",
+   "moc": "52:57–59:40",
+   "link": "https://www.youtube.com/watch?v=ZFfQw9Rp_Ps&t=3177s",
+   "tomTat": "Bác sĩ giải thích vì sao người bệnh ung thư vẫn cần vitamin nhóm B nhưng phải bổ sung đúng và đủ."
+  },
+  {
+   "ma": "0116-KG01",
+   "tieuDe": "Vị giáo sư đối diện nhà và câu hỏi về B1, B12",
+   "moc": "13:31–14:52",
+   "link": "https://www.youtube.com/watch?v=ZFfQw9Rp_Ps&t=811s",
+   "tomTat": "Một khán giả kể vị giáo sư hàng xóm làm theo chương trình và hỏi về B1, B12 cho người ung thư máu."
+  },
+  {
+   "ma": "0116-KG02",
+   "tieuDe": "Bố mẹ gần 90 tuổi lại tự đi chợ",
+   "moc": "14:52–16:14",
+   "link": "https://www.youtube.com/watch?v=ZFfQw9Rp_Ps&t=892s",
+   "tomTat": "Một khán giả kể cha mẹ gần 90 tuổi khoẻ lên, đi lại nhanh nhẹn sau một năm theo dõi kênh."
+  },
+  {
+   "ma": "0116-KG03",
+   "tieuDe": "Bản tình ca của y học, văn hoá và toán học",
+   "moc": "16:14–18:50",
+   "link": "https://www.youtube.com/watch?v=ZFfQw9Rp_Ps&t=974s",
+   "tomTat": "Một khán giả cảm ơn loạt số vitamin B, kể bớt đau nửa đầu và mong nhà thuốc có các dạng vi chất phù hợp."
+  },
+  {
+   "ma": "0116-KG04",
+   "tieuDe": "Lời của cậu bé 9 tuổi",
+   "moc": "18:50–19:39",
+   "link": "https://www.youtube.com/watch?v=ZFfQw9Rp_Ps&t=1130s",
+   "tomTat": "Một em bé 9 tuổi nói muốn lớn lên giống bác sĩ."
+  },
+  {
+   "ma": "0117-KG01",
+   "tieuDe": "TÂM THƯ CỦA KHÁN GIẢ 62 TUỔI: NỬA ĐỜI NGƯỜI MẤT NGỦ VÀ \"SIÊU THỊ BỆNH\"",
+   "moc": "28:39 – 33:27",
+   "link": "https://www.youtube.com/watch?v=uNoLFRZbfkw&t=1719s",
+   "tomTat": "Khán giả 62 tuổi kể gần 25 năm mất ngủ, đi khắp các tuyến bệnh viện, rồi thấy đường huyết, axit uric cải thiện sau khi bổ sung bảy nhóm vi chất."
+  },
+  {
+   "ma": "0117-KG02",
+   "tieuDe": "CHUYỆN Ở CỬA HÀNG TẠP HOÁ: NGƯỜI MẸ VÀ CẬU CON BÁC SĨ ĐÔNG Y",
+   "moc": "33:27 – 36:16",
+   "link": "https://www.youtube.com/watch?v=uNoLFRZbfkw&t=2007s",
+   "tomTat": "Bà chủ cửa hàng tạp hoá từng mắng con trai bác sĩ mới ra trường, rồi tin tưởng sau khi con kể bài học \"không được ăn sẵn\" từ thời thực tập."
+  },
+  {
+   "ma": "0117-KG03",
+   "tieuDe": "NGƯỜI PHỤ NỮ 39 TUỔI VÀ CHUỖI BỆNH DÀI",
+   "moc": "36:16 – 37:38",
+   "link": "https://www.youtube.com/watch?v=uNoLFRZbfkw&t=2176s",
+   "tomTat": "Khán giả 39 tuổi kể từng mất ngủ, ruột kích thích, viêm xoang, rối loạn tiền đình, lở miệng… và thấy hết sau khi bổ sung vi chất."
+  },
+  {
+   "ma": "0117-KG04",
+   "tieuDe": "GÓP Ý CỦA BÁC SĨ U80 VÀ LỜI ĐÁP \"ĐỒNG Ý – CHƯA ĐỒNG Ý\"",
+   "moc": "37:38 – 54:49",
+   "link": "https://www.youtube.com/watch?v=uNoLFRZbfkw&t=2258s",
+   "tomTat": "Một bác sĩ già khuyên bớt đi sâu vào cơ chế; BS. Phúc cảm ơn nhưng cho rằng công chúng cần một ngưỡng kiến thức nền và nên ghi chép bằng tay."
+  },
+  {
+   "ma": "0118-HD01",
+   "tieuDe": "\"CÓ PHẢI CƠ THỂ CHỊ ĐANG YẾU TỪ BÊN TRONG?\"",
+   "moc": "1:12:02 – 1:31:22",
+   "link": "https://www.youtube.com/watch?v=An4HFu4EwFQ&t=4322s",
+   "tomTat": "Tin nhắn của một người chị luôn mệt, tê bì, khó ngủ dù xét nghiệm chỉ hơi chớm, và lời đáp về magie máu \"vẫn đủ\"."
+  },
+  {
+   "ma": "0118-KG01",
+   "tieuDe": "TUỔI 65 VÀ CHIẾC \"THỰC ĐƠN VI CHẤT\" TỰ ĐIỀU CHỈNH",
+   "moc": "13:28 – 15:34",
+   "link": "https://www.youtube.com/watch?v=An4HFu4EwFQ&t=808s",
+   "tomTat": "Khán giả 65 tuổi kể tự điều chỉnh vi chất theo hoàn cảnh và thấy khoẻ hơn."
+  },
+  {
+   "ma": "0118-KG02",
+   "tieuDe": "CẢM GIÁC \"DÒI BÒ TRONG XƯƠNG\" VÀ GIẤC NGỦ MỘT MẠCH ĐẾN SÁNG",
+   "moc": "15:34 – 18:31",
+   "link": "https://www.youtube.com/watch?v=An4HFu4EwFQ&t=934s",
+   "tomTat": "Khán giả ngoài 40 tuổi kể từng bứt rứt \"dòi bò trong xương\", mất ngủ, nay ngủ ngon sau khi bổ sung."
+  },
+  {
+   "ma": "0118-KG03",
+   "tieuDe": "\"CHÚNG TÔI KHÔNG PHẢI LÀ GÀ ĐỂ AI LỪA CẢ\"",
+   "moc": "18:31 – 23:40",
+   "link": "https://www.youtube.com/watch?v=An4HFu4EwFQ&t=1111s",
+   "tomTat": "Khán giả viết bảo vệ chương trình trước lời cho rằng kênh \"lùa gà\"; bác sĩ khẳng định không quảng cáo nhãn hàng."
+  },
+  {
+   "ma": "0118-KG04",
+   "tieuDe": "CÔ CON GÁI 22 TUỔI SAU ĐỢT COVID-19",
+   "moc": "23:40 – 25:51",
+   "link": "https://www.youtube.com/watch?v=An4HFu4EwFQ&t=1420s",
+   "tomTat": "Người mẹ kể con gái 22 tuổi mệt mỏi kéo dài sau Covid-19 và chuyển biến sau khi bổ sung vi chất."
+  },
+  {
+   "ma": "0118-KG05",
+   "tieuDe": "BỘ BẢY VI CHẤT CHO NGƯỜI MẸ TỪNG BỊ THAI TRỨNG",
+   "moc": "25:51 – 29:42",
+   "link": "https://www.youtube.com/watch?v=An4HFu4EwFQ&t=1551s",
+   "tomTat": "Khán giả kể từng bị thai trứng, sau bổ sung đã có con; người thân mắc bệnh tâm thần sinh hoạt bình thường hơn."
+  },
+  {
+   "ma": "0119-KG01",
+   "tieuDe": "Sáu câu chuyện gửi về chương trình",
+   "moc": "13:43–25:08",
+   "link": "https://www.youtube.com/watch?v=R3sh7s5FOcI&t=823s",
+   "tomTat": "Sáu bình luận khán giả mở đầu phần giao lưu, đã ẩn danh."
+  },
+  {
+   "ma": "0120-KG01",
+   "tieuDe": "HAI BÁC ĂN XIN Ở CỔNG ĐỀN TRỞ LẠI LÀM NGƯỜI LAO ĐỘNG",
+   "moc": "20:41 – 22:02",
+   "link": "https://www.youtube.com/watch?v=n35R35yICD8&t=1241s",
+   "tomTat": "Một khán giả từng mồ côi, nghèo khó góp tiền mua vi chất giúp hai người ăn xin; vài tháng sau họ trở lại lao động."
+  },
+  {
+   "ma": "0120-KG02",
+   "tieuDe": "NGƯỜI MẸ 92 TUỔI VÀ LỜI DẶN \"LÀM GÌ CŨNG PHẢI HỌC\"",
+   "moc": "22:02 – 24:20",
+   "link": "https://www.youtube.com/watch?v=n35R35yICD8&t=1322s",
+   "tomTat": "Khán giả kể sức khoẻ cải thiện và mẹ 92 tuổi xét nghiệm \"không còn mỡ máu\" sau khi bổ sung vi chất."
+  },
+  {
+   "ma": "0120-KG03",
+   "tieuDe": "TIN VUI SAU BẢY NĂM CHỜ ĐỢI",
+   "moc": "24:20 – 25:41",
+   "link": "https://www.youtube.com/watch?v=n35R35yICD8&t=1460s",
+   "tomTat": "Khán giả kể em dâu có thai sau 7 năm, con gái 5 tuổi bị bạch biến đang bổ sung vi chất."
+  },
+  {
+   "ma": "0120-KG04",
+   "tieuDe": "BÀ NGOẠI MỚI CÓ CHÁU THỨ HAI",
+   "moc": "25:41 – 28:24",
+   "link": "https://www.youtube.com/watch?v=n35R35yICD8&t=1541s",
+   "tomTat": "Khán giả kể từng mất tiếng 8 tháng, nói lại sau 24 ngày uống vi chất; con gái có thai lần hai sau 4 tháng bổ sung."
+  },
+  {
+   "ma": "0120-KG05",
+   "tieuDe": "LỜI NHẮN TỪ ĐÀI LOAN",
+   "moc": "28:24 – 29:44",
+   "link": "https://www.youtube.com/watch?v=n35R35yICD8&t=1704s",
+   "tomTat": "Một khán giả làm nghề thẩm mỹ ở Đài Loan chia sẻ kiến thức dinh dưỡng cho khách hàng và mong có phụ đề tiếng Trung."
+  },
+  {
+   "ma": "0120-KG06",
+   "tieuDe": "NGƯỜI CHỒNG TRỞ VỀ TỪ CƠN NGUY KỊCH VÌ DỊ ỨNG",
+   "moc": "29:44 – 32:01",
+   "link": "https://www.youtube.com/watch?v=n35R35yICD8&t=1784s",
+   "tomTat": "Khán giả kể chồng dị ứng nặng, dùng corticoid và thuốc ức chế miễn dịch, đỡ 90% và đang giảm liều."
+  },
+  {
+   "ma": "0120-KG07",
+   "tieuDe": "TỪ ĐẾM HƠI THỞ ĐẾN SÓNG NÃO",
+   "moc": "32:01 – 33:26",
+   "link": "https://www.youtube.com/watch?v=n35R35yICD8&t=1921s",
+   "tomTat": "Khán giả hay đau đầu, đang dùng thuốc chống trầm cảm, đã học thiền đếm hơi thở và mong chương trình làm thêm về sóng não."
+  },
+  {
+   "ma": "0121-HD01",
+   "tieuDe": "Câu hỏi của bạn học sinh lớp 7: thở thế nào để học tốt?",
+   "moc": "52:26 – 1:18:18",
+   "link": "https://www.youtube.com/watch?v=hkP4Heyobuc&t=3146s",
+   "tomTat": "Bác sĩ trả lời học sinh lớp 7 về các kiểu thở phục vụ học tập."
+  },
+  {
+   "ma": "0121-HD02",
+   "tieuDe": "Thở ra bằng mũi hay bằng miệng?",
+   "moc": "3:12:20 – 3:14:59",
+   "link": "https://www.youtube.com/watch?v=hkP4Heyobuc&t=11540s",
+   "tomTat": "Mẹo thở ra qua kẽ răng để điều tiết hơi thở cho đều."
+  },
+  {
+   "ma": "0121-KG01",
+   "tieuDe": "Cô giáo và ngôi trường của sự chú tâm",
+   "moc": "40:38 – 44:22",
+   "link": "https://www.youtube.com/watch?v=hkP4Heyobuc&t=2438s",
+   "tomTat": "Một cô giáo kể kỷ niệm ngôi trường thực hành lối sống chú tâm."
+  },
+  {
+   "ma": "0121-KG02",
+   "tieuDe": "Căn phòng giải phương trình Maxwell",
+   "moc": "44:22 – 44:50",
+   "link": "https://www.youtube.com/watch?v=hkP4Heyobuc&t=2662s",
+   "tomTat": "Khán giả liên hệ bài giảng hơi thở với chuyện căn phòng giải phương trình Maxwell."
+  },
+  {
+   "ma": "0121-KG03",
+   "tieuDe": "\"Như một người bị thôi miên\"",
+   "moc": "48:23 – 51:58",
+   "link": "https://www.youtube.com/watch?v=hkP4Heyobuc&t=2903s",
+   "tomTat": "Khán giả kể việc theo dõi kênh và thay đổi lối sống của hai vợ chồng."
+  },
+  {
+   "ma": "0121-KG04",
+   "tieuDe": "Lá thư của một khán giả mất ngủ kinh niên",
+   "moc": "1:49:46 – 1:52:54",
+   "link": "https://www.youtube.com/watch?v=hkP4Heyobuc&t=6586s",
+   "tomTat": "Thư một khán giả mất ngủ, lo âu kể nghịch lý càng thiền càng loạn."
+  },
+  {
+   "ma": "0122-KG01",
+   "tieuDe": "BA BÌNH LUẬN: TỪ NƯỚC ĐỨC, NGƯỜI MẸ ĐI XE BUÝT VÀ HAI NGƯỜI CHỊ",
+   "moc": "14:36 – 22:10",
+   "link": "https://www.youtube.com/watch?v=h02dE-4RZvo&t=876s",
+   "tomTat": "Ba khán giả (đã viết tắt tên) kể trải nghiệm bổ sung bảy vi chất cho bản thân và gia đình."
+  },
+  {
+   "ma": "0122-KG02",
+   "tieuDe": "NĂM BÌNH LUẬN: QUẦY THUỐC, LỜI ĐỀ NGHỊ VÀ NHỮNG LỜI NHẮN TỪ XA",
+   "moc": "22:12 – 29:56",
+   "link": "https://www.youtube.com/watch?v=h02dE-4RZvo&t=1332s",
+   "tomTat": "Năm khán giả kể chuyện mua vi chất ở quầy thuốc, đề nghị chương trình nêu tên sản phẩm, và gửi lời cảm ơn."
+  },
+  {
+   "ma": "0123-HD01",
+   "tieuDe": "Người nhà ung thư dạ dày không ăn được – có nên bổ sung vi chất?",
+   "moc": "34:09–49:22",
+   "link": "https://www.youtube.com/watch?v=eDKrU5DtOig&t=2049s",
+   "tomTat": "Bác sĩ trả lời câu hỏi về bổ sung vi chất cho người nhà bị ung thư dạ dày đã cắt 3/4 dạ dày."
+  },
+  {
+   "ma": "0123-HD02",
+   "tieuDe": "\"Con không muốn cao thêm\": chiều cao, di truyền và giấc ngủ",
+   "moc": "39:27–1:06:51",
+   "link": "https://www.youtube.com/watch?v=eDKrU5DtOig&t=2367s",
+   "tomTat": "Bác sĩ trả lời một bạn học sinh lo mình quá cao, nói về các yếu tố quyết định chiều cao."
+  },
+  {
+   "ma": "0123-KG01",
+   "tieuDe": "Hồi sinh sau bệnh vôi hoá não – thư của khán giả N.Đ.",
+   "moc": "29:06–32:32",
+   "link": "https://www.youtube.com/watch?v=eDKrU5DtOig&t=1746s",
+   "tomTat": "Một khán giả kể hành trình hồi phục sức khoẻ và lời cảm ơn gửi chương trình."
+  },
+  {
+   "ma": "0123-KG02",
+   "tieuDe": "16 năm phì đại tiền liệt tuyến và \"ma trận quảng cáo\"",
+   "moc": "32:32–34:09",
+   "link": "https://www.youtube.com/watch?v=eDKrU5DtOig&t=1952s",
+   "tomTat": "Một khán giả mắc phì đại tiền liệt tuyến 16 năm kể chuyện bị lừa bởi sản phẩm quảng cáo."
+  },
+  {
+   "ma": "0123-KG03",
+   "tieuDe": "\"Bác sĩ Phúc có phải là một vị thiền sư?\"",
+   "moc": "35:48–39:27",
+   "link": "https://www.youtube.com/watch?v=eDKrU5DtOig&t=2148s",
+   "tomTat": "Một khán giả đặt câu hỏi vì sao bác sĩ Phúc có kiến thức rộng như một thiền sư."
+  },
+  {
+   "ma": "0124-HD01",
+   "tieuDe": "Vitamin D: uống mãi sao không lên?",
+   "moc": "19:34–57:01",
+   "link": "https://www.youtube.com/watch?v=v_xHmAzrym4&t=1174s",
+   "tomTat": "Bác sĩ giải thích vì sao vitamin D của con một khán giả không tăng dù đã bổ sung."
+  },
+  {
+   "ma": "0124-HD02",
+   "tieuDe": "Vitamin B1 và B3: đọc đúng tên trên nhãn",
+   "moc": "21:04–1:16:35",
+   "link": "https://www.youtube.com/watch?v=v_xHmAzrym4&t=1264s",
+   "tomTat": "Bác sĩ giải thích các dạng vitamin B1 và hai tên gọi của vitamin B3."
+  },
+  {
+   "ma": "0124-KG01",
+   "tieuDe": "Lời cảm ơn của một khán giả trẻ 35 tuổi",
+   "moc": "22:42–23:45",
+   "link": "https://www.youtube.com/watch?v=v_xHmAzrym4&t=1362s",
+   "tomTat": "Một khán giả trẻ cảm ơn bác sĩ và chia sẻ cảm hứng sống chậm, biết ơn sức khoẻ."
+  },
+  {
+   "ma": "0124-KG02",
+   "tieuDe": "Hai mẹ con giảm cân nhờ nhịn ăn gián đoạn",
+   "moc": "23:45–26:13",
+   "link": "https://www.youtube.com/watch?v=v_xHmAzrym4&t=1425s",
+   "tomTat": "Một khán giả kể hai mẹ con giảm cân, khoẻ hơn khi nhịn ăn gián đoạn và bổ sung vi chất."
+  },
+  {
+   "ma": "0124-KG03",
+   "tieuDe": "Duyên lành: người bố 81 tuổi và hơi thở",
+   "moc": "26:13–28:57",
+   "link": "https://www.youtube.com/watch?v=v_xHmAzrym4&t=1573s",
+   "tomTat": "Một khán giả kể chuyện chăm bố 81 tuổi và cảm nhận về chủ đề hơi thở."
+  },
+  {
+   "ma": "0125-HD01",
+   "tieuDe": "Thoát vị hoành mắc phải, thoát vị khe thực quản và trào ngược",
+   "moc": "1:07:13 – 1:17:13",
+   "link": "https://www.youtube.com/watch?v=iCpHsdjk0Qw&t=4033s",
+   "tomTat": "Giải đáp về thoát vị hoành mắc phải và trào ngược dạ dày – thực quản."
+  },
+  {
+   "ma": "0125-KG01",
+   "tieuDe": "Bảy dòng tâm sự của khán giả",
+   "moc": "38:52 – 49:07",
+   "link": "https://www.youtube.com/watch?v=iCpHsdjk0Qw&t=2332s",
+   "tomTat": "Bảy bình luận khán giả gửi về chương trình số 125."
+  },
+  {
+   "ma": "0126-HD01",
+   "tieuDe": "Tri thức phải học cả đời – bác sĩ trả lời khán giả",
+   "moc": "1:11:22–1:15:45",
+   "link": "https://www.youtube.com/watch?v=nfNvuW2lQkI&t=4282s",
+   "tomTat": "Bác sĩ trả lời các bình luận và nói về vai trò của tri thức với sức khoẻ."
+  },
+  {
+   "ma": "0126-KG01",
+   "tieuDe": "Năm bình luận gửi về chương trình",
+   "moc": "1:01:37–1:11:22",
+   "link": "https://www.youtube.com/watch?v=nfNvuW2lQkI&t=3697s",
+   "tomTat": "Năm khán giả chia sẻ trải nghiệm sức khoẻ và lời cảm ơn gửi chương trình."
+  },
+  {
+   "ma": "0127-HD01",
+   "tieuDe": "TUYẾN SKENE VÀ TUYẾN TIỀN LIỆT: 10% VIÊM THẬT, 90% \"GIẢ VIÊM\"?",
+   "moc": "48:02 – 52:11",
+   "link": "https://www.youtube.com/watch?v=cI74O0zS5QI&t=2882s",
+   "tomTat": "Bác sĩ trả lời khán giả nữ đau buốt bụng dưới đỡ sau khi tập các động tác sàn chậu; cho rằng 90% \"viêm\" là giả viêm do thiếu vi chất, tổn thương cơ, thần kinh."
+  },
+  {
+   "ma": "0127-HD02",
+   "tieuDe": "NƯỚC TIỂU SẪM MÀU VÀ SỦI BỌT: SINH LÝ HAY BỆNH LÝ?",
+   "moc": "56:13 – 1:08:36",
+   "link": "https://www.youtube.com/watch?v=cI74O0zS5QI&t=3373s",
+   "tomTat": "Bác sĩ giải thích phần lớn nước tiểu vàng đậm, sủi bọt là sinh lý (uống ít nước, thực phẩm, vitamin nhóm B, tia tiểu mạnh) và liệt kê các nguyên nhân bệnh lý cần loại trừ."
+  },
+  {
+   "ma": "0127-HD03",
+   "tieuDe": "XUẤT TINH NGƯỢC VÀ BA BIẾN CHỨNG SAU MỔ TIỀN LIỆT TUYẾN",
+   "moc": "1:08:36 – 1:10:19",
+   "link": "https://www.youtube.com/watch?v=cI74O0zS5QI&t=4116s",
+   "tomTat": "Bác sĩ nêu ba biến chứng đáng ngại sau mổ tiền liệt tuyến (tiểu không tự chủ, liệt dương, xuất tinh ngược) và cho rằng bổ sung vi chất cộng tập luyện có thể \"hết sạch\"."
+  },
+  {
+   "ma": "0127-HD04",
+   "tieuDe": "HẸP MẠCH VÀNH \"KHÔNG CÒN HẸP\": CÂU HỎI VÀ CÂU TRẢ LỜI",
+   "moc": "1:10:19 – 1:18:54",
+   "link": "https://www.youtube.com/watch?v=cI74O0zS5QI&t=4219s",
+   "tomTat": "Khán giả 56 tuổi hẹp mạch vành 60 – 70% chụp lại thấy không hẹp, hỏi có phải uống thuốc nữa không; bác sĩ cho rằng vi chất có thể làm hết hẹp và khuyên yên tâm theo bác sĩ tim mạch."
+  },
+  {
+   "ma": "0127-HD05",
+   "tieuDe": "BỔ SUNG CANXI CÓ GÂY XƠ VỮA VÀ SỎI?",
+   "moc": "1:13:24 – 1:17:30",
+   "link": "https://www.youtube.com/watch?v=cI74O0zS5QI&t=4404s",
+   "tomTat": "Bác sĩ cho rằng thiếu vi chất (canxi, magie, D3, kẽm) mới là nguyên nhân gây xơ vữa, sỏi; dùng hình ảnh kẽm là \"cảnh sát\", magie – canxi là \"vợ chồng\"."
+  },
+  {
+   "ma": "0127-KG01",
+   "tieuDe": "TÁM BÌNH LUẬN – \"NHỮNG CÂU CHUYỆN CỔ TÍCH GIỮA ĐỜI THỰC\"",
+   "moc": "28:58 – 44:51",
+   "link": "https://www.youtube.com/watch?v=cI74O0zS5QI&t=1738s",
+   "tomTat": "Tám khán giả kể trải nghiệm cải thiện sức khoẻ sau khi bổ sung vi chất, thay đổi ăn uống; kèm hai câu hỏi về tuyến Skene và hẹp mạch vành."
+  },
+  {
+   "ma": "0127-KG02",
+   "tieuDe": "LỜI CẢM ƠN SAU SỐ 124",
+   "moc": "1:21:37 – 1:23:53",
+   "link": "https://www.youtube.com/watch?v=cI74O0zS5QI&t=4897s",
+   "tomTat": "Khán giả có hồ sơ được nhận xét ở số 124 cảm ơn bác sĩ và biên tập viên vì bản nhận xét chạm đến cuộc đời mình."
+  },
+  {
+   "ma": "0128-HD01",
+   "tieuDe": "CANXI CỦA NGƯỜI LỚN CÓ DÙNG CHO TRẺ EM ĐƯỢC KHÔNG?",
+   "moc": "1:11:13 – 1:17:11",
+   "link": "https://www.youtube.com/watch?v=FWayrdg-jdk&t=4273s",
+   "tomTat": "Học sinh lớp 8 hỏi về canxi người lớn; bác sĩ phân tích theo thành phần, tá dược và dạng bào chế theo tuổi."
+  },
+  {
+   "ma": "0128-KG01",
+   "tieuDe": "NĂM BÌNH LUẬN: CANXI CHO HỌC SINH, NGÓN TAY CÒ SÚNG, VITAMIN NHÓM B",
+   "moc": "43:24 – 49:27",
+   "link": "https://www.youtube.com/watch?v=FWayrdg-jdk&t=2604s",
+   "tomTat": "Năm khán giả (đã viết tắt tên) kể trải nghiệm bổ sung vi chất và đặt câu hỏi."
+  },
+  {
+   "ma": "0128-KG02",
+   "tieuDe": "BA LÁ THƯ: CÂU HỎI ĐẦU TƯ, \"SỐNG LẠI\" VÀ BẢNG KÊ EXCEL CỦA NGƯỜI 55 TUỔI",
+   "moc": "49:27 – 57:09",
+   "link": "https://www.youtube.com/watch?v=FWayrdg-jdk&t=2967s",
+   "tomTat": "Khán giả Th. hỏi bài toán tránh lừa đảo đầu tư; khán giả V.H. và một khán giả 55 tuổi kể hành trình bổ sung vi chất."
+  },
+  {
+   "ma": "0128-KG03",
+   "tieuDe": "THƯ CỦA MỘT NGƯỜI MẸ: \"VIÊN THUỐC CỦA NHẬN THỨC\"",
+   "moc": "57:09 – 1:04:29",
+   "link": "https://www.youtube.com/watch?v=FWayrdg-jdk&t=3429s",
+   "tomTat": "Khán giả P.H. kể hành trình một năm của gia đình với viêm xoang, viêm mũi dị ứng và quyết định không phẫu thuật."
+  },
+  {
+   "ma": "0129-HD01",
+   "tieuDe": "Đọc nhãn canxi: khẩu phần, phần trăm, hợp chất và nguyên tố",
+   "moc": "2:00:05–2:05:36",
+   "link": "https://www.youtube.com/watch?v=hidyLQgR-ro&t=7205s",
+   "tomTat": "Bác sĩ giải thích serving size, % nhu cầu và cách phân biệt hợp chất với nguyên tố trên nhãn."
+  },
+  {
+   "ma": "0129-HD02",
+   "tieuDe": "Bốn năm đi khám và những tiếng nói phản bác vi chất",
+   "moc": "1:05:46–2:07:30",
+   "link": "https://www.youtube.com/watch?v=hidyLQgR-ro&t=3946s",
+   "tomTat": "Một kỹ sư 39 tuổi kể 4 năm khám nhiều nơi; bác sĩ khuyên xem lại cách bổ sung."
+  },
+  {
+   "ma": "0129-KG01",
+   "tieuDe": "Ở tuổi 53, giảm 15 kg sau một năm",
+   "moc": "1:00:02–1:02:01",
+   "link": "https://www.youtube.com/watch?v=hidyLQgR-ro&t=3602s",
+   "tomTat": "Một khán giả 53 tuổi kể giảm từ 86 xuống 71 kg sau 12 tháng thay đổi lối sống."
+  },
+  {
+   "ma": "0129-KG02",
+   "tieuDe": "Đứa con mổ tim lúc bốn tháng tuổi",
+   "moc": "1:02:01–1:03:15",
+   "link": "https://www.youtube.com/watch?v=hidyLQgR-ro&t=3721s",
+   "tomTat": "Một phụ huynh kể hai con khoẻ lên sau hơn một năm theo hướng dẫn của bác sĩ."
+  },
+  {
+   "ma": "0129-KG03",
+   "tieuDe": "Thạc sĩ hoá học và vẻ đẹp của tri thức",
+   "moc": "1:07:06–1:10:38",
+   "link": "https://www.youtube.com/watch?v=hidyLQgR-ro&t=4026s",
+   "tomTat": "Một thạc sĩ hoá học chia sẻ cảm xúc khi thấy hoá học gắn với sức khoẻ."
+  },
+  {
+   "ma": "0129-KG04",
+   "tieuDe": "Ngọn lửa nhiệt huyết trong giờ khám",
+   "moc": "1:10:38–1:14:13",
+   "link": "https://www.youtube.com/watch?v=hidyLQgR-ro&t=4238s",
+   "tomTat": "Một người bệnh cũ gửi lời động viên bác sĩ giữ vững nhiệt huyết."
+  },
+  {
+   "ma": "0130-HD01",
+   "tieuDe": "Thuốc giảm đau làm phù mặt – dấu hiệu của corticoid?",
+   "moc": "1:23:52–1:24:40",
+   "link": "https://www.youtube.com/watch?v=ZBdLvCEav4o&t=5032s",
+   "tomTat": "Bác sĩ cho rằng thuốc xương khớp gây phù mặt, tích nước nhiều khả năng có corticoid."
+  },
+  {
+   "ma": "0130-HD02",
+   "tieuDe": "Viêm họng, trào ngược, hút xoang và corticoid",
+   "moc": "1:28:40–1:33:01",
+   "link": "https://www.youtube.com/watch?v=ZBdLvCEav4o&t=5320s",
+   "tomTat": "Bác sĩ trả lời khán giả về viêm họng, trào ngược, hôi miệng, viêm xoang mạn và việc dùng corticoid kéo dài."
+  },
+  {
+   "ma": "0130-KG01",
+   "tieuDe": "Thư khán giả K.L. – sau hồ sơ số 125",
+   "moc": "1:06:53–1:10:19",
+   "link": "https://www.youtube.com/watch?v=ZBdLvCEav4o&t=4013s",
+   "tomTat": "Khán giả từng được phân tích hồ sơ ở số 125 kể đã chọn được sản phẩm phù hợp và bổ sung bệnh nền ung thư vú tam âm."
+  },
+  {
+   "ma": "0130-KG02",
+   "tieuDe": "Người bán vé số và gói magie oxit",
+   "moc": "1:10:19–1:11:41",
+   "link": "https://www.youtube.com/watch?v=ZBdLvCEav4o&t=4219s",
+   "tomTat": "Một người bán vé số tự học qua chương trình và mua magie oxit giúp một khách hàng."
+  },
+  {
+   "ma": "0130-KG03",
+   "tieuDe": "Ba mươi tuổi và tiểu đường type 2",
+   "moc": "1:11:41–1:12:39",
+   "link": "https://www.youtube.com/watch?v=ZBdLvCEav4o&t=4301s",
+   "tomTat": "Khán giả 30 tuổi kể đã cải thiện tiểu đường type 2 sau khi thay đổi lối sống, bổ sung vi chất."
+  },
+  {
+   "ma": "0130-KG04",
+   "tieuDe": "Người mẹ 64 tuổi và những cơn đau như giòi bò",
+   "moc": "1:12:39–1:16:27",
+   "link": "https://www.youtube.com/watch?v=ZBdLvCEav4o&t=4359s",
+   "tomTat": "Người con kể mẹ 64 tuổi đau xương khớp, mất ngủ kéo dài, đỡ nhiều sau một tháng bổ sung vi chất."
+  },
+  {
+   "ma": "0130-KG05",
+   "tieuDe": "Bốn mươi năm viêm xoang",
+   "moc": "1:16:27–1:17:26",
+   "link": "https://www.youtube.com/watch?v=ZBdLvCEav4o&t=4587s",
+   "tomTat": "Khán giả viêm xoang mạn hơn 40 năm kể đã đỡ viêm xoang, ngủ được sau khi áp dụng chương trình."
+  },
+  {
+   "ma": "0130-KG06",
+   "tieuDe": "Ba thế hệ cùng bổ sung vi chất",
+   "moc": "1:17:26–1:20:11",
+   "link": "https://www.youtube.com/watch?v=ZBdLvCEav4o&t=4646s",
+   "tomTat": "Một gia đình ba thế hệ cùng áp dụng kiến thức của chương trình, người mẹ 88 tuổi đỡ đau."
+  },
+  {
+   "ma": "0131-KG01",
+   "tieuDe": "Chín bình luận của khán giả",
+   "moc": "40:12 – 1:02:27",
+   "link": "https://www.youtube.com/watch?v=zPMAZzk5840&t=2412s",
+   "tomTat": "Chín bình luận trong và ngoài nước kể trải nghiệm sau khi theo dõi kênh và bổ sung vi chất (đã ẩn danh)."
+  },
+  {
+   "ma": "0132-HD01",
+   "tieuDe": "Trầm cảm tuổi học trò – trả lời bạn A.N.",
+   "moc": "1:54:00 – 1:56:00",
+   "link": "https://www.youtube.com/watch?v=lBKtncuS0yY&t=6840s",
+   "tomTat": "Bác sĩ khuyên một học sinh lớp 10 về trầm cảm và lối sống."
+  },
+  {
+   "ma": "0132-KG01",
+   "tieuDe": "Lá thư từ nước Pháp",
+   "moc": "1:21:25 – 1:23:00",
+   "link": "https://www.youtube.com/watch?v=lBKtncuS0yY&t=4885s",
+   "tomTat": "Thư cảm ơn của một nữ kiều bào Pháp gửi chương trình."
+  },
+  {
+   "ma": "0132-KG02",
+   "tieuDe": "Những đồng nghiệp áo blouse trắng",
+   "moc": "1:24:00 – 1:26:00",
+   "link": "https://www.youtube.com/watch?v=lBKtncuS0yY&t=5040s",
+   "tomTat": "Bình luận của các bác sĩ và dược sĩ gửi về chương trình."
+  },
+  {
+   "ma": "0133-HD01",
+   "tieuDe": "Thuận tay trái có nên uống vitamin \"quay trái\"?",
+   "moc": "1:18:10 – 2:18:23",
+   "link": "https://www.youtube.com/watch?v=-ZFkrC79LNM&t=4690s",
+   "tomTat": "Khán giả N.Hn. hỏi người thuận tay trái có nên uống vitamin đồng phân quay trái; bác sĩ giải thích tính bất đối (chiral)."
+  },
+  {
+   "ma": "0133-KG01",
+   "tieuDe": "Thư bà L.T., 65 tuổi – \"như chết đuối vớ được cọc\"",
+   "moc": "1:04:14 – 1:05:37",
+   "link": "https://www.youtube.com/watch?v=-ZFkrC79LNM&t=3854s",
+   "tomTat": "Một phụ nữ 65 tuổi kể nhiều năm mang \"siêu thị bệnh\", sau khi học và bổ sung vi chất thấy cải thiện nhiều."
+  },
+  {
+   "ma": "0133-KG02",
+   "tieuDe": "Bác T.H., 65 tuổi, sau tai biến",
+   "moc": "1:05:37 – 1:06:04",
+   "link": "https://www.youtube.com/watch?v=-ZFkrC79LNM&t=3937s",
+   "tomTat": "Khán giả 65 tuổi bị tai biến để lại di chứng, theo dõi kênh hai năm, kể đỡ nhiều bệnh sau khi bổ sung vi chất."
+  },
+  {
+   "ma": "0133-KG03",
+   "tieuDe": "Người mẹ gốc nông thôn và cả nhà cùng chuyển biến",
+   "moc": "1:06:04 – 1:08:46",
+   "link": "https://www.youtube.com/watch?v=-ZFkrC79LNM&t=3964s",
+   "tomTat": "Một phụ nữ học vấn không cao tự học qua kênh, cả mấy mẹ con cùng bổ sung vi chất và thấy chuyển biến tích cực."
+  },
+  {
+   "ma": "0133-KG04",
+   "tieuDe": "Chị P.T.T., 37 tuổi, viêm cột sống dính khớp",
+   "moc": "1:14:11 – 1:15:09",
+   "link": "https://www.youtube.com/watch?v=-ZFkrC79LNM&t=4451s",
+   "tomTat": "Khán giả 37 tuổi bị viêm cột sống dính khớp kể đỡ đau, máu lắng giảm sau hơn một tháng bổ sung vi chất."
+  },
+  {
+   "ma": "0133-KG05",
+   "tieuDe": "Khán giả gần 70 tuổi và \"Vợ magie – chồng canxi\"",
+   "moc": "1:15:09 – 1:18:10",
+   "link": "https://www.youtube.com/watch?v=-ZFkrC79LNM&t=4509s",
+   "tomTat": "Khán giả gần 70 tuổi kể hết mất ngủ 30 năm, cải thiện tuyến giáp, xơ vữa, sỏi thận sau 6 tháng bổ sung vi chất."
+  },
+  {
+   "ma": "0134-HD01",
+   "tieuDe": "Vì sao khó mua pyridoxamine – dạng nào của vitamin B6",
+   "moc": "1:51:03 – 2:36:05",
+   "link": "https://www.youtube.com/watch?v=IG-tQtIk_HY&t=6663s",
+   "tomTat": "Khán giả ở nước ngoài hỏi vì sao không mua được vitamin B6 dạng pyridoxamine; bác sĩ giải thích và khuyên dùng P5P."
+  },
+  {
+   "ma": "0134-HD02",
+   "tieuDe": "Mất khứu giác ở người trẻ – khán giả kể, bác sĩ giải thích",
+   "moc": "1:48:38 – 2:40:41",
+   "link": "https://www.youtube.com/watch?v=IG-tQtIk_HY&t=6518s",
+   "tomTat": "Một người trẻ mất khứu giác đột ngột ngửi lại được sau vài tháng; bác sĩ giải thích vai trò của khứu giác."
+  },
+  {
+   "ma": "0134-KG01",
+   "tieuDe": "Mười bình luận đầu tháng Mười",
+   "moc": "1:27:16 – 1:55:32",
+   "link": "https://www.youtube.com/watch?v=IG-tQtIk_HY&t=5236s",
+   "tomTat": "Mười bình luận của khán giả trong và ngoài nước kể trải nghiệm sau khi theo dõi kênh (tên đã viết tắt)."
+  },
+  {
+   "ma": "0135-HD01",
+   "tieuDe": "Da vàng, mắt vàng – câu hỏi của chị N.T.",
+   "moc": "1:21:37 – 2:16:37",
+   "link": "https://www.youtube.com/watch?v=V-Qfwjo28Zg&t=4897s",
+   "tomTat": "Khán giả kể nhiều năm da vàng, hụt hơi, từng kiêng thực phẩm màu cam; bác sĩ giải thích bằng gốc tự do ở hồng cầu và gan."
+  },
+  {
+   "ma": "0135-HD02",
+   "tieuDe": "Vitamin D 50.000 IU: không sai nhưng chưa tối ưu",
+   "moc": "1:32:23 – 2:52:13",
+   "link": "https://www.youtube.com/watch?v=V-Qfwjo28Zg&t=5543s",
+   "tomTat": "Khán giả ở nước ngoài hỏi về vitamin D liều cao theo tuần, theo tháng; bác sĩ nêu thang 25(OH)D của mình và khuyên dò liều, uống hằng ngày."
+  },
+  {
+   "ma": "0135-KG01",
+   "tieuDe": "Mười bình luận của khán giả số 135",
+   "moc": "1:10:35 – 1:34:57",
+   "link": "https://www.youtube.com/watch?v=V-Qfwjo28Zg&t=4235s",
+   "tomTat": "Mười bình luận (đã ẩn danh) từ học sinh, điều dưỡng, dược sĩ, thầy giáo, cô giáo mầm non ở nước ngoài và nhiều người bệnh kể trải nghiệm."
+  },
+  {
+   "ma": "0136-HD01",
+   "tieuDe": "Bác 61 tuổi hỏi: B12, kẽm, sắt đều tăng thì sao?",
+   "moc": "1:26:12 – 2:36:49",
+   "link": "https://www.youtube.com/watch?v=B_2DeIxww6s&t=5172s",
+   "tomTat": "Khán giả 61 tuổi kể B12, kẽm dư, ferritin gấp 3 lần, bị bác sĩ bệnh viện phê bình; bác sĩ Phúc phân biệt xét nghiệm phòng bệnh và chữa bệnh."
+  },
+  {
+   "ma": "0136-HD02",
+   "tieuDe": "Khán giả 44 tuổi hỏi: vì sao teo cơ, sụt cân mà mỡ bụng và HbA1c vẫn tăng?",
+   "moc": "1:31:28 – 4:59:31",
+   "link": "https://www.youtube.com/watch?v=B_2DeIxww6s&t=5488s",
+   "tomTat": "Nhịn ăn 15 giờ, lao động nặng, ăn thiếu đạm – chất béo dẫn tới teo cơ; estrogen giảm, cortisol tăng làm mỡ bụng tăng."
+  },
+  {
+   "ma": "0136-KG01",
+   "tieuDe": "Mười bình luận mùa thu",
+   "moc": "1:09:38 – 1:38:39",
+   "link": "https://www.youtube.com/watch?v=B_2DeIxww6s&t=4178s",
+   "tomTat": "Mười bình luận của khán giả trong và ngoài nước: cô giáo toán nghỉ hưu, dược sĩ, con gái bà mẹ nông dân, kỹ sư, khán giả 33, 44, 61 tuổi (tên đã viết tắt)."
+  },
+  {
+   "ma": "0137-HD01",
+   "tieuDe": "Bệnh Crohn: có dừng được thuốc ức chế miễn dịch?",
+   "moc": "1:47:49 – 2:36:52",
+   "link": "https://www.youtube.com/watch?v=s2cOsPTA_Ek&t=6469s",
+   "tomTat": "Khán giả Crohn hỏi về dừng thuốc ức chế miễn dịch; bác sĩ khuyên không tự dừng, bàn với bác sĩ điều trị."
+  },
+  {
+   "ma": "0137-KG01",
+   "tieuDe": "Kiều bào ở Đức và căn bệnh thiếu máu bẩm sinh",
+   "moc": "1:32:37 – 1:34:29",
+   "link": "https://www.youtube.com/watch?v=s2cOsPTA_Ek&t=5557s",
+   "tomTat": "Khán giả kiều bào ở Đức chia sẻ trải nghiệm bổ sung vi chất và mong chương trình nói thêm về tan máu bẩm sinh."
+  },
+  {
+   "ma": "0137-KG02",
+   "tieuDe": "Hơn mười năm không dám đi máy bay về quê",
+   "moc": "1:34:54 – 1:36:06",
+   "link": "https://www.youtube.com/watch?v=s2cOsPTA_Ek&t=5694s",
+   "tomTat": "Khán giả hết say máy bay nặng sau khi bổ sung canxi, magie và có thể về quê sau hơn mười năm."
+  },
+  {
+   "ma": "0137-KG03",
+   "tieuDe": "Câu chuyện ở quầy thuốc",
+   "moc": "1:37:49 – 1:39:02",
+   "link": "https://www.youtube.com/watch?v=s2cOsPTA_Ek&t=5869s",
+   "tomTat": "Khán giả kể bị dược sĩ cảnh báo khi mua canxi, magie và bày tỏ niềm tin vào chương trình."
+  },
+  {
+   "ma": "0137-KG04",
+   "tieuDe": "Một người mẹ và hai con sau khi bổ sung vi chất",
+   "moc": "1:39:02 – 1:41:05",
+   "link": "https://www.youtube.com/watch?v=s2cOsPTA_Ek&t=5942s",
+   "tomTat": "Một người mẹ kể cả bản thân và hai con cải thiện nhiều vấn đề sức khỏe sau bổ sung vi chất."
+  },
+  {
+   "ma": "0137-KG05",
+   "tieuDe": "Ở tuổi 69 bơi qua hồ dài 900 mét",
+   "moc": "1:41:30 – 1:42:34",
+   "link": "https://www.youtube.com/watch?v=s2cOsPTA_Ek&t=6090s",
+   "tomTat": "Khán giả 69 tuổi bơi qua hồ 900 m sau gần hai năm thay đổi lối sống và bổ sung vi chất."
+  },
+  {
+   "ma": "0137-KG06",
+   "tieuDe": "Tuổi 48: mất ngủ, tiền mãn kinh và bộ vi chất tự chọn",
+   "moc": "1:43:56 – 1:45:46",
+   "link": "https://www.youtube.com/watch?v=s2cOsPTA_Ek&t=6236s",
+   "tomTat": "Khán giả tiền mãn kinh kể chi tiết bộ vi chất tự bổ sung và sự thay đổi giấc ngủ, kinh nguyệt."
+  },
+  {
+   "ma": "0137-KG07",
+   "tieuDe": "Chỉ số mỡ máu đẹp và chuyện bỏ thuốc huyết áp",
+   "moc": "1:46:11 – 1:47:49",
+   "link": "https://www.youtube.com/watch?v=s2cOsPTA_Ek&t=6371s",
+   "tomTat": "Khán giả kể chỉ số mỡ máu cải thiện và đã bỏ thuốc huyết áp – cần kèm cảnh báo không tự ngừng thuốc."
+  },
+  {
+   "ma": "0138-HD01",
+   "tieuDe": "Nồi áp suất 115°C có khử được lectin không?",
+   "moc": "1:12:59 – 1:14:32; 1:43:20 – 1:49:56",
+   "link": "https://www.youtube.com/watch?v=94hTe-MX_ko&t=4379s",
+   "tomTat": "Hỏi đáp về nồi áp suất 115°C và cách khử lectin trong bếp."
+  },
+  {
+   "ma": "0138-HD02",
+   "tieuDe": "Vì sao uống vitamin nhóm B dạng hoạt động lại xót ruột, mau đói?",
+   "moc": "1:22:30 – 1:23:22; 2:22:49 – 2:25:50",
+   "link": "https://www.youtube.com/watch?v=94hTe-MX_ko&t=4950s",
+   "tomTat": "Hỏi đáp về cảm giác xót ruột, mau đói khi uống vitamin nhóm B dạng hoạt động."
+  },
+  {
+   "ma": "0138-HD03",
+   "tieuDe": "Vì sao cùng bổ sung mà vợ thấy hiệu quả, chồng chưa?",
+   "moc": "2:25:50 – 2:27:50",
+   "link": "https://www.youtube.com/watch?v=94hTe-MX_ko&t=8750s",
+   "tomTat": "Hỏi đáp về khác biệt đáp ứng khi hai vợ chồng cùng bổ sung vi chất."
+  },
+  {
+   "ma": "0138-KG01",
+   "tieuDe": "Người Việt ở Đức dịch từng thuật ngữ để nghe chương trình",
+   "moc": "1:06:08 – 1:08:07",
+   "link": "https://www.youtube.com/watch?v=94hTe-MX_ko&t=3968s",
+   "tomTat": "Bình luận của khán giả người Việt ở Đức về hành trình nghe hiểu kiến thức y khoa bằng tiếng Việt."
+  },
+  {
+   "ma": "0138-KG02",
+   "tieuDe": "Mười lăm năm trầm cảm và ánh sáng cuối đường hầm",
+   "moc": "1:17:55 – 1:20:41",
+   "link": "https://www.youtube.com/watch?v=94hTe-MX_ko&t=4675s",
+   "tomTat": "Bình luận của khán giả từng trầm cảm 15 năm chia sẻ hành trình tự học và thay đổi lối sống."
+  },
+  {
+   "ma": "0139-HD01",
+   "tieuDe": "KHÁN GIẢ NHÍ 8 TUỔI: VÌ SAO CỔ HỌNG CỨ NGỨA, HÚNG HẮNG?",
+   "moc": "1:27:02 – 1:30:37; 2:04:03 – 2:11:43",
+   "link": "https://www.youtube.com/watch?v=JBULob_tc4w&t=5222s",
+   "tomTat": "Ba nguyên nhân hay gặp: trào ngược thanh quản (ít ợ chua), chảy dịch mũi sau do viêm mũi dị ứng, không khí khô của phòng điều hoà và thở bằng miệng; hướng khắc phục từ ăn uống, môi trường."
+  },
+  {
+   "ma": "0139-HD02",
+   "tieuDe": "VÌ SAO MÙA THU BUỒN? – \"NGƯỜI BUỒN CẢNH CÓ VUI ĐÂU BAO GIỜ\" VÀ SEROTONIN ĐƯỜNG RUỘT",
+   "moc": "2:11:43 – 2:14:19",
+   "link": "https://www.youtube.com/watch?v=JBULob_tc4w&t=7903s",
+   "tomTat": "Trả lời khán giả: nỗi buồn mùa thu một phần do hoàn cảnh, một phần do vi khuẩn đường ruột thay đổi theo mùa ảnh hưởng sản xuất serotonin."
+  },
+  {
+   "ma": "0139-HD03",
+   "tieuDe": "MAGIE OROTAT CÓ PHÙ HỢP? – TRẢ LỜI MỘT BÁC SĨ SẢN PHỤ KHOA",
+   "moc": "2:30:00 – 2:31:40; 2:44:45 – 2:45:25",
+   "link": "https://www.youtube.com/watch?v=JBULob_tc4w&t=9000s",
+   "tomTat": "Magie orotat là magie hữu cơ được cho là tốt cho tim mạch; cần xem hàm lượng ghi là nguyên tố hay hợp chất, chia liều trong ngày và tự trải nghiệm hiệu quả."
+  },
+  {
+   "ma": "0139-HD04",
+   "tieuDe": "THOÁT VỊ ĐĨA ĐỆM: CÓ CẦN GLUCOSAMIN, COLLAGEN?",
+   "moc": "2:45:25 – 2:55:31",
+   "link": "https://www.youtube.com/watch?v=JBULob_tc4w&t=9925s",
+   "tomTat": "Vòng xơ collagen yếu là điều kiện cần, ngoại lực là điều kiện đủ; glucosamin hỗ trợ sụn khớp chứ không phải đĩa đệm; collagen uống vào chỉ là nguyên liệu axit amin."
+  },
+  {
+   "ma": "0139-HD05",
+   "tieuDe": "TRẺ EM CÓ DÙNG CHUNG VI CHẤT VỚI NGƯỜI LỚN ĐƯỢC KHÔNG?",
+   "moc": "2:54:59 – 2:59:55",
+   "link": "https://www.youtube.com/watch?v=JBULob_tc4w&t=10499s",
+   "tomTat": "Trẻ không phải người lớn thu nhỏ; dùng chung được nếu sản phẩm đơn chất và quản lý được tổng liều; tránh sản phẩm phức hợp gây cộng dồn (ví dụ kẽm) hoặc chứa thành phần trẻ không cần (Q10)."
+  },
+  {
+   "ma": "0139-HD06",
+   "tieuDe": "VITAMIN D \"80\" – ĐƠN VỊ NÀO? VÌ SAO KHÔNG NÊN \"LÊN VOI XUỐNG CHÓ\"",
+   "moc": "2:59:33 – 3:06:29",
+   "link": "https://www.youtube.com/watch?v=JBULob_tc4w&t=10773s",
+   "tomTat": "Phải ghi đơn vị (ng/mL hay nmol/L, chia 2,5); các ngưỡng \"vô gia cư – nghèo – cận nghèo – lý tưởng\"; liều nhỏ đều đặn để giữ nồng độ ổn định thay vì liều cao cách quãng."
+  },
+  {
+   "ma": "0139-HD07",
+   "tieuDe": "VẪN MỆT SAU KHI BỔ SUNG: TINH THẦN, GỐC TỰ DO VÀ CHUỖI NĂNG LƯỢNG TẾ BÀO",
+   "moc": "3:06:01 – 3:10:06",
+   "link": "https://www.youtube.com/watch?v=JBULob_tc4w&t=11161s",
+   "tomTat": "Căng thẳng tâm lý tiêu tốn magie, vi chất và NAD+; chỉ một khâu tắc là chuỗi năng lượng dừng; cần \"AQ\" một chút, sống nhẹ nhàng, rồi mới tính sản phẩm hỗ trợ ti thể."
+  },
+  {
+   "ma": "0139-KG01",
+   "tieuDe": "THƯ CỦA MỘT KIỀU BÀO TẠI CANADA: MÙA THU LÁ PHONG VÀ BẢY VI CHẤT",
+   "moc": "1:31:04 – 1:34:07",
+   "link": "https://www.youtube.com/watch?v=JBULob_tc4w&t=5464s",
+   "tomTat": "Khán giả nữ tại Canada đối chiếu thông tin với khuyến cáo y tế Canada, tham khảo bác sĩ gia đình, lưu ý cân đối tổng nguồn vi chất để không vượt ngưỡng."
+  },
+  {
+   "ma": "0139-KG02",
+   "tieuDe": "BỐN BÌNH LUẬN: TIỂU ĐƯỜNG – XOANG, LO ÂU – MẤT NGỦ, TUỔI 48 VÀ CON TỰ KỶ, KIỀU BÀO TẠI ĐỨC",
+   "moc": "1:34:07 – 1:39:22",
+   "link": "https://www.youtube.com/watch?v=JBULob_tc4w&t=5647s",
+   "tomTat": "Bốn lời kể thay đổi sức khoẻ sau bổ sung vi chất; khán giả tại Đức thuyết phục chồng đi xét nghiệm trước, phát hiện thiếu D3, K2, magie."
+  },
+  {
+   "ma": "0139-KG03",
+   "tieuDe": "KIỀU BÀO TẠI PHÁP: KIỆT SỨC, THOÁT VỊ ĐĨA ĐỆM VÀ NĂM CÂU HỎI",
+   "moc": "1:39:22 – 1:44:37",
+   "link": "https://www.youtube.com/watch?v=JBULob_tc4w&t=5962s",
+   "tomTat": "Khán giả nữ khoảng 40 tuổi kiệt sức sau căng thẳng công việc, thoát vị đĩa đệm; hỏi năm câu: phục hồi năng lượng, glucosamin – collagen, nhóm một – nhóm hai, vi chất cho trẻ, vitamin D."
+  },
+  {
+   "ma": "0139-KG04",
+   "tieuDe": "BÌNH LUẬN CỦA MỘT BÁC SĨ SẢN PHỤ KHOA HƠN 40 NĂM KINH NGHIỆM",
+   "moc": "1:44:37 – 1:46:28",
+   "link": "https://www.youtube.com/watch?v=JBULob_tc4w&t=6277s",
+   "tomTat": "Một bác sĩ sản phụ khoa 66 tuổi ghi chép, nghe lại chương trình, bổ sung vi chất cho gia đình và hỏi về magie orotat."
+  },
+  {
+   "ma": "0139-KG05",
+   "tieuDe": "LÁ THƯ VỀ NGƯỜI ANH TRAI UNG THƯ GAN",
+   "moc": "1:45:57 – 1:52:38",
+   "link": "https://www.youtube.com/watch?v=JBULob_tc4w&t=6357s",
+   "tomTat": "Khán giả nữ kể kết quả sau một năm bổ sung vi chất và hoàn cảnh người anh ung thư gan giai đoạn cuối, tắc mật phải dẫn lưu, hỏi còn cách nào chữa trị."
+  },
+  {
+   "ma": "0140-HD01",
+   "tieuDe": "Chồng viêm gan B đang dùng thuốc kháng virus, con gái cồn cào khi mới bổ sung – bài học “Một bữa no”",
+   "moc": "2:34:07 – 2:37:59",
+   "link": "https://www.youtube.com/watch?v=NLwPTAnvQpY&t=9247s",
+   "tomTat": "Trả lời chị Đ.H.: người đang điều trị viêm gan B vẫn cần dinh dưỡng nền tảng (suy gan thì phải gặp bác sĩ điều chỉnh); cảm giác cồn cào khi mới uống vitamin và cách bổ sung từ từ."
+  },
+  {
+   "ma": "0140-HD02",
+   "tieuDe": "Nhân vú BI-RADS 3 và nỗi sợ “ăn cái này thì bị cái kia”",
+   "moc": "2:40:08 – 2:41:15",
+   "link": "https://www.youtube.com/watch?v=NLwPTAnvQpY&t=9608s",
+   "tomTat": "Bác sĩ giải thích BI-RADS 2 – 3 là tổn thương cần theo dõi định kỳ, và cảnh báo các video AI giả giọng tung tin “thực phẩm tuyệt đối không được ăn”."
+  },
+  {
+   "ma": "0140-HD03",
+   "tieuDe": "Lipase tăng ở người phụ nữ 37 tuổi: trục tuỵ – ruột và một cơ thể “đang thiếu cơ”",
+   "moc": "2:53:56 – 3:00:09",
+   "link": "https://www.youtube.com/watch?v=NLwPTAnvQpY&t=10436s",
+   "tomTat": "Phân tích trường hợp chị Đ.T.V.: BMI cận gầy, vòng cánh tay, vòng đùi nhỏ gợi ý thiếu cơ, hấp thu kém; giả thuyết trục tuỵ – ruột và lời khuyên điều chỉnh ăn uống."
+  },
+  {
+   "ma": "0140-HD04",
+   "tieuDe": "Hội chứng thận hư: “Không được tự ý bỏ thuốc” – và chuyện omega-3",
+   "moc": "3:21:34 – 3:28:24",
+   "link": "https://www.youtube.com/watch?v=NLwPTAnvQpY&t=12094s",
+   "tomTat": "Trả lời anh N.T.: ba nhóm thuốc là hợp lý, không tự ý bỏ thuốc; mọi điều chỉnh vi chất và thuốc phải phối hợp với bác sĩ thận, dựa trên xét nghiệm theo dõi."
+  },
+  {
+   "ma": "0140-KG01",
+   "tieuDe": "Viên thuốc kiến thức được nhân lên: cô giáo, chị bán gạo và người bác sĩ",
+   "moc": "2:09:52 – 2:13:08",
+   "link": "https://www.youtube.com/watch?v=NLwPTAnvQpY&t=7792s",
+   "tomTat": "Bác sĩ cảm ơn khán giả và nói về “viên thuốc kiến thức” được lan toả qua cô giáo, chị bán gạo, người bác sĩ đeo tai nghe theo dõi chương trình."
+  },
+  {
+   "ma": "0140-KG02",
+   "tieuDe": "Người mẹ thuyết phục người con bác sĩ – và hai xuất phát điểm khác nhau",
+   "moc": "2:13:08 – 2:14:59",
+   "link": "https://www.youtube.com/watch?v=NLwPTAnvQpY&t=7988s",
+   "tomTat": "Phản hồi bình luận của bác kiều bào Mỹ; bác sĩ phân biệt: bác sĩ điều trị chữa khi bệnh đã hình thành, chương trình tập trung vào ăn uống và lối sống khi chưa thành bệnh."
+  },
+  {
+   "ma": "0140-KG03",
+   "tieuDe": "Hai lá thư: người nhân viên văn phòng và cô giáo khối D tuổi 47",
+   "moc": "1:48:31 – 1:51:47",
+   "link": "https://www.youtube.com/watch?v=NLwPTAnvQpY&t=6511s",
+   "tomTat": "Bình luận của một nhân viên văn phòng yêu thích chuyên mục “Sức khoẻ của bạn” và một cô giáo 47 tuổi học lại kiến thức tự nhiên qua chương trình."
+  },
+  {
+   "ma": "0141-HD01",
+   "tieuDe": "Hỏi đáp: vì sao hiệu thuốc hướng dẫn ít viên magie hơn nhãn ghi?",
+   "moc": "1:22:28–1:23:58; 2:41:51–2:43:35",
+   "link": "https://www.youtube.com/watch?v=vHRAykrRjhk&t=4948s",
+   "tomTat": "Câu hỏi về chênh lệch giữa hướng dẫn của hiệu thuốc và nhãn sản phẩm magie, cùng lời giải thích của bác sĩ."
+  },
+  {
+   "ma": "0141-HD02",
+   "tieuDe": "Hỏi đáp: ở chung cư cao tầng có hại cho sức khoẻ không?",
+   "moc": "1:19:13–1:20:13; 1:58:37–2:00:11",
+   "link": "https://www.youtube.com/watch?v=vHRAykrRjhk&t=4753s",
+   "tomTat": "Câu hỏi về ảnh hưởng của việc chuyển lên sống ở chung cư cao tầng và lời giải đáp của bác sĩ."
+  },
+  {
+   "ma": "0141-HD03",
+   "tieuDe": "Hỏi đáp: đổi sang magie hữu cơ thì đi ngoài phân sống, phân xanh – vì sao?",
+   "moc": "1:35:43–1:36:35; 3:36:22–3:42:35",
+   "link": "https://www.youtube.com/watch?v=vHRAykrRjhk&t=5743s",
+   "tomTat": "Vì sao dùng magie hữu cơ có thể gây phân sống, phân xanh: nhu động ruột và dịch mật chưa kịp chuyển hoá."
+  },
+  {
+   "ma": "0141-KG01",
+   "tieuDe": "Bình luận: ngoại tâm thu thất từ 45% còn 3%",
+   "moc": "1:05:55–1:07:12; 2:40:17–2:41:11",
+   "link": "https://www.youtube.com/watch?v=vHRAykrRjhk&t=3955s",
+   "tomTat": "Bình luận của khán giả có ngoại tâm thu thất giảm từ 45% xuống 3% và lời nhắc tiếp tục theo dõi của bác sĩ."
+  },
+  {
+   "ma": "0141-KG02",
+   "tieuDe": "Trăn trở của một dược sĩ tuyến cơ sở",
+   "moc": "1:08:08–1:09:31; 1:10:21–1:11:52",
+   "link": "https://www.youtube.com/watch?v=vHRAykrRjhk&t=4088s",
+   "tomTat": "Tâm sự của dược sĩ tuyến cơ sở về nghề, về việc bị coi thường và tinh thần kiên tâm làm việc đúng."
+  },
+  {
+   "ma": "0141-KG03",
+   "tieuDe": "Bình luận: sự lột xác toàn diện ở tuổi 63",
+   "moc": "1:27:03–1:30:55; 1:44:41–1:46:11",
+   "link": "https://www.youtube.com/watch?v=vHRAykrRjhk&t=5223s",
+   "tomTat": "Khán giả 63 tuổi kể hành trình từ “siêu thị bệnh” đến hồi phục khoảng 80% sau khi đổi lối sống và chọn đúng vi chất."
+  },
+  {
+   "ma": "0141-KG04",
+   "tieuDe": "Bình luận: gan nhiễm mỡ độ 3 ở tuổi 36",
+   "moc": "1:30:24–1:35:43; 1:35:43–1:37:29",
+   "link": "https://www.youtube.com/watch?v=vHRAykrRjhk&t=5424s",
+   "tomTat": "Khán giả 36 tuổi gan nhiễm mỡ độ 3 kể quá trình chọn vi chất, giảm 11 kg, hết gan nhiễm mỡ và hỏi về phân xanh khi dùng magie hữu cơ."
+  },
+  {
+   "ma": "0142-HD01",
+   "tieuDe": "Vì sao đã bổ sung vi chất mà vẫn tê tay chân?",
+   "moc": "1:15:01 – 1:20:53",
+   "link": "https://www.youtube.com/watch?v=CiFISNQaaBI&t=4501s",
+   "tomTat": "Tê tay chân phụ thuộc nhiều yếu tố (canxi, magie, vitamin D, đặc biệt nhóm B – B12 methyl ở tế bào chất, adenosyl ở ti thể); sản phẩm bảo quản kém mất tác dụng; bốn mức tổn thương phân tử – tế bào – cơ quan – toàn thân."
+  },
+  {
+   "ma": "0142-HD02",
+   "tieuDe": "Hỏi về Omega 3 thế nào cho đúng? Câu hỏi của bác Việt kiều Canada",
+   "moc": "2:02:57 – 2:07:24",
+   "link": "https://www.youtube.com/watch?v=CiFISNQaaBI&t=7377s",
+   "tomTat": "Bác khán giả hỏi uống hai loại Omega 3 có được không nhưng không ghi hàm lượng; bác sĩ nhắc câu hỏi tối thiểu phải nêu mỗi loại có bao nhiêu mg EPA + DHA, kèm ảnh nhãn."
+  },
+  {
+   "ma": "0142-HD03",
+   "tieuDe": "Trả lời anh D.: đừng \"đẩy cho bằng được\" – bổ sung vi chất bằng cái đầu",
+   "moc": "4:30:58 – 4:39:13",
+   "link": "https://www.youtube.com/watch?v=CiFISNQaaBI&t=16258s",
+   "tomTat": "Người bệnh mạn tính nên bổ sung từ từ, đừng dồn dập đẩy chỉ số lên cao; phải biết mỗi dạng magie dùng để làm gì; người táo bón không hợp canxi cacbonat – \"mua thương hiệu chứ không mua bằng cái đầu\"."
+  },
+  {
+   "ma": "0142-KG01",
+   "tieuDe": "Người nhà ngành y phản biện sự hoài nghi",
+   "moc": "49:13 – 50:55",
+   "link": "https://www.youtube.com/watch?v=CiFISNQaaBI&t=2953s",
+   "tomTat": "Khán giả có con cháu làm ngành y kể chuyện bị gia đình hoài nghi khi bổ sung vi chất, rồi mong đồng nghiệp của bác sĩ cùng lan toả kiến thức."
+  },
+  {
+   "ma": "0142-KG02",
+   "tieuDe": "Kỹ sư hoá ở Pháp: \"tôi còn thấy hoa mắt\"",
+   "moc": "55:15 – 56:53",
+   "link": "https://www.youtube.com/watch?v=CiFISNQaaBI&t=3315s",
+   "tomTat": "Một kỹ sư hoá ở Pháp kể đã tự tìm các dạng hoạt tính của vitamin và hoạt chất; thừa nhận cách phân loại vi chất phức tạp ngay cả với người làm hoá."
+  },
+  {
+   "ma": "0142-KG03",
+   "tieuDe": "Bác sĩ T.: mong bác sĩ Phúc viết sách",
+   "moc": "59:20 – 1:00:36",
+   "link": "https://www.youtube.com/watch?v=CiFISNQaaBI&t=3560s",
+   "tomTat": "Một đồng nghiệp bác sĩ bày tỏ kính trọng, coi bác sĩ Phúc là người thầy và mong bác sĩ viết sách cho bác sĩ học, người dân đọc."
+  },
+  {
+   "ma": "0142-KG04",
+   "tieuDe": "Lá thư viết trong những giờ \"on\" và \"off\"",
+   "moc": "2:36:23 – 2:38:21",
+   "link": "https://www.youtube.com/watch?v=CiFISNQaaBI&t=9383s",
+   "tomTat": "Người bệnh Parkinson viết thư bằng bàn phím khi thuốc còn tác dụng và bằng giọng nói khi tay chân bị \"khoá\"; nhắc kỷ niệm sông Cà Lồ – nơi gắn với tuổi thơ bác sĩ."
+  }
+ ]
+}
