@@ -153,13 +153,13 @@
   var svg = el('svg', { role: 'img', 'aria-label': 'Ba cách viết một thuật ngữ toán học bằng tiếng Việt, Nhật và Trung' }, view);
   var CJK = '"Noto Serif CJK JP","Noto Serif JP","Noto Serif SC","Source Han Serif","Songti SC","SimSun",serif';
   el('style', {}, svg).textContent =
-    '.en{fill:#fff;font:700 52px Literata,Georgia,serif}.df{fill:#9fb2cf;font:500 24px "Be Vietnam Pro",sans-serif}' +
+    '.en{fill:#fff;font:700 52px "Noto Serif",Georgia,serif}.df{fill:#9fb2cf;font:500 24px "Be Vietnam Pro",sans-serif}' +
     '.card{fill:#132036;stroke:#2a3b5c;stroke-width:2}.card.dim{opacity:.28}.lg{font:700 20px "Be Vietnam Pro",sans-serif;letter-spacing:3px}' +
-    '.hz{fill:#fff;font-family:' + CJK + ';font-weight:700;text-anchor:middle}.vw{fill:#fff;font:700 64px Literata,Georgia,serif;text-anchor:middle}' +
+    '.hz{fill:#fff;font-family:' + CJK + ';font-weight:700;text-anchor:middle}.vw{fill:#fff;font:700 64px "Noto Serif",Georgia,serif;text-anchor:middle}' +
     '.rd{fill:#c9d6ea;font:500 24px "Be Vietnam Pro",sans-serif;text-anchor:middle}.gl{fill:#c9d6ea;font:500 22px "Be Vietnam Pro",sans-serif}.gl b,.glb{fill:#fff;font-weight:700}' +
     '.gh{font-family:' + CJK + ';font-weight:700;font-size:28px}.q{fill:#8fa3c4;font:italic 500 19px "Be Vietnam Pro",sans-serif;text-anchor:middle}' +
     '.nt{fill:#dbe5f3;font:500 23px "Be Vietnam Pro",sans-serif}.bd{font:700 22px "Be Vietnam Pro",sans-serif}.arr{fill:none;stroke-width:5;stroke-linecap:round}' +
-    '.ax{stroke:#3b5584;stroke-width:4}.yr{fill:#fff;font:700 30px Literata,Georgia,serif;text-anchor:middle}.ev{fill:#c9d6ea;font:500 21px "Be Vietnam Pro",sans-serif;text-anchor:middle}' +
+    '.ax{stroke:#3b5584;stroke-width:4}.yr{fill:#fff;font:700 30px "Noto Serif",Georgia,serif;text-anchor:middle}.ev{fill:#c9d6ea;font:500 21px "Be Vietnam Pro",sans-serif;text-anchor:middle}' +
     '.bar{rx:10}.bl{fill:#fff;font:600 24px "Be Vietnam Pro",sans-serif}.chip{cursor:pointer}.chip rect{fill:#0b1424;opacity:.55}.chip text{fill:#fff;font:500 19px "Be Vietnam Pro",sans-serif}.chip:hover rect{opacity:.9}' +
     '.say{cursor:pointer}.say:hover .gl,.say:hover .rd{fill:#fff}.say:hover .vw,.say:hover .hz{opacity:.85}.spk{fill:#8fa3c4;font:500 22px "Be Vietnam Pro",sans-serif}.pr{fill:#ffd166;font-style:italic}' +
     '.stamp{fill:#ff5a5a;font:700 26px "Be Vietnam Pro",sans-serif;text-anchor:middle}.x{stroke:#ff5a5a;stroke-width:10;stroke-linecap:round}' +

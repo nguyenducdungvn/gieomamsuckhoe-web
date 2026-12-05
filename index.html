@@ -12,13 +12,13 @@
 <meta property="og:url" content="https://gieomamsuckhoe.com/"><meta property="og:site_name" content="Gieo Mầm Sức Khỏe"><meta property="og:locale" content="vi_VN">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' rx='44' fill='%230F8A5F'/%3E%3Ccircle cx='100' cy='42' r='16' fill='%23fff'/%3E%3Cpath d='M64 34 Q80 62 100 82 Q120 62 136 34' fill='none' stroke='%23fff' stroke-width='15' stroke-linecap='round'/%3E%3Cpath d='M100 82 C100 112 94 138 100 170' fill='none' stroke='%23fff' stroke-width='13' stroke-linecap='round'/%3E%3Cpath transform='translate(100 97) scale(1.12)' d='M0 16 C-20 2 -16 -14 0 -6 C16 -14 20 2 0 16 Z' fill='%23F2A93B'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&family=Nunito:wght@800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="nha-chung/nha-chung.css">
 <style>
 /* VOICE: ấm, chậm – một người bạn mở cửa mời vào nhà.
    IDEA: căn phòng buổi sáng; mỗi đồ vật là một góc, bấm vào thì góc đó toả ra thành cả căn phòng.
    PICTURE: căn phòng SVG: cửa sổ (trời đổi theo giờ), ba chậu Thân–Tâm–Trí, kính hiển vi, tủ sơ cứu, ảnh gia đình, tivi, sổ tay, ly cà phê, cửa sang bếp.
-   COLOUR and TYPE: xanh mầm chủ đạo, tim cam nhấn, ba màu trụ; Nunito 900 + Be Vietnam Pro.
+   COLOUR and TYPE: xanh mầm chủ đạo, tim cam nhấn, ba màu trụ; Be Vietnam Pro (tiêu đề 800, thân 400) – phông làm cho tiếng Việt, dấu dựng sẵn không ghép.
    LAYOUT: dải ba nhà, tiêu đề + tờ lịch, căn phòng đầy dải, rồi danh sách góc, tuần này, bộ đếm, chân trang. */
 :root{color-scheme:light dark;
 --bg:light-dark(#F7F5EE,#0d1a15);--card:light-dark(#fff,#14241d);--ink:light-dark(#12302A,#e6f2ec);--mute:light-dark(#4f6b62,#9bb7ab);--line:light-dark(#dbe7df,#24443a);
@@ -30,11 +30,11 @@
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
 a{color:inherit}
 .band{padding:clamp(24px,4vw,56px) max(4vw,16px)}.wrap{max-width:1200px;margin:auto}
-h1,h2,h3{font-family:Nunito,"Be Vietnam Pro",sans-serif;font-weight:900;line-height:1.08;text-wrap:balance;margin:0 0 10px}
+h1,h2,h3{font-family:"Be Vietnam Pro",sans-serif;font-weight:800;line-height:1.08;text-wrap:balance;margin:0 0 10px}
 h1{font-size:clamp(32px,4.6vw,50px)}h2{font-size:clamp(28px,3.4vw,40px)}h3{font-size:20px}
 p{max-width:68ch;margin:0 0 12px}.mute{color:var(--mute)}.s{font-size:14px}
 .top{display:flex;align-items:center;gap:14px;padding:10px max(4vw,16px);flex-wrap:wrap;border-bottom:1px solid var(--line)}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:900 21px Nunito,"Be Vietnam Pro",sans-serif}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:900 21px "Be Vietnam Pro",sans-serif}
 .brand i{font-style:normal;color:var(--heart)}.brand svg{width:40px;height:40px}
 .top [data-nha=chuoi]{flex:1 1 440px}
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,380px);gap:20px;align-items:end}
@@ -53,7 +53,7 @@ p{max-width:68ch;margin:0 0 12px}.mute{color:var(--mute)}.s{font-size:14px}
 .week{display:grid;gap:18px;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
 @media(max-width:820px){.week{grid-template-columns:minmax(0,1fr)}}
 .series{background:var(--gm);color:#fff;border-radius:24px;padding:24px}
-.series h2{color:#fff}.ep{display:flex;gap:14px;padding:9px 0;border-top:1px solid #ffffff33}.ep b{font:900 20px Nunito;min-width:3.6em;white-space:nowrap}
+.series h2{color:#fff}.ep{display:flex;gap:14px;padding:9px 0;border-top:1px solid #ffffff33}.ep b{font:900 20px "Be Vietnam Pro";min-width:3.6em;white-space:nowrap}
 .days{list-style:none;padding:0;margin:0;display:grid;gap:8px}
 .days li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px;display:grid;grid-template-columns:5.4em minmax(0,1fr);gap:10px}
 .days b{white-space:nowrap}.dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--c);margin-right:6px}
@@ -86,10 +86,10 @@ footer a{display:block;text-decoration:none;padding:3px 0;color:var(--mute)}
 @media(max-width:820px){.ghim{grid-template-columns:minmax(0,1fr)}}
 .ghim .tag{display:inline-flex;align-items:center;gap:6px;background:#0F8A5F;color:#fff;font-weight:700;font-size:13px;border-radius:99px;padding:4px 12px;margin-bottom:10px}
 .ghim h2 em{font-style:normal;color:var(--gm)}
-.ghim .motto{font:900 clamp(19px,2.2vw,24px)/1.3 Nunito,"Be Vietnam Pro",sans-serif;color:var(--gm);margin:6px 0 12px}
+.ghim .motto{font:900 clamp(19px,2.2vw,24px)/1.3 "Be Vietnam Pro",sans-serif;color:var(--gm);margin:6px 0 12px}
 .ghim .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
 .ghim .stats div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px;text-align:center}
-.ghim .stats b{display:block;font:900 26px Nunito,sans-serif;color:var(--gm)}.ghim .stats span{font-size:13px;color:var(--mute)}
+.ghim .stats b{display:block;font:900 26px "Be Vietnam Pro",sans-serif;color:var(--gm)}.ghim .stats span{font-size:13px;color:var(--mute)}
 .ghim .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
 .ghim .btns a{min-height:44px;display:inline-flex;align-items:center;padding:0 18px;border-radius:99px;font-weight:700;text-decoration:none;background:#0F8A5F;color:#fff}
 .ghim .btns a.ghost{background:transparent;color:var(--gm);border:1.5px solid #0F8A5F}
@@ -124,7 +124,7 @@ cafe:{tieuDe:'Mời Dũng một ly cà phê',loi:'Trang và các ứng dụng mi
 <g transform="translate(60 50)"><rect id="sky" width="280" height="220" rx="14" fill="#cfe9f4"/><circle id="sun" cx="200" cy="120" r="40" fill="#F2A93B"/><path d="M0 172 q70 -40 140 -10 t140 -18 v76 h-280z" fill="#3DBE8B" opacity=".75"/><rect width="280" height="220" rx="14" fill="none" stroke="#fff" stroke-width="12"/><line x1="140" y1="0" x2="140" y2="220" stroke="#fff" stroke-width="10"/><line x1="0" y1="110" x2="280" y2="110" stroke="#fff" stroke-width="10"/><rect x="-14" y="216" width="308" height="16" rx="6" fill="#fff"/></g>
 <!-- tờ lịch -->
 <g class="obj" tabindex="0" role="button" aria-label="Tờ lịch – ngày âm dương, ngày lễ" data-mo="lich" transform="translate(372 60)">
-<rect class="hl" x="-10" y="-10" width="110" height="140" rx="12" fill="#F2A93B" opacity=".25"/><rect width="90" height="118" rx="8" fill="#fff" stroke="#d8d1c2" stroke-width="2"/><rect width="90" height="30" rx="8" fill="#c0392b"/><text id="lichSo" x="45" y="88" text-anchor="middle" font-family="Nunito" font-weight="900" font-size="46" fill="#12302A">1</text><text id="lichAm" x="45" y="110" text-anchor="middle" font-size="12" fill="#5b6b63">âm</text>
+<rect class="hl" x="-10" y="-10" width="110" height="140" rx="12" fill="#F2A93B" opacity=".25"/><rect width="90" height="118" rx="8" fill="#fff" stroke="#d8d1c2" stroke-width="2"/><rect width="90" height="30" rx="8" fill="#c0392b"/><text id="lichSo" x="45" y="88" text-anchor="middle" font-family="'Be Vietnam Pro',sans-serif" font-weight="900" font-size="46" fill="#12302A">1</text><text id="lichAm" x="45" y="110" text-anchor="middle" font-size="12" fill="#5b6b63">âm</text>
 <g class="lb" transform="translate(45 148)"><rect x="-38" y="-16" width="76" height="26" rx="13"/><text text-anchor="middle" y="2">Lịch</text></g></g>
 <!-- tủ sơ cứu -->
 <g class="obj" tabindex="0" role="button" aria-label="Tủ sơ cứu – an toàn trong nhà" data-mo="an-toan" transform="translate(500 64)">
@@ -170,7 +170,7 @@ cafe:{tieuDe:'Mời Dũng một ly cà phê',loi:'Trang và các ứng dụng mi
 <rect class="hl" x="-10" y="-10" width="340" height="104" rx="24" fill="#0F8A5F" opacity=".18"/>
 <rect width="320" height="84" rx="18" fill="#0F8A5F"/><rect x="4" y="4" width="312" height="76" rx="15" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="2"/>
 <image href="mam-hieu/logo.svg" x="12" y="10" width="64" height="64"/>
-<text x="90" y="40" font-family="Nunito,'Be Vietnam Pro',sans-serif" font-weight="900" font-size="30" fill="#fff">Mầm Hiểu</text>
+<text x="90" y="40" font-family="'Be Vietnam Pro',sans-serif" font-weight="900" font-size="30" fill="#fff">Mầm Hiểu</text>
 <text x="91" y="64" font-family="'Be Vietnam Pro',sans-serif" font-weight="600" font-size="14" fill="#FFE3B0">Viên thuốc tốt nhất là hiểu biết</text>
 <g transform="translate(160 0)"><circle r="8" fill="#c0392b" stroke="#fff" stroke-width="2.5"/><circle cx="-2.5" cy="-2.5" r="2.2" fill="#fff" opacity=".7"/></g>
 </g></a>

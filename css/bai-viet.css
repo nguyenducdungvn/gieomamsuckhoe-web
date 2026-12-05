@@ -3,7 +3,7 @@
 :root{
   --paper:#f6f4ee; --card:#ffffff; --ink:#1a2a22; --muted:#5d6b63; --line:#e2e0d6;
   --forest:#0f6a4b; --leaf:#19c08a; --sun:#f2a516; --night:#13233b; --wash:#eaf3ee;
-  --display:"Literata", Georgia, "Times New Roman", serif;
+  --display:"Noto Serif", Georgia, "Times New Roman", serif;
   --body:"Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   color-scheme:light;
 }
