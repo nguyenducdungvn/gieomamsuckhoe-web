@@ -1329,8 +1329,104 @@ SIMS.push({
     return () => { stop(); cv.stop(); };
   }
 });
+/* ================= Bản 10: năm cấp độ, ba tuyến chống gốc tự do, pellagra ================= */
+SIMS.push({
+  id: 'capdo', dim: '2D', cat: 'Cách nhìn bệnh', title: 'Bệnh đi từ phân tử lên thể trạng: chặn ở đâu thì dễ nhất',
+  sub: 'Kéo số năm một rối loạn kéo dài. Bật hoặc tắt việc điều chỉnh ăn uống, lối sống và bổ sung đúng chỗ thiếu. Xem rối loạn leo qua bốn tầng phân tử, tế bào, cơ quan, thể trạng, và ở mỗi tầng ai là người xử lý chính.',
+  y: ['Bác sĩ chia bệnh thành các cấp: phân tử (chưa có bệnh, khám chưa thấy), tế bào (bệnh manh nha, “con mắt thần” siêu âm, CT, xét nghiệm còn lờ mờ), cơ quan (gan, thận, tim… lúc này xét nghiệm và chụp chiếu đã thấy, thường đã muộn), rồi thể trạng (ốm yếu thấy rõ) (0140).', 'Ý chính của số 140: phần lớn điều trị ngoài kia ở cấp cơ quan; chương trình chọn đi “từ dưới lên”, sửa ăn uống, lối sống để chặn từ cấp phân tử. Khi đã tổn thương cơ quan thì phải theo bác sĩ, theo thuốc, ăn uống chỉ hỗ trợ.', 'Ghi chú biên tập: tốc độ tiến triển trong mô phỏng là minh hoạ, mỗi bệnh, mỗi người mỗi khác. Mô phỏng không dùng để tự chẩn đoán hay bỏ thuốc.'],
+  build(root, P) {
+    root.innerHTML = `<div class="simctl">${H.range('cy', 'Rối loạn kéo dài', 0, 30, 1, 6, 'năm')}${H.toggle('cl', 'Điều chỉnh ăn uống, lối sống từ sớm', false)}${H.toggle('cv', 'Bổ sung đúng chỗ thiếu (theo xét nghiệm)', false)}</div><div class="simread" id="crd"></div><div class="simview" id="cvw"></div>`;
+    const cv = H.canvas(root.querySelector('#cvw'), W => W < 560 ? 1.05 : .5, 330, 500), ctx = cv.ctx, yrs = H.bindRange(root, 'cy', 'năm');
+    const L = [['Phân tử', 'Khám, xét nghiệm thường chưa thấy gì; người mệt, ngủ kém, “uống đủ thứ” mà không ra bệnh.', 'Chính bạn: ăn uống, ngủ, vận động'], ['Tế bào', 'Bệnh manh nha; siêu âm, CT, xét nghiệm còn lờ mờ.', 'Bạn + bổ sung đúng chỗ thiếu, khám định kỳ'], ['Cơ quan', 'Gan, thận, tim, phổi… đã tổn thương; xét nghiệm và chụp chiếu thấy rõ.', 'Bác sĩ và thuốc là chính; ăn uống để hỗ trợ'], ['Thể trạng', 'Ốm yếu thấy rõ ở dáng người, sức lực.', 'Bác sĩ, bệnh viện; giữ chất lượng sống']];
+    let shown = 0, t = 0; const dots = Array.from({ length: 70 }, () => ({ x: Math.random(), y: Math.random(), v: .2 + Math.random() * .6 }));
+    const stop = H.anim(dt => {
+      const { W, H: Hh } = cv; ctx.clearRect(0, 0, W, Hh); t += dt;
+      const lf = root.querySelector('#cl').checked, vi = root.querySelector('#cv').checked;
+      const rate = .16 * (lf ? .35 : 1) * (vi ? .75 : 1), lvl = H.clamp(yrs() * rate, 0, 3.99);
+      shown += (lvl - shown) * Math.min(1, dt * 3);
+      const nar = W < 560, x0 = 16, w = nar ? W - 32 : W * .58, bh = (Hh - 60) / 4, y0 = 30;
+      H.text(ctx, '↑ Từ trên xuống: chữa khi đã tới cơ quan', x0, 18, P.mute, 12, 600);
+      for (let i = 0; i < 4; i++) {
+        const y = y0 + (3 - i) * bh, on = shown >= i, part = H.clamp(shown - i, 0, 1);
+        H.rrect(ctx, x0, y + 4, w, bh - 8, 10); ctx.fillStyle = i < 2 ? P.g2 : P.o2; ctx.fill(); ctx.strokeStyle = P.line; ctx.stroke();
+        ctx.save(); H.rrect(ctx, x0, y + 4, w, bh - 8, 10); ctx.clip(); ctx.fillStyle = i < 2 ? 'rgba(242,169,59,.35)' : 'rgba(208,60,60,.35)'; ctx.fillRect(x0, y + 4, w * part, bh - 8);
+        dots.forEach((d, k) => { if (k % 4 !== i) return; const xx = x0 + ((d.x + t * d.v * .05) % 1) * w * part, yy = y + 8 + d.y * (bh - 16); ctx.fillStyle = i < 2 ? P.o : P.r; ctx.beginPath(); ctx.arc(xx, yy, 2.4, 0, 7); ctx.fill(); }); ctx.restore();
+        H.text(ctx, (i + 1) + '. ' + L[i][0], x0 + 12, y + bh / 2 + 5, P.ink, nar ? 14 : 16, 700);
+        H.text(ctx, on ? (part >= 1 ? 'đã tới' : 'đang lan tới') : 'chưa tới', x0 + w - 10, y + bh / 2 + 5, on ? (i < 2 ? P.o : P.r) : P.mute, 12, 600, 'right');
+        if (!nar) { H.text(ctx, L[i][2], x0 + w + 14, y + bh / 2 - 4, P.ink, 12, 600); H.text(ctx, i < 2 ? 'đảo ngược được nhiều' : 'khó quay lại hẳn', x0 + w + 14, y + bh / 2 + 13, P.mute, 11, 500); }
+      }
+      H.arrow(ctx, x0 + w * .5, Hh - 8, x0 + w * .5, Hh - 26, P.g, 2.5); H.text(ctx, 'Từ dưới lên: chặn ở phân tử', x0 + w * .5 + 10, Hh - 10, P.g, 12, 700);
+      const k = Math.floor(lvl);
+      root.querySelector('#crd').innerHTML = `<b>Đang ở tầng ${k + 1}: ${L[k][0]}.</b> ${L[k][1]} <br>Ai xử lý chính: <b>${L[k][2]}</b>.${lf ? '' : ' Thử bật “Điều chỉnh ăn uống, lối sống” để thấy rối loạn leo chậm hẳn.'}`;
+    });
+    return stop;
+  }
+});
+
+SIMS.push({
+  id: 'goctudo', dim: '2D', cat: 'Năng lượng tế bào', title: 'Ba tuyến chống gốc tự do: chặn, cứu hộ, sửa chữa',
+  sub: 'Tăng hoặc giảm nguồn sinh gốc tự do (ti thể làm việc, tia UV, “vốc thuốc”, căng thẳng). Bật từng tuyến phòng thủ để xem màng tế bào và ADN bị “đốt” nhiều hay ít.',
+  y: ['Gốc tự do là phân tử mất một electron trong cặp “kẹp đôi”, đi cướp electron của màng, đạm, ADN, gây “đám cháy” lan truyền (0140). Ti thể là nơi sinh nhiều gốc tự do nhất.', 'Tuyến một chặn trực tiếp: glutathione (GSH), vitamin E trong màng, vitamin C trong dịch. Tuyến hai là hậu cần, cứu hộ: Q10, ALA, NADPH, NAC giúp tái tạo tuyến một. Tuyến ba sửa chữa: SOD, catalase, GPx, PARP sửa ADN (0140).', 'Ghi chú biên tập: đây là hình ảnh ẩn dụ của bác sĩ được vẽ thành mô phỏng; con số trong mô phỏng không phải số đo thật. Uống chất chống oxy hoá liều cao không thay được việc giảm nguồn sinh gốc tự do (0139).'],
+  build(root, P) {
+    root.innerHTML = `<div class="simctl">${H.range('gs', 'Nguồn sinh gốc tự do', 1, 10, 1, 5, '')}${H.toggle('g1', 'Tuyến 1: GSH, vitamin E, vitamin C', true)}${H.toggle('g2', 'Tuyến 2: Q10, ALA, NADPH, NAC (tái tạo tuyến 1)', true)}${H.toggle('g3', 'Tuyến 3: SOD, catalase, GPx, PARP (sửa chữa)', true)}</div><div class="simread" id="grd"></div><div class="simview" id="gvw"></div>`;
+    const cv = H.canvas(root.querySelector('#gvw'), W => W < 560 ? 1 : .46, 320, 480), ctx = cv.ctx, src = H.bindRange(root, 'gs', '');
+    const R = []; let cap = 1, dmg = 0, acc = 0, hist = [];
+    const stop = H.anim(dt => {
+      const { W, H: Hh } = cv; ctx.clearRect(0, 0, W, Hh);
+      const t1 = root.querySelector('#g1').checked, t2 = root.querySelector('#g2').checked, t3 = root.querySelector('#g3').checked, s = src();
+      acc += dt * s * 6; while (acc > 1) { acc--; R.push({ x: 40 + Math.random() * 30, y: 40 + Math.random() * (Hh - 120), vx: 60 + Math.random() * 60, vy: (Math.random() - .5) * 60 }); }
+      const mx = W * .78, nar = W < 560;
+      ctx.fillStyle = P.o2; H.rrect(ctx, 14, 30, 90, Hh - 100, 12); ctx.fill(); H.text(ctx, 'Ti thể', 59, 52, P.o, 12, 700, 'center'); H.text(ctx, 'UV, thuốc,', 59, Hh - 92, P.mute, 11, 500, 'center'); H.text(ctx, 'căng thẳng', 59, Hh - 78, P.mute, 11, 500, 'center');
+      ctx.fillStyle = dmg > .5 ? 'rgba(208,60,60,.35)' : P.g2; ctx.fillRect(mx, 24, 26, Hh - 90); ctx.strokeStyle = P.g; ctx.lineWidth = 2; ctx.strokeRect(mx, 24, 26, Hh - 90);
+      H.text(ctx, 'Màng', mx + 13, 18, P.ink, 12, 700, 'center');
+      const zone = W * .45; ctx.strokeStyle = t1 ? P.g : P.line; ctx.setLineDash([6, 5]); ctx.beginPath(); ctx.moveTo(zone, 24); ctx.lineTo(zone, Hh - 66); ctx.stroke(); ctx.setLineDash([]);
+      H.text(ctx, t1 ? 'Tuyến 1 · sức chặn ' + Math.round(cap * 100) + '%' : 'Tuyến 1 tắt', zone, Hh - 50, t1 ? P.g : P.mute, 12, 700, 'center');
+      for (let i = R.length - 1; i >= 0; i--) { const r = R[i]; r.x += r.vx * dt; r.y += r.vy * dt; if (r.y < 30 || r.y > Hh - 70) r.vy *= -1;
+        if (t1 && !r.passed && r.x > zone) { r.passed = 1; if (Math.random() < cap * .9) { R.splice(i, 1); cap = Math.max(0, cap - .012); continue; } }
+        if (r.x > mx) { R.splice(i, 1); dmg = Math.min(1, dmg + .02); continue; }
+        ctx.fillStyle = P.r; ctx.beginPath(); ctx.arc(r.x, r.y, 4, 0, 7); ctx.fill(); ctx.fillStyle = P.panel; ctx.beginPath(); ctx.arc(r.x + 1.5, r.y - 1, 1.3, 0, 7); ctx.fill(); }
+      cap = Math.min(1, cap + dt * (t2 ? .25 : .03)); dmg = Math.max(0, dmg - dt * (t3 ? .12 : .01));
+      hist.push(dmg); if (hist.length > 240) hist.shift();
+      const cy = Hh - 34; H.text(ctx, 'Tổn thương màng, ADN theo thời gian', 14, cy - 4, P.mute, 11, 600);
+      ctx.strokeStyle = P.r; ctx.lineWidth = 2; ctx.beginPath(); hist.forEach((v, k) => { const xx = 14 + k / 240 * (W - 28), yy = Hh - 6 - v * 24; k ? ctx.lineTo(xx, yy) : ctx.moveTo(xx, yy); }); ctx.stroke();
+      const lv = dmg < .2 ? 'thấp' : dmg < .5 ? 'vừa' : 'cao';
+      root.querySelector('#grd').innerHTML = `Tổn thương hiện tại: <b>${lv}</b> (${Math.round(dmg * 100)}%). ${!t1 ? 'Không có tuyến 1, gần như mọi gốc tự do tới được màng.' : !t2 ? 'Thiếu tuyến 2, tuyến 1 bị “tiêu hao” dần mà không được nạp lại.' : !t3 ? 'Thiếu tuyến 3, vết cháy tích luỹ không được sửa.' : s > 7 ? 'Ba tuyến đủ cả nhưng nguồn sinh quá lớn: giảm nguồn (ngủ, bớt rượu, thuốc lá, nắng gắt) quan trọng hơn uống thêm.' : 'Ba tuyến cùng làm việc, nguồn vừa phải: tổn thương được giữ thấp.'}`;
+    });
+    return stop;
+  }
+});
+
+SIMS.push({
+  id: 'pellagra', dim: '2D', cat: 'Vi chất', title: 'Thiếu vitamin B3 và bộ ba da, ruột, trí nhớ (pellagra)',
+  sub: 'Chỉnh lượng niacin và tryptophan ăn vào so với nhu cầu. Mức NAD⁺ trong cơ thể đuổi theo lượng ăn vào như chú chó được dắt về chỗ người dắt. Mô thay mới nhanh (da, niêm mạc ruột) và não tiêu tốn nhiều năng lượng sẽ “kêu” trước.',
+  y: ['Bác sĩ kể năm lớp 3, lớp 4 từng da tay chân đỏ rộp, tiêu chảy gần 6 tháng, trí nhớ sa sút, da bọc xương, phải nghỉ học một năm, và gọi đó là một lần “từ cõi chết trở về” vì pellagra (0114).', 'Ông giải thích bằng phương trình cân bằng nội môi: cơ thể luôn kéo mức chất về điểm cân bằng; khi lượng vào thiếu kéo dài, điểm cân bằng tụt, các mô cần NAD⁺ nhiều nhất hỏng trước (0114).', 'Ghi chú biên tập: bộ ba viêm da, tiêu chảy, sa sút trí tuệ của pellagra là đúng y văn (thêm tử vong là “4D”). Pellagra được Casal mô tả năm 1735. Ngưỡng trong mô phỏng là minh hoạ.'],
+  build(root, P) {
+    root.innerHTML = `<div class="simctl">${H.range('pb', 'Niacin + tryptophan ăn vào', 10, 150, 5, 100, '% nhu cầu')}${H.toggle('pc', 'Ăn chủ yếu ngô không chế biến kiềm (niacin bị “khoá”)', false)}${H.toggle('pd', 'Tiêu chảy kéo dài (hấp thu kém)', false)}</div><div class="simread" id="prd"></div><div class="simview" id="pvw"></div>`;
+    const cv = H.canvas(root.querySelector('#pvw'), W => W < 560 ? 1 : .45, 320, 480), ctx = cv.ctx, inb = H.bindRange(root, 'pb', '% nhu cầu');
+    let x = 1, hist = [], tt = 0;
+    const org = [['Da', .62, 'đỏ, rộp chỗ hở nắng'], ['Ruột', .5, 'tiêu chảy kéo dài'], ['Não', .38, 'trí nhớ sa sút, lú lẫn']];
+    const stop = H.anim(dt => {
+      const { W, H: Hh } = cv; ctx.clearRect(0, 0, W, Hh); tt += dt;
+      const corn = root.querySelector('#pc').checked, dia = root.querySelector('#pd').checked;
+      const mu = H.clamp(inb() / 100 * (corn ? .45 : 1) * (dia ? .7 : 1), 0, 1.3);
+      x += .6 * (mu - x) * dt + (Math.random() - .5) * .02 * Math.sqrt(dt);
+      hist.push([x, mu]); if (hist.length > 300) hist.shift();
+      const nar = W < 560, cw = nar ? W - 28 : W * .55, ch = nar ? Hh * .5 : Hh - 60;
+      const pts = hist.map(([v], k) => [k, v]), mus = hist.map(([, m], k) => [k, m]);
+      H.chart(ctx, 40, 24, cw - 30, ch - 30, { pal: P, x0: 0, x1: 300, y0: 0, y1: 1.3, yt: [0, .5, 1], ylab: 'Mức NAD⁺ (1 = đủ)', lines: [{ d: mus, c: P.mute, w: 1.5, dash: [4, 4] }, { d: pts, c: P.g, w: 2.5 }], bands: org.map(([n, th]) => ({ lo: 0, hi: th, c: 'rgba(208,60,60,.06)' })) });
+      const ox = nar ? 20 : cw + 30, oy = nar ? ch + 20 : 30, gap = nar ? (W - 40) / 3 : (Hh - 70) / 3;
+      org.forEach(([n, th, s], i) => { const bad = x < th, px = nar ? ox + i * gap : ox, py = nar ? oy : oy + i * gap;
+        ctx.fillStyle = bad ? 'rgba(208,60,60,.18)' : P.g2; H.rrect(ctx, px, py, nar ? gap - 10 : W - ox - 16, nar ? Hh - oy - 14 : gap - 10, 10); ctx.fill();
+        H.text(ctx, n, px + 12, py + 22, bad ? P.r : P.g, 15, 700); H.text(ctx, bad ? s : 'ổn', px + 12, py + 42, P.ink, 12, 500);
+        H.text(ctx, 'hỏng khi < ' + Math.round(th * 100) + '%', px + 12, py + 60, P.mute, 11, 500); });
+      const bad = org.filter(([, th]) => x < th).map(o => o[0].toLowerCase());
+      root.querySelector('#prd').innerHTML = `Mức NAD⁺ hiện tại: <b>${Math.round(x * 100)}%</b>, đang kéo về ${Math.round(mu * 100)}%. ${bad.length ? 'Có dấu hiệu ở: <b>' + bad.join(', ') + '</b>.' : 'Chưa có dấu hiệu.'}${corn ? ' Ngô không chế biến kiềm giữ niacin ở dạng khó hấp thu: lý do pellagra từng thành dịch ở vùng ăn ngô.' : ''}`;
+    });
+    return stop;
+  }
+});
 /* ---------- gắn các bài Minh hoạ trong thư viện với mô phỏng ---------- */
-const CODES = {"trung": ["0025-TD05", "0042-LH01", "0042-MH01"], "nuoc": ["0009-MH01", "0006-MH01"], "hap": ["0103-MH02", "0103-MH01", "0103-MH03", "0026-MH01"], "domo": ["0068-MH02", "0068-MH01", "0061-MH01"], "lactose": ["0038-MH01"], "tho": ["0117-MH01", "0117-MH02", "0117-MH03", "0108-MH01"], "bacua": ["0134-MH01", "0105-MH01", "0141-MH04"], "than": ["0006-MH01", "0006-MH02", "0009-MH01", "0076-MH02", "0101-MH02"], "vitd": ["0075-MH01", "0075-MH02", "0078-MH01", "0079-MH02", "0090-MH01", "0093-MH02", "0094-MH03"], "canxi": ["0002-MH01", "0045-MH01", "0059-MH01", "0079-MH02", "0112-MH02"], "insulin": ["0032-MH01", "0032-MH02", "0060-MH01", "0092-MH01", "0095-MH02", "0134-MH02"], "tithe": ["0019-MH01", "0061-MH01", "0065-MH04", "0067-MH01", "0068-MH01", "0087-MH01", "0114-MH02", "0115-MH02", "0118-MH02", "0137-MH01", "0137-MH02", "0137-MH03", "0138-MH01", "0138-MH02", "0139-MH02", "0139-MH03", "0140-MH03", "0140-MH06", "0140-MH09"], "tim": ["0026-MH01", "0026-MH02", "0054-MH02", "0077-MH02", "0077-MH04", "0103-MH01", "0103-MH02", "0141-MH01", "0141-MH02"], "mg": ["0045-MH01", "0079-MH01", "0079-MH02", "0084-MH01", "0141-MH04", "0141-MH02"], "lipo": ["0031-MH02", "0064-MH01", "0096-MH02", "0096-MH03", "0127-MH01"], "sot": ["0012-MH01", "0012-MH02", "0083-MH01"], "sat": ["0105-MH01", "0105-MH02", "0134-MH01", "0072-MH02"], "lectin": ["0116-MH01", "0116-MH02", "0116-MH03", "0081-MH02"], "uric": ["0037-MH01", "0048-MH01", "0048-MH02", "0049-MH01"], "gl": ["0032-MH01", "0032-MH02", "0060-MH01", "0095-MH01"], "diadem": ["0033-MH01", "0033-MH02", "0033-MH03", "0133-MH02"], "goi": ["0016-MH01", "0016-MH02", "0124-MH01", "0124-MH02", "0126-MH01", "0126-MH02"], "nhiptim": ["0041-MH01", "0041-MH02", "0041-MH03", "0041-MH04", "0049-MH02"], "cortisol": ["0108-MH01", "0108-MH02", "0117-MH01", "0120-MH01"], "thamchieu": ["0093-MH03", "0072-MH03", "0121-MH01", "0093-MH01"], "phu": ["0076-MH01", "0076-MH02", "0009-MH01"], "daday": ["0086-MH01", "0088-MH01", "0089-MH01", "0063-MH01"]};
+const CODES = {"capdo": ["0140-MH08", "0140-CD02"], "goctudo": ["0140-MH01", "0140-MH02", "0140-MH05", "0140-MH07"], "pellagra": ["0114-TO04", "0114-CD02"], "trung": ["0025-TD05", "0042-LH01", "0042-MH01"], "nuoc": ["0009-MH01", "0006-MH01"], "hap": ["0103-MH02", "0103-MH01", "0103-MH03", "0026-MH01"], "domo": ["0068-MH02", "0068-MH01", "0061-MH01"], "lactose": ["0038-MH01"], "tho": ["0117-MH01", "0117-MH02", "0117-MH03", "0108-MH01"], "bacua": ["0134-MH01", "0105-MH01", "0141-MH04"], "than": ["0006-MH01", "0006-MH02", "0009-MH01", "0076-MH02", "0101-MH02"], "vitd": ["0075-MH01", "0075-MH02", "0078-MH01", "0079-MH02", "0090-MH01", "0093-MH02", "0094-MH03"], "canxi": ["0002-MH01", "0045-MH01", "0059-MH01", "0079-MH02", "0112-MH02"], "insulin": ["0032-MH01", "0032-MH02", "0060-MH01", "0092-MH01", "0095-MH02", "0134-MH02"], "tithe": ["0019-MH01", "0061-MH01", "0065-MH04", "0067-MH01", "0068-MH01", "0087-MH01", "0114-MH02", "0115-MH02", "0118-MH02", "0137-MH01", "0137-MH02", "0137-MH03", "0138-MH01", "0138-MH02", "0139-MH02", "0139-MH03", "0140-MH03", "0140-MH06", "0140-MH09"], "tim": ["0026-MH01", "0026-MH02", "0054-MH02", "0077-MH02", "0077-MH04", "0103-MH01", "0103-MH02", "0141-MH01", "0141-MH02"], "mg": ["0045-MH01", "0079-MH01", "0079-MH02", "0084-MH01", "0141-MH04", "0141-MH02"], "lipo": ["0031-MH02", "0064-MH01", "0096-MH02", "0096-MH03", "0127-MH01"], "sot": ["0012-MH01", "0012-MH02", "0083-MH01"], "sat": ["0105-MH01", "0105-MH02", "0134-MH01", "0072-MH02"], "lectin": ["0116-MH01", "0116-MH02", "0116-MH03", "0081-MH02"], "uric": ["0037-MH01", "0048-MH01", "0048-MH02", "0049-MH01"], "gl": ["0032-MH01", "0032-MH02", "0060-MH01", "0095-MH01"], "diadem": ["0033-MH01", "0033-MH02", "0033-MH03", "0133-MH02"], "goi": ["0016-MH01", "0016-MH02", "0124-MH01", "0124-MH02", "0126-MH01", "0126-MH02"], "nhiptim": ["0041-MH01", "0041-MH02", "0041-MH03", "0041-MH04", "0049-MH02"], "cortisol": ["0108-MH01", "0108-MH02", "0117-MH01", "0120-MH01"], "thamchieu": ["0093-MH03", "0072-MH03", "0121-MH01", "0093-MH01"], "phu": ["0076-MH01", "0076-MH02", "0009-MH01"], "daday": ["0086-MH01", "0088-MH01", "0089-MH01", "0063-MH01"]};
 const CAT0 = {"than": "Thận, nước", "vitd": "Vi chất", "canxi": "Vi chất", "insulin": "Đường huyết, chuyển hoá", "tithe": "Năng lượng tế bào", "tim": "Tim mạch", "mg": "Vi chất", "lipo": "Mỡ máu"};
 SIMS.forEach(s => { s.codes = CODES[s.id] || []; s.cat = s.cat || CAT0[s.id] || 'Khác'; });
 })();
