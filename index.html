@@ -98,6 +98,12 @@ footer a{display:block;text-decoration:none;padding:3px 0;color:var(--mute)}
 .demo{background:var(--heart);color:#1b1a12;text-align:center;font-size:13.5px;padding:6px 12px}
 </style>
 <script>
+/* TẠM ẨN KÊNH YOUTUBE (05/12/2026): người xem bấm nhầm đăng ký. Muốn hiện lại: đổi true thành false. */
+window.AN_KENH_YOUTUBE=true;
+if(window.AN_KENH_YOUTUBE)document.documentElement.classList.add('an-kenh');
+</script>
+<style>.an-kenh [data-kenh=nut],.an-kenh [data-kenh=phong],.an-kenh [data-kenh=tivi] .lb,.an-kenh [data-kenh=tivi] .hl{display:none!important}.an-kenh [data-kenh=tivi]{cursor:default;pointer-events:none}</style>
+<script>
 window.NHA_CONFIG={site:'gieomam',mienTru:'Gieo Mầm Sức Khỏe là trang cá nhân của Nguyễn Đức Dũng, không phải trang của BS. Trần Văn Phúc và không do bác sĩ duyệt. Các đoạn dẫn lời bác sĩ chỉ là chỉ mục kèm liên kết tới video gốc. Nội dung để tham khảo, không thay thế khám, chẩn đoán và điều trị; không tự dùng thuốc hay vi chất theo trang – hãy hỏi bác sĩ, dược sĩ.',mienTruPhong:true,counterUrl:'https://hlv-dem.nddzungx.workers.dev',
 cafe:{tieuDe:'Mời Dũng một ly cà phê',loi:'Trang và các ứng dụng miễn phí, không quảng cáo. Thấy hữu ích thì mời Dũng một ly nhé.',ten:'NGUYEN DUC DUNG',nganHang:'BIDV',maNH:'BIDV',soTk:'3210256468',noiDung:'Moi Dung ca phe',paypal:'ndd.phateco@gmail.com'}};
 </script>
@@ -136,7 +142,7 @@ cafe:{tieuDe:'Mời Dũng một ly cà phê',loi:'Trang và các ứng dụng mi
 <circle cx="45" cy="48" r="13" fill="#B86A0C"/><rect x="31" y="62" width="28" height="30" rx="10" fill="#B86A0C"/><circle cx="80" cy="44" r="15" fill="#0F8A5F"/><rect x="64" y="60" width="32" height="34" rx="12" fill="#0F8A5F"/><circle cx="112" cy="56" r="10" fill="#4B5FA8"/><rect x="101" y="67" width="22" height="25" rx="8" fill="#4B5FA8"/>
 <g class="lb" transform="translate(75 138)"><rect x="-52" y="-16" width="104" height="26" rx="13"/><text text-anchor="middle" y="2">Gia đình</text></g></g>
 <!-- tivi -->
-<g class="obj" tabindex="0" role="button" aria-label="Tivi – kênh YouTube Gieo Mầm" data-mo="kenh" transform="translate(880 70)">
+<g class="obj" tabindex="0" role="button" aria-label="Tivi – kênh YouTube Gieo Mầm" data-mo="kenh" data-kenh="tivi" transform="translate(880 70)">
 <rect class="hl" x="-12" y="-12" width="274" height="190" rx="16" fill="#e62117" opacity=".15"/><rect width="250" height="150" rx="12" fill="#12302A"/><rect x="10" y="10" width="230" height="130" rx="6" fill="#0F8A5F"/><path d="M110 50 l40 25 l-40 25z" fill="#fff"/><rect x="110" y="150" width="30" height="14" fill="#12302A"/>
 <g class="lb" transform="translate(125 190)"><rect x="-72" y="-16" width="144" height="26" rx="13"/><text text-anchor="middle" y="2">Kênh YouTube</text></g></g>
 <!-- bàn -->
@@ -177,7 +183,7 @@ cafe:{tieuDe:'Mời Dũng một ly cà phê',loi:'Trang và các ứng dụng mi
 <a href="https://bepcoky.com" aria-label="Cửa sang Bếp Cô Kỹ"><g class="obj" transform="translate(1110 250)"><rect x="0" y="0" width="80" height="220" rx="6" fill="#B5462E"/><circle cx="64" cy="118" r="5" fill="#F2A93B"/><g class="lb" transform="translate(40 -20)"><rect x="-44" y="-16" width="88" height="26" rx="13"/><text text-anchor="middle" y="2">Sang bếp</text></g></g></a>
 </svg>
 <div class="go" aria-label="Đi tới các góc">
-<a class="mh" href="mam-hieu/"><img src="mam-hieu/logo.svg" alt="">Mầm Hiểu</a><a href="#ghim-mam-hieu"><span class="d"></span>Bài ghim: Mầm Hiểu là gì</a><button data-mo="than" style="--c:var(--than)"><span class="d"></span>Thân khoẻ</button><button data-mo="tam" style="--c:var(--tam)"><span class="d"></span>Tâm an</button><button data-mo="tri" style="--c:var(--tri)"><span class="d"></span>Trí sáng</button><button data-mo="te-bao"><span class="d"></span>Tế bào</button><button data-mo="an-toan" style="--c:#c0392b"><span class="d"></span>An toàn</button><button data-mo="gia-dinh" style="--c:var(--tam)"><span class="d"></span>Gia đình</button><button data-mo="so-tay"><span class="d"></span>Sổ tay BS Phúc</button><a href="#bai-moi"><span class="d" style="--c:#12302A"></span>Kệ bài viết</a><button data-mo="kenh" style="--c:#e62117"><span class="d"></span>Kênh YouTube</button><button data-mo="cafe" style="--c:#a8743f"><span class="d"></span>Mời cà phê</button>
+<a class="mh" href="mam-hieu/"><img src="mam-hieu/logo.svg" alt="">Mầm Hiểu</a><a href="#ghim-mam-hieu"><span class="d"></span>Bài ghim: Mầm Hiểu là gì</a><button data-mo="than" style="--c:var(--than)"><span class="d"></span>Thân khoẻ</button><button data-mo="tam" style="--c:var(--tam)"><span class="d"></span>Tâm an</button><button data-mo="tri" style="--c:var(--tri)"><span class="d"></span>Trí sáng</button><button data-mo="te-bao"><span class="d"></span>Tế bào</button><button data-mo="an-toan" style="--c:#c0392b"><span class="d"></span>An toàn</button><button data-mo="gia-dinh" style="--c:var(--tam)"><span class="d"></span>Gia đình</button><button data-mo="so-tay"><span class="d"></span>Sổ tay BS Phúc</button><a href="#bai-moi"><span class="d" style="--c:#12302A"></span>Kệ bài viết</a><button data-mo="kenh" data-kenh="nut" style="--c:#e62117"><span class="d"></span>Kênh YouTube</button><button data-mo="cafe" style="--c:#a8743f"><span class="d"></span>Mời cà phê</button>
 </div>
 </div></section>
 
@@ -284,7 +290,7 @@ cafe:{tieuDe:'Mời Dũng một ly cà phê',loi:'Trang và các ứng dụng mi
 <div data-nha="tim" data-slug="gm-so-tay" data-title="Sổ viên thuốc kiến thức – Gieo Mầm" data-hash="#so-tay"></div>
 </section>
 
-<section class="nha-phong" id="kenh" style="--c:#e62117" aria-labelledby="h-k">
+<section class="nha-phong" id="kenh" data-kenh="phong" style="--c:#e62117" aria-labelledby="h-k">
 <p class="kick">Tivi</p><h2 id="h-k">Kênh YouTube @gieomamsuckhoe</h2>
 <p class="mute">Kênh đi theo đúng căn phòng: mỗi đồ vật là một danh sách phát – Tế bào, Thân khoẻ, Tâm an, Trí sáng, An toàn trong nhà, Gia đình, Sổ tay. Video đang được chuẩn bị; khi có, mỗi góc trên trang sẽ có nút xem clip tương ứng.</p>
 <div class="yt"><span>Đăng ký trước để được báo khi có video mới</span><a href="https://www.youtube.com/@gieomamsuckhoe?sub_confirmation=1">Mở kênh</a></div>
@@ -313,6 +319,7 @@ cafe:{tieuDe:'Mời Dũng một ly cà phê',loi:'Trang và các ứng dụng mi
 
 <script>
 document.addEventListener('DOMContentLoaded',function(){
+if(window.AN_KENH_YOUTUBE){document.querySelectorAll('[data-kenh=nut],[data-kenh=phong]').forEach(function(e){e.remove()});var tv=document.querySelector('[data-kenh=tivi]');if(tv){['tabindex','role','data-mo'].forEach(function(a){tv.removeAttribute(a)});tv.setAttribute('aria-hidden','true')}document.querySelectorAll('a[href="#kenh"],[data-mo=kenh]').forEach(function(e){e.removeAttribute('data-mo')})}
 var D=window.HLV_DAILY||{},esc=function(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
 var now=new Date(Date.now()+7*3600000),day=Math.floor(now.getTime()/86400000);
 function pick(a,o){return a&&a.length?a[(day+(o||0))%a.length]:null}
