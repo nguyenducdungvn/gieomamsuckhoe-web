@@ -1515,8 +1515,324 @@ SIMS.push({
 });
 
 /* ---------- gắn các bài Minh hoạ trong thư viện với mô phỏng ---------- */
+/* ================= Bản 12: thalassemia, sỏi thận, men gan, B12, magie nguyên tố, khung ăn 24 giờ ================= */
+const SEL = (id, label, opts, val) => `<div class="sctl"><label for="${id}">${label}</label><select id="${id}">${opts.map(([v, t]) => `<option value="${v}" ${v === val ? 'selected' : ''}>${t}</option>`).join('')}</select></div>`;
+
+SIMS.push({
+  id: 'thalas', dim: '2D', cat: 'Bệnh thường gặp', title: 'Bố mẹ mang gen thalassemia: con có bao nhiêu phần trăm bị bệnh',
+  sub: 'Chọn kiểu gen của bố và mẹ (A lớn: gen lành, a nhỏ: gen bệnh). Mỗi người cho con một trong hai giao tử; bốn ô vuông là bốn khả năng như nhau. Bật “khác loại gen” để xem trường hợp bố mang gen alpha, mẹ mang gen beta.',
+  y: ['Bác sĩ dùng sơ đồ gen đơn giản: Aa × Aa cho 25% con bình thường (AA), 50% mang gen ẩn (Aa), 25% bị bệnh (aa); một bên Aa, một bên AA cho 50% bình thường, 50% mang gen ẩn (0131).', 'Bố mang gen alpha (nhiễm sắc thể 16), mẹ mang gen beta (nhiễm sắc thể 11) thì mỗi bên chỉ có một gen ẩn khác loại, con thường chỉ bị nhẹ; mức nặng nhẹ phụ thuộc số gen đột biến (0131).', 'Y văn: thalassemia di truyền lặn trên nhiễm sắc thể thường. Alpha thực tế có 4 gen (2 cặp trên nhiễm sắc thể 16) nên phân loại phức tạp hơn sơ đồ này. Cặp đôi định sinh con nên làm công thức máu, điện di huyết sắc tố; khi có nguy cơ, bác sĩ di truyền tư vấn sàng lọc trước sinh.', 'Mô phỏng chỉ để hiểu xác suất; mỗi lần mang thai là một lần “bốc thăm” độc lập, không phải cứ 4 con thì đúng 1 con bệnh.'],
+  build(root, P) {
+    const G = [['AA', 'AA – bình thường'], ['Aa', 'Aa – mang gen ẩn'], ['aa', 'aa – bị bệnh']];
+    root.innerHTML = `<div class="simctl">${SEL('tf', 'Bố', G, 'Aa')}${SEL('tm', 'Mẹ', G, 'Aa')}${H.toggle('tx', 'Khác loại gen: bố mang alpha, mẹ mang beta', false)}<div class="sctl"><button class="btn sm" id="tb" type="button">Bốc thăm 1 lần mang thai</button></div></div><div class="simread" id="trd"></div><div class="simview" id="tvw"></div>`;
+    const cv = H.canvas(root.querySelector('#tvw'), W => W < 560 ? 2 : .52, 340, 780), ctx = cv.ctx;
+    const $ = s => root.querySelector(s);
+    let pick = -1, flash = 0, t = 0, drop = 0, key = '';
+    $('#tb').onclick = () => { pick = Math.floor(Math.random() * 4); flash = 2.2; };
+    const kind = (g, x) => x ? ({ 'AB': ['Bình thường', P.g], 'aB': ['Mang gen alpha', P.o], 'Ab': ['Mang gen beta', P.o], 'ab': ['Mang cả hai gen ẩn – thường nhẹ', P.purple] })[g] : (g === 'AA' ? ['Bình thường', P.g] : g === 'aa' ? ['Bị bệnh', P.r] : ['Mang gen ẩn', P.o]);
+    const person = (x, y, s, col, lab) => { ctx.fillStyle = col; ctx.beginPath(); ctx.arc(x, y - s * .9, s * .38, 0, 7); ctx.fill(); H.rrect(ctx, x - s * .45, y - s * .45, s * .9, s * .95, s * .3); ctx.fill(); if (lab) H.text(ctx, lab, x, y + s * .5 + 16, P.ink, 13, 700, 'center'); };
+    const stop = H.anim(dt => {
+      const { W, H: Hh } = cv; ctx.clearRect(0, 0, W, Hh); t += dt; flash = Math.max(0, flash - dt);
+      const x = $('#tx').checked; $('#tf').disabled = $('#tm').disabled = x;
+      const f = x ? 'aB' : $('#tf').value, m = x ? 'Ab' : $('#tm').value;
+      const k = f + m + x; if (k !== key) { key = k; drop = 0; pick = -1; } drop = Math.min(1, drop + dt * .8);
+      // giao tử
+      const gf = x ? ['aB', 'AB'] : [f[0], f[1]], gm = x ? ['Ab', 'AB'] : [m[0], m[1]];
+      const kids = [];
+      for (let i = 0; i < 2; i++) for (let j = 0; j < 2; j++) {
+        let g; if (x) { const a = (gf[i][0] === 'a' || gm[j][0] === 'a') ? 'a' : 'A', b = (gf[i][1] === 'b' || gm[j][1] === 'b') ? 'b' : 'B'; g = a + b; }
+        else g = [gf[i], gm[j]].sort().join('');
+        kids.push(g);
+      }
+      const nar = W < 560, top = 64;
+      // bố mẹ
+      const px = nar ? [W * .25, W * .75] : [W * .12, W * .12], py = nar ? [top, top] : [Hh * .3, Hh * .72];
+      const lab = (g, side) => x ? (side ? 'Mẹ: mang gen beta' : 'Bố: mang gen alpha') : (side ? 'Mẹ ' : 'Bố ') + g;
+      [[f, 0], [m, 1]].forEach(([g, s], i) => person(px[i], py[i] + 10, nar ? 26 : 30, x ? P.o : kind(g)[1], lab(g, s)));
+      // lưới 2×2
+      const gs = nar ? Math.min(W * .36, 130) : Math.min(Hh * .34, 150), gx = nar ? W / 2 - gs + 12 : W * .34, gy = nar ? top + 120 : Hh * .5 - gs;
+      ctx.strokeStyle = P.line; ctx.lineWidth = 1.5;
+      for (let i = 0; i < 2; i++) {
+        H.text(ctx, x ? (gf[i] === 'aB' ? 'a (alpha)' : 'A') : gf[i], gx - 14, gy + gs * (i + .5) + 5, P.blue, 16, 800, 'right');
+        H.text(ctx, x ? (gm[i] === 'Ab' ? 'b (beta)' : 'B') : gm[i], gx + gs * (i + .5), gy - 12, P.purple, 16, 800, 'center');
+      }
+      if (!nar) H.text(ctx, 'giao tử của bố ↓', gx - 14, gy - 12, P.blue, 11, 600, 'right');
+      H.text(ctx, 'giao tử của mẹ →', gx + gs, gy - 34, P.purple, 11, 600, 'right');
+      kids.forEach((g, n) => {
+        const i = n >> 1, j = n & 1, cx = gx + gs * (j + .5), cy = gy + gs * (i + .5), [nm, col] = kind(g, x);
+        const a = H.clamp(drop * 4 - n * .6, 0, 1);
+        ctx.fillStyle = pick === n && flash > 0 ? (Math.sin(t * 12) > 0 ? P.chip : P.panel) : P.panel; ctx.fillRect(gx + gs * j, gy + gs * i, gs, gs); ctx.strokeRect(gx + gs * j, gy + gs * i, gs, gs);
+        ctx.globalAlpha = a; person(cx, cy + gs * .08 - (1 - a) * 30, gs * .22, col);
+        H.text(ctx, x ? g.replace('A', 'A').replace('B', 'B') : g, cx, cy + gs * .38, P.ink, 13, 800, 'center'); ctx.globalAlpha = 1;
+      });
+      // tổng kết bên phải / dưới
+      const cnt = {}; kids.forEach(g => { const [nm, col] = kind(g, x); cnt[nm] = cnt[nm] || [0, col]; cnt[nm][0]++; });
+      const lx = nar ? 20 : W * .34 + gs * 2 + 40, ly = nar ? gy + gs * 2 + 40 : Hh * .5 - gs + 10;
+      H.text(ctx, 'Mỗi lần mang thai:', lx, ly, P.mute, 12, 700);
+      Object.entries(cnt).forEach(([nm, [c, col]], i) => {
+        const yy = ly + 18 + i * 42, bw = nar ? W - 60 : Math.min(230, W - lx - 20);
+        ctx.fillStyle = P.line; H.rrect(ctx, lx, yy, bw, 12, 6); ctx.fill(); ctx.fillStyle = col; H.rrect(ctx, lx, yy, bw * c / 4 * drop, 12, 6); ctx.fill();
+        H.text(ctx, `${c * 25}% ${nm}`, lx, yy + 28, P.ink, 12, 600);
+      });
+      const r = cnt['Bị bệnh'] ? cnt['Bị bệnh'][0] * 25 : 0;
+      const msg = x ? 'Bố mẹ mang hai loại gen khác nhau: không con nào mang hai gen bệnh cùng loại; con mang cả hai gen ẩn thường chỉ nhẹ (0131). Vẫn nên để bác sĩ đánh giá cụ thể.'
+        : r === 25 ? 'Cả hai cùng mang gen ẩn: mỗi lần mang thai có 1/4 khả năng con bị bệnh. Đây là nhóm nên được tư vấn và sàng lọc trước sinh.'
+        : r >= 50 ? 'Có người bệnh trong cặp đôi: khả năng con bệnh cao. Cần bác sĩ di truyền tư vấn trước khi mang thai.'
+        : f === 'AA' && m === 'AA' ? 'Hai người bình thường: con không nhận gen bệnh từ bố mẹ.'
+        : 'Một bên mang gen: con không bị bệnh nặng, nhưng một nửa khả năng mang gen ẩn như bố hoặc mẹ.';
+      $('#trd').innerHTML = (pick >= 0 ? `<span>Lần bốc thăm vừa rồi: <b>${kind(kids[pick], x)[0]}</b></span> ` : '') + msg;
+    });
+    return stop;
+  }
+});
+
+SIMS.push({
+  id: 'soi', dim: '2D', cat: 'Thận, nước', title: 'Sỏi canxi oxalat cần đủ hai thứ: thiếu một là không thành sỏi',
+  sub: 'Chỉnh lượng nước uống, lượng oxalat trong bữa ăn và cách dùng canxi. Ion canxi và oxalat gặp nhau trong nước tiểu; đậm đặc quá thì kết tinh thành sỏi. Kéo pH để xem mỗi vùng toan, kiềm hợp với loại sỏi nào.',
+  y: ['Sỏi tiết niệu chủ yếu là canxi oxalat; muốn thành sỏi phải có đồng thời thừa ion canxi và nhiều oxalat trong đường tiết niệu, thiếu một trong hai thì không tạo sỏi (0035).', 'Hiểu lầm hay gặp là kiêng canxi để tránh sỏi. Y văn: ăn đủ canxi trong bữa giúp canxi gắn oxalat ngay ở ruột rồi thải theo phân, oxalat vào máu và nước tiểu ít đi; kiêng canxi làm sỏi oxalat dễ tái phát hơn. Nước uống đủ để nước tiểu khoảng 2–2,5 lít/ngày là biện pháp cơ bản nhất.', 'Trục pH nước tiểu (0125): người khoẻ dao động khoảng 4,5–8, thường gặp 5,5–6,5; 7 là trung tính (bản vẽ đã đính chính cách chia trên sóng). Nước tiểu toan kéo dài hợp với sỏi axit uric, cystin; kiềm kèm nhiễm khuẩn hợp với sỏi san hô (struvit), kiềm hợp với sỏi canxi phosphat; canxi oxalat ít phụ thuộc pH.', 'Mô hình định tính để hiểu nguyên lý, không dùng để tự chẩn đoán. Đau quặn thận, sốt, tiểu máu: đi khám ngay. Người có bệnh thận, tim: lượng nước do bác sĩ quyết định.'],
+  build(root, P) {
+    root.innerHTML = `<div class="simctl">${H.range('sw', 'Nước uống mỗi ngày', .5, 4, .25, 1.25, 'lít')}${H.range('so', 'Oxalat trong bữa ăn (rau bina, trà đặc, socola…)', 1, 10, 1, 7, '/10')}${SEL('sc', 'Canxi', [['du', 'Ăn đủ canxi trong bữa'], ['kieng', 'Kiêng canxi'], ['vien', 'Viên canxi liều cao lúc đói']], 'kieng')}${H.range('sp', 'pH nước tiểu', 4.5, 8.5, .1, 6, '')}${H.toggle('si', 'Đang nhiễm khuẩn tiết niệu', false)}</div><div class="simread" id="srd"></div><div class="simview" id="svw"></div>`;
+    const cv = H.canvas(root.querySelector('#svw'), W => W < 560 ? 1.55 : .5, 360, 660), ctx = cv.ctx, $ = s => root.querySelector(s);
+    const gw = H.bindRange(root, 'sw', 'lít'), go = H.bindRange(root, 'so', '/10'), gp = H.bindRange(root, 'sp', '', null, v => v.toLocaleString('vi-VN', { minimumFractionDigits: 1 }));
+    const ions = [], xt = []; let stone = 0, t = 0;
+    const stop = H.anim(dt => {
+      const { W, H: Hh } = cv; ctx.clearRect(0, 0, W, Hh); t += dt;
+      const w = gw(), ox = go(), c = $('#sc').value, ph = gp(), inf = $('#si').checked, nar = W < 560;
+      const urine = H.clamp(w * .8 + .2, .5, 3.4);
+      const oxU = (.3 + ox / 10) * (c === 'du' ? .55 : c === 'kieng' ? 1.35 : 1.1);
+      const caU = c === 'du' ? 1 : c === 'kieng' ? .85 : 1.45;
+      const ss = H.clamp((caU / urine) * (oxU / urine) / .45, 0, 3);
+      stone = H.clamp(stone + (ss - 1) * dt * .06, 0, 1);
+      // ống thận – đài bể thận
+      const tx0 = 20, tw = nar ? W - 40 : W * .58, ty = nar ? 52 : 40, th = nar ? 150 : Hh * .42;
+      ctx.fillStyle = `rgba(242,201,76,${H.clamp(.12 + .5 / urine, .12, .6)})`; H.rrect(ctx, tx0, ty, tw, th, 30); ctx.fill(); ctx.strokeStyle = P.mute; ctx.lineWidth = 2; ctx.stroke();
+      H.text(ctx, 'Nước tiểu trong đài bể thận', tx0 + 4, ty - (nar ? 28 : 10), P.mute, 12, 700);
+      H.text(ctx, `${urine.toLocaleString('vi-VN', { maximumFractionDigits: 1 })} lít/ngày – ${urine < 1.5 ? 'đậm đặc' : urine < 2.2 ? 'vừa' : 'loãng'}`, nar ? tx0 + 4 : tx0 + tw - 14, ty - 10, urine < 1.5 ? P.r : P.g, 12, 700, nar ? 'left' : 'right');
+      const nCa = Math.round(10 + caU * 14 / urine * 1.6), nOx = Math.round(6 + oxU * 14 / urine * 1.6);
+      while (ions.filter(i => i.k === 'Ca').length < nCa) ions.push({ k: 'Ca', x: .05 + Math.random() * .9, y: .15 + Math.random() * .75, vx: Math.random() - .5, vy: Math.random() - .5 });
+      while (ions.filter(i => i.k === 'Ox').length < nOx) ions.push({ k: 'Ox', x: .05 + Math.random() * .9, y: .15 + Math.random() * .75, vx: Math.random() - .5, vy: Math.random() - .5 });
+      ['Ca', 'Ox'].forEach(k => { const n = k === 'Ca' ? nCa : nOx; let have = ions.filter(i => i.k === k); while (have.length > n) { ions.splice(ions.indexOf(have.pop()), 1); } });
+      for (let i = ions.length - 1; i >= 0; i--) {
+        const p = ions[i]; p.x += p.vx * dt * .12; p.y += p.vy * dt * .2; if (p.x < .03 || p.x > .97) p.vx *= -1; if (p.y < .15 || p.y > .92) p.vy *= -1;
+        const X = tx0 + p.x * tw, Y = ty + p.y * th;
+        ctx.fillStyle = p.k === 'Ca' ? P.blue : P.purple; ctx.beginPath(); ctx.arc(X, Y, 5, 0, 7); ctx.fill();
+        H.text(ctx, p.k === 'Ca' ? 'Ca' : 'Ox', X, Y - 8, p.k === 'Ca' ? P.blue : P.purple, 9, 700, 'center');
+      }
+      if (ss > 1 && Math.random() < dt * (ss - 1) * 3 && xt.length < 40) xt.push({ x: .2 + Math.random() * .6, y: .55 + Math.random() * .35, s: 2 });
+      if (ss < .9 && xt.length && Math.random() < dt * .8) xt.shift();
+      xt.forEach(q => { q.s = Math.min(7, q.s + dt * ss * .6); ctx.fillStyle = P.dark ? '#d8d2c0' : '#8a7b5a'; ctx.save(); ctx.translate(tx0 + q.x * tw, ty + q.y * th); ctx.rotate(.6); ctx.fillRect(-q.s / 2, -q.s / 2, q.s, q.s); ctx.restore(); });
+      if (stone > .02) { ctx.fillStyle = P.dark ? '#c9bfa5' : '#7a6a48'; ctx.beginPath(); ctx.ellipse(tx0 + tw * .5, ty + th * .82, 6 + stone * 26, 4 + stone * 16, 0, 0, 7); ctx.fill(); H.text(ctx, 'viên sỏi', tx0 + tw * .5, ty + th * .82 - stone * 16 - 8, P.ink, 11, 700, 'center'); }
+      // ruột: canxi bữa ăn gắn oxalat
+      const bx = nar ? 20 : W * .64, by = nar ? ty + th + 30 : ty, bw = nar ? W - 40 : W * .33, bh = nar ? 76 : 80;
+      ctx.fillStyle = P.panel; H.rrect(ctx, bx, by, bw, bh, 14); ctx.fill(); ctx.strokeStyle = P.line; ctx.stroke();
+      H.text(ctx, 'Ở ruột (bữa ăn)', bx + 12, by + 20, P.ink, 12, 700);
+      H.text(ctx, c === 'du' ? 'Canxi gắn oxalat → ra theo phân' : c === 'kieng' ? 'Thiếu canxi: oxalat tự do ngấm vào máu' : 'Viên lúc đói: canxi không gặp oxalat bữa ăn', bx + 12, by + 40, c === 'du' ? P.g : P.r, 11, 600);
+      H.text(ctx, `Oxalat vào nước tiểu: ${Math.round(oxU * 100)}%`, bx + 12, by + 60, P.mute, 11, 600);
+      // độ quá bão hoà
+      const my = by + bh + 30 + (nar ? 0 : th - bh), mw = W - 40;
+      H.text(ctx, nar ? 'Độ đậm đặc canxi × oxalat (trên 1: kết tinh)' : 'Độ đậm đặc canxi × oxalat (quá 1 là bắt đầu kết tinh)', 20, my, P.ink, 12, 700);
+      ctx.fillStyle = P.line; H.rrect(ctx, 20, my + 8, mw, 12, 6); ctx.fill(); ctx.fillStyle = ss < 1 ? P.g : ss < 1.8 ? P.o : P.r; H.rrect(ctx, 20, my + 8, mw * ss / 3, 12, 6); ctx.fill();
+      ctx.strokeStyle = P.ink; ctx.beginPath(); ctx.moveTo(20 + mw / 3, my + 4); ctx.lineTo(20 + mw / 3, my + 24); ctx.stroke(); H.text(ctx, '1', 20 + mw / 3, my + 36, P.ink, 11, 700, 'center');
+      // trục pH
+      const ay = my + 66, ax0 = 30, ax1 = W - 30, X = v => ax0 + (v - 4.5) / 4 * (ax1 - ax0);
+      ctx.fillStyle = P.o2; ctx.fillRect(ax0, ay, X(7) - ax0, 14); ctx.fillStyle = P.blue2; ctx.fillRect(X(7), ay, ax1 - X(7), 14);
+      ctx.fillStyle = P.g2; ctx.fillRect(X(5.5), ay - 6, X(6.5) - X(5.5), 4);
+      [4.5, 5.5, 6, 6.5, 7, 8, 8.5].forEach(v => { ctx.fillStyle = P.mute; ctx.fillRect(X(v), ay + 14, 1, 5); H.text(ctx, v.toLocaleString('vi-VN'), X(v), ay + 32, v === 7 ? P.ink : P.mute, 11, v === 7 ? 800 : 500, 'center'); });
+      H.text(ctx, 'toan', ax0 + 4, ay - 4, P.o, 11, 700); H.text(ctx, 'kiềm', ax1 - 4, ay - 4, P.blue, 11, 700, 'right'); H.text(ctx, 'trung tính', X(7), ay - 4, P.ink, 10, 700, 'center');
+      ctx.fillStyle = P.r; ctx.beginPath(); ctx.moveTo(X(ph), ay - 2); ctx.lineTo(X(ph) - 7, ay - 14); ctx.lineTo(X(ph) + 7, ay - 14); ctx.fill();
+      const fav = ph < 5.5 ? 'thuận lợi cho sỏi axit uric, cystin' : ph > 7 && inf ? 'thuận lợi cho sỏi san hô (struvit)' : ph > 6.5 ? 'thuận lợi cho sỏi canxi phosphat' : (nar ? 'vùng thường gặp' : 'vùng thường gặp; canxi oxalat ít phụ thuộc pH');
+      H.text(ctx, `pH ${ph.toLocaleString('vi-VN', { minimumFractionDigits: 1 })}: ${fav}`, ax0, ay + 52, P.ink, 12, 600);
+      const tip = c === 'kieng' ? 'Kiêng canxi không giúp tránh sỏi: oxalat ở ruột không có canxi để gắn nên ngấm vào máu nhiều hơn. Ăn đủ canxi trong bữa.' : urine < 2 ? 'Nước tiểu còn đậm đặc: uống rải đều cả ngày để nước tiểu khoảng 2–2,5 lít.' : ox > 7 ? 'Oxalat trong bữa còn cao: luộc bỏ nước rau nhiều oxalat, không uống trà quá đặc.' : 'Hai điều kiện đã yếu đi: tinh thể khó hình thành.';
+      $('#srd').innerHTML = `<span>Độ đậm đặc: <b>${ss.toLocaleString('vi-VN', { maximumFractionDigits: 1 })}</b></span> ${tip}`;
+    });
+    return stop;
+  }
+});
+
+SIMS.push({
+  id: 'mengan', dim: '2D', cat: 'Xét nghiệm', title: 'Bốn men gan ở bốn chỗ: men nào lên trước nói lên tổn thương ở đâu',
+  sub: 'Một tế bào gan: ALT nằm trong bào tương, AST phần lớn trong ti thể, ALP ở màng, GGT ở lớp lót vi quản mật. Chọn kiểu tổn thương và mức độ, xem men nào tràn vào xoang máu, tỉ số AST/ALT và bốn cột chỉ số thay đổi ra sao.',
+  y: ['Bác sĩ vẽ tế bào gan: ALT ở bào tương, AST chủ yếu trong ti thể, ALP trên màng tế bào, GGT ở tế bào lót vi quản mật; vẽ tế bào ra thì đọc men gan sẽ dễ hiểu (0073, 0074).', 'Màng chỉ tăng tính thấm thì men ở bào tương (ALT) ra máu trước; tế bào vỡ, ti thể tổn thương thì AST ra nhiều. Ứ mật thì ALP, GGT tăng; theo bác sĩ GGT nằm ở phía mật nên lúc đầu vào máu ít hơn ALP (0074).', 'Y văn: AST khoảng 80% ở ti thể, phần còn lại ở bào tương; mô hình đơn giản hoá này nhìn chung đúng. AST/ALT > 2 gợi ý tổn thương do rượu; AST còn có ở cơ (gắng sức mạnh làm tăng), ALP còn từ xương, GGT tăng khi uống rượu, dùng một số thuốc.', 'Kết quả men gan phải đọc cùng triệu chứng, siêu âm và bác sĩ. Mô phỏng chỉ để hiểu vì sao các men lên khác nhau.'],
+  build(root, P) {
+    root.innerHTML = `<div class="simctl">${SEL('ms', 'Kiểu tổn thương', [['bt', 'Bình thường'], ['tham', 'Màng tăng tính thấm (gan nhiễm mỡ, viêm nhẹ, thuốc)'], ['vo', 'Tế bào vỡ, ti thể tổn thương (viêm nặng, rượu)'], ['mat', 'Ứ mật (tắc đường mật)']], 'tham')}${H.range('ml', 'Mức độ', 1, 10, 1, 4, '/10')}</div><div class="simread" id="mrd"></div><div class="simview" id="mvw"></div>`;
+    const cv = H.canvas(root.querySelector('#mvw'), W => W < 560 ? 1.75 : .56, 380, 720), ctx = cv.ctx, $ = s => root.querySelector(s), gl = H.bindRange(root, 'ml', '/10');
+    const lv = { ALT: 1, AST: 1, ALP: 1, GGT: 1 }, out = []; let t = 0;
+    const COL = { ALT: P.o, AST: P.r, ALP: P.blue, GGT: P.purple };
+    const stop = H.anim(dt => {
+      const { W, H: Hh } = cv; ctx.clearRect(0, 0, W, Hh); t += dt;
+      const s = $('#ms').value, k = gl() / 10, nar = W < 560;
+      const tg = { ALT: 1, AST: 1, ALP: 1, GGT: 1 };
+      if (s === 'tham') { tg.ALT = 1 + 4 * k; tg.AST = 1 + 2 * k; tg.GGT = 1 + .8 * k; }
+      if (s === 'vo') { tg.ALT = 1 + 12 * k; tg.AST = 1 + 20 * k; tg.ALP = 1 + .6 * k; tg.GGT = 1 + 3 * k; }
+      if (s === 'mat') { tg.ALP = 1 + 4 * k; tg.GGT = 1 + 6 * k; tg.ALT = 1 + 1.5 * k; tg.AST = 1 + 1.2 * k; }
+      Object.keys(lv).forEach(n => { const sp = n === 'GGT' && s === 'mat' ? .25 : n === 'AST' && s !== 'vo' ? .5 : .7; lv[n] += (tg[n] - lv[n]) * dt * sp; });
+      // tế bào đa giác
+      const cx = nar ? W / 2 - 14 : W * .3, cy = nar ? 160 : Hh * .46, R = nar ? Math.min(W * .34, 130) : Math.min(Hh * .36, W * .22);
+      const poly = Array.from({ length: 8 }, (_, i) => { const a = i / 8 * 6.283 + .2; return [cx + Math.cos(a) * R * (1 + .06 * Math.sin(i * 3)), cy + Math.sin(a) * R * (1 + .06 * Math.cos(i * 2))]; });
+      const broken = s === 'vo' ? k : 0;
+      ctx.fillStyle = P.panel; ctx.beginPath(); poly.forEach((p, i) => i ? ctx.lineTo(...p) : ctx.moveTo(...p)); ctx.closePath(); ctx.fill();
+      ctx.lineWidth = 3; ctx.setLineDash(s === 'tham' ? [10, 6] : broken > .3 ? [6, 12] : []); ctx.strokeStyle = P.ink; ctx.stroke(); ctx.setLineDash([]);
+      // mặt máu (phải) và mặt mật (trái trên)
+      ctx.fillStyle = P.r2; ctx.fillRect(cx + R + 8, cy - R, 26, R * 2); H.text(ctx, 'xoang máu', cx + R + 34, cy - R - 8, P.r, 11, 700, 'right');
+      ctx.strokeStyle = P.purple; ctx.lineWidth = 6; ctx.beginPath(); ctx.moveTo(poly[5][0], poly[5][1]); ctx.lineTo(poly[6][0], poly[6][1]); ctx.stroke();
+      H.text(ctx, 'vi quản mật (GGT)', poly[5][0] - 4, poly[5][1] - 10, P.purple, 11, 700, 'center');
+      for (let i = 0; i < 7; i++) { const p = poly[i], q = poly[i + 1], mx = (p[0] + q[0]) / 2, my = (p[1] + q[1]) / 2; if (i === 5) continue; ctx.fillStyle = P.blue; ctx.beginPath(); ctx.arc(mx, my, 4, 0, 7); ctx.fill(); }
+      H.text(ctx, 'ALP ở màng', poly[2][0], poly[2][1] + 18, P.blue, 11, 700, 'center');
+      // nhân
+      ctx.fillStyle = P.chip; ctx.beginPath(); ctx.arc(cx, cy, R * .22, 0, 7); ctx.fill(); H.text(ctx, 'nhân', cx, cy + 4, P.mute, 11, 600, 'center');
+      // ti thể
+      const mitos = [[-.5, -.35], [.45, .4], [-.4, .5], [.5, -.3]];
+      mitos.forEach(([a, b], i) => { const x = cx + a * R, y = cy + b * R; ctx.save(); ctx.translate(x, y); ctx.rotate(i); ctx.fillStyle = broken > .5 ? P.r2 : P.o2; ctx.strokeStyle = P.r; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.ellipse(0, 0, R * .17, R * .09, 0, 0, 7); ctx.fill(); ctx.stroke(); ctx.fillStyle = P.r; for (let d = -1; d <= 1; d++) { ctx.beginPath(); ctx.arc(d * R * .07, 0, 2.5, 0, 7); ctx.fill(); } ctx.restore(); });
+      H.text(ctx, 'ti thể (AST)', cx + .45 * R, cy + .4 * R + R * .18, P.r, 11, 700, 'center');
+      for (let i = 0; i < 16; i++) { const a = i * 2.4 + t * .2, rr = R * (.35 + .25 * ((i * 37) % 10) / 10); ctx.fillStyle = P.o; ctx.beginPath(); ctx.arc(cx + Math.cos(a) * rr, cy + Math.sin(a) * rr, 2.6, 0, 7); ctx.fill(); }
+      H.text(ctx, 'bào tương (ALT)', cx - R * .1, cy - R * .62, P.o, 11, 700, 'center');
+      // men tràn ra máu
+      const rate = { ALT: (lv.ALT - 1), AST: (lv.AST - 1), ALP: (lv.ALP - 1), GGT: (lv.GGT - 1) };
+      Object.entries(rate).forEach(([n, r]) => { if (Math.random() < dt * r * .8) out.push({ n, x: cx + (n === 'GGT' ? -R * .5 : R * .6), y: cy + (Math.random() - .5) * R, l: 0 }); });
+      for (let i = out.length - 1; i >= 0; i--) { const o = out[i]; o.l += dt; o.x += dt * 40; o.y += Math.sin(o.l * 4) * .5; if (o.x > cx + R + 30 || o.l > 3) { out.splice(i, 1); continue; } ctx.fillStyle = COL[o.n]; ctx.beginPath(); ctx.arc(o.x, o.y, 3.5, 0, 7); ctx.fill(); }
+      // cột chỉ số
+      const bx = nar ? 30 : W * .62, by = nar ? cy + R + 70 : 50, bw = nar ? W - 60 : W * .34, bh = nar ? Hh - by - 60 : Hh - 120;
+      H.text(ctx, 'Chỉ số trong máu (lần giới hạn trên)', bx, by - 14, P.ink, 12, 700);
+      const names = ['ALT', 'AST', 'ALP', 'GGT'], mx = 25, cw = bw / 4;
+      names.forEach((n, i) => { const v = lv[n], h = bh * Math.log(1 + v) / Math.log(1 + mx); ctx.fillStyle = COL[n]; H.rrect(ctx, bx + i * cw + cw * .2, by + bh - h, cw * .6, h, 6); ctx.fill(); H.text(ctx, n, bx + i * cw + cw / 2, by + bh + 16, P.ink, 12, 800, 'center'); H.text(ctx, '×' + H.fmt(v), bx + i * cw + cw / 2, by + bh - h - 6, P.ink, 11, 700, 'center'); });
+      const y1 = by + bh - bh * Math.log(2) / Math.log(1 + mx); ctx.strokeStyle = P.g; ctx.setLineDash([4, 4]); ctx.beginPath(); ctx.moveTo(bx, y1); ctx.lineTo(bx + bw, y1); ctx.stroke(); ctx.setLineDash([]); H.text(ctx, 'giới hạn trên', nar ? bx + bw : bx - 4, nar ? y1 - 4 : y1 + 4, P.g, 10, 600, 'right');
+      const ratio = lv.AST / lv.ALT;
+      const msg = s === 'bt' ? 'Màng kín, men nằm yên trong tế bào: các chỉ số trong giới hạn.' : s === 'tham' ? 'Màng “rỉ”: ALT ở bào tương ra máu trước và nhiều hơn AST, tỉ số AST/ALT dưới 1. Hay gặp ở gan nhiễm mỡ, viêm nhẹ.' : s === 'vo' ? (ratio > 1 ? 'Tế bào vỡ, ti thể tổn thương: AST trong ti thể tràn ra, vượt ALT. Tỉ số AST/ALT trên 2 thường gợi ý rượu.' : 'Tế bào bắt đầu vỡ: ALT lên trước, AST đang đuổi theo khi ti thể tổn thương.') : 'Ứ mật: ALP ở màng tăng nhanh; GGT ở phía vi quản mật lên chậm hơn nhưng cao dần. ALT, AST chỉ tăng nhẹ.';
+      $('#mrd').innerHTML = `<span>AST/ALT = <b>${H.fmt(ratio)}</b></span> ${msg}`;
+    });
+    return stop;
+  }
+});
+
+SIMS.push({
+  id: 'b12', dim: '2D', cat: 'Vi chất', title: 'B12 đi qua bốn khâu: một khâu nghẽn là cả chuỗi thiếu',
+  sub: 'B12 trong máu là tích của bốn hàm: f1 lượng ăn vào, f2 “vệ sĩ” của dạ dày (yếu tố nội), f3 “cửa khẩu” ruột, f4 vận chuyển và chuyển hoá. Bật tắt từng yếu tố, rồi xem chỉ số B12 trôi dần trên trục số qua nhiều năm, vì kho dự trữ ở gan cạn chậm.',
+  y: ['Bác sĩ mô tả hấp thu B12 như hàm hợp bốn khâu: f1 B12 trong thịt cá, f2 “vệ sĩ” từ dạ dày dẫn B12 vào ruột, f3 “cửa khẩu” ruột (hệ vi khuẩn đường ruột), f4 vận chuyển và chuyển hoá bên trong (0110).', 'Trục số B12 (0112): dưới 200 bác sĩ ví là “mất điện trong ti thể” (thiếu máu hồng cầu to); 200–500 là “chập mạch ở tế bào chất” (tê bì tay chân); khoảng tham chiếu Việt Nam 200–900, Nhật Bản chọn khoảng 500–1.300 để chặn sớm. Đây là mô hình ẩn dụ của bác sĩ.', 'Y văn: thường coi B12 trên khoảng 300 pg/mL là đủ, 200–300 là vùng xám nên làm thêm MMA hoặc homocystein; mức mục tiêu 500 chưa chứng minh thêm lợi ích. Kho B12 đủ dùng vài năm (thường 3–5 năm). Thuốc giảm axit dạ dày dài ngày, metformin, viêm teo dạ dày, ăn chay trường là các nguy cơ đã biết. Uống liều cao (khoảng 1.000 µg) có khoảng 1% thấm qua ruột không cần yếu tố nội.', 'Đừng tự ngưng thuốc đang dùng; hỏi bác sĩ về xét nghiệm B12 định kỳ nếu thuộc nhóm nguy cơ.'],
+  build(root, P) {
+    root.innerHTML = `<div class="simctl">${SEL('bf1', 'f1 – B12 trong bữa ăn', [['du', 'Ăn thịt, cá, trứng đều'], ['it', 'Ít đồ động vật'], ['chay', 'Ăn chay trường']], 'du')}${H.toggle('bppi', 'f2: thuốc giảm axit dạ dày dài ngày', false)}${H.toggle('bteo', 'f2: viêm teo dạ dày, tuổi cao', false)}${H.toggle('bmet', 'f3: metformin dài ngày', false)}${H.toggle('bvk', 'f3: rối loạn vi khuẩn đường ruột', false)}${H.toggle('bhd', 'Uống viên B12 liều cao mỗi ngày', false)}<div class="sctl"><button class="btn ghost sm" id="brs" type="button">Bắt đầu lại từ năm 0</button></div></div><div class="simread" id="brd"></div><div class="simview" id="bvw"></div>`;
+    const cv = H.canvas(root.querySelector('#bvw'), W => W < 560 ? 1.45 : .56, 420, 600), ctx = cv.ctx, $ = s => root.querySelector(s);
+    let lvl = 450, yr = 0, hist = [[0, 450]];
+    $('#brs').onclick = () => { lvl = 450; yr = 0; hist = [[0, 450]]; };
+    const stop = H.anim(dt => {
+      const { W, H: Hh } = cv; ctx.clearRect(0, 0, W, Hh); const nar = W < 560;
+      const f1 = { du: 1, it: .55, chay: .15 }[$('#bf1').value], f2 = ($('#bppi').checked ? .6 : 1) * ($('#bteo').checked ? .3 : 1), f3 = ($('#bmet').checked ? .75 : 1) * ($('#bvk').checked ? .8 : 1), f4 = 1, hd = $('#bhd').checked;
+      const target = 480 * f1 * f2 * f3 * f4 + (hd ? 520 : 0);
+      if (yr < 8) { yr += dt * .5; lvl += (target - lvl) * dt * .5 * .35; hist.push([yr, lvl]); }
+      // chuỗi bốn khâu
+      const stg = [['f1', 'Ăn vào', f1], ['f2', 'Vệ sĩ dạ dày', f2], ['f3', 'Cửa khẩu ruột', f3], ['f4', 'Vận chuyển', f4]];
+      const sw = (W - 40) / 4;
+      let flow = 1;
+      stg.forEach(([k, n, v], i) => { const x = 20 + i * sw, y = 22; flow *= v; ctx.fillStyle = v < .5 ? P.r2 : v < .9 ? P.o2 : P.g2; H.rrect(ctx, x + 4, y, sw - 16, 54, 12); ctx.fill(); H.text(ctx, nar ? k : k + ' · ' + n, x + sw / 2 - 6, y + 20, P.ink, 12, 700, 'center'); H.text(ctx, Math.round(v * 100) + '%', x + sw / 2 - 6, y + 42, v < .5 ? P.r : v < .9 ? P.o : P.g, 14, 800, 'center'); if (i < 3) H.arrow(ctx, x + sw - 12, y + 27, x + sw + 4, y + 27, P.mute, 2); });
+      H.text(ctx, `Còn lại sau bốn khâu: ${Math.round(flow * 100)}%${hd ? (nar ? ' + liều cao' : ' + đường thấm thụ động của liều cao') : ''}`, 20, 96, P.ink, 12, 700);
+      // trục số
+      const ax0 = 30, ax1 = W - 30, ay = 136, X = v => ax0 + H.clamp(v, 0, 1400) / 1400 * (ax1 - ax0);
+      [[0, 200, P.r2, 'thiếu rõ'], [200, 500, P.o2, 'mô hình bác sĩ: tế bào chất'], [500, 1400, P.g2, '']].forEach(([a, b, c, s]) => { ctx.fillStyle = c; ctx.fillRect(X(a), ay, X(b) - X(a), 16); if (s && !nar) H.text(ctx, s, (X(a) + X(b)) / 2, ay + 12, P.ink, 10, 600, 'center'); });
+      ctx.strokeStyle = P.mute; ctx.setLineDash([3, 3]); ctx.strokeRect(X(200), ay - 1, X(300) - X(200), 18); ctx.setLineDash([]);
+      (nar ? [0, 200, 500, 900, 1300] : [0, 200, 300, 500, 900, 1300]).forEach(v => H.text(ctx, v.toLocaleString('vi-VN'), X(v), ay + 30, P.mute, 10, 600, 'center'));
+      const br = (a, b, yy, s, c) => { ctx.strokeStyle = c; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(X(a), yy + 5); ctx.lineTo(X(a), yy); ctx.lineTo(X(b), yy); ctx.lineTo(X(b), yy + 5); ctx.stroke(); H.text(ctx, s, X(a) + 4, yy - 4, c, 10, 700); };
+      br(200, 900, ay + 44, 'Việt Nam 200–900', P.blue); br(500, 1300, ay + 66, 'Nhật Bản 500–1.300', P.purple);
+      ctx.fillStyle = P.ink; ctx.beginPath(); ctx.moveTo(X(lvl), ay - 2); ctx.lineTo(X(lvl) - 7, ay - 14); ctx.lineTo(X(lvl) + 7, ay - 14); ctx.fill();
+      H.text(ctx, Math.round(lvl) + ' pg/mL', X(lvl), ay - 18, P.ink, 12, 800, 'center');
+      // đồ thị theo năm
+      const cy0 = ay + 96, ch = Hh - cy0 - 30;
+      H.chart(ctx, 44, cy0, W - 64, ch, { pal: P, x0: 0, x1: 8, y0: 0, y1: 1100, yt: [200, 500, 900], xt: [[0, 'năm 0'], [2, '2'], [4, '4'], [6, '6'], [8, '8 năm']], ylab: 'B12 trong máu theo thời gian', lines: [{ d: hist, c: P.blue, w: 2.5 }], bands: [{ lo: 0, hi: 200, c: P.r2 }, { lo: 200, hi: 300, c: P.o2 }] });
+      const z = lvl < 200 ? 'dưới 200: thiếu rõ, nguy cơ thiếu máu hồng cầu to và tổn thương thần kinh' : lvl < 300 ? '200–300: vùng xám, nên làm thêm MMA hoặc homocystein' : lvl < 500 ? '300–500: y văn coi là đủ; theo mô hình của bác sĩ vẫn nên để ý' : 'trên 500: dồi dào';
+      const tip = f2 < .5 ? 'Khâu “vệ sĩ dạ dày” nghẽn nặng: ăn thêm thịt cá không bù được, phải đi đường khác (liều cao hoặc tiêm theo chỉ định).' : f1 < .5 ? 'Thiếu ngay từ khâu ăn vào: người ăn chay trường cần nguồn B12 bổ sung.' : hd ? 'Liều cao đi đường thấm thụ động, không cần “vệ sĩ”.' : 'Kho dự trữ ở gan cạn chậm nên thiếu B12 thường lộ ra sau vài năm.';
+      $('#brd').innerHTML = `<span>Năm ${H.fmt(Math.min(8, yr))}: <b>${Math.round(lvl)} pg/mL</b></span> ${z}. ${tip}`;
+    });
+    return stop;
+  }
+});
+
+SIMS.push({
+  id: 'mgnt', dim: '2D', cat: 'Vi chất', title: 'Đọc nhãn magie: 470 mg trên nhãn, thực uống được bao nhiêu magie',
+  sub: 'Chọn dạng muối magie và con số in trên nhãn. Thanh màu tách phân tử thành phần magie và phần “xe chở” (gốc hữu cơ, nước kết tinh). Phép tam suất của bác sĩ tính ra magie nguyên tố mỗi viên và mỗi ngày, so với nhu cầu và mức trần.',
+  y: ['Bác sĩ tính trên bảng: magie lactat dihydrat có khối lượng phân tử khoảng 238,5, trong đó magie chỉ 24; viên 470 mg chỉ có khoảng 47 mg magie, vì vậy hướng dẫn ghi uống 6–8 viên (0043).', 'Đọc nhãn (0122): xem kích thước khẩu phần trước (2, 3 hay 4 viên); có hai con số thì con số nhỏ là magie nguyên tố, con số lớn là cả hợp chất. Ví dụ “magnesium 144 mg (từ magnesium L-threonate 2.000 mg)” trong 3 viên thì mỗi viên chỉ khoảng 48 mg.', 'Y văn: nhu cầu magie người lớn khoảng 310–420 mg/ngày tính cả thức ăn; mức trần magie từ viên bổ sung ở người lớn 350 mg/ngày (dễ tiêu chảy khi vượt). Người bệnh thận phải hỏi bác sĩ trước khi bổ sung magie.', 'Phần trăm nguyên tố tính từ công thức hoá học chuẩn; nhãn từng hãng có thể khác chút do độ ngậm nước.'],
+  build(root, P) {
+    const S = [['lac', 'Magie lactat dihydrat', 238.5, 1, 'Mg(C₃H₅O₃)₂·2H₂O'], ['oxi', 'Magie oxit', 40.3, 1, 'MgO'], ['cit', 'Magie citrat', 451.1, 3, 'Mg₃(C₆H₅O₇)₂'], ['gly', 'Magie bisglycinat', 172.4, 1, 'Mg(C₂H₄NO₂)₂'], ['thr', 'Magie L-threonat', 294.5, 1, 'Mg(C₄H₇O₅)₂'], ['mal', 'Magie malat', 156.4, 1, 'MgC₄H₄O₅'], ['clo', 'Magie clorid hexahydrat', 203.3, 1, 'MgCl₂·6H₂O'], ['sul', 'Magie sulfat heptahydrat', 246.5, 1, 'MgSO₄·7H₂O']];
+    root.innerHTML = `<div class="simctl">${SEL('gs', 'Dạng muối trên nhãn', S.map(s => [s[0], s[1]]), 'lac')}${H.range('gm', 'Con số in trên nhãn (cho 1 viên)', 50, 2000, 10, 470, 'mg')}${SEL('gk', 'Con số đó là', [['hc', 'Khối lượng cả hợp chất'], ['nt', 'Magie nguyên tố']], 'hc')}${H.range('gv', 'Số viên bạn uống mỗi ngày', 1, 10, 1, 2, 'viên')}</div><div class="simread" id="grd"></div><div class="simview" id="gvw"></div>`;
+    const cv = H.canvas(root.querySelector('#gvw'), W => W < 560 ? 1.15 : .36, 360, 500), ctx = cv.ctx, $ = s => root.querySelector(s);
+    const gm = H.bindRange(root, 'gm', 'mg'), gv = H.bindRange(root, 'gv', 'viên');
+    let shown = 0;
+    const stop = H.anim(dt => {
+      const { W, H: Hh } = cv; ctx.clearRect(0, 0, W, Hh); const nar = W < 560;
+      const s = S.find(x => x[0] === $('#gs').value), mgM = 24.305 * s[3], frac = mgM / s[2], m = gm(), nt = $('#gk').value === 'nt';
+      const per = nt ? m : m * frac, day = per * gv(); shown += (day - shown) * dt * 4;
+      // thanh phân tử
+      H.text(ctx, nar ? s[4] : `${s[1]} – ${s[4]}`, 20, 26, P.ink, 14, 700);
+      H.text(ctx, nar ? `Phân tử ≈ ${H.fmt(s[2])} → ${H.fmt(frac * 100)}% là magie` : `Khối lượng phân tử ≈ ${H.fmt(s[2])}; magie ${s[3] > 1 ? s[3] + ' × 24,3 = ' + H.fmt(mgM) : '24,3'} → ${H.fmt(frac * 100)}% là magie`, 20, 46, P.mute, 12, 600);
+      const bx = 20, bw = W - 40, by = 60;
+      ctx.fillStyle = P.chip; H.rrect(ctx, bx, by, bw, 34, 10); ctx.fill(); ctx.fillStyle = P.g; H.rrect(ctx, bx, by, Math.max(10, bw * frac), 34, 10); ctx.fill();
+      H.text(ctx, 'Mg', bx + Math.max(10, bw * frac) / 2, by + 22, '#fff', 13, 800, 'center'); H.text(ctx, nar ? '“xe chở”' : 'phần “xe chở”: gốc axit, nước kết tinh', bx + bw * frac + (bw * (1 - frac)) / 2, by + 22, P.mute, 12, 600, 'center');
+      // phép tam suất
+      const fy = by + 70;
+      if (!nt) {
+        H.text(ctx, 'Tam suất như trên bảng:', 20, fy, P.ink, 12, 700);
+        H.text(ctx, `${H.fmt(s[2])} (phân tử)  ↔  ${m.toLocaleString('vi-VN')} mg (viên)`, 30, fy + 22, P.ink, 13, 600);
+        H.text(ctx, `${H.fmt(mgM)} (magie)  ↔  x`, 30, fy + 42, P.ink, 13, 600);
+        H.text(ctx, nar ? `x ≈ ${Math.round(per)} mg magie mỗi viên` : `x = ${H.fmt(mgM)} × ${m.toLocaleString('vi-VN')} ÷ ${H.fmt(s[2])} ≈ ${Math.round(per)} mg magie mỗi viên`, 30, fy + 66, P.g, 14, 800);
+      } else {
+        H.text(ctx, 'Nhãn ghi sẵn magie nguyên tố: dùng luôn con số này.', 20, fy, P.ink, 12, 700);
+        H.text(ctx, `Hợp chất tương ứng ≈ ${Math.round(m / frac).toLocaleString('vi-VN')} mg${nar ? '' : ' ' + s[1].toLowerCase()} – con số lớn.`, 30, fy + 24, P.mute, 12, 600);
+        H.text(ctx, `${Math.round(per)} mg magie mỗi viên`, 30, fy + 54, P.g, 14, 800);
+      }
+      // viên thuốc
+      const py = fy + 92, n = gv(), pw = Math.min(46, (W - 40) / 10 - 6);
+      for (let i = 0; i < n; i++) { const x = 20 + i * (pw + 6); ctx.save(); H.rrect(ctx, x, py, pw, 22, 11); ctx.fillStyle = P.chip; ctx.fill(); ctx.clip(); ctx.fillStyle = P.g; ctx.fillRect(x, py, pw * (nt ? 1 : frac), 22); ctx.restore(); }
+      H.text(ctx, 'phần xanh trong mỗi viên là magie', 20, py + 40, P.mute, 11, 600);
+      // thước mỗi ngày
+      const ry = py + 84, rx0 = 20, rx1 = W - 20, mx = 800, X = v => rx0 + H.clamp(v, 0, mx) / mx * (rx1 - rx0);
+      H.text(ctx, `Magie từ viên mỗi ngày: ${Math.round(shown)} mg`, rx0, ry - 10, P.ink, 12, 700);
+      ctx.fillStyle = P.line; ctx.fillRect(rx0, ry, rx1 - rx0, 14); ctx.fillStyle = shown > 350 ? P.r : P.g; ctx.fillRect(rx0, ry, X(shown) - rx0, 14);
+      ctx.fillStyle = P.r; ctx.fillRect(X(350), ry - 6, 2, 26); H.text(ctx, 'trần 350 (viên bổ sung)', X(350), ry + 34, P.r, 11, 700, 'center');
+      ctx.fillStyle = P.blue2; ctx.fillRect(X(310), ry + 16, X(420) - X(310), 6); H.text(ctx, nar ? 'nhu cầu (cả ăn)' : 'nhu cầu 310–420 (tính cả thức ăn)', X(365), ry + 50, P.blue, 11, 600, 'center');
+      const tip = day > 350 ? 'Vượt mức trần từ viên bổ sung: dễ tiêu chảy; chỉ dùng mức này khi bác sĩ chỉ định và theo dõi thận.' : day < 100 ? 'Rất ít magie thực sự: đây là lý do nhãn magie lactat hay hướng dẫn uống nhiều viên.' : 'Nhớ cộng phần magie từ rau xanh, hạt, đậu trong bữa ăn.';
+      $('#grd').innerHTML = `<span>Mỗi viên: <b>${Math.round(per)} mg</b> magie</span> <span>Mỗi ngày: <b>${Math.round(day)} mg</b></span> ${tip}`;
+    });
+    return stop;
+  }
+});
+
+SIMS.push({
+  id: 'khungan', dim: '2D', cat: 'Ăn uống', title: 'Đồng hồ 24 giờ: khung ăn, giờ dùng đường và giờ đốt mỡ',
+  sub: 'Kéo giờ bữa đầu và bữa cuối. Mặt đồng hồ chia ba cung: khung ăn (cam), thời gian cơ thể còn dùng đường máu và glycogen (vàng), phần còn lại là lúc chuyển sang dùng mỡ, tuỵ được nghỉ (xanh). Kim chạy để thấy một ngày trôi qua.',
+  y: ['Bác sĩ vẽ đồng hồ 24 giờ: khung ăn nên khoảng 6–8 giờ, nhẹ nhàng hơn 8–10 giờ. Ví dụ ăn từ 12 giờ trưa đến 6 giờ tối thì có 18 giờ trống; khoảng 8–10 giờ đầu dùng hết bữa cuối và glycogen, còn 8–10 giờ để tiêu mỡ (0092).', 'Y văn: glycogen gan đủ dùng khoảng 12–24 giờ; cơ thể chuyển sang dùng mỡ rõ sau khoảng 12 giờ nhịn trở lên. Mô phỏng vẽ cả hai mốc: theo sóng (nét đứt) và theo y văn (cung vàng).', 'Thử nghiệm ngẫu nhiên cho thấy nhịn ăn gián đoạn giảm cân tương đương hạn chế calo thông thường; lợi ích riêng về trí nhớ chưa rõ. Không phù hợp với người gầy, thai phụ, trẻ em, người có rối loạn ăn uống.', 'Trong giờ trống chỉ uống nước lọc, trà, cà phê không đường. Người dùng thuốc tiểu đường, insulin phải hỏi bác sĩ trước vì dễ hạ đường huyết.'],
+  build(root, P) {
+    root.innerHTML = `<div class="simctl">${H.range('ka', 'Bữa đầu tiên', 5, 14, .5, 12, 'giờ')}${H.range('kb', 'Bữa cuối cùng', 13, 23, .5, 18, 'giờ')}${H.toggle('kd', 'Đang dùng thuốc tiểu đường hoặc insulin', false)}</div><div class="simread" id="krd"></div><div class="simview" id="kvw"></div>`;
+    const cv = H.canvas(root.querySelector('#kvw'), W => W < 560 ? 1.55 : .5, 340, 680), ctx = cv.ctx, $ = s => root.querySelector(s);
+    const fmtH = v => `${Math.floor(v)}:${v % 1 ? '30' : '00'}`;
+    const ga = H.bindRange(root, 'ka', '', null, fmtH), gb = H.bindRange(root, 'kb', '', null, fmtH);
+    let now = 8;
+    const stop = H.anim(dt => {
+      const { W, H: Hh } = cv; ctx.clearRect(0, 0, W, Hh); now = (now + dt * 1.2) % 24; const nar = W < 560;
+      let a = ga(), b = gb(); if (b <= a) b = a + .5;
+      const eat = b - a, gap = 24 - eat, glyY = Math.min(12, gap), glyS = Math.min(9, gap), fat = Math.max(0, gap - 12), fatS = Math.max(0, gap - 9);
+      const cx = nar ? W / 2 : W * .3, cy = nar ? Math.min(W * .4, 170) + 24 : Hh / 2, R = nar ? Math.min(W * .38, 150) : Math.min(Hh * .4, W * .24);
+      const ang = h => (h / 24) * 6.2832 - Math.PI / 2;
+      const arc = (h0, h1, col, w) => { ctx.strokeStyle = col; ctx.lineWidth = w; ctx.beginPath(); ctx.arc(cx, cy, R, ang(h0), ang(h1)); ctx.stroke(); };
+      ctx.fillStyle = P.panel; ctx.beginPath(); ctx.arc(cx, cy, R + 18, 0, 7); ctx.fill();
+      arc(a, b, P.o, 22); arc(b, b + glyY, P.yel, 22); if (fat > 0) arc(b + glyY, a + 24, P.g, 22);
+      // mốc theo sóng (8–10 giờ sau bữa cuối)
+      [8, 10].forEach(d => { if (d >= gap) return; const an = ang(b + d); ctx.strokeStyle = P.ink; ctx.setLineDash([3, 3]); ctx.lineWidth = 1.5; ctx.beginPath(); ctx.moveTo(cx + Math.cos(an) * (R - 16), cy + Math.sin(an) * (R - 16)); ctx.lineTo(cx + Math.cos(an) * (R + 16), cy + Math.sin(an) * (R + 16)); ctx.stroke(); ctx.setLineDash([]); });
+      for (let h = 0; h < 24; h++) { const an = ang(h), r1 = R - 30, r2 = R - (h % 6 ? 36 : 42); ctx.strokeStyle = P.mute; ctx.lineWidth = h % 6 ? 1 : 2; ctx.beginPath(); ctx.moveTo(cx + Math.cos(an) * r1, cy + Math.sin(an) * r1); ctx.lineTo(cx + Math.cos(an) * r2, cy + Math.sin(an) * r2); ctx.stroke(); if (h % 3 === 0) H.text(ctx, String(h), cx + Math.cos(an) * (R - 56), cy + Math.sin(an) * (R - 56) + 4, P.ink, 12, 700, 'center'); }
+      const an = ang(now); ctx.strokeStyle = P.ink; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(cx + Math.cos(an) * (R - 20), cy + Math.sin(an) * (R - 20)); ctx.stroke(); ctx.fillStyle = P.ink; ctx.beginPath(); ctx.arc(cx, cy, 5, 0, 7); ctx.fill();
+      const rel = ((now - a) % 24 + 24) % 24, phase = rel < eat ? ['Đang trong khung ăn', P.o] : rel < eat + glyY ? ['Đang dùng đường máu, glycogen', P.yel] : ['Đang dùng mỡ, tuỵ nghỉ tiết insulin', P.g];
+      const lx0 = nar ? 20 : W * .6, ly0 = nar ? cy + R + 26 : Hh * .2 - 30; H.text(ctx, `${fmtH(Math.floor(now * 2) / 2)} – ${phase[0]}`, lx0, ly0, phase[1], 14, 800);
+      // chú giải
+      const lx = nar ? 20 : W * .6, ly = nar ? cy + R + 50 : Hh * .2;
+      const sm = nar ? 11 : 12;
+      [[P.o, `Khung ăn: ${H.fmt(eat)} giờ`], [P.yel, `Dùng đường, glycogen: ${H.fmt(glyY)} giờ (y văn: khoảng 12 giờ)`], [P.g, nar ? `Dùng mỡ: ${H.fmt(fat)} giờ (y văn) · ${H.fmt(fatS)} giờ (trên sóng)` : `Dùng mỡ: ${H.fmt(fat)} giờ theo y văn, ${H.fmt(fatS)} giờ theo cách tính trên sóng`]].forEach(([c, s], i) => { ctx.fillStyle = c; H.rrect(ctx, lx, ly + i * 30, 18, 14, 4); ctx.fill(); H.text(ctx, s, lx + 26, ly + i * 30 + 12, P.ink, sm, 600); });
+      H.text(ctx, nar ? 'Vạch đứt: 8 và 10 giờ sau bữa cuối (bác sĩ)' : 'Vạch đứt: 8 và 10 giờ sau bữa cuối (mốc bác sĩ nêu)', lx, ly + 100, P.mute, 11, 600);
+      const lv = eat <= 8 ? 'khung 6–8 giờ như bác sĩ gợi ý' : eat <= 10 ? 'khung nhẹ nhàng 8–10 giờ' : eat <= 12 ? 'ăn rải 10–12 giờ: thời gian dùng mỡ ngắn' : 'khung ăn dài: gần như không có giờ dùng mỡ';
+      $('#krd').innerHTML = ($('#kd').checked ? '<span style="color:var(--r)"><b>Đang dùng thuốc tiểu đường: hỏi bác sĩ trước khi nhịn, dễ hạ đường huyết.</b></span> ' : '') + `<span>Trống <b>${H.fmt(gap)} giờ</b></span> ${lv}.`;
+    });
+    return stop;
+  }
+});
+
 const CODES = {"capdo": ["0140-MH08", "0140-CD02"], "goctudo": ["0140-MH01", "0140-MH02", "0140-MH05", "0140-MH07"], "pellagra": ["0114-TO04", "0114-CD02"], "trung": ["0025-TD05", "0042-LH01", "0042-MH01"], "nuoc": ["0009-MH01", "0006-MH01"], "hap": ["0103-MH02", "0103-MH01", "0103-MH03", "0026-MH01"], "domo": ["0068-MH02", "0068-MH01", "0061-MH01"], "lactose": ["0038-MH01"], "tho": ["0117-MH01", "0117-MH02", "0117-MH03", "0108-MH01"], "bacua": ["0134-MH01", "0105-MH01", "0141-MH04"], "than": ["0006-MH01", "0006-MH02", "0009-MH01", "0076-MH02", "0101-MH02"], "vitd": ["0075-MH01", "0075-MH02", "0078-MH01", "0079-MH02", "0090-MH01", "0093-MH02", "0094-MH03"], "canxi": ["0002-MH01", "0045-MH01", "0059-MH01", "0079-MH02", "0112-MH02"], "insulin": ["0032-MH01", "0032-MH02", "0060-MH01", "0092-MH01", "0095-MH02", "0134-MH02"], "tithe": ["0019-MH01", "0061-MH01", "0065-MH04", "0067-MH01", "0068-MH01", "0087-MH01", "0114-MH02", "0115-MH02", "0118-MH02", "0137-MH01", "0137-MH02", "0137-MH03", "0138-MH01", "0138-MH02", "0139-MH02", "0139-MH03", "0140-MH03", "0140-MH06", "0140-MH09"], "tim": ["0026-MH01", "0026-MH02", "0054-MH02", "0077-MH02", "0077-MH04", "0103-MH01", "0103-MH02", "0141-MH01", "0141-MH02"], "mg": ["0045-MH01", "0079-MH01", "0079-MH02", "0084-MH01", "0141-MH04", "0141-MH02"], "lipo": ["0031-MH02", "0064-MH01", "0096-MH02", "0096-MH03", "0127-MH01"], "sot": ["0012-MH01", "0012-MH02", "0083-MH01"], "sat": ["0105-MH01", "0105-MH02", "0134-MH01", "0072-MH02"], "lectin": ["0116-MH01", "0116-MH02", "0116-MH03", "0081-MH02"], "uric": ["0037-MH01", "0048-MH01", "0048-MH02", "0049-MH01"], "gl": ["0032-MH01", "0032-MH02", "0060-MH01", "0095-MH01"], "diadem": ["0033-MH01", "0033-MH02", "0033-MH03", "0133-MH02"], "goi": ["0016-MH01", "0016-MH02", "0124-MH01", "0124-MH02", "0126-MH01", "0126-MH02"], "nhiptim": ["0041-MH01", "0041-MH02", "0041-MH03", "0041-MH04", "0049-MH02"], "cortisol": ["0108-MH01", "0108-MH02", "0117-MH01", "0120-MH01"], "thamchieu": ["0093-MH03", "0072-MH03", "0121-MH01", "0093-MH01"], "phu": ["0076-MH01", "0076-MH02", "0009-MH01"], "daday": ["0086-MH01", "0088-MH01", "0089-MH01", "0063-MH01"]};
 const CAT0 = {"than": "Thận, nước", "vitd": "Vi chất", "canxi": "Vi chất", "insulin": "Đường huyết, chuyển hoá", "tithe": "Năng lượng tế bào", "tim": "Tim mạch", "mg": "Vi chất", "lipo": "Mỡ máu"};
 Object.assign(CODES, {"haisatthu": ["0143-MH06", "0143-MH03", "0143-MH05"], "omega": ["0143-MH06", "0070-MH01", "0071-MH01"], "goctudo": ["0140-MH01", "0140-MH02", "0140-MH05", "0140-MH07", "0143-MH04", "0143-MH05"]});
+Object.assign(CODES, {"thalas": ["0131-MH01"], "soi": ["0035-MH01", "0035-MH02", "0125-MH01"], "mengan": ["0073-MH01", "0074-MH01"], "b12": ["0110-MH03", "0112-MH01"], "mgnt": ["0043-MH01", "0122-MH01"], "khungan": ["0092-MH02"]});
 SIMS.forEach(s => { s.codes = CODES[s.id] || []; s.cat = s.cat || CAT0[s.id] || 'Khác'; });
 })();

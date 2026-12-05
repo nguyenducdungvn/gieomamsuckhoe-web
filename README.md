@@ -26,6 +26,16 @@ Trang tĩnh, không cần build. Trang chủ là một **căn phòng**: bấm đ
 - `js/guide.js`, `js/guides/`, `js/vendor/three` – khung bài tương tác.
 - `js/config.js` – địa chỉ bộ đếm cho thanh Lượt xem · Thích · Chia sẻ của bài viết.
 
+## Số liệu giới thiệu tự cập nhật
+Các con số trên trang chủ, bài ghim Mầm Hiểu và mô tả trang Mầm Hiểu (số phát sóng, trích đoạn, chuyên mục, mô phỏng, phương trình…) **không ghi tay**. Sau mỗi lần thay dữ liệu `mam-hieu/` (số mới, mô phỏng mới) chạy:
+
+```
+python3 tools/cap_nhat_so_lieu.py            # sửa các trang + ghi data/so-lieu.json
+python3 tools/cap_nhat_so_lieu.py --kiem-tra  # chỉ báo trang nào còn lệch
+```
+
+Script đếm từ `mam-hieu/data/videos.json`, `clips.json`, `matrix.json`, `sims.js`, `app.js`, rồi thay chữ trong mọi phần tử có `data-so="khoa"` và dựng lại `content` của thẻ có `data-so-mau="mẫu {so}…"`. Thêm con số mới vào trang nào thì gắn `data-so` cho nó. Trong Mầm Hiểu, phần Hướng dẫn tự đếm khi chạy.
+
 ## Bộ đếm
 Dùng chung Worker `hlv-dem` (Cloudflare). Tên trang trong bộ đếm: `gieomam`. Worker phải có `gieomam` trong danh sách `SITES` và cho phép tên miền `gieomamsuckhoe.com` (bản sửa sẵn ở kho hlvsuckhoe-web, `counter/worker.js`).
 
@@ -38,6 +48,7 @@ Dùng chung Worker `hlv-dem` (Cloudflare). Tên trang trong bộ đếm: `gieoma
 Kho `nguyenducdungvn.github.io` tự chép trang này vào thư mục `/gieomam/` mỗi 6 tiếng.
 
 ## Phiên bản
+- **1.3.0** (05/12/2026): số liệu giới thiệu tự lấy từ dữ liệu (`tools/cap_nhat_so_lieu.py`), cập nhật đến số 143; Mầm Hiểu thêm 6 mô phỏng (thalassemia, sỏi canxi oxalat, bốn men gan, bốn khâu B12, magie nguyên tố, đồng hồ khung ăn), tổng 38.
 - **1.2.0** (05/12/2026): trang `khan-gia/` (Khán giả hỏi – Bác sĩ đáp, Tác động thực tế), liên kết từ trang chủ và Mầm Hiểu.
 - **1.1.0** (05/12/2026): bảng ghim Mầm Hiểu trong căn phòng, bài ghim giới thiệu `bai-viet/mam-hieu-vien-thuoc-hieu-biet.html`.
 - **1.0.0** (01/12/2026): trang chủ căn phòng 9 đồ vật; 9 bài viết chuyển từ hlvsuckhoe.com; bộ khung chung 1.1.
