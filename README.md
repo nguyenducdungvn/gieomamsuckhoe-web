@@ -12,7 +12,7 @@ Trang tĩnh, không cần build. Trang chủ là một **căn phòng**: bấm đ
 | Tủ sơ cứu | An toàn trong nhà | `#an-toan` |
 | Ảnh gia đình | Gia đình nhiều thế hệ | `#gia-dinh` |
 | Sổ tay | Chỉ mục BS. Trần Văn Phúc | `#so-tay` |
-| Tivi | Kênh YouTube @gieomamsuckhoe | `#kenh` |
+| Tivi | Kênh YouTube @gieomamsuckhoe – **tạm ẩn** (05/12/2026), bật lại: `window.AN_KENH_YOUTUBE=false` trong index.html | `#kenh` |
 | Bảng ghim Mầm Hiểu (giữa sàn) | Mở ứng dụng Mầm Hiểu; bài ghim ngay dưới phòng | `mam-hieu/`, `#ghim-mam-hieu` |
 | Tờ lịch / Ly cà phê | Ngày, âm lịch, nghỉ lễ, thời tiết / Mời cà phê | `#lich`, `#cafe` |
 
