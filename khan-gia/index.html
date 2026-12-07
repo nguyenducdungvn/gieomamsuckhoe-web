@@ -79,6 +79,22 @@ td.num{text-align:right;font-variant-numeric:tabular-nums}
 .scroll{overflow-x:auto}
 footer{border-top:1px solid var(--line);margin-top:40px;padding:26px 0 40px;font-size:.86rem;color:var(--muted);text-align:center}
 @media (max-width:560px){.nav .mh{display:none}.brand{font-size:.95rem}.tabs button{padding:8px 8px;font-size:.9rem}}
+.kl h2{font-size:1.3rem;margin:26px 0 6px}
+.kl .sub{font-size:.88rem;color:var(--muted);margin:0 0 10px}
+.chart{position:relative;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px}
+.chart svg{display:block;width:100%;height:auto}
+.chart text{fill:var(--muted);font:11px var(--body)}
+.chart .bar{fill:var(--forest)}
+.chart .bar:hover{fill:var(--sun)}
+.chart .ln{fill:none;stroke:var(--forest);stroke-width:2.5}
+.chart .gr{stroke:var(--line)}
+.tip{position:absolute;pointer-events:none;background:var(--card);border:1px solid var(--line);box-shadow:0 6px 20px rgba(0,0,0,.12);border-radius:10px;padding:6px 10px;font-size:.82rem;max-width:240px;z-index:3}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}
+.rank{margin:0;padding-left:22px}
+.rank li{margin:0 0 4px}
+.rank .v{float:right;color:var(--muted);font-variant-numeric:tabular-nums;margin-left:8px}
+.q10 li{margin:0 0 12px}
+.q10 .why{display:block;font-size:.86rem;color:var(--muted)}
 [hidden]{display:none!important}
 </style>
 </head>
@@ -97,7 +113,7 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:26px 0 40px;font
     <h1>Khán giả hỏi – <em>Bác sĩ đáp</em></h1>
     <p>Vấn đề của bạn đã có ai hỏi chưa, và BS. Trần Văn Phúc đã trả lời thế nào? Gõ vài chữ để tìm, rồi bấm để nghe đúng phút bác sĩ nói trong video gốc.</p>
     <p>Mục <b>Tác động thực tế</b> tổng hợp lời kể của khán giả về những thay đổi sức khoẻ sau khi áp dụng kiến thức của chương trình, kèm mức tin cậy theo số người kể.</p>
-    <p class="note">Tổng hợp từ bình luận công khai trên YouTube, đã ẩn danh. Câu hỏi được viết lại thành câu chung; câu trả lời là tóm tắt đoạn bác sĩ nói. Đây không phải trang chính thức của BS. Trần Văn Phúc và không thay cho việc khám, tư vấn trực tiếp. <span id="capnhat"></span></p>
+    <p class="note">Tổng hợp từ bình luận công khai trên YouTube; tên tài khoản chỉ hiện rút gọn. Câu hỏi được viết lại thành câu chung; câu trả lời là tóm tắt đoạn bác sĩ nói. Đây không phải trang chính thức của BS. Trần Văn Phúc và không thay cho việc khám, tư vấn trực tiếp. <span id="capnhat"></span></p>
   </div>
 
   <div class="tabs" role="tablist">
@@ -105,6 +121,7 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:26px 0 40px;font
     <button role="tab" aria-selected="false" data-tab="bs">Bác sĩ đã trả lời <span class="n" id="n-bs"></span></button>
     <button role="tab" aria-selected="false" data-tab="td">Tác động thực tế</button>
     <button role="tab" aria-selected="false" data-tab="cho">Câu hỏi chờ trả lời <span class="n" id="n-cho"></span></button>
+    <button role="tab" aria-selected="false" data-tab="kl">Kỷ lục bình luận</button>
   </div>
 
   <div class="search" id="searchbox">
@@ -128,6 +145,28 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:26px 0 40px;font
   <section id="p-cho" role="tabpanel" hidden>
     <p class="count">Những câu khán giả hỏi mà chưa tìm thấy đoạn bác sĩ trả lời trực tiếp. Chương trình không bán hàng, nên câu hỏi "mua ở đâu" không có trả lời.</p>
     <ul class="wait" id="l-cho"></ul>
+  </section>
+  <section id="p-kl" role="tabpanel" class="kl" hidden>
+    <div class="stats" id="kl-stats"></div>
+    <h2>Số bình luận theo từng số</h2>
+    <p class="sub">Mỗi cột là một số phát sóng, từ số 1 đến số mới nhất. Chạm vào cột để xem tên số.</p>
+    <div class="chart" id="kl-so"></div>
+    <div class="two">
+      <div><h2>Người tham gia bình luận tăng dần</h2><p class="sub">Tổng số người đã từng bình luận, cộng dồn theo tháng.</p><div class="chart" id="kl-luyke"></div></div>
+      <div><h2>Bình luận mỗi tháng</h2><p class="sub">Kể cả bình luận vào các số cũ.</p><div class="chart" id="kl-thang"></div></div>
+    </div>
+    <h2>Kỷ lục khán giả</h2>
+    <p class="sub">Năm người dẫn đầu mỗi hạng. Tên tài khoản được rút gọn.</p>
+    <div class="two" id="kl-nguoi"></div>
+    <h2>Kỷ lục bình luận</h2>
+    <div class="two" id="kl-bl"></div>
+    <h2>10 câu hỏi khán giả mong bác sĩ trả lời nhất</h2>
+    <p class="sub">Chọn từ các câu hỏi, đề nghị chưa có trả lời của kênh, xếp theo lượt thích và số người cùng bàn, gộp những câu nhiều số cùng hỏi.</p>
+    <ol class="q10" id="kl-q10"></ol>
+    <div class="two">
+      <div><h2>Khán giả bình luận lúc nào</h2><p class="sub">Theo giờ trong ngày (giờ Việt Nam).</p><div class="chart" id="kl-gio"></div></div>
+      <div><h2>Theo ngày trong tuần</h2><p class="sub">Thứ Bảy là ngày phát sóng.</p><div class="chart" id="kl-thu"></div></div>
+    </div>
   </section>
 </main>
 
@@ -173,10 +212,57 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:26px 0 40px;font
   function show(t){
     tab=t;
     document.querySelectorAll('.tabs button').forEach(function(b){b.setAttribute('aria-selected', b.dataset.tab===t)});
-    ['faq','bs','td','cho'].forEach(function(k){$('p-'+k).hidden = k!==t});
-    $('searchbox').hidden = t==='td';
+    ['faq','bs','td','cho','kl'].forEach(function(k){$('p-'+k).hidden = k!==t});
+    $('searchbox').hidden = t==='td' || t==='kl';
+    if(t==='kl') loadKL();
     if(history.replaceState) history.replaceState(null,'','#'+t);
   }
+
+  // Ky luc binh luan
+  var KL=null;
+  function vn(n){return Number(n).toLocaleString('vi-VN')}
+  function shortN(n){return n>=1e4?Math.round(n/1e3)+'N':vn(n)}
+  var NS='http://www.w3.org/2000/svg';
+  function el(tag,attrs,parent){var e=document.createElementNS(NS,tag);for(var k in attrs)e.setAttribute(k,attrs[k]);if(parent)parent.appendChild(e);return e}
+  function chart(box,rows,o){
+    box.textContent='';
+    var W=Math.max(box.clientWidth-24,280),H=o.h||220,L=40,B=o.rot?40:22,T=8,R=6;
+    var svg=el('svg',{viewBox:'0 0 '+W+' '+H,role:'img','aria-label':o.aria},box);
+    var max=Math.max.apply(null,rows.map(o.y))||1, step=Math.pow(10,Math.floor(Math.log10(max))), top=Math.ceil(max/step)*step;
+    function y(v){return T+(H-T-B)*(1-v/top)}
+    for(var i=0;i<=4;i++){var v=top*i/4;el('line',{x1:L,x2:W-R,y1:y(v),y2:y(v),'class':'gr'},svg);var tx=el('text',{x:L-6,y:y(v)+4,'text-anchor':'end'},svg);tx.textContent=shortN(v)}
+    var n=rows.length,bw=(W-L-R)/n;
+    var tip=document.createElement('div');tip.className='tip';tip.hidden=true;box.appendChild(tip);
+    function showTip(ev,r){tip.hidden=false;tip.innerHTML=o.tip(r).map(function(x,i){return i?'<div>'+esc(x)+'</div>':'<b>'+esc(x)+'</b>'}).join('');var bx=box.getBoundingClientRect();var px=ev.clientX-bx.left,py=ev.clientY-bx.top;tip.style.left=Math.min(px+10,bx.width-tip.offsetWidth-4)+'px';tip.style.top=Math.max(0,py-60)+'px'}
+    if(o.line){
+      var d=rows.map(function(r,i){return (i?'L':'M')+(L+bw*(i+.5))+','+y(o.y(r))}).join('');el('path',{d:d,'class':'ln'},svg);
+      rows.forEach(function(r,i){var c=el('circle',{cx:L+bw*(i+.5),cy:y(o.y(r)),r:4,'class':'bar'},svg);c.addEventListener('pointerenter',function(ev){showTip(ev,r)});c.addEventListener('pointerleave',function(){tip.hidden=true})});
+    }else rows.forEach(function(r,i){var b=el('rect',{x:L+bw*i+bw*.08,width:Math.max(1,bw*.84),y:y(o.y(r)),height:H-B-y(o.y(r)),'class':'bar'},svg);b.addEventListener('pointerenter',function(ev){showTip(ev,r)});b.addEventListener('pointermove',function(ev){showTip(ev,r)});b.addEventListener('pointerleave',function(){tip.hidden=true})});
+    rows.forEach(function(r,i){if(o.every&&i%o.every)return;var tx=el('text',{x:L+bw*(i+.5),y:H-B+14,'text-anchor':o.rot?'end':'middle',transform:o.rot?'rotate(-35 '+(L+bw*(i+.5))+' '+(H-B+14)+')':''},svg);tx.textContent=o.x(r)});
+  }
+  function drawKL(){
+    var k=KL,t=k.tong,lab=function(m){return m.slice(5)+'/'+m.slice(2,4)};
+    $('kl-stats').innerHTML=[[vn(t.binhLuan),'bình luận và trả lời ở '+t.soSo+' số'],[vn(t.nguoi),'người tham gia'],[vn(t.luotThich),'lượt thích trên bình luận'],[vn(t.nguoiTu10So),'người bình luận ở từ 10 số trở lên']]
+      .map(function(x){return '<div class="stat"><b>'+x[0]+'</b><span>'+x[1]+'</span></div>'}).join('');
+    var W=$('kl-so').clientWidth;
+    chart($('kl-so'),k.theoSo,{h:260,aria:'Số bình luận theo từng số',x:function(r){return String(parseInt(r.so,10))},y:function(r){return r.binhLuan},every:W<600?20:10,tip:function(r){return ['Số '+parseInt(r.so,10),r.tieuDe,vn(r.binhLuan)+' bình luận, '+vn(r.nguoi)+' người']}});
+    chart($('kl-luyke'),k.theoThang,{line:true,rot:true,aria:'Người tham gia bình luận cộng dồn theo tháng',x:function(r){return lab(r.thang)},y:function(r){return r.nguoiLuyKe},every:4,tip:function(r){return ['Tháng '+lab(r.thang),vn(r.nguoiLuyKe)+' người đã bình luận']}});
+    chart($('kl-thang'),k.theoThang,{rot:true,aria:'Bình luận mỗi tháng',x:function(r){return lab(r.thang)},y:function(r){return r.binhLuan},every:4,tip:function(r){return ['Tháng '+lab(r.thang),vn(r.binhLuan)+' bình luận']}});
+    chart($('kl-gio'),k.theoGio.map(function(v,i){return {g:i,v:v}}),{aria:'Bình luận theo giờ',x:function(r){return r.g+'h'},y:function(r){return r.v},every:3,tip:function(r){return [r.g+':00–'+r.g+':59',vn(r.v)+' bình luận']}});
+    var thu=['T2','T3','T4','T5','T6','T7','CN'];
+    chart($('kl-thu'),k.theoThu.map(function(v,i){return {g:thu[i],v:v}}),{aria:'Bình luận theo ngày trong tuần',x:function(r){return r.g},y:function(r){return r.v},tip:function(r){return [r.g,vn(r.v)+' bình luận']}});
+    $('kl-nguoi').innerHTML=k.nguoi.map(function(g){return '<div class="card"><h3>'+esc(g.muc)+'</h3><ol class="rank">'+g.top.map(function(x){return '<li>'+esc(x.ten)+'<span class="v">'+vn(x.giaTri)+' '+esc(g.donVi)+'</span></li>'}).join('')+'</ol></div>'}).join('');
+    $('kl-bl').innerHTML=k.binhLuan.map(function(g){return '<div class="card"><h3>'+esc(g.muc)+'</h3><ol class="rank">'+g.top.map(function(x){
+      var a=x.link&&/^https:\/\//.test(x.link)?' <a target="_blank" rel="noopener" href="'+esc(x.link)+'">xem</a>':'';
+      return '<li><b>'+esc(x.ten)+'</b>, số '+parseInt(x.so,10)+'<span class="v">'+vn(x.giaTri)+' '+esc(g.donVi)+'</span>'+(x.trich?'<span class="count" style="display:block">'+esc(x.trich)+a+'</span>':'')+'</li>'}).join('')+'</ol></div>'}).join('');
+    $('kl-q10').innerHTML=k.nenTraLoi.map(function(r){var a=/^https:\/\//.test(r.link||'')?' <a target="_blank" rel="noopener" href="'+esc(r.link)+'">xem bình luận</a>':'';
+      return '<li><b>'+esc(r.cauHoi)+'</b> <span class="count">(số '+parseInt(r.so,10)+', '+vn(r.thich)+' thích, '+vn(r.nguoiCungBan)+' người cùng bàn)</span><span class="why">'+esc(r.lyDo)+a+'</span></li>'}).join('');
+  }
+  function loadKL(){
+    if(KL){drawKL();return}
+    fetch('data/ky_luc.json').then(function(r){return r.json()}).then(function(d){KL=d;drawKL()}).catch(function(){$('kl-stats').textContent='Không tải được dữ liệu kỷ lục.'});
+  }
+  var rsz;window.addEventListener('resize',function(){clearTimeout(rsz);rsz=setTimeout(function(){if(KL&&tab==='kl')drawKL()},200)});
   document.querySelectorAll('.tabs button').forEach(function(b){b.addEventListener('click',function(){show(b.dataset.tab)})});
   $('q').addEventListener('input', filter);
 
@@ -195,7 +281,7 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:26px 0 40px;font
     var bad=t.xauDiHoacTacDungPhu||[];
     $('td-bad-l').innerHTML=bad.map(function(x){return '<li><b>'+esc(x.ketQua)+'</b>: '+esc(x.noiDung)+(x.canThiep&&x.canThiep.length?' <span class="count">(đã dùng: '+esc(x.canThiep.join(', '))+')</span>':'')+'</li>'}).join('');
     $('td-bad').hidden=!bad.length;
-    var h0=(location.hash||'').slice(1); if(['faq','bs','td','cho'].indexOf(h0)>=0) show(h0);
+    var h0=(location.hash||'').slice(1); if(['faq','bs','td','cho','kl'].indexOf(h0)>=0) show(h0);
   }).catch(function(){ $('c-faq').textContent='Không tải được dữ liệu. Thử tải lại trang.'; });
 })();
 </script>
