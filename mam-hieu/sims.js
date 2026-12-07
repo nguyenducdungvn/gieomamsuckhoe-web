@@ -17,7 +17,10 @@ H.canvas = (el, aspect, minH, maxH) => {
   const fit = () => { const W = el.clientWidth || 300; const a = typeof aspect === 'function' ? aspect(W) : aspect; const Hh = Math.min(maxH || 9999, Math.max(minH, Math.round(W * a))); const d = window.devicePixelRatio || 1; c.width = W * d; c.height = Hh * d; c.style.width = W + 'px'; c.style.height = Hh + 'px'; ctx.setTransform(d, 0, 0, d, 0, 0); st.W = W; st.H = Hh; };
   fit(); const ro = new ResizeObserver(fit); ro.observe(el); st.stop = () => ro.disconnect(); return st;
 };
-H.anim = fn => { let id, last = performance.now(), dead = false; const f = t => { if (dead) return; const dt = Math.max(0, Math.min(0.05, (t - last) / 1000)); last = t; if (!document.hidden) fn(dt, t / 1000); id = requestAnimationFrame(f); }; id = requestAnimationFrame(f); return () => { dead = true; cancelAnimationFrame(id); }; };
+/* đồng hồ chung của mọi hoạt hình: tốc độ người xem chọn × nhịp riêng của từng mô phỏng; tạm dừng thì dt = 0 nhưng vẫn vẽ lại để kéo thanh trượt vẫn thấy */
+H.clock = (() => { let u = 1; try { const v = parseFloat(localStorage.getItem('mh_simtoc')); if (v > 0) u = v; else if (matchMedia('(prefers-reduced-motion: reduce)').matches) u = .5; } catch (e) {} return { user: u, pace: 1, paused: false, step: 0 }; })();
+H.setSpeed = v => { H.clock.user = v; try { localStorage.setItem('mh_simtoc', String(v)); } catch (e) {} };
+H.anim = fn => { let id, last = performance.now(), dead = false, vt = 0; const f = t => { if (dead) return; const raw = Math.max(0, Math.min(0.05, (t - last) / 1000)); last = t; const C = H.clock; let dt = C.paused ? 0 : raw * C.pace * C.user; if (C.paused && C.step > 0) { dt = Math.min(C.step, raw * C.pace); C.step -= dt; } vt += dt; if (!document.hidden) fn(dt, vt); id = requestAnimationFrame(f); }; id = requestAnimationFrame(f); return () => { dead = true; cancelAnimationFrame(id); }; };
 H.clamp = (x, a, b) => Math.max(a, Math.min(b, x));
 H.lerp = (a, b, t) => a + (b - a) * t;
 H.fmt = n => (Math.round(n * 10) / 10).toLocaleString('vi-VN');
@@ -993,7 +996,7 @@ SIMS.push({
         ctx.fillStyle = zone === 0 && k === 'ngot' ? P.o : zone === 0 && k === 'muoi' ? P.mute : P.purple; ctx.beginPath(); ctx.arc(x, y, 2.6, 0, 7); ctx.fill(); });
       /* mũi tên nước */
       const flowG = (lum < pl ? 1 : -1) * Math.min(1, Math.abs(lum - pl) / 150), flowC = (pl < 290 * 100 / cell + .3 ? 1 : -1) * Math.min(1, Math.abs(cell - 100) / 2 + .1);
-      const ph = (t * 2) % 1;
+      const ph = (t * .25) % 1;
       const arr = (xa, xb, y, s, c) => { if (Math.abs(s) < .05) return; const a = s > 0 ? xa : xb, b = s > 0 ? xb : xa; H.arrow(ctx, a, y, H.lerp(a, b, .6 + .4 * ph), y, c, 2 + 3 * Math.abs(s)); };
       arr(x2 - 26, x2 + 22, top + h * .3, flowG, P.blue); arr(x2 - 26, x2 + 22, top + h * .7, flowG, P.blue);
       arr(x3 - 18, ccx - cw / 2 + 4, top + h * .5, tm > 2 && tm < 58 ? flowC : 0, P.blue);
@@ -1834,5 +1837,8 @@ const CODES = {"capdo": ["0140-MH08", "0140-CD02"], "goctudo": ["0140-MH01", "01
 const CAT0 = {"than": "Thận, nước", "vitd": "Vi chất", "canxi": "Vi chất", "insulin": "Đường huyết, chuyển hoá", "tithe": "Năng lượng tế bào", "tim": "Tim mạch", "mg": "Vi chất", "lipo": "Mỡ máu"};
 Object.assign(CODES, {"haisatthu": ["0143-MH06", "0143-MH03", "0143-MH05"], "omega": ["0143-MH06", "0070-MH01", "0071-MH01"], "goctudo": ["0140-MH01", "0140-MH02", "0140-MH05", "0140-MH07", "0143-MH04", "0143-MH05"]});
 Object.assign(CODES, {"thalas": ["0131-MH01"], "soi": ["0035-MH01", "0035-MH02", "0125-MH01"], "mengan": ["0073-MH01", "0074-MH01"], "b12": ["0110-MH03", "0112-MH01"], "mgnt": ["0043-MH01", "0122-MH01"], "khungan": ["0092-MH02"]});
-SIMS.forEach(s => { s.codes = CODES[s.id] || []; s.cat = s.cat || CAT0[s.id] || 'Khác'; });
+/* nhịp riêng (rà 07/12/2026: những mô phỏng chạy nhanh khó quan sát được làm chậm lại) */
+const PACE = {"nuoc": 0.3, "mg": 0.45, "insulin": 0.5, "tithe": 0.5, "tim": 0.5, "uric": 0.55, "canxi": 0.55, "than": 0.6, "tieungoi": 0.6, "thalas": 0.6, "daday": 0.6, "domo": 0.6, "hap": 0.6, "tho": 0.6, "nhiptim": 0.6, "goctudo": 0.6, "haisatthu": 0.7, "omega": 0.7, "lactose": 0.7, "bacua": 0.7, "mengan": 0.7, "trung": 0.7, "capdo": 0.7, "cortisol": 0.7, "phu": 0.7, "b12": 0.7, "sot": 0.8, "soi": 0.8, "khungan": 0.8, "lipo": 0.8, "sat": 0.8, "vitd": 0.8, "goi": 0.8, "diadem": 0.8, "mgnt": 0.8};
+window.HK_SIMPACE = PACE;
+SIMS.forEach(s => { s.codes = CODES[s.id] || []; s.cat = s.cat || CAT0[s.id] || 'Khác'; s.pace = s.pace || PACE[s.id] || .8; });
 })();
