@@ -945,6 +945,19 @@ const simFor = code => SIMS().find(s => s.codes.includes(code));
 let simView = { id: window.__simDeep || null };
 const openSim = id => { simView.id = id; if (tab !== 'mo-phong') go('mo-phong'); else render(); window.scrollTo(0, 0); };
 const SIMICON = { thalas: 'M14 10a4 4 0 1 0 .1 0M34 10a4 4 0 1 0 .1 0M8 24h32M24 24v8M12 32h24v12H12zM24 32v12', soi: 'M16 6c-8 4-10 20-2 30 6 6 16 4 18-4M30 20l4 4-4 4-4-4z', mengan: 'M10 16l14-8 14 8v16l-14 8-14-8zM24 20a4 4 0 1 0 .1 0M38 18h6M38 30h6', b12: 'M6 24h8M18 24h8M30 24h8M14 20v8M26 20v8M38 20v8M42 24h2', mgnt: 'M10 18h28v12H10zM10 18h8v12M8 38h32M8 38l4-4M40 38l-4-4', khungan: 'M24 6a18 18 0 1 0 .1 0M24 14v10l7 5', capdo: 'M8 40h32M12 32h24M16 24h16M20 16h8M24 6v6', goctudo: 'M10 24a3 3 0 1 0 .1 0M18 14a3 3 0 1 0 .1 0M18 34a3 3 0 1 0 .1 0M28 8v32M34 8v32M40 8v32', pellagra: 'M10 14h10v10H10zM28 14h10v10H28zM19 30h10v10H19zM15 24l6 6M33 24l-6 6', trung: 'M24 6c-8 0-14 12-14 22a14 14 0 0 0 28 0C38 18 32 6 24 6M16 30h16', nuoc: 'M10 10h12l-2 28h-8zM28 10h12l-2 28h-8M12 20h8M30 26h8', hap: 'M8 34h8l4-16 6 22 4-14h10M30 12a6 6 0 1 0 0.1 0', domo: 'M24 8a5 5 0 1 0 0.1 0M18 18h12l2 14H16zM34 10c4 0 6-3 6-6M38 16c3 0 5-2 5-4', lactose: 'M16 8h16v6l4 6v20H12V20l4-6zM12 26h24', tho: 'M16 12c-6 4-8 14-6 24h10V14M32 12c6 4 8 14 6 24H28V14M24 6v14', bacua: 'M6 14h36M12 14v6M24 14v6M36 14v6M8 22h32v16H8z', sot: 'M20 8a4 4 0 0 1 8 0v20a8 8 0 1 1-8 0zM24 18v14', sat: 'M8 30h28l4-8H12zM14 30a3 3 0 1 0 0 6a3 3 0 1 0 0-6M32 30a3 3 0 1 0 0 6a3 3 0 1 0 0-6M16 22v-6h8v6', lectin: 'M12 22c0-8 6-12 12-12s12 4 12 12-6 14-12 14-12-6-12-14M20 20c2 2 6 2 8 0', uric: 'M8 34c6-4 10-14 16-14s10 10 16 14M14 14l2 4M24 8v6M34 14l-2 4', gl: 'M6 38c8 0 8-26 16-26s8 26 20 26M6 38h36', diadem: 'M24 6v36M16 12h16M14 20h20M16 28h16M18 36h12', goi: 'M18 6v16l-4 4v16M30 6v16l4 4v16M14 24h20', nhiptim: 'M6 26h8l4-10 6 20 4-12 3 2h11', cortisol: 'M6 34c4-20 8-24 12-24s10 16 24 20M6 38h36', thamchieu: 'M6 36c8 0 10-26 18-26s10 26 18 26M16 36v-8M32 36v-8', phu: 'M6 18h36M6 28h36M14 30v6M24 30v8M34 30v6', daday: 'M16 8c0 8-6 10-6 18a12 12 0 0 0 24 0c0-6-4-6-4-12', than: 'M8 30c0-12 8-20 14-20s8 6 6 12-6 8-6 14 4 10 10 10', vitd: 'M24 6v6M24 36v6M6 24h6M36 24h6M11 11l4 4M33 33l4 4M11 37l4-4M33 15l4-4M24 16a8 8 0 1 0 0 16a8 8 0 1 0 0-16', canxi: 'M12 10c4 0 4 6 8 6h8c4 0 4-6 8-6s4 8 0 10c4 2 4 10 0 10s-4-6-8-6h-8c-4 0-4 6-8 6s-4-8 0-10c-4-2-4-10 0-10', insulin: 'M6 34c6 0 8-20 14-20s8 14 12 14 6-8 10-8', tithe: 'M6 24c0-8 8-14 18-14s18 6 18 14-8 14-18 14S6 32 6 24M12 24c2-4 4 4 6 0s4 4 6 0 4 4 6 0 4 4 6 0', tim: 'M24 40S8 30 8 18a8 8 0 0 1 16-2a8 8 0 0 1 16 2c0 12-16 22-16 22M10 24h8l3-6 4 12 3-6h10', mg: 'M24 8a16 16 0 1 0 0 32a16 16 0 1 0 0-32M24 8v6M40 24h-6M24 40v-6M8 24h6', lipo: 'M14 24a6 6 0 1 0 0.1 0M30 20a9 9 0 1 0 0.1 0M40 34a3 3 0 1 0 0.1 0' };
+/* tốc độ hoạt hình: dùng chung cho mọi mô phỏng (đồng hồ H.clock trong sims.js) */
+const SPEEDS = [[.25, 'Rất chậm'], [.5, 'Chậm'], [1, 'Vừa'], [1.5, 'Nhanh']];
+const bindSimSpeed = s => {
+  const C = window.HK_SIMH && window.HK_SIMH.clock; if (!C) return;
+  C.pace = s.pace || (window.HK_SIMPACE || {})[s.id] || .8; C.paused = false; C.step = 0;
+  const pb = $('#spause'), sb = $('#sstep'), note = $('#snote');
+  const show = () => { pb.textContent = C.paused ? 'Chạy tiếp' : 'Tạm dừng'; pb.setAttribute('aria-pressed', C.paused ? 'true' : 'false'); pb.classList.toggle('on', C.paused); sb.disabled = !C.paused; document.querySelectorAll('#sspeed [data-sp]').forEach(b => b.classList.toggle('on', +b.dataset.sp === C.user)); note.textContent = C.paused ? 'Đang dừng: vẫn kéo thanh trượt được, hình cập nhật ngay.' : ''; };
+  pb.onclick = () => { C.paused = !C.paused; show(); };
+  sb.onclick = () => { if (C.paused) C.step = .5; };
+  document.querySelectorAll('#sspeed [data-sp]').forEach(b => b.onclick = () => { window.HK_SIMH.setSpeed(+b.dataset.sp); show(); });
+  show();
+};
+document.addEventListener('keydown', e => { if (tab !== 'mo-phong' || !simView.id || e.code !== 'Space' || /^(INPUT|SELECT|TEXTAREA|BUTTON)$/.test(e.target.tagName) || e.target.isContentEditable) return; const b = $('#spause'); if (b) { e.preventDefault(); b.click(); } });
 const simIcon = id => `<svg viewBox="0 0 48 48" aria-hidden="true" class="simico"><path d="${SIMICON[id] || ''}" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 const vSim = async v => {
   const list = SIMS();
@@ -964,6 +977,7 @@ const vSim = async v => {
   v.innerHTML = `<div class="row" style="justify-content:space-between"><button class="btn ghost sm" id="sback">← Phòng mô phỏng</button><label class="simsel"><span class="hide">Chọn mô phỏng</span><select id="simsel">${[...new Set(list.map(x => x.cat))].map(c => `<optgroup label="${esc(c)}">${list.filter(x => x.cat === c).map(x => `<option value="${x.id}" ${x.id === s.id ? 'selected' : ''}>${esc(SIMSHORT[x.id] || x.title)}</option>`).join('')}</optgroup>`).join('')}</select></label></div>
    <h1 style="margin-top:10px">${esc(s.title)} <span class="simtag">${s.dim}</span></h1>
    <p class="lede">${esc(s.sub)}</p>
+   <div class="simspeed" role="group" aria-label="Điều khiển hoạt hình"><button type="button" class="chip" id="spause" aria-pressed="false">Tạm dừng</button><button type="button" class="chip" id="sstep" title="Đang dừng: chạy thêm nửa giây rồi dừng lại">Từng bước ›</button><span class="slab">Tốc độ</span><span class="chips simchips" id="sspeed">${SPEEDS.map(([v, n]) => `<button type="button" class="chip" data-sp="${v}">${n}</button>`).join('')}</span><span class="note" id="snote"></span></div>
    <div class="simbox" id="simroot"></div>
    <div class="grid2" style="margin-top:16px">
     <div class="card"><h3>Đối chiếu y văn</h3><ul class="simy">${s.y.map(t => `<li>${esc(t)}</li>`).join('')}</ul><p class="note">Hình ảnh ví von (đập thuỷ điện, xe ôm cầm chìa khoá, con tàu…) lấy từ cách Bs. Phúc giảng trên chương trình; số liệu trong mô phỏng là minh hoạ.</p></div>
@@ -973,6 +987,7 @@ const vSim = async v => {
   $('#simsel').onchange = e => openSim(e.target.value);
   v.querySelectorAll('[data-sid]').forEach(b => b.onclick = () => openSim(b.dataset.sid));
   v.querySelectorAll('[data-code]').forEach(b => b.onclick = () => openCode(b.dataset.code));
+  bindSimSpeed(s);
   const root = $('#simroot'), P = window.HK_SIMH.pal();
   try { const c = await s.build(root, P); if (tab === 'mo-phong' && simView.id === s.id) simCleanup = c; else c && c(); } catch (e) { root.innerHTML = '<div class="alert r">Mô phỏng gặp lỗi: ' + esc(e.message) + '</div>'; }
 };
@@ -2484,6 +2499,8 @@ let eduView = { cat: '' };
 /* mô phỏng mới (sims_tieungoi.js) và mục hướng dẫn cho tab Giáo dục */
 Object.assign(SIMSHORT, { tieungoi: 'Đi tiểu đứng hay ngồi' });
 Object.assign(SIMICON, { tieungoi: 'M18 6a4 4 0 1 0 .1 0M18 12v14M18 26h10v14M12 40h22M30 18c4 2 8 2 12 0M36 22v6' });
+Object.assign(SIMSHORT, { krebs: 'Chu trình Krebs', dotmo: 'Hành trình phân tử mỡ', giamcan: 'Giảm cân hay giảm mỡ' });
+Object.assign(SIMICON, { krebs: 'M24 8a16 16 0 1 0 .1 0M24 4v8M36 12l-4 5M40 24h-6M12 12l4 5M18 40l3-5M30 40l-3-5', dotmo: 'M10 24a6 6 0 1 0 .1 0M16 24h8M28 18h12v12H28zM34 30v6M30 40h8', giamcan: 'M8 38h32M12 38l3-22h18l3 22M24 16v-6M20 10h8M18 26h12' });
 (() => {
   const i = GUIDE2.findIndex(g => g[0] === 'chan-dung'), at = i < 0 ? GUIDE2.length : i + 1;
   GUIDE2.splice(at, 0, ['giao-duc', 'Giáo dục', 'giao-duc', ['Những lần bác sĩ kể chuyện làm gia sư, đứng lớp miền núi, dạy con, và các lớp học ở Thuỵ Điển, Mỹ, Nhật Bản…; mỗi mục có ▶ nghe đúng mốc phút.', 'Phần “Những ý hay nhắc”: ba lứa tuổi, đừng gắn mác học dốt, học từ đời sống, dạy người khác là cách học tốt nhất.', 'Có ghi chú biên tập ở chỗ bác sĩ dẫn nghiên cứu chưa rõ nguồn.']]);

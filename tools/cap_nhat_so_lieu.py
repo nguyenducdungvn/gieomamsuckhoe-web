@@ -31,7 +31,7 @@ def vn(n):
 def tinh():
     v = json.loads(doc('mam-hieu/data/videos.json'))
     c = json.loads(doc('mam-hieu/data/clips.json'))
-    sims = doc('mam-hieu/sims.js')
+    sims = ''.join(doc('mam-hieu/' + f) for f in sorted(os.listdir(os.path.join(GOC, 'mam-hieu'))) if re.match(r'^sims.*\.js$', f))  # sims.js + các tệp sims_*.js
     app = doc('mam-hieu/app.js')
     m = json.loads(doc('mam-hieu/data/matrix.json'))
     moi = max(v)
