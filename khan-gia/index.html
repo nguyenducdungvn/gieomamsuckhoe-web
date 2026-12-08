@@ -217,6 +217,9 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:26px 0 40px;font
       <div><h2>Chủ đề bền</h2><p class="sub">Số tuần chủ đề lọt vào 10 chủ đề được hỏi nhiều nhất (tính các tuần có từ 50 câu hỏi).</p><ol class="rank" id="tt-ben"></ol></div>
       <div><h2>Nổi lên gần đây</h2><p class="sub">Bốn tuần đủ gần nhất.</p><ul class="wait" id="tt-noi"></ul></div>
     </div>
+    <h2>Gợi ý câu hỏi cho phần giao lưu khán giả</h2>
+    <p class="sub">Những câu khán giả hỏi nhiều mà trang chưa tìm thấy đoạn bác sĩ trả lời trực tiếp, ưu tiên câu ở các số gần đây và chủ đề đang được hỏi nhiều trong 4 tuần qua. Mình hy vọng ê-kíp chương trình có thể tham khảo khi chọn câu hỏi cho phần giao lưu. Danh sách tự cập nhật theo dữ liệu bình luận mới.</p>
+    <ol class="q10" id="tt-goiy"></ol>
     <h2>Hỏi lại ở các số cũ</h2>
     <p class="sub">Phần trăm câu hỏi đặt ở những số đã lên hơn 90 ngày: cho thấy nội dung cũ vẫn được tìm xem và hỏi tiếp.</p>
     <div class="chart" id="tt-socu"></div>
@@ -336,6 +339,9 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:26px 0 40px;font
     $('tt-ben').innerHTML=TT.chuDeBen.slice(0,10).map(function(b){return '<li>'+esc(b.chuDe)+'<span class="v">'+vn(b.soTuanTop10)+' tuần ('+pct(b.tyLe)+')</span></li>'}).join('');
     var noi=all.slice(-4).reverse().map(function(w){return w.noiLen.length?'<li><b>Tuần từ '+tuanLab(w)+':</b> '+w.noiLen.map(function(x){return esc(x.chuDe)+' ('+vn(x.tuanNay)+' câu, gấp '+String(x.gapLan).replace('.',',')+' lần)'}).join(', ')+'</li>':'<li><b>Tuần từ '+tuanLab(w)+':</b> không có chủ đề nào tăng vọt.</li>'});
     $('tt-noi').innerHTML=noi.join('');
+    var gy=TT.goiY||[];
+    $('tt-goiy').innerHTML=gy.length?gy.map(function(g){var so=g.soSo.map(function(x){return parseInt(x,10)}).join(', ');var vi=g.vi.length?' · '+g.vi.join(' · '):'';
+      return '<li><b>'+esc(g.cauHoi)+'</b> <span class="count">('+esc(g.nhom)+', số '+esc(so)+', '+vn(g.thich)+' thích)</span><span class="why">'+esc(vi.replace(/^ · /,''))+'</span></li>'}).join(''):'<li>Chưa có dữ liệu gợi ý.</li>';
     chart($('tt-socu'),rows,{line:true,rot:true,aria:'Phần trăm câu hỏi ở số cũ mỗi tuần',x:tuanLab,y:function(r){return r.tyLeHoiSoCu*100},every:ev,tip:function(r){return ['Tuần từ '+tuanLab(r),pct(r.tyLeHoiSoCu)+' câu hỏi ở số đã lên hơn 90 ngày']}});
   }
   function loadTT(){
