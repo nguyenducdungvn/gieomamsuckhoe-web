@@ -1162,6 +1162,7 @@ const vProfile = v => {
   <div class="phead"><button class="avabtn" id="avab" title="Bấm để tải ảnh và cắt khung">${avatarHTML(p, 84)}<span class="avaedit">Đổi ảnh</span></button><input type="file" id="avaf" accept="image/*" class="hide">
    <div><h1 style="margin:0">${mine ? 'Hồ sơ sức khoẻ của tôi' : 'Hồ sơ sức khoẻ của ' + esc(p.name)}</h1><p class="note" style="margin:4px 0 0">${esc(p.name)}${p.birth ? ' · sinh ' + esc(p.birth) : ''}${p.sex ? ' · ' + esc(p.sex) : ''}. Bấm vào ảnh tròn để tải ảnh lên và cắt khung.${(S.avatars || {})[p.id] ? ' <button class="btn ghost sm" id="avax">Bỏ ảnh</button>' : ''}</p></div></div>
   <p class="lede">Hồ sơ theo đúng các mục mà chuyên mục “Sức khoẻ của bạn” thường đọc: thông tin cá nhân, chỉ số cơ thể, xét nghiệm, bệnh sử, lối sống và câu chuyện. ${window.MH_PUBLIC ? 'Hồ sơ lưu trên máy của bạn để tự theo dõi và xuất ra khi cần gửi bác sĩ.' : 'Bản nhận xét đi theo khung của chương trình: chỉ số cơ thể → xét nghiệm → Thân – Tâm – Trí và bảy nhóm vi chất.'}</p>
+  <p class="note">Chưa rõ cần chuẩn bị gì? Đọc <a href="https://gieomamsuckhoe.com/bai-viet/chuan-bi-ho-so-gui-bac-si.html" target="_blank" rel="noopener">Chuẩn bị hồ sơ để bác sĩ xem: tám mảng thông tin</a> · Thử mô phỏng <button class="lnk" type="button" data-simgo="docso">Một con số, nhiều cách đọc</button></p>
   <div class="alert o"><b>Chỉ để tham khảo.</b> ${window.MH_PUBLIC ? 'Hồ sơ do bạn tự lập, không thay khám bệnh. Ứng dụng không chẩn đoán, không kê liều, không khuyên bỏ hay đổi thuốc.' : 'Bản nhận xét do ứng dụng tạo từ bộ tri thức tổng hợp, không phải lời Bs. Phúc, không thay khám bệnh, không chẩn đoán, không kê liều, không khuyên bỏ hay đổi thuốc.'}</div>
   <div>
    <form class="card" id="pform">
@@ -1176,6 +1177,7 @@ const vProfile = v => {
   <div id="anonbox" style="margin-top:20px"></div>`;
   fileVault2($('#vault'), p.id); anonCases($('#anonbox')); vStatus($('#statusbox'), p); vExport($('#exportbox'), p); if (S.goStatus) { S.goStatus = 0; setTimeout(() => $('#tinh-trang')?.scrollIntoView({ block: 'start' }), 50); }
   v.querySelectorAll('[data-who]').forEach(b => b.onclick = () => { S.profWho = b.dataset.who; save(); vProfile(v); });
+  v.querySelectorAll('[data-simgo]').forEach(b => b.onclick = () => openSim(b.dataset.simgo));
   $('#avab').onclick = () => $('#avaf').click();
   $('#avaf').onchange = e => { const fl = e.target.files[0]; if (fl) cropAvatar(fl, url => { (S.avatars = S.avatars || {})[p.id] = url; save(); vProfile(v); }); };
   const ax = $('#avax'); if (ax) ax.onclick = () => { delete S.avatars[p.id]; save(); vProfile(v); };
@@ -2309,7 +2311,8 @@ const TURNS = [
   { k: 'ngoai', n: 'Ngoại khoa', y: 'Sau khi ra trường', d: 'Làm bác sĩ ngoại khoa tiêu hoá rồi tiết niệu; mổ được dạ dày, đại tràng, sỏi mật.', why: 'Số 1: chỉ mổ xẻ thì khó áp dụng kỹ thuật mới, chờ bệnh ra triệu chứng thì đã muộn. Số 139: ngoại khoa dần giống “người thợ khéo tay”, ông muốn nhìn sâu vào bản chất cơ thể.', src: ['0001-CD02', '0028-CD01', '0139-CD01'] },
   { k: 'cdha', n: 'Chẩn đoán hình ảnh', y: 'Khoảng năm 2000 về sau', d: 'Thành bác sĩ X-quang, chẩn đoán hình ảnh và can thiệp: dùng “con mắt thần” để thấy bệnh khi chưa có triệu chứng; làm các ca dẫn lưu áp xe gan qua da đầu tiên những năm 2001–2002.', why: 'Ở số 1 ông nói thấy “trọn vẹn” với nghề này. Vẫn tự gọi mình là “bác sĩ X-quang hạng ba”.', src: ['0001-CD02', '0027-CD03', '0081-CD01'] },
   { k: 'goc', n: 'Quay về nền tảng', y: 'Năm 2000 và 2012–2013', d: 'Năm 2000, một người bạn Úc dự báo bệnh mạn tính, ung thư sẽ tăng ở Đông Nam Á; ông bắt đầu học lại nền tảng ăn uống, sinh hoạt. Cuối 2012 sang 2013, chính sức khoẻ ông suy sụp vì làm quá sức và chỉ nhìn chuyên môn theo kiểu “thị trường hình ống”.', why: 'Từ đó chuyển từ chỉ lo mổ giỏi, chẩn đoán ca khó sang tìm gốc rễ bệnh tật: ăn uống, ngủ, làm việc, kiến thức y khoa toàn diện.', src: ['0094-CD02', '0102-CD02'] },
-  { k: 'kenh', n: 'Bước ra khỏi cổng bệnh viện', y: 'Từ 16/3/2024', d: 'Mở kênh YouTube sau khoảng 13 năm ấp ủ, theo ý của Edison (1903): thầy thuốc tương lai hướng dẫn người ta chăm sóc cơ thể thay vì chỉ kê đơn. Gọi đó là “viên thuốc kiến thức”.', why: 'Đến số 140 ông tóm lại: trước đây đi từ trên xuống (chữa khi bệnh đã tới cơ quan), bây giờ đi từ dưới lên (phòng từ ăn uống, lối sống ở cấp phân tử).', src: ['0001-CD01', '0139-CD01', '0140-CD02'] }
+  { k: 'kenh', n: 'Bước ra khỏi cổng bệnh viện', y: 'Từ 16/3/2024', d: 'Mở kênh YouTube sau khoảng 13 năm ấp ủ, theo ý của Edison (1903): thầy thuốc tương lai hướng dẫn người ta chăm sóc cơ thể thay vì chỉ kê đơn. Gọi đó là “viên thuốc kiến thức”.', why: 'Đến số 140 ông tóm lại: trước đây đi từ trên xuống (chữa khi bệnh đã tới cơ quan), bây giờ đi từ dưới lên (phòng từ ăn uống, lối sống ở cấp phân tử).', src: ['0001-CD01', '0139-CD01', '0140-CD02'] },
+  { k: 'binh', n: 'Bình bệnh án trên sóng', y: 'Từ năm 2026', d: 'Mở chuyên mục “Sức khoẻ của bạn”: chọn một hồ sơ khán giả gửi về, viết bản nhận xét sức khoẻ toàn diện rồi phân tích trên sóng. Trước đó ông thử hơn 30 bản với người không quen và hỏi lại người thân của họ.', why: 'Ông ví chương trình như học lâm sàng: chủ đề chính là lý thuyết, giao lưu khán giả là đi buồng bệnh, “Sức khoẻ của bạn” là bình bệnh án. Thiếu một tầng thì không thành người thầy thuốc.', src: ['0143-CD06', '0124-XN02'] }
 ];
 const COMPARE = [
   ['Vì sao rẽ khỏi ngoại khoa', 'Lý do kỹ thuật: mổ xẻ khó áp dụng máy móc mới; cần “con mắt thần” để thấy bệnh trước khi có triệu chứng.', 'Thêm tầng triết lý: Tây y đi từ vi thể ra đại thể, Đông y từ vũ trụ ra con người; ngoại khoa giống người thợ khéo tay, ông muốn nhìn vào bản chất.', ['0001-CD02'], ['0139-CD01']],
@@ -2328,13 +2331,19 @@ const LIFE = [
   ['Lớp 3, lớp 4', 'tho', 'Ba lần “từ cõi chết trở về”', 'Viêm cầu thận cấp, viêm gan, rồi pellagra (thiếu B3): da rộp, tiêu chảy gần 6 tháng, trí nhớ sa sút, nghỉ học một năm.', '0114-CD02'],
   ['1985', 'hoc', 'Giải học sinh giỏi toán thành phố', 'Phần thưởng quý nhất là chiếc cặp nhựa.', '0062-CD02'],
   ['1986', 'hoc', 'Năm Đổi mới, nghèo và đau dạ dày', 'Mùa hè lên Tây Bắc gom rơm, gỗ làm nấm, mộc nhĩ; ngày 22/11/1986 lội sông xuống Hà Nội học trồng nấm.', '0089-CD03'],
+  ['Thời phổ thông', 'tho', 'Mơ thành nhà khoa học, nghỉ hè đi kiếm tiền', 'Nhà chỉ có bữa thịt đêm 30 Tết. Cậu học trò mơ thành nhà khoa học, nhà toán học, nhà văn, nhạc sĩ, và tranh thủ nghỉ hè xuống Hà Nội, đi các tỉnh kiếm tiền nuôi cả nhà.', '0143-CD02'],
   ['Vào Đại học Y Hà Nội', 'hoc', '“Phúc gầy” 41 kg, rồi 39 kg', 'Cao khoảng 1,72 m mà nặng 41 kg; ăn suất cơm trường y nửa năm còn 39 kg. Thời sinh viên ba lần xuất huyết tiêu hoá.', '0092-CD02'],
+  ['Thời sinh viên', 'suc', 'GS. Vũ Văn Đính xoá viện phí', 'Nằm Hồi sức cấp cứu Bạch Mai vì xuất huyết dạ dày mà không có tiền đóng viện phí theo quy định mới; GS. Vũ Văn Đính bảo không có lý do gì bắt cậu sinh viên này đóng. Bài học ông giữ: cứu người là trên hết, người trong ngành phải bảo vệ lấy nhau.', '0143-CD02'],
   ['Thời sinh viên', 'hoc', 'Mê Đông y, châm cứu, đỡ đẻ', 'Năm thứ ba châm cứu, năm thứ năm bốc thuốc; định theo Đông y, rồi sản khoa.', '0139-CD01'],
+  ['Thời sinh viên', 'hoc', 'Mối tình đầu và phép “bắt mạch tình yêu”', 'Chuyện vui: vừa học xong bài tai biến mạch máu não, cậu sinh viên tưởng cô bạn ngả vào mình là bị “phải gió”. Về sau ông kết luận phụ nữ yêu bằng cả tấm lòng, không đo được bằng nhịp tim.', '0143-CD08'],
+  ['Học xong', 'nghe', 'Bố mẹ mong con về làm bác sĩ trạm xá', 'Bố mẹ sợ con đi xa là “mất con”, mong con về trạm xá xã hay bệnh viện huyện. Ông kể để nói về tâm thế luôn đau đáu quê hương của thế hệ tha hương.', '0143-CD07'],
   ['Ra trường', 'nghe', 'Bạn bè đi làm trình dược viên', 'Nhiều bác sĩ trẻ không xin được việc ở bệnh viện; thực phẩm chức năng bắt đầu nở rộ và ông tẩy chay nó nhiều năm.', '0100-CD03'],
   ['Những năm đầu đi làm', 'nghe', 'Bác sĩ ngoại khoa tiêu hoá, tiết niệu', 'Mổ dạ dày, đại tràng, sỏi mật; khoảng hai năm sau thì chuyển hướng.', '0028-CD01'],
   ['Khoảng năm 2000', 'nghe', 'Sang chẩn đoán hình ảnh, làm website bệnh viện', 'Cùng một kỹ sư tin học dựng website bệnh viện khi Internet còn rất mới; bắt đầu chữa bệnh nhân bằng can thiệp, chủ trương không nhận phong bì.', '0062-CD01'],
+  ['Năm 2000', 'hoc', 'Gia sư “trông như thợ sửa tivi”', 'Đi xe cuốc, quần bò vá, nhận dạy hai cháu lớp 12 yếu Văn, Toán; mấy tuần đầu chỉ kể vũ trụ, thơ, triết học, rồi giao bài tập rất nghiêm. Hai bác giảng viên đại học phản đối, hai cháu vẫn chọn học “chú Phúc”, về sau thi đỗ và được học bổng.', '0143-CD04'],
   ['2000', 're', 'Tiếng sáo bên Hồ Tây', 'Người bạn Úc nghe “Việt Nam quê hương tôi” rồi cảnh báo bệnh mạn tính sẽ tăng ở Đông Nam Á; ông bắt đầu học lại nền tảng ăn uống, sinh hoạt.', '0094-CD02'],
   ['2001–2002', 'nghe', 'Ca dẫn lưu áp xe gan qua da đầu tiên', 'Chiếc kim tự chế và hàng nghìn ca áp xe gan sau đó.', '0027-CD03'],
+  ['Những năm làm siêu âm', 'nghe', 'Siêu âm cho nhóm phẫu thuật tạo hình', 'Tham gia từ thời kỳ đầu, khảo sát mạch máu trước mổ. Ông thấy nhiều phụ nữ chịu đau để đẹp trong mắt người khác, trong khi hỏi riêng thì người chồng không hề muốn vợ làm.', '0143-CD09'],
   ['2003', 'nghe', 'SARS và hai tuần cách ly', 'Ở trong bệnh viện, ăn cơm được đưa lên bằng cái sào.', '0050-CD01'],
   ['Từ 2007', 'suc', 'Đau khớp gối', 'Đau khớp từ 2007; về sau gần như hết đau lục cục.', '0079-CD02'],
   ['Cuối 2012 – 2013', 're', 'Sức khoẻ suy sụp, tóc rụng từng mảng', 'Ngoài 30 tuổi làm quá sức, ăn sai, chỉ nhìn chuyên môn hẹp; từ đây học y khoa toàn diện. Sau 2014–2015 tóc mọc dày trở lại.', '0102-CD02'],
@@ -2345,10 +2354,12 @@ const LIFE = [
   ['16/3/2024', 'kenh', 'Số 1 lên sóng', 'Tuyên ngôn “bước ra khỏi cổng bệnh viện”.', '0001-CD01'],
   ['12/2024', 'kenh', 'Nút bạc 100.000 người theo dõi', 'Ê-kíp lần đầu xuất hiện trên sóng.', '0043-CD01'],
   ['7/2/2026', 'kenh', 'Số 100: cam kết 10 năm', 'Kênh không bán sản phẩm, không nhận quảng cáo; chương trình dài dần từ 40 phút lên hơn bốn tiếng.', '0100-CD01'],
-  ['14/11/2026', 're', 'Số 140: “đi từ dưới lên”', 'Tóm lại ngã rẽ tư duy: từ chữa ở cấp cơ quan sang phòng từ cấp phân tử.', '0140-CD02']
+  ['Trước khi mở chuyên mục', 'kenh', 'Hơn 30 bản nhận xét thử nghiệm', 'Trước khi có chuyên mục “Sức khoẻ của bạn”, ông viết gần 35 bản nhận xét sức khoẻ toàn diện cho người không quen, rồi hỏi lại vợ chồng, con cái, bạn bè họ để kiểm chứng.', '0143-CD06'],
+  ['14/11/2026', 're', 'Số 140: “đi từ dưới lên”', 'Tóm lại ngã rẽ tư duy: từ chữa ở cấp cơ quan sang phòng từ cấp phân tử.', '0140-CD02'],
+  ['5/12/2026', 'kenh', 'Số 143: bị chê “lôi toán lý hoá vào”', 'Có người chê bác sĩ đem toán, hoá, sinh, văn vào nói sức khoẻ. Ông giữ quan điểm sức khoẻ toàn diện phải đi từ nhiều môn và nên dạy từ mẫu giáo, tiểu học; hạnh phúc là bữa trưa 12 quả trứng cùng ê-kíp.', '0143-CD05']
 ];
 const LIFECAT = { tho: ['Tuổi thơ', '#c98a2b'], hoc: ['Học hành', '#3a7bd5'], nghe: ['Nghề y', '#0F8A5F'], re: ['Ngã rẽ', '#c0392b'], suc: ['Sức khoẻ bản thân', '#8e44ad'], kenh: ['Kênh và chương trình', '#16a085'] };
-let pdView = { turn: 'kenh', cat: '' };
+let pdView = { turn: 'binh', cat: '' };
 const vPortrait = async v => {
   const T = TURNS.find(x => x.k === pdView.turn) || TURNS[5];
   const n = TURNS.length, Wd = 760, step = (Wd - 180) / (n - 1);
@@ -2358,7 +2369,7 @@ const vPortrait = async v => {
   v.innerHTML = `<h1>Chân dung Bs. Phúc qua lời ông kể</h1>
    <p class="lede">Tổng hợp từ các đoạn bác sĩ tự kể trên chương trình. Chữ trên trang là lời người biên tập tóm lại; bấm ▶ để nghe đúng lời gốc trên YouTube. Mốc năm theo lời kể, có chỗ là ước.</p>
    <div class="card"><h3>Các ngã rẽ nghề nghiệp</h3><p class="note">Bấm vào từng chặng để xem vì sao ông rẽ.</p>
-    <div class="tmwrap"><svg class="turnmap" viewBox="0 0 ${Wd} 175" role="img" aria-label="Con đường nghề của bác sĩ qua sáu chặng">
+    <div class="tmwrap"><svg class="turnmap" viewBox="0 0 ${Wd} 175" role="img" aria-label="Con đường nghề của bác sĩ qua ${n} chặng">
      <path d="${path}" fill="none" stroke="var(--line)" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 9"/>
      ${nodes.map((p, i) => `<g class="tnode ${p.k === T.k ? 'on' : ''}" data-turn="${p.k}" tabindex="0" role="button" aria-label="${esc(p.n)}"><circle cx="${p.cx}" cy="${p.cy}" r="${p.k === T.k ? 19 : 15}"/><text x="${p.cx}" y="${p.cy + 5}" text-anchor="middle" class="tnum">${i + 1}</text><text x="${p.cx}" y="${i % 2 ? p.cy + 38 : p.cy - 26}" text-anchor="middle" class="tlab">${esc(p.n)}</text></g>`).join('')}
     </svg></div>
@@ -2569,6 +2580,8 @@ let eduView = { cat: '' };
 /* mô phỏng mới (sims_tieungoi.js) và mục hướng dẫn cho tab Giáo dục */
 Object.assign(SIMSHORT, { tieungoi: 'Đi tiểu đứng hay ngồi' });
 Object.assign(SIMSHORT, { thoatvi: 'Thoát vị đĩa đệm', trandich: 'Đau, tràn dịch khớp gối', muicothe: 'Mùi cơ thể' });
+Object.assign(SIMSHORT, { docso: 'Một con số, nhiều cách đọc' });
+Object.assign(SIMICON, { docso: 'M8 6h22l10 10v26H8zM30 6v10h10M14 24h14M14 30h10M14 36h8M34 28a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM38 38l5 5' });
 Object.assign(SIMICON, { thoatvi: 'M24 10c9 0 16 5 16 12s-7 12-16 12S8 29 8 22s7-12 16-12zM24 18c3 0 5 2 5 4s-2 5-5 9c-3-4-5-7-5-9s2-4 5-4M14 34l-4 8M34 34l4 8', trandich: 'M18 4v14M30 4v14M12 22c0-4 5-6 12-6s12 2 12 6-5 8-12 8-12-4-12-8zM20 30v14M28 30v14M24 20v4', muicothe: 'M6 34c6-3 12-3 18 0s12 3 18 0M12 26c-2-3 2-5 0-8M24 26c-2-3 2-5 0-8M36 26c-2-3 2-5 0-8M10 40h28' });
 Object.assign(SIMICON, { tieungoi: 'M18 6a4 4 0 1 0 .1 0M18 12v14M18 26h10v14M12 40h22M30 18c4 2 8 2 12 0M36 22v6' });
 Object.assign(SIMSHORT, { krebs: 'Chu trình Krebs', dotmo: 'Hành trình phân tử mỡ', giamcan: 'Giảm cân hay giảm mỡ' });
