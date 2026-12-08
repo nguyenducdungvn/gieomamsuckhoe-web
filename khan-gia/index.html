@@ -86,6 +86,7 @@ td.num{text-align:right;font-variant-numeric:tabular-nums}
 footer{border-top:1px solid var(--line);margin-top:40px;padding:26px 0 40px;font-size:.86rem;color:var(--muted);text-align:center}
 @media (max-width:560px){.nav .mh{display:none}.brand{font-size:.95rem}.tabs button{padding:8px 8px;font-size:.9rem}}
 .kl h2{font-size:1.3rem;margin:26px 0 6px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}.chips button.chip{border:1px solid var(--line);cursor:pointer;font:500 .85rem var(--body);padding:4px 11px}.chips button.chip.on{background:var(--forest);color:var(--card);border-color:var(--forest)}
 .kl .sub{font-size:.88rem;color:var(--muted);margin:0 0 10px}
 .chart{position:relative;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px}
 .chart svg{display:block;width:100%;height:auto}
@@ -149,6 +150,7 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:26px 0 40px;font
     <button role="tab" aria-selected="false" data-tab="td">Tác động thực tế</button>
     <button role="tab" aria-selected="false" data-tab="cho">Câu hỏi chờ trả lời <span class="n" id="n-cho"></span></button>
     <button role="tab" aria-selected="false" data-tab="kl">Kỷ lục bình luận</button>
+    <button role="tab" aria-selected="false" data-tab="tt">Hỏi gì theo tuần</button>
   </div>
 
   <div class="search" id="searchbox">
@@ -195,6 +197,30 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:26px 0 40px;font
       <div><h2>Theo ngày trong tuần</h2><p class="sub">Thứ Bảy là ngày phát sóng.</p><div class="chart" id="kl-thu"></div></div>
     </div>
   </section>
+  <section id="p-tt" role="tabpanel" class="kl" hidden>
+    <div class="stats" id="tt-stats"></div>
+    <div class="howto"><b>Cách đọc</b>
+      <ul>
+        <li>Mỗi tuần (thứ Hai đến Chủ nhật, giờ Việt Nam) đếm các bình luận có dạng câu hỏi, rồi xếp vào chủ đề bằng từ khoá. Một câu có thể thuộc nhiều chủ đề; câu không rõ chủ đề không tính vào biểu đồ chủ đề.</li>
+        <li><b>Tỷ lệ</b> (phần trăm câu hỏi trong tuần) dễ so sánh hơn số đếm, vì số bình luận lên xuống theo lịch phát sóng.</li>
+        <li><b>Nổi lên</b>: chủ đề có ít nhất 8 câu trong tuần và gấp từ 1,8 lần mức trung bình 8 tuần trước. Đây là tín hiệu để để ý, không phải kết luận.</li>
+      </ul>
+    </div>
+    <h2>Số câu hỏi mỗi tuần</h2>
+    <p class="sub">Tuần đang dở không đưa vào biểu đồ. Chạm vào cột để xem chi tiết.</p>
+    <div class="chart" id="tt-cauhoi"></div>
+    <h2>Một chủ đề qua các tuần</h2>
+    <p class="sub">Chọn chủ đề để xem phần trăm câu hỏi nhắc tới nó mỗi tuần.</p>
+    <div class="chips" id="tt-chon"></div>
+    <div class="chart" id="tt-chude"></div>
+    <div class="two">
+      <div><h2>Chủ đề bền</h2><p class="sub">Số tuần chủ đề lọt vào 10 chủ đề được hỏi nhiều nhất (tính các tuần có từ 50 câu hỏi).</p><ol class="rank" id="tt-ben"></ol></div>
+      <div><h2>Nổi lên gần đây</h2><p class="sub">Bốn tuần đủ gần nhất.</p><ul class="wait" id="tt-noi"></ul></div>
+    </div>
+    <h2>Hỏi lại ở các số cũ</h2>
+    <p class="sub">Phần trăm câu hỏi đặt ở những số đã lên hơn 90 ngày: cho thấy nội dung cũ vẫn được tìm xem và hỏi tiếp.</p>
+    <div class="chart" id="tt-socu"></div>
+  </section>
 </main>
 
 <footer><div class="wrap"><a href="../">← Trang chủ Gieo Mầm Sức Khỏe</a> · <a href="../mam-hieu/">Mầm Hiểu</a> · <a href="mailto:nddzungx@gmail.com">nddzungx@gmail.com</a><br>Dữ liệu cập nhật dần theo các số phát sóng mới.</div></footer>
@@ -239,9 +265,10 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:26px 0 40px;font
   function show(t){
     tab=t;
     document.querySelectorAll('.tabs button').forEach(function(b){b.setAttribute('aria-selected', b.dataset.tab===t)});
-    ['faq','bs','td','cho','kl'].forEach(function(k){$('p-'+k).hidden = k!==t});
-    $('searchbox').hidden = t==='td' || t==='kl';
+    ['faq','bs','td','cho','kl','tt'].forEach(function(k){$('p-'+k).hidden = k!==t});
+    $('searchbox').hidden = t==='td' || t==='kl' || t==='tt';
     if(t==='kl') loadKL();
+    if(t==='tt') loadTT();
     if(history.replaceState) history.replaceState(null,'','#'+t);
   }
 
@@ -291,7 +318,31 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:26px 0 40px;font
     if(KL){drawKL();return}
     fetch('data/ky_luc.json').then(function(r){return r.json()}).then(function(d){KL=d;drawKL()}).catch(function(){$('kl-stats').textContent='Không tải được dữ liệu kỷ lục.'});
   }
-  var rsz;window.addEventListener('resize',function(){clearTimeout(rsz);rsz=setTimeout(function(){if(KL&&tab==='kl')drawKL()},200)});
+  // Hoi gi theo tuan
+  var TT=null, ttChon=null;
+  function pct(x){return (Math.round(x*1000)/10).toLocaleString('vi-VN')+'%'}
+  function tuanLab(w){var d=w.batDau;return d.slice(8,10)+'/'+d.slice(5,7)+'/'+d.slice(2,4)}
+  function drawTT(){
+    var all=TT.tuan.filter(function(w){return !w.dangDo}), rows=all.slice(-52), cuoi=all[all.length-1], W=$('tt-cauhoi').clientWidth, ev=W<600?8:4;
+    var tb=all.slice(-9,-1), tbHoi=tb.reduce(function(a,w){return a+w.cauHoi},0)/Math.max(tb.length,1);
+    $('tt-stats').innerHTML=[[vn(cuoi.cauHoi),'câu hỏi tuần từ '+tuanLab(cuoi)+' (trung bình 8 tuần trước: '+vn(Math.round(tbHoi))+')'],[vn(cuoi.nguoiHoi),'người đặt câu hỏi trong tuần'],[pct(cuoi.tyLeHoiSoCu),'câu hỏi đặt ở số đã lên hơn 90 ngày'],[vn(all.length),'tuần đã theo dõi']]
+      .map(function(x){return '<div class="stat"><b>'+x[0]+'</b><span>'+esc(x[1])+'</span></div>'}).join('');
+    chart($('tt-cauhoi'),rows,{rot:true,aria:'Số câu hỏi mỗi tuần',x:tuanLab,y:function(r){return r.cauHoi},every:ev,tip:function(r){var top=Object.keys(r.chuDe).slice(0,3).join(', ');return ['Tuần từ '+tuanLab(r),vn(r.cauHoi)+' câu hỏi của '+vn(r.nguoiHoi)+' người','Hỏi nhiều: '+top]}});
+    var ds=TT.chuDeBen.map(function(b){return b.chuDe});
+    if(!ttChon) ttChon=ds[0];
+    $('tt-chon').innerHTML=ds.map(function(c){return '<button type="button" class="chip'+(c===ttChon?' on':'')+'" data-c="'+esc(c)+'" aria-pressed="'+(c===ttChon)+'">'+esc(c)+'</button>'}).join('');
+    $('tt-chon').querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){ttChon=b.dataset.c;drawTT()})});
+    chart($('tt-chude'),rows,{line:true,rot:true,aria:'Phần trăm câu hỏi về '+ttChon+' mỗi tuần',x:tuanLab,y:function(r){return r.cauHoi?(r.chuDe[ttChon]||0)/r.cauHoi*100:0},every:ev,tip:function(r){var n=r.chuDe[ttChon]||0;return ['Tuần từ '+tuanLab(r),ttChon+': '+vn(n)+' câu',pct(r.cauHoi?n/r.cauHoi:0)+' câu hỏi trong tuần']}});
+    $('tt-ben').innerHTML=TT.chuDeBen.slice(0,10).map(function(b){return '<li>'+esc(b.chuDe)+'<span class="v">'+vn(b.soTuanTop10)+' tuần ('+pct(b.tyLe)+')</span></li>'}).join('');
+    var noi=all.slice(-4).reverse().map(function(w){return w.noiLen.length?'<li><b>Tuần từ '+tuanLab(w)+':</b> '+w.noiLen.map(function(x){return esc(x.chuDe)+' ('+vn(x.tuanNay)+' câu, gấp '+String(x.gapLan).replace('.',',')+' lần)'}).join(', ')+'</li>':'<li><b>Tuần từ '+tuanLab(w)+':</b> không có chủ đề nào tăng vọt.</li>'});
+    $('tt-noi').innerHTML=noi.join('');
+    chart($('tt-socu'),rows,{line:true,rot:true,aria:'Phần trăm câu hỏi ở số cũ mỗi tuần',x:tuanLab,y:function(r){return r.tyLeHoiSoCu*100},every:ev,tip:function(r){return ['Tuần từ '+tuanLab(r),pct(r.tyLeHoiSoCu)+' câu hỏi ở số đã lên hơn 90 ngày']}});
+  }
+  function loadTT(){
+    if(TT){drawTT();return}
+    fetch('data/theo_tuan.json').then(function(r){return r.json()}).then(function(d){TT=d;drawTT()}).catch(function(){$('tt-stats').textContent='Không tải được dữ liệu theo tuần.'});
+  }
+  var rsz;window.addEventListener('resize',function(){clearTimeout(rsz);rsz=setTimeout(function(){if(KL&&tab==='kl')drawKL();if(TT&&tab==='tt')drawTT()},200)});
   document.querySelectorAll('.tabs button').forEach(function(b){b.addEventListener('click',function(){show(b.dataset.tab)})});
   $('q').addEventListener('input', filter);
 
@@ -310,7 +361,7 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:26px 0 40px;font
     var bad=t.xauDiHoacTacDungPhu||[];
     $('td-bad-l').innerHTML=bad.map(function(x){return '<li><b>'+esc(x.ketQua)+'</b>: '+esc(x.noiDung)+(x.canThiep&&x.canThiep.length?' <span class="count">(đã dùng: '+esc(x.canThiep.join(', '))+')</span>':'')+'</li>'}).join('');
     $('td-bad').hidden=!bad.length;
-    var h0=(location.hash||'').slice(1); if(['faq','bs','td','cho','kl'].indexOf(h0)>=0) show(h0);
+    var h0=(location.hash||'').slice(1); if(['faq','bs','td','cho','kl','tt'].indexOf(h0)>=0) show(h0);
   }).catch(function(){ $('c-faq').textContent='Không tải được dữ liệu. Thử tải lại trang.'; });
 })();
 </script>
