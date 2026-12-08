@@ -72,6 +72,14 @@ th{font-size:.8rem;color:var(--muted);font-weight:600;background:var(--wash)}
 td.num{text-align:right;font-variant-numeric:tabular-nums}
 .tier{display:inline-block;min-width:26px;text-align:center;border-radius:8px;font-weight:700;padding:1px 6px}
 .tier.A{background:#0f6a4b;color:#fff}.tier.B{background:#19c08a;color:#06281b}.tier.C{background:#f2a516;color:#2b1d00}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.84rem;color:var(--muted);margin:6px 0}
+.legend i,.sw{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.bar1{display:flex;gap:2px;height:16px;border-radius:6px;overflow:hidden;margin:14px 0 6px}
+.rank.lg li{font-size:.9rem}
+.srt{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:left}
+#so-bang tbody tr{cursor:pointer}#so-bang tbody tr:hover{background:var(--wash)}
+.tbl{overflow-x:auto;margin:0 0 16px}
+@media(max-width:600px){#so-bang .count{display:none}.rank.lg li{display:flex;flex-wrap:wrap;gap:0 8px}.rank.lg .v{margin-left:auto}}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:0 0 16px}
 .stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
 .stat b{display:block;font:700 1.6rem var(--display);color:var(--forest)}
@@ -151,6 +159,7 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:26px 0 40px;font
     <button role="tab" aria-selected="false" data-tab="cho">Câu hỏi chờ trả lời <span class="n" id="n-cho"></span></button>
     <button role="tab" aria-selected="false" data-tab="kl">Kỷ lục bình luận</button>
     <button role="tab" aria-selected="false" data-tab="tt">Hỏi gì theo tuần</button>
+    <button role="tab" aria-selected="false" data-tab="so">Theo từng số</button>
   </div>
 
   <div class="search" id="searchbox">
@@ -201,7 +210,8 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:26px 0 40px;font
     <div class="stats" id="tt-stats"></div>
     <div class="howto"><b>Cách đọc</b>
       <ul>
-        <li>Mỗi tuần (thứ Hai đến Chủ nhật, giờ Việt Nam) đếm các bình luận có dạng câu hỏi, rồi xếp vào chủ đề bằng từ khoá. Một câu có thể thuộc nhiều chủ đề; câu không rõ chủ đề không tính vào biểu đồ chủ đề.</li>
+        <li><b>Tuần phát sóng</b> tính từ 9 giờ sáng thứ Bảy, lúc Bs. Phúc lên sóng, đến trước 9 giờ sáng thứ Bảy tuần sau (giờ Việt Nam). Mỗi tuần vì thế gắn với một số mới. Trang chờ phát sóng thường mở trước một, hai ngày; bình luận lúc đó được tính riêng là “chờ lên sóng”.</li>
+        <li>Mỗi tuần đếm các bình luận có dạng câu hỏi, rồi xếp vào chủ đề bằng từ khoá. Một câu có thể thuộc nhiều chủ đề; câu không rõ chủ đề không tính vào biểu đồ chủ đề.</li>
         <li><b>Tỷ lệ</b> (phần trăm câu hỏi trong tuần) dễ so sánh hơn số đếm, vì số bình luận lên xuống theo lịch phát sóng.</li>
         <li><b>Nổi lên</b>: chủ đề có ít nhất 8 câu trong tuần và gấp từ 1,8 lần mức trung bình 8 tuần trước. Đây là tín hiệu để để ý, không phải kết luận.</li>
       </ul>
@@ -209,6 +219,9 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:26px 0 40px;font
     <h2>Số câu hỏi mỗi tuần</h2>
     <p class="sub">Tuần đang dở không đưa vào biểu đồ. Chạm vào cột để xem chi tiết.</p>
     <div class="chart" id="tt-cauhoi"></div>
+    <h2>Số mới trong tuần và câu hỏi đi kèm</h2>
+    <p class="sub">Mỗi tuần: số nào lên sóng, khán giả bình luận ở số mới nhiều đến đâu so với cả kênh, và chủ đề hỏi nhiều nhất ở số mới so với mức trung bình 8 tuần trước.</p>
+    <div class="tbl" id="tt-somoi"></div>
     <h2>Một chủ đề qua các tuần</h2>
     <p class="sub">Chọn chủ đề để xem phần trăm câu hỏi nhắc tới nó mỗi tuần.</p>
     <div class="chips" id="tt-chon"></div>
@@ -223,6 +236,33 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:26px 0 40px;font
     <h2>Hỏi lại ở các số cũ</h2>
     <p class="sub">Phần trăm câu hỏi đặt ở những số đã lên hơn 90 ngày: cho thấy nội dung cũ vẫn được tìm xem và hỏi tiếp.</p>
     <div class="chart" id="tt-socu"></div>
+  </section>
+  <section id="p-so" role="tabpanel" class="kl" hidden>
+    <div class="stats" id="so-stats"></div>
+    <div class="howto"><b>Cách đọc</b>
+      <ul>
+        <li>Mỗi số tính từ giờ lên sóng (9 giờ sáng ngày phát). Bình luận trên trang chờ trước giờ đó là “chờ lên sóng”; sau đó chia theo tuần thứ mấy kể từ khi lên sóng.</li>
+        <li>Chỉ có số đếm, không có lời khán giả. Chủ đề gán tự động bằng từ khoá nên chỉ để tham khảo xu hướng.</li>
+      </ul>
+    </div>
+    <h2>Thời lượng phát sóng từng số</h2>
+    <p class="sub">Số phút của bản phát trên YouTube. Chạm vào cột để xem ngày phát và tên số.</p>
+    <div class="chart" id="so-phut"></div>
+    <h2>Bình luận từng số, xếp chồng theo tuần sau khi lên sóng</h2>
+    <p class="sub">Mỗi cột là một số; các tầng là lượng bình luận đến lúc chờ lên sóng, tuần đầu, tuần thứ hai… Số cũ có tầng “sau 3 tháng” dày cho thấy nội dung vẫn được xem và hỏi tiếp.</p>
+    <div class="chips" id="so-loai"></div>
+    <div class="legend" id="so-chu"></div>
+    <div class="chart" id="so-chong"></div>
+    <h2>Tuần qua khán giả bình luận ở số nào</h2>
+    <p class="sub" id="so-tq-sub"></p>
+    <ol class="rank" id="so-tq"></ol>
+    <h2>Tra cứu một số</h2>
+    <p class="sub">Gõ số hoặc vài chữ trong tên số để xem tổng kết bình luận, kỷ lục và nghe lại.</p>
+    <div class="search"><input id="so-q" list="so-ds" placeholder="Ví dụ: 143, chất xơ, NAC" aria-label="Chọn số phát sóng"><datalist id="so-ds"></datalist></div>
+    <div id="so-ct"></div>
+    <h2>Bảng tổng kết các số</h2>
+    <p class="sub">Bấm tên cột để sắp xếp. Bấm một dòng để xem chi tiết số đó ở phần Tra cứu ở trên.</p>
+    <div class="tbl" id="so-bang"></div>
   </section>
 </main>
 
@@ -268,10 +308,11 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:26px 0 40px;font
   function show(t){
     tab=t;
     document.querySelectorAll('.tabs button').forEach(function(b){b.setAttribute('aria-selected', b.dataset.tab===t)});
-    ['faq','bs','td','cho','kl','tt'].forEach(function(k){$('p-'+k).hidden = k!==t});
-    $('searchbox').hidden = t==='td' || t==='kl' || t==='tt';
+    ['faq','bs','td','cho','kl','tt','so'].forEach(function(k){$('p-'+k).hidden = k!==t});
+    $('searchbox').hidden = t==='td' || t==='kl' || t==='tt' || t==='so';
     if(t==='kl') loadKL();
     if(t==='tt') loadTT();
+    if(t==='so') loadSO();
     if(history.replaceState) history.replaceState(null,'','#'+t);
   }
 
@@ -342,13 +383,101 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:26px 0 40px;font
     var gy=TT.goiY||[];
     $('tt-goiy').innerHTML=gy.length?gy.map(function(g){var so=g.soSo.map(function(x){return parseInt(x,10)}).join(', ');var vi=g.vi.length?' · '+g.vi.join(' · '):'';
       return '<li><b>'+esc(g.cauHoi)+'</b> <span class="count">('+esc(g.nhom)+', số '+esc(so)+', '+vn(g.thich)+' thích)</span><span class="why">'+esc(vi.replace(/^ · /,''))+'</span></li>'}).join(''):'<li>Chưa có dữ liệu gợi ý.</li>';
+    var sm=all.slice(-8).reverse().filter(function(w){return w.soMoi&&w.soMoi.length});
+    $('tt-somoi').innerHTML=sm.length?'<table><thead><tr><th>Tuần</th><th>Số mới</th><th>Bình luận ở số mới</th><th>Chủ đề hỏi nhiều ở số mới</th></tr></thead><tbody>'+sm.map(function(w){return w.soMoi.map(function(m){
+      return '<tr><td>'+tuanLab(w)+'–'+tuanLab({batDau:w.ketThuc})+'</td><td><a href="#so-'+parseInt(m.so,10)+'" data-so="'+m.so+'"><b>Số '+parseInt(m.so,10)+'</b></a><br><span class="count">'+esc(m.tieuDe.replace(/^Số \d+:\s*/,''))+(m.phut?' · '+vn(Math.round(m.phut))+' phút':'')+'</span></td>'+
+      '<td>'+vn(m.binhLuanSoMoi)+' <span class="count">('+pct(m.tyLeBinhLuan)+' cả tuần)</span><br><span class="count">'+vn(m.choSong)+' lúc chờ lên sóng · '+vn(m.cauHoiSoMoi)+' câu hỏi</span></td>'+
+      '<td>'+(m.chuDe.length?m.chuDe.map(function(c){var up=c.tbTruoc?c.tuanNay/c.tbTruoc:0;return esc(c.chuDe)+' <span class="count">('+vn(c.trenSoMoi)+' ở số mới; cả kênh '+vn(c.tuanNay)+' câu, TB 8 tuần '+String(c.tbTruoc).replace('.',',')+(up>=1.5?', <b>tăng</b>':'')+')</span>'}).join('<br>'):'<span class="count">chưa đủ câu hỏi</span>')+'</td></tr>'}).join('')}).join('')+'</tbody></table>':'';
+    $('tt-somoi').querySelectorAll('[data-so]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();soChon=a.dataset.so;show('so')})});
     chart($('tt-socu'),rows,{line:true,rot:true,aria:'Phần trăm câu hỏi ở số cũ mỗi tuần',x:tuanLab,y:function(r){return r.tyLeHoiSoCu*100},every:ev,tip:function(r){return ['Tuần từ '+tuanLab(r),pct(r.tyLeHoiSoCu)+' câu hỏi ở số đã lên hơn 90 ngày']}});
+  }
+  // Theo tung so
+  var SO=null, soHet=false, soChon=null, soLoai='binhLuan', soSort={k:'so',d:-1}, VID=null;
+  var MAU=['#d98a00','#0b4f38','#1f7a55','#48a077','#86c3a3','#c2e2d1'];
+  function nSo(x){return parseInt(x,10)}
+  function ngayVN(d){return d?d.slice(8,10)+'/'+d.slice(5,7)+'/'+d.slice(0,4):''}
+  function tenSo(x){return (x.tieuDe||'').replace(/^Số \d+:\s*/,'')}
+  function stacked(box,rows,o){
+    box.textContent='';
+    var W=Math.max(box.clientWidth-24,280),H=o.h||260,L=44,B=22,T=8,R=6;
+    var svg=el('svg',{viewBox:'0 0 '+W+' '+H,role:'img','aria-label':o.aria},box);
+    var tot=function(r){return o.parts(r).reduce(function(a,b){return a+b},0)};
+    var max=Math.max.apply(null,rows.map(tot))||1, step=Math.pow(10,Math.floor(Math.log10(max))), top=Math.ceil(max/step)*step;
+    function y(v){return T+(H-T-B)*(1-v/top)}
+    for(var i=0;i<=4;i++){var v=top*i/4;el('line',{x1:L,x2:W-R,y1:y(v),y2:y(v),'class':'gr'},svg);var tx=el('text',{x:L-6,y:y(v)+4,'text-anchor':'end'},svg);tx.textContent=shortN(v)}
+    var n=rows.length,bw=(W-L-R)/n,gap=bw>5?1:0;
+    var tip=document.createElement('div');tip.className='tip';tip.hidden=true;box.appendChild(tip);
+    rows.forEach(function(r,i){var acc=0,ps=o.parts(r),g=el('g',{},svg);
+      ps.forEach(function(v,j){if(!v)return;var y1=y(acc+v),y0=y(acc);el('rect',{x:L+bw*i+bw*.08,width:Math.max(1,bw*.84),y:y1,height:Math.max(0,y0-y1-gap),fill:MAU[j]},g);acc+=v});
+      var hit=el('rect',{x:L+bw*i,width:bw,y:T,height:H-T-B,fill:'transparent'},g);
+      function sh(ev){tip.hidden=false;tip.innerHTML=o.tip(r).map(function(x,k){return k?'<div>'+x+'</div>':'<b>'+esc(x)+'</b>'}).join('');var bx=box.getBoundingClientRect();tip.style.left=Math.min(ev.clientX-bx.left+10,bx.width-tip.offsetWidth-4)+'px';tip.style.top=Math.max(0,ev.clientY-bx.top-90)+'px'}
+      hit.addEventListener('pointerenter',sh);hit.addEventListener('pointermove',sh);hit.addEventListener('pointerleave',function(){tip.hidden=true});
+      hit.addEventListener('click',function(){soChon=r.so;veCT();$('so-ct').scrollIntoView({behavior:'smooth',block:'start'})});
+    });
+    rows.forEach(function(r,i){if(o.every&&i%o.every)return;var tx=el('text',{x:L+bw*(i+.5),y:H-B+14,'text-anchor':'middle'},svg);tx.textContent=o.x(r)});
+  }
+  function veCT(){
+    var x=SO.so.filter(function(s){return s.so===soChon})[0];
+    if(!x){$('so-ct').innerHTML='';return}
+    var tong=x.binhLuan||1, moc=SO.moc, hang=x.hang||{}, n=SO.so.length;
+    var thanh=moc.map(function(m,j){var v=x.theoMoc[j];return v?'<span style="flex:'+v+';background:'+MAU[j]+'" title="'+esc(m)+': '+vn(v)+'"></span>':''}).join('');
+    var dong=moc.map(function(m,j){return '<li><span class="sw" style="background:'+MAU[j]+'"></span>'+esc(m)+'<span class="v">'+vn(x.theoMoc[j])+' bình luận · '+vn(x.hoiTheoMoc[j])+' câu hỏi</span></li>'}).join('');
+    var vid=VID&&VID[x.so], yt=vid&&/^https:\/\//.test(vid.u)?'<a class="play" target="_blank" rel="noopener" href="'+esc(vid.u)+'">▶ Xem số '+nSo(x.so)+' trên YouTube</a>':'';
+    var so_sanh=function(v,tv){return tv?(v>=tv*1.5?'cao hơn hẳn':v<=tv*.67?'thấp hơn':'quanh')+' mức thường ('+vn(tv)+')':''};
+    var kl=(x.kyLuc||[]).length?'<div class="note"><b>Kỷ lục toàn kênh:</b> '+x.kyLuc.map(esc).join(', ')+'.</div>':'';
+    $('so-ct').innerHTML='<div class="card"><p class="meta"><span class="chip">Số '+nSo(x.so)+'</span> phát '+ngayVN(x.ngay)+(x.phut?' · '+vn(Math.round(x.phut))+' phút':'')+(x.dangDo?' · <b>đang trong tuần đầu</b>':'')+'</p><h3>'+esc(tenSo(x))+'</h3>'+kl+
+      '<div class="stats" style="margin-top:12px">'+[[vn(x.binhLuan),'bình luận, hạng '+(hang.binhLuan||'–')+'/'+n+' ('+so_sanh(x.binhLuan,SO.trungVi.binhLuan)+')'],[vn(x.cauHoi),'câu hỏi, hạng '+(hang.cauHoi||'–')+'/'+n],[vn(x.nguoi),'người bình luận'],[vn(x.tuanDau),'bình luận tuần đầu, hạng '+(hang.tuanDau||'–')+'/'+n],[pct(x.tyLeTuanDau),'đến trong tuần đầu (mức thường '+pct(SO.trungVi.tyLeTuanDau)+')'],[vn(x.thichCaoNhat),'thích ở bình luận được thích nhiều nhất']].map(function(s){return '<div class="stat"><b>'+s[0]+'</b><span>'+esc(s[1])+'</span></div>'}).join('')+'</div>'+
+      '<div class="bar1" role="img" aria-label="Bình luận theo mốc thời gian">'+thanh+'</div><ul class="rank lg">'+dong+'</ul>'+
+      '<div class="two"><div><h3>Chủ đề khán giả hỏi ở số này</h3><p class="count">'+(x.chuDe.length?x.chuDe.map(function(c){return esc(c[0])+' ('+vn(c[1])+')'}).join(', '):'Chưa đủ câu hỏi xếp được chủ đề.')+'</p>'+
+      (x.chuDeTuanDau.length?'<p class="count"><b>Tuần đầu:</b> '+x.chuDeTuanDau.map(function(c){return esc(c[0])+' ('+vn(c[1])+')'}).join(', ')+'</p>':'')+'</div>'+
+      '<div><h3>Tuần qua</h3><p class="count">'+(x.tuanQua.binhLuan?vn(x.tuanQua.binhLuan)+' bình luận mới, '+vn(x.tuanQua.cauHoi)+' câu hỏi'+(x.tuanQua.chuDe.length?'; hỏi về '+x.tuanQua.chuDe.map(function(c){return esc(c[0])+' ('+c[1]+')'}).join(', '):''):'Không có bình luận mới trong tuần qua.')+'</p>'+
+      '<p class="count">Tuần nhiều bình luận nhất: từ '+ngayVN(x.tuanNhieuNhat.tuan)+' ('+vn(x.tuanNhieuNhat.binhLuan)+'). Ngày nhiều nhất: '+ngayVN(x.ngayNhieuNhat.ngay)+' ('+vn(x.ngayNhieuNhat.binhLuan)+').</p></div></div>'+
+      '<p>'+yt+'<a class="play" href="../mam-hieu/#tra-cuu/so-'+x.so+'">🎧 Nghe lại từng đoạn của số '+nSo(x.so)+' trong Mầm Hiểu</a></p></div>';
+  }
+  function veBang(){
+    var cot=[['so','Số'],['ngay','Ngày phát'],['phut','Phút'],['binhLuan','Bình luận'],['cauHoi','Câu hỏi'],['tuanDau','Tuần đầu'],['tyLeTuanDau','% tuần đầu'],['tq','Tuần qua']];
+    var val=function(x,k){return k==='tq'?x.tuanQua.binhLuan:k==='so'?nSo(x.so):x[k]};
+    var rows=SO.so.slice().sort(function(a,b){var va=val(a,soSort.k),vb=val(b,soSort.k);return (va>vb?1:va<vb?-1:0)*soSort.d});
+    $('so-bang').innerHTML='<table><thead><tr>'+cot.map(function(c){return '<th><button type="button" class="srt" data-k="'+c[0]+'">'+c[1]+(soSort.k===c[0]?(soSort.d>0?' ▲':' ▼'):'')+'</button></th>'}).join('')+'</tr></thead><tbody>'+rows.slice(0,soHet?rows.length:20).map(function(x){
+      return '<tr data-so="'+x.so+'"><td><b>'+nSo(x.so)+'</b> <span class="count">'+esc(tenSo(x).slice(0,48))+(tenSo(x).length>48?'…':'')+'</span>'+((x.kyLuc||[]).length?' 🏆':'')+'</td><td>'+ngayVN(x.ngay)+'</td><td>'+(x.phut?vn(Math.round(x.phut)):'')+'</td><td>'+vn(x.binhLuan)+'</td><td>'+vn(x.cauHoi)+'</td><td>'+vn(x.tuanDau)+'</td><td>'+pct(x.tyLeTuanDau)+'</td><td>'+vn(x.tuanQua.binhLuan)+'</td></tr>'}).join('')+'</tbody></table>'+(rows.length>20?'<p><button type="button" class="play" id="so-het">'+(soHet?'Thu gọn':'Xem đủ '+rows.length+' số')+'</button></p>':'');
+    if($('so-het'))$('so-het').addEventListener('click',function(){soHet=!soHet;veBang()});
+    $('so-bang').querySelectorAll('.srt').forEach(function(b){b.addEventListener('click',function(){var k=b.dataset.k;soSort={k:k,d:soSort.k===k?-soSort.d:-1};veBang()})});
+    $('so-bang').querySelectorAll('tr[data-so]').forEach(function(t){t.addEventListener('click',function(){soChon=t.dataset.so;veCT();$('so-q').value=String(nSo(soChon));$('so-ct').scrollIntoView({behavior:'smooth',block:'start'})})});
+  }
+  function drawSO(){
+    var d=SO, ds=d.so, W=$('so-phut').clientWidth, ev=W<600?20:10, kl=d.kyLuc;
+    var cuoi=ds[ds.length-1];
+    $('so-stats').innerHTML=[[nSo(kl.binhLuan.so),'số nhiều bình luận nhất ('+vn(kl.binhLuan.giaTri)+')'],[nSo(kl.tuanDau.so),'số có tuần đầu sôi nổi nhất ('+vn(kl.tuanDau.giaTri)+' bình luận)'],[nSo(kl.cauHoi.so),'số được hỏi nhiều nhất ('+vn(kl.cauHoi.giaTri)+' câu)'],[nSo(kl.phut.so),'số dài nhất ('+vn(Math.round(kl.phut.giaTri))+' phút)']]
+      .map(function(x){return '<div class="stat"><b>Số '+x[0]+'</b><span>'+esc(x[1])+'</span></div>'}).join('');
+    chart($('so-phut'),ds.filter(function(x){return x.phut}),{h:220,aria:'Thời lượng phát sóng từng số (phút)',x:function(r){return String(nSo(r.so))},y:function(r){return r.phut},every:ev,tip:function(r){return ['Số '+nSo(r.so)+' · '+ngayVN(r.ngay),tenSo(r),vn(Math.round(r.phut))+' phút']}});
+    $('so-loai').innerHTML=[['binhLuan','Bình luận'],['cauHoi','Câu hỏi']].map(function(c){return '<button type="button" class="chip'+(c[0]===soLoai?' on':'')+'" data-l="'+c[0]+'" aria-pressed="'+(c[0]===soLoai)+'">'+c[1]+'</button>'}).join('');
+    $('so-loai').querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){soLoai=b.dataset.l;drawSO()})});
+    $('so-chu').innerHTML=d.moc.map(function(m,j){return '<span><i style="background:'+MAU[j]+'"></i>'+esc(m)+'</span>'}).join('');
+    var key=soLoai==='cauHoi'?'hoiTheoMoc':'theoMoc';
+    stacked($('so-chong'),ds,{aria:(soLoai==='cauHoi'?'Câu hỏi':'Bình luận')+' từng số, xếp chồng theo tuần sau khi lên sóng',x:function(r){return String(nSo(r.so))},every:ev,parts:function(r){return r[key]},
+      tip:function(r){return ['Số '+nSo(r.so)+' · '+ngayVN(r.ngay)].concat(d.moc.map(function(m,j){return '<span class="sw" style="background:'+MAU[j]+'"></span>'+esc(m)+': '+vn(r[key][j])}))}});
+    var tq=ds.filter(function(x){return x.tuanQua.binhLuan}).sort(function(a,b){return b.tuanQua.binhLuan-a.tuanQua.binhLuan}), tong=tq.reduce(function(a,x){return a+x.tuanQua.binhLuan},0);
+    $('so-tq-sub').textContent=d.tuanQua?'Tuần phát sóng từ '+ngayVN(d.tuanQua)+': '+vn(tong)+' bình luận rải trên '+tq.length+' số. Mười số nhận nhiều nhất:':'';
+    $('so-tq').innerHTML=tq.slice(0,10).map(function(x){return '<li><a href="#so-'+nSo(x.so)+'" data-so="'+x.so+'">Số '+nSo(x.so)+'</a> '+esc(tenSo(x).slice(0,60))+'<span class="v">'+vn(x.tuanQua.binhLuan)+' bình luận · '+vn(x.tuanQua.cauHoi)+' câu hỏi</span>'+(x.tuanQua.chuDe.length?'<span class="count" style="display:block">Hỏi về: '+x.tuanQua.chuDe.map(function(c){return esc(c[0])+' ('+c[1]+')'}).join(', ')+'</span>':'')+'</li>'}).join('');
+    $('so-tq').querySelectorAll('[data-so]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();soChon=a.dataset.so;veCT();$('so-ct').scrollIntoView({behavior:'smooth'})})});
+    $('so-ds').innerHTML=ds.slice().reverse().map(function(x){return '<option value="'+nSo(x.so)+'">'+esc(tenSo(x))+'</option>'}).join('');
+    if(!soChon) soChon=cuoi.so;
+    $('so-q').value=String(nSo(soChon));
+    veCT(); veBang();
+  }
+  function timSo(q){q=q.trim().toLowerCase();if(!q)return null;if(/^\d+$/.test(q))return q.padStart(4,'0');
+    var x=SO.so.filter(function(s){return (s.tieuDe||'').toLowerCase().indexOf(q)>=0}).pop();return x?x.so:null}
+  function loadSO(){
+    if(SO){drawSO();return}
+    Promise.all([fetch('data/theo_so.json').then(function(r){return r.json()}),fetch('../mam-hieu/data/videos.json').then(function(r){return r.json()}).catch(function(){return null})])
+      .then(function(a){SO=a[0];VID=a[1];drawSO();$('so-q').addEventListener('input',function(){var s=timSo(this.value);if(s&&SO.so.some(function(x){return x.so===s})){soChon=s;veCT()}})})
+      .catch(function(){$('so-stats').textContent='Không tải được dữ liệu theo số.'});
   }
   function loadTT(){
     if(TT){drawTT();return}
     fetch('data/theo_tuan.json').then(function(r){return r.json()}).then(function(d){TT=d;drawTT()}).catch(function(){$('tt-stats').textContent='Không tải được dữ liệu theo tuần.'});
   }
-  var rsz;window.addEventListener('resize',function(){clearTimeout(rsz);rsz=setTimeout(function(){if(KL&&tab==='kl')drawKL();if(TT&&tab==='tt')drawTT()},200)});
+  var rsz;window.addEventListener('resize',function(){clearTimeout(rsz);rsz=setTimeout(function(){if(KL&&tab==='kl')drawKL();if(TT&&tab==='tt')drawTT();if(SO&&tab==='so')drawSO()},200)});
   document.querySelectorAll('.tabs button').forEach(function(b){b.addEventListener('click',function(){show(b.dataset.tab)})});
   $('q').addEventListener('input', filter);
 
@@ -367,7 +496,7 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:26px 0 40px;font
     var bad=t.xauDiHoacTacDungPhu||[];
     $('td-bad-l').innerHTML=bad.map(function(x){return '<li><b>'+esc(x.ketQua)+'</b>: '+esc(x.noiDung)+(x.canThiep&&x.canThiep.length?' <span class="count">(đã dùng: '+esc(x.canThiep.join(', '))+')</span>':'')+'</li>'}).join('');
     $('td-bad').hidden=!bad.length;
-    var h0=(location.hash||'').slice(1); if(['faq','bs','td','cho','kl','tt'].indexOf(h0)>=0) show(h0);
+    var h0=(location.hash||'').slice(1); if(['faq','bs','td','cho','kl','tt','so'].indexOf(h0)>=0) show(h0); else if(/^so-\d+$/.test(h0)){soChon=h0.slice(3).padStart(4,'0');show('so')}
   }).catch(function(){ $('c-faq').textContent='Không tải được dữ liệu. Thử tải lại trang.'; });
 })();
 </script>
