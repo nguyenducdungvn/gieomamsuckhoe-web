@@ -229,12 +229,12 @@ const buildSchedule = p => {
 
 /* ---------- Khung tab ---------- */
 const TABS = [['hom-nay', 'Hôm nay'], ['tu', 'Tủ vi chất'], ['soi-nhan', 'Soi nhãn lọ'], ['xet-nghiem', 'Xét nghiệm'], ['hieu-dung', 'Đọc xét nghiệm & hiểu lầm'], ['ho-so', 'Hồ sơ sức khoẻ'], ['thu-vien', 'Thư viện'], ['mo-phong', 'Phòng mô phỏng'], ['chan-dung', 'Chân dung Bs. Phúc'], ['giao-duc', 'Giáo dục'], ['phuong-trinh', 'Phương trình'], ['ban-do', 'Bản đồ bệnh'], ['tra-cuu', 'Tra cứu & nghe lại'], ['lich', 'Lịch & thói quen'], ['ket-noi', 'Kết nối & cài đặt'], ['huong-dan', 'Hướng dẫn sử dụng'], ['gioi-thieu', 'Giới thiệu & mời cà phê']];
-let tab = (location.hash || '').slice(1); if (tab.startsWith('mo-phong/')) { window.__simDeep = decodeURIComponent(tab.slice(9)); tab = 'mo-phong'; } if (!TABS.find(t => t[0] === tab)) tab = 'hom-nay';
+let tab = (location.hash || '').slice(1); if (/^tra-cuu\/so-\d+$/.test(tab)) { window.__soDeep = tab.slice(11).padStart(4, '0'); tab = 'tra-cuu'; } if (tab.startsWith('mo-phong/')) { window.__simDeep = decodeURIComponent(tab.slice(9)); tab = 'mo-phong'; } if (!TABS.find(t => t[0] === tab)) tab = 'hom-nay';
 const renderTabs = () => { $('#tabs').innerHTML = TABS.filter(([k]) => !(window.MH_PUBLIC && k === 'thu-vien')).map(([k, n]) => `<button role="tab" data-t="${k}" aria-selected="${k === tab}">${n}</button>`).join(''); };
 const renderPeople = () => { $('#who').textContent = ME().name + (relatives().length ? ' · nhắc ' + relatives().length + ' người thân' : ''); };
 const go = t => { tab = t; try { history.replaceState(null, '', '#' + t); } catch (e) {} renderTabs(); render(); window.scrollTo(0, 0); };
 document.addEventListener('click', e => { const b = e.target.closest('[data-t]'); if (b) go(b.dataset.t); const h = e.target.closest('[data-hdx]'); if (h) { hdView.mode = h.dataset.hdx === 'pyc' ? 'pyc' : 'xn'; go('hieu-dung'); } });
-window.addEventListener('hashchange', () => { const t = location.hash.slice(1); if (t.startsWith('mo-phong/')) { openSim(decodeURIComponent(t.slice(9))); return; } if (TABS.find(x => x[0] === t) && t !== tab) go(t); });
+window.addEventListener('hashchange', () => { const t = location.hash.slice(1); if (t.startsWith('mo-phong/')) { openSim(decodeURIComponent(t.slice(9))); return; } if (/^tra-cuu\/so-\d+$/.test(t)) { traView.mode = 'so'; traView.ep = t.slice(11).padStart(4, '0'); if (tab === 'tra-cuu') render(); else go('tra-cuu'); return; } if (TABS.find(x => x[0] === t) && t !== tab) go(t); });
 
 let sample = null, downloads = null;
 let simCleanup = null;
@@ -969,9 +969,17 @@ const vSim = async v => {
     v.innerHTML = `<h1>Phòng mô phỏng</h1>
      <p class="lede">Những cơ chế Bs. Phúc hay vẽ trên bảng, dựng lại thành mô phỏng tương tác để tự kéo, bấm và xem điều gì thay đổi. Mỗi mô phỏng nối với các bài Minh hoạ trong Thư viện và có ghi chú đối chiếu y văn.</p>
      <div class="kpis"><div class="kpi"><span>Mô phỏng</span><b>${list.length}</b><span>${list.filter(x => x.dim === '3D').length} mô phỏng 3D</span></div><div class="kpi"><span>Bài minh hoạ được nối</span><b>${new Set(list.flatMap(x => x.codes)).size}</b><span>trên ${ix ? ix.ex.filter(e => e.k === 'mh').length : 275} bài trong thư viện</span></div></div>
-     ${[...new Set(list.map(x => x.cat))].map(c => `<h2>${esc(c)}</h2><div class="simgrid">${list.filter(x => x.cat === c).map(x => `<button class="simcard" data-sid="${x.id}"><span class="simhead">${simIcon(x.id)}<span class="simtag">${x.dim}</span></span><b>${esc(x.title)}</b><span class="note">${esc(x.sub.split('. ')[0])}.</span><span class="note">${x.codes.length} bài minh hoạ liên quan</span></button>`).join('')}</div>`).join('')}
+     <form class="sbox" id="simsearch" role="search"><input id="simq" type="search" placeholder="Tìm mô phỏng: khớp gối, mùi cơ thể, insulin, magie…" aria-label="Tìm mô phỏng" value="${esc(simView.q || '')}"></form><p class="note" id="simcount" aria-live="polite"></p>
+     ${[...new Set(list.map(x => x.cat))].map(c => `<section class="simcat"><h2>${esc(c)}</h2><div class="simgrid">${list.filter(x => x.cat === c).map(x => `<button class="simcard" data-sid="${x.id}" data-sq="${esc(norm([x.title, x.sub, x.cat, SIMSHORT[x.id] || '', x.id, ...(x.codes || []), ...(x.y || []), (x.kw || '')].join(' ')))}" data-sk="${esc(norm([x.title, x.cat, SIMSHORT[x.id] || '', x.id, (x.kw || '')].join(' ')))}"><span class="simhead">${simIcon(x.id)}<span class="simtag">${x.dim}</span></span><b>${esc(x.title)}</b><span class="note">${esc(x.sub.split('. ')[0])}.</span><span class="note">${x.codes.length} bài minh hoạ liên quan</span></button>`).join('')}</div></section>`).join('')}
      <p class="note" style="margin-top:14px">Mô phỏng là mô hình giản lược để hiểu cơ chế, con số trên màn hình mang tính minh hoạ, không dùng để chẩn đoán hay chọn liều.</p>`;
     v.querySelectorAll('[data-sid]').forEach(b => b.onclick = () => openSim(b.dataset.sid));
+    const loc = () => { const q = norm($('#simq').value.trim()); simView.q = $('#simq').value; const ws = q.split(/\s+/).filter(Boolean); let n = 0; const cards = [...v.querySelectorAll('.simcard')];
+      const phrase = q && cards.some(b => b.dataset.sk.includes(q));   /* cụm từ khớp tên, từ khoá: chỉ hiện những mô phỏng đó */
+      cards.forEach(b => { const ok = phrase ? b.dataset.sk.includes(q) : ws.every(w => b.dataset.sq.includes(w)); b.hidden = !ok; if (ok) n++; });
+      v.querySelectorAll('.simcat').forEach(c => { c.hidden = !c.querySelector('.simcard:not([hidden])'); });
+      $('#simcount').textContent = ws.length ? (n ? `Thấy ${n} mô phỏng.` : 'Không thấy mô phỏng nào. Thử từ khác, ví dụ tên bệnh, vi chất hay cơ quan.') : ''; };
+    $('#simq').oninput = loc; $('#simsearch').onsubmit = e => { e.preventDefault(); const f = v.querySelector('.simcard:not([hidden])'); if (f) f.focus(); };
+    if (simView.q) loc();
     return;
   }
   v.innerHTML = `<div class="row" style="justify-content:space-between"><button class="btn ghost sm" id="sback">← Phòng mô phỏng</button><label class="simsel"><span class="hide">Chọn mô phỏng</span><select id="simsel">${[...new Set(list.map(x => x.cat))].map(c => `<optgroup label="${esc(c)}">${list.filter(x => x.cat === c).map(x => `<option value="${x.id}" ${x.id === s.id ? 'selected' : ''}>${esc(SIMSHORT[x.id] || x.title)}</option>`).join('')}</optgroup>`).join('')}</select></label></div>
@@ -1285,10 +1293,71 @@ ${kb}`;
 
 /* ================= TRA CỨU ================= */
 let lastQ = '', lastG = '';
+const traView = { mode: 'tu', ep: null };
+/* Nghe lại theo số: các đoạn của một số theo thứ tự thời gian + đoạn liên quan ở số khác (đo bằng từ hiếm dùng chung) */
+const STOPW = new Set('cua cac nhung mot nguoi khong duoc trong voi cho khi lam nhu the nao bac phuc benh suc khoe hay tai sao vay cung con rat qua tren duoi theo mien bang hon nhat nhieu biet can phai thi den giua sau truoc'.split(' '));
+let RELIDX = null;
+const relIndex = () => {
+  if (RELIDX) return RELIDX;
+  const df = new Map(), tok = new Map();
+  CLIPS.forEach(c => { const t = new Set(norm(c.t + ' ' + (c.s || '')).split(/[^a-z0-9]+/).filter(w => w.length >= 3 && !STOPW.has(w))); tok.set(c, t); t.forEach(w => df.set(w, (df.get(w) || 0) + 1)); });
+  const N = CLIPS.length, idf = w => { const d = df.get(w) || 1; return d < 3 || d > N * 0.04 ? 0 : Math.log(N / d); };
+  return (RELIDX = { tok, idf });
+};
+const relatedTo = (words, notEp, n) => {
+  const { tok, idf } = relIndex();
+  return CLIPS.filter(c => c.ep !== notEp).map(c => { let sc = 0; const hit = []; words.forEach(([w, wt]) => { if (tok.get(c).has(w)) { sc += wt; hit.push(w); } }); return [sc, c, hit]; })
+    .filter(x => x[0] > 0 && x[2].length >= 2).sort((a, b) => b[0] - a[0]).slice(0, n).map(x => x[1]);
+};
+const clipWords = cs => { const { tok, idf } = relIndex(), sc = new Map(); cs.forEach(c => tok.get(c).forEach(w => { const v = idf(w); if (v) sc.set(w, (sc.get(w) || 0) + v); })); return [...sc].sort((a, b) => b[1] - a[1]); };
+const vNgheLai = v => {
+  const eps = KB.episodes.slice().sort((a, b) => b.id.localeCompare(a.id));
+  if (window.__soDeep) { traView.ep = window.__soDeep; window.__soDeep = null; }
+  const e = eps.find(x => x.id === traView.ep) || eps[0]; traView.ep = e.id;
+  const vid = VIDS[e.id], cs = CLIPS.filter(c => c.ep === e.id).sort((a, b) => (a.st || 0) - (b.st || 0));
+  const words = clipWords(cs).slice(0, 18), rel = relatedTo(words, e.id, 24);
+  const relEps = [...new Set(rel.map(c => c.ep))].slice(0, 8);
+  $('#nlbox').innerHTML = `
+   <div class="card" style="margin-top:12px"><span class="code">Số ${esc(e.id)}</span> <span class="note">· ${esc(new Date(e.airDate + 'T00:00').toLocaleDateString('vi-VN'))}${vid && vid.d ? ' · ' + Math.round(vid.d / 60) + ' phút' : ''}${vid && vid.v ? ' · ' + vid.v.toLocaleString('vi-VN') + ' lượt xem' : ''}</span>
+    <h2 style="margin:6px 0">${esc(e.title)}</h2><p class="note">${esc(e.summary || '')}</p>
+    <div class="row">${vid && /^https:\/\//.test(vid.u) ? `<a class="play" href="${esc(vid.u)}" target="_blank" rel="noopener">▶ Cả số trên YouTube</a>` : ''}<a class="btn ghost sm" href="../khan-gia/#so-${parseInt(e.id, 10)}">Khán giả bình luận gì ở số này</a><button class="btn ghost sm" id="nlprev">‹ Số trước</button><button class="btn ghost sm" id="nlnext">Số sau ›</button></div></div>
+   <div class="res" style="margin-top:12px">
+    <div><h2>Các đoạn của số ${parseInt(e.id, 10)} (${cs.length})</h2><p class="note">Xếp theo thứ tự trong buổi phát. Bấm ▶ để nghe đúng giây; “Liên quan” mở các đoạn cùng ý ở số khác.</p>
+     ${cs.map(c => clipRow(c).replace(/<\/div><\/div>$/, `<button class="btn ghost sm" data-rel="${esc(c.c)}">Liên quan</button></div></div><div class="relbox" id="rel-${esc(c.c)}" hidden></div>`)).join('') || '<p class="note">Số này chưa có trích đoạn.</p>'}</div>
+    <div><h2>Đoạn liên quan ở các số khác</h2><p class="note">Tìm theo những từ đặc trưng của số này: ${words.slice(0, 8).map(w => esc(w[0])).join(', ')}.</p>
+     ${relEps.length ? `<div class="chips">${relEps.map(x => `<button class="chip" data-nlso="${x}">Số ${parseInt(x, 10)}</button>`).join('')}</div>` : ''}
+     ${rel.map(clipRow).join('') || '<p class="note">Chưa tìm thấy đoạn liên quan.</p>'}</div>
+   </div>`;
+  const ix = eps.indexOf(e);
+  $('#nlprev').disabled = ix >= eps.length - 1; $('#nlnext').disabled = ix <= 0;
+  $('#nlprev').onclick = () => pickEp(eps[ix + 1].id); $('#nlnext').onclick = () => pickEp(eps[ix - 1].id);
+  v.querySelectorAll('[data-nlso]').forEach(b => b.onclick = () => pickEp(b.dataset.nlso));
+  v.querySelectorAll('[data-rel]').forEach(b => b.onclick = () => {
+    const box = document.getElementById('rel-' + b.dataset.rel); box.hidden = !box.hidden; if (box.hidden || box.dataset.done) return;
+    const c = CLIPS.find(x => x.c === b.dataset.rel), r = relatedTo(clipWords([c]).slice(0, 10), c.ep, 5);
+    box.innerHTML = r.length ? r.map(clipRow).join('') : '<p class="note">Chưa thấy đoạn cùng ý ở số khác.</p>'; box.dataset.done = 1;
+  });
+  $('#nlq').value = parseInt(e.id, 10) + ' · ' + e.title;
+};
+const pickEp = id => { traView.ep = id; try { history.replaceState(null, '', '#tra-cuu/so-' + id); } catch (e) {} vNgheLai($('#view')); window.scrollTo(0, 0); };
 const vSearch = v => {
+  if (window.__soDeep) traView.mode = 'so';
+  const modeBar = `<div class="chips" role="group" aria-label="Cách tra cứu"><button class="chip ${traView.mode !== 'so' ? 'on' : ''}" data-tm="tu">Tìm theo từ khoá</button><button class="chip ${traView.mode === 'so' ? 'on' : ''}" data-tm="so">Nghe lại theo từng số</button></div>`;
+  if (traView.mode === 'so') {
+    const eps = KB.episodes.slice().sort((a, b) => b.id.localeCompare(a.id));
+    v.innerHTML = `<h1>Tra cứu & nghe lại</h1><p class="lede">Chọn một số để nghe lại từng đoạn theo thứ tự trong buổi phát, rồi mở các đoạn cùng ý ở những số khác.</p>${modeBar}
+     <form class="sbox" id="nlform"><input id="nlq" list="nlds" placeholder="Gõ số (143) hoặc vài chữ trong tên số" aria-label="Chọn số phát sóng"><datalist id="nlds">${eps.map(e => `<option value="${parseInt(e.id, 10)} · ${esc(e.title)}"></option>`).join('')}</datalist><button class="btn">Mở</button></form><div id="nlbox"></div>`;
+    const find = q => { q = norm(q.trim()); const m = q.match(/^(\d{1,4})/); if (m) return eps.find(e => +e.id === +m[1]); return eps.find(e => norm(e.title).includes(q)); };
+    $('#nlform').onsubmit = ev => { ev.preventDefault(); const e = find($('#nlq').value); if (e) pickEp(e.id); };
+    $('#nlq').onchange = () => { const e = find($('#nlq').value); if (e) pickEp(e.id); };
+    $('#nlq').onfocus = function () { this.select(); };
+    v.querySelectorAll('[data-tm]').forEach(b => b.onclick = () => { traView.mode = b.dataset.tm; try { history.replaceState(null, '', '#tra-cuu'); } catch (e) {} render(); });
+    vNgheLai(v); return;
+  }
   v.innerHTML = `
   <h1>Tra cứu & nghe lại</h1>
   <p class="lede">${KB.episodes.length} số phát sóng, ${CLIPS.length.toLocaleString('vi-VN')} trích đoạn có mốc thời gian. Gõ bệnh, triệu chứng, vi chất hay câu hỏi; bấm ▶ để mở YouTube đúng đoạn đó.</p>
+  ${modeBar}
   <form class="sbox" id="sform"><input id="q" placeholder="Ví dụ: chuột rút ban đêm, magie oxit, gan nhiễm mỡ" value="${esc(lastQ)}" aria-label="Từ khoá"><button class="btn">Tìm</button></form>
   <div class="chips"><span class="note">Triệu chứng, bệnh:</span>${SYMPTOMS.map(s => `<button class="chip" data-q="${esc(s)}">${esc(s)}</button>`).join('')}</div>
   <div class="chips"><span class="note">Vi chất:</span>${NUT_CHIPS.map(s => `<button class="chip" data-q="${esc(s)}">${esc(s)}</button>`).join('')}</div>
@@ -1308,6 +1377,7 @@ const vSearch = v => {
     $('#ask').onclick = () => askAI(q, r);
   };
   $('#sform').onsubmit = e => { e.preventDefault(); run(); };
+  v.querySelectorAll('[data-tm]').forEach(b => b.onclick = () => { traView.mode = b.dataset.tm; if (b.dataset.tm === 'so') try { history.replaceState(null, '', '#tra-cuu/so-' + (traView.ep || KB.episodes.map(e => e.id).sort().pop())); } catch (e) {} render(); });
   v.querySelectorAll('[data-q]').forEach(b => b.onclick = () => { $('#q').value = b.dataset.q; run(); });
   v.querySelectorAll('[data-g]').forEach(b => b.onclick = () => { lastG = b.dataset.g; v.querySelectorAll('[data-g]').forEach(x => x.classList.toggle('on', x === b)); run(); });
   run();
@@ -1877,11 +1947,11 @@ const GUIDE2 = [
   ['ho-so', 'Hồ sơ sức khoẻ', 'ho-so', ['Mục “Tình trạng của tôi”: ghi cảm nhận, triệu chứng (0–3), cân nặng, huyết áp, giấc ngủ trước khi bắt đầu uống vi chất, rồi 4 tuần một lần; biểu đồ và bảng so sánh trước – gần nhất.', 'Mục “Xuất hồ sơ”: tải Excel 7 trang tính hoặc in, lưu PDF để gửi chương trình, bác sĩ.', 'Chọn “Hồ sơ của tôi” hoặc từng người thân ở hàng trên cùng; bấm vào ảnh tròn để tải ảnh và cắt khung.', 'Điền hồ sơ theo mục của chuyên mục “Sức khoẻ của bạn” rồi bấm “Chạy tư vấn thử” để có bản nhận xét tham khảo.', 'Kho hồ sơ: tải phiếu, đơn thuốc, giấy ra viện; AI nhận dạng và ghi số liệu vào Google Sheet, tệp gốc vào Drive (bản độc lập).', 'Cuối trang: 32 hồ sơ ẩn danh đã được phân tích trên chương trình để tham khảo cách đọc.']],
   ['hieu-dung', 'Đọc xét nghiệm & hiểu lầm', 'hieu-dung', ['Bảy quy tắc đọc phiếu, mười một nhóm xét nghiệm (công thức máu, bộ tứ sắt, đường huyết, mỡ máu, men gan, thận, giáp, vitamin, khoáng chất, viêm, huyết áp), công cụ đọc bộ sắt và đổi đơn vị.', 'Hơn 80 hiểu lầm hay gặp đã được bác sĩ giải đáp, lọc theo chủ đề, có nhãn đối chiếu y văn và nút nghe lại.', 'Phiếu yêu cầu xét nghiệm: chọn bộ tối thiểu theo chương trình, khám định kỳ, vi chất hoặc “theo tủ vi chất của tôi”; in A4, lưu PDF, mở chữ lớn đưa nhân viên xem hoặc chép gửi Zalo. Có sẵn lời dặn chuẩn bị (nhịn ăn, biotin, sắt). Phiếu tự lập, không phải chỉ định của bác sĩ.']],
   ['thu-vien', 'Thư viện', 'thu-vien', ['Đọc Đối thoại, Cẩm nang, Chuyên đề, phản hồi khán giả, Minh hoạ, Hồ sơ ẩn danh của {SO} số; mỗi đoạn có nút ▶ mở đúng giây trên YouTube.', '“Thống kê phát sóng”: biểu đồ thời lượng từng số và phân bố.', '“Chỗ chưa rõ [?]”: nghe lại những đoạn đánh dấu [?], sửa lại hoặc bấm “Đúng rồi” để xoá dấu.']],
-  ['mo-phong', 'Phòng mô phỏng', 'mo-phong', ['{MP} mô phỏng 2D, 3D theo các hình bác sĩ vẽ trên bảng: trứng mới hay cũ (nhìn vỏ, thả nước, đo lòng đỏ), hai cốc nước, bình nén khí huyết áp, mỡ đi đâu khi giảm cân, lactose, hơi thở và nhân xanh, ba cửa kẽm–đồng–sắt, thận, vitamin D, canxi, insulin, ti thể, tim, magie, lipoprotein, sốt, bộ tứ sắt, lectin, axit uric, GI/GL, đĩa đệm, khớp gối, nhịp tim, cortisol, khoảng tham chiếu, albumin, pH tiêu hoá, bốn cấp độ của bệnh, gốc tự do, bệnh pellagra, hai sát thủ vô hình (oxy hoá – viêm mạn – căng thẳng), ngôi nhà omega-3/omega-6.', 'Kéo thanh trượt, bấm nút để thấy điều gì thay đổi; mô phỏng 3D kéo để xoay, chụm hai ngón để phóng to.']],
+  ['mo-phong', 'Phòng mô phỏng', 'mo-phong', ['{MP} mô phỏng 2D, 3D theo các hình bác sĩ vẽ trên bảng: trứng mới hay cũ (nhìn vỏ, thả nước, đo lòng đỏ), hai cốc nước, bình nén khí huyết áp, mỡ đi đâu khi giảm cân, lactose, hơi thở và nhân xanh, ba cửa kẽm–đồng–sắt, thận, vitamin D, canxi, insulin, ti thể, tim, magie, lipoprotein, sốt, bộ tứ sắt, lectin, axit uric, GI/GL, đĩa đệm, khớp gối, nhịp tim, cortisol, khoảng tham chiếu, albumin, pH tiêu hoá, bốn cấp độ của bệnh, gốc tự do, bệnh pellagra, hai sát thủ vô hình (oxy hoá – viêm mạn – căng thẳng), ngôi nhà omega-3/omega-6, thoát vị đĩa đệm, tràn dịch khớp gối, mùi cơ thể.', 'Gõ vào ô tìm kiếm ở đầu Phòng mô phỏng (ví dụ: khớp gối, đau lưng, mùi cơ thể) để lọc nhanh. Kéo thanh trượt, bấm nút để thấy điều gì thay đổi; mô phỏng 3D kéo để xoay, chụm hai ngón để phóng to.']],
   ['chan-dung', 'Chân dung Bs. Phúc', 'chan-dung', ['Sáu ngã rẽ nghề nghiệp và tư duy của bác sĩ, so sánh lời giới thiệu ở số 1 với phần tự sự ở số 139–140, và dòng thời gian cuộc đời theo lời bác sĩ kể.', 'Bấm từng ngã rẽ trên sơ đồ để đọc; lọc dòng thời gian theo nhóm; mỗi mục có nút ▶ nghe lời gốc.']],
   ['phuong-trinh', 'Phương trình', 'phuong-trinh', ['{PT} công thức, định luật và mô hình toán mà bác sĩ nhắc tới trên chương trình, vẽ thành đồ thị.', 'Kéo thanh trượt để đổi thông số và xem đường cong thay đổi; phần dưới ghi bác sĩ dùng công thức đó để giải thích điều gì.']],
   ['ban-do', 'Bản đồ bệnh', 'ban-do', ['Ma trận {YT} yếu tố bệnh tật: hai yếu tố được bác sĩ nhắc cùng nhau bao nhiêu lần trong các đoạn trích.', 'Bấm tên một yếu tố để xem nó hay đi cùng gì; bấm một ô để xem danh sách đoạn nói về cả hai.']],
-  ['tra-cuu', 'Tra cứu & nghe lại', 'tra-cuu', ['Gõ bệnh, triệu chứng, vi chất; kết quả gồm các số liên quan và {TRICH} đoạn trích có nút ▶ nghe đúng giây.', 'Bấm “Đọc” để mở văn bản đoạn đó trong Thư viện.']],
+  ['tra-cuu', 'Tra cứu & nghe lại', 'tra-cuu', ['Gõ bệnh, triệu chứng, vi chất; kết quả gồm các số liên quan và {TRICH} đoạn trích có nút ▶ nghe đúng giây.', 'Chọn “Nghe lại theo từng số”: gõ số hoặc tên số để nghe lần lượt từng đoạn theo thứ tự trong buổi phát; nút “Liên quan” mở các đoạn cùng ý ở số khác.', 'Bấm “Đọc” để mở văn bản đoạn đó trong Thư viện.']],
   ['ket-noi', 'Kết nối & cài đặt', 'ket-noi', ['Dùng AI: bản mẫu trên claude.ai, key do chủ ứng dụng cấp (qua máy chủ trung gian) hoặc key bạn tự lấy; có hướng dẫn lấy key và ước tính chi phí.', 'Google Sheet, Drive: dán URL Apps Script theo hướng dẫn để lưu số liệu vào bảng của chính bạn.', 'Sao lưu, xoá dữ liệu trên máy.']],
   ['rieng-tu', 'Dữ liệu và quyền riêng tư', null, ['Dữ liệu nằm trên máy bạn và trên Google Sheet, Drive của chính bạn; chủ ứng dụng không xem được.', 'Khi dùng AI, ảnh và chữ bạn gửi được chuyển tới dịch vụ AI để đọc.', 'Ứng dụng tổng hợp kiến thức từ kênh, không phải lời Bs. Phúc, không thay khám bệnh.']]
 ];
@@ -2498,6 +2568,8 @@ let eduView = { cat: '' };
 
 /* mô phỏng mới (sims_tieungoi.js) và mục hướng dẫn cho tab Giáo dục */
 Object.assign(SIMSHORT, { tieungoi: 'Đi tiểu đứng hay ngồi' });
+Object.assign(SIMSHORT, { thoatvi: 'Thoát vị đĩa đệm', trandich: 'Đau, tràn dịch khớp gối', muicothe: 'Mùi cơ thể' });
+Object.assign(SIMICON, { thoatvi: 'M24 10c9 0 16 5 16 12s-7 12-16 12S8 29 8 22s7-12 16-12zM24 18c3 0 5 2 5 4s-2 5-5 9c-3-4-5-7-5-9s2-4 5-4M14 34l-4 8M34 34l4 8', trandich: 'M18 4v14M30 4v14M12 22c0-4 5-6 12-6s12 2 12 6-5 8-12 8-12-4-12-8zM20 30v14M28 30v14M24 20v4', muicothe: 'M6 34c6-3 12-3 18 0s12 3 18 0M12 26c-2-3 2-5 0-8M24 26c-2-3 2-5 0-8M36 26c-2-3 2-5 0-8M10 40h28' });
 Object.assign(SIMICON, { tieungoi: 'M18 6a4 4 0 1 0 .1 0M18 12v14M18 26h10v14M12 40h22M30 18c4 2 8 2 12 0M36 22v6' });
 Object.assign(SIMSHORT, { krebs: 'Chu trình Krebs', dotmo: 'Hành trình phân tử mỡ', giamcan: 'Giảm cân hay giảm mỡ' });
 Object.assign(SIMICON, { krebs: 'M24 8a16 16 0 1 0 .1 0M24 4v8M36 12l-4 5M40 24h-6M12 12l4 5M18 40l3-5M30 40l-3-5', dotmo: 'M10 24a6 6 0 1 0 .1 0M16 24h8M28 18h12v12H28zM34 30v6M30 40h8', giamcan: 'M8 38h32M12 38l3-22h18l3 22M24 16v-6M20 10h8M18 26h12' });
