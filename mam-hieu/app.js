@@ -1792,7 +1792,7 @@ const scheduleNotifs = (sc, L, key, st) => {
 };
 
 /* ---------- Giới thiệu, hướng dẫn, mời cà phê ---------- */
-const COFFEE = { bank: 'BIDV (Ngân hàng TMCP Đầu tư và Phát triển Việt Nam)', acct: '3210256468', name: 'NGUYEN DUC DUNG', paypal: 'ndd.phateco@gmail.com', qr: 'img/qr-bidv.jpg', note: 'Moi ca phe Mam Hieu' };
+const COFFEE = { bank: 'SHB (Ngân hàng TMCP Sài Gòn – Hà Nội)', acct: '0983041223', name: 'NGUYEN DUC DUNG', paypal: 'ndd.phateco@gmail.com', qr: 'img/qr-shb.jpg', note: 'Moi ca phe Mam Hieu' };
 const GUIDE = [
   ['Bắt đầu trong 3 phút', ['Vào Kết nối & cài đặt, sửa dòng đầu thành tên, năm sinh, giới, cân nặng của bạn.', 'Vào Soi nhãn lọ, chụp nhãn từng lọ đang có; lọ đạt tiêu chí thì thêm vào tủ.', 'Vào Tủ vi chất, tích những lọ đang uống. Chọn Cách 1 (tự đặt số viên) hoặc Cách 2 (nhập lượng cần, ứng dụng tính số viên).', 'Mở Hôm nay: bấm “Đã uống” mỗi lần uống. Tải lịch .ics ở tab Lịch để điện thoại tự nhắc.']],
   ['Hôm nay', ['Mỗi lần uống hiện giờ, số viên, lọ và lượng từng chất.', 'Quên uống: ứng dụng hiện “Uống bù” hoặc “Bỏ lần này” kèm lời khuyên; uống muộn thì các lần khoáng chất sau tự dời để giữ khoảng cách.', 'Mục Nhắc người thân để nhắc bố mẹ; người thân nên cài ứng dụng riêng.']],
@@ -2225,7 +2225,7 @@ const vExport = (box, p) => {
 };
 
 /* ================= VÒNG 8: MỜI CÀ PHÊ CHỌN NGÂN HÀNG ================= */
-const VQ_BIN = '970418';
+const VQ_BIN = '970443';
 const vqTLV = (id, v) => id + String(v.length).padStart(2, '0') + v;
 const vqCRC = s => { let c = 0xFFFF; for (let i = 0; i < s.length; i++) { c ^= s.charCodeAt(i) << 8; for (let j = 0; j < 8; j++) c = c & 0x8000 ? ((c << 1) ^ 0x1021) & 0xFFFF : (c << 1) & 0xFFFF; } return c.toString(16).toUpperCase().padStart(4, '0'); };
 const vqPayload = (amount, note) => {
@@ -2241,14 +2241,14 @@ const CF_BANKS = [
   ['vcb', 'Vietcombank', 0, '#0d6b3a'], ['tcb', 'Techcombank', 0, '#d0202a'], ['tpb', 'TPBank', 0, '#6b2c91']
 ];
 const cfNote = () => COFFEE.note;
-const cfLink = (app, am) => 'https://dl.vietqr.io/pay?app=' + app + '&ba=' + COFFEE.acct + '@bidv' + (am ? '&am=' + am : '') + '&tn=' + encodeURIComponent(cfNote()) + '&bn=' + encodeURIComponent(COFFEE.name) + '&url=' + encodeURIComponent(OWNER.site);
+const cfLink = (app, am) => 'https://dl.vietqr.io/pay?app=' + app + '&ba=' + COFFEE.acct + '@shb' + (am ? '&am=' + am : '') + '&tn=' + encodeURIComponent(cfNote()) + '&bn=' + encodeURIComponent(COFFEE.name) + '&url=' + encodeURIComponent(OWNER.site);
 const cfMobile = () => /Android|iPhone|iPad|iPod/i.test(navigator.userAgent || '') || (navigator.maxTouchPoints > 1 && /Mac/.test(navigator.platform || ''));
 const coffeeCardHTML = () => `<div class="card coffee" id="moi-ca-phe" style="margin-top:14px"><h3>Mời người làm ứng dụng một ly cà phê</h3>
   <p class="note">Ứng dụng miễn phí. Nếu thấy hữu ích, bạn có thể mời một ly cà phê để duy trì máy chủ AI và cập nhật số mới hằng tuần. Chỉ ba bước: chọn mức, chọn ngân hàng, xác nhận trong ứng dụng ngân hàng của bạn.</p>
   <p class="cfstep"><b>1</b> Chọn mức mời</p>
   <div class="row cfamt"><button class="chip" data-cf="25000">25.000 đ · cà phê đen</button><button class="chip" data-cf="45000">45.000 đ · bạc xỉu</button><button class="chip" data-cf="99000">99.000 đ · cà phê cả tuần</button>
    <label class="cfown">Mức khác <input id="cfin" type="text" inputmode="numeric" placeholder="vd 50.000" aria-label="Tự nhập số tiền mời (đồng)"> đ</label></div>
-  <div class="qrwrap"><img id="cfqr" src="${esc(COFFEE.qr)}" alt="Mã VietQR BIDV, chủ tài khoản ${esc(COFFEE.name)}, số ${esc(COFFEE.acct)}" width="220" height="251"><p class="note" id="cfqrcap" style="margin:6px 0 0;text-align:center;max-width:320px">Mã gốc, chưa kèm số tiền. Chọn mức để có mã kèm sẵn số tiền.</p></div>
+  <div class="qrwrap"><img id="cfqr" src="${esc(COFFEE.qr)}" alt="Mã VietQR SHB, chủ tài khoản ${esc(COFFEE.name)}, số ${esc(COFFEE.acct)}" width="220" height="251"><p class="note" id="cfqrcap" style="margin:6px 0 0;text-align:center;max-width:320px">Mã gốc, chưa kèm số tiền. Chọn mức để có mã kèm sẵn số tiền.</p></div>
   <p class="cfstep"><b>2</b> Bấm ngân hàng bạn dùng để chuyển khoản luôn</p>
   <div class="cfbanks">${CF_BANKS.map(([id, n, fill, col]) => `<a class="cfbank" data-bank="${id}" href="${esc(cfLink(id, 0))}" target="_blank" rel="noopener" style="--bc:${col}"><span class="cfdot">${esc(n.slice(0, 2).toUpperCase())}</span><b>${esc(n)}</b><small>${fill ? 'điền sẵn' : 'mở ứng dụng'}</small></a>`).join('')}
    <button class="cfbank" type="button" id="cfsave" style="--bc:#7a6a55"><span class="cfdot">QR</span><b>Ngân hàng khác, MoMo, ZaloPay</b><small>lưu mã QR rồi quét</small></button></div>
@@ -2274,7 +2274,7 @@ const bindCoffee = v => {
   v.querySelectorAll('a[data-bank]').forEach(a => a.addEventListener('click', () => {
     const b = CF_BANKS.find(x => x[0] === a.dataset.bank);
     try { navigator.clipboard.writeText(COFFEE.acct); } catch (e) {}
-    st.textContent = b[2] ? 'Đang mở ' + b[1] + ' với số tiền ' + (am ? vnd(am) : '(bạn tự nhập)') + ' và nội dung đã điền sẵn. Kiểm tra tên người nhận ' + COFFEE.name + ' rồi xác nhận.' : 'Đang mở ' + b[1] + '. Đã chép số tài khoản ' + COFFEE.acct + ' (BIDV, ' + COFFEE.name + '); chọn chuyển khoản, dán số tài khoản' + (am ? ', nhập ' + vnd(am) : '') + ', nội dung “' + cfNote() + '”.';
+    st.textContent = b[2] ? 'Đang mở ' + b[1] + ' với số tiền ' + (am ? vnd(am) : '(bạn tự nhập)') + ' và nội dung đã điền sẵn. Kiểm tra tên người nhận ' + COFFEE.name + ' rồi xác nhận.' : 'Đang mở ' + b[1] + '. Đã chép số tài khoản ' + COFFEE.acct + ' (SHB, ' + COFFEE.name + '); chọn chuyển khoản, dán số tài khoản' + (am ? ', nhập ' + vnd(am) : '') + ', nội dung “' + cfNote() + '”.';
   }));
   $('#cfsave', v).onclick = async () => {
     const c = vqImage(am, cfNote());

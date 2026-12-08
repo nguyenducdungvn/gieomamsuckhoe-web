@@ -315,7 +315,7 @@
 window.NHA_CONFIG = {
   site: 'gieomam',                                   // tên trang trong bộ đếm
   counterUrl: 'https://hlv-dem.nddzungx.workers.dev', // Worker dùng chung
-  cafe: { tieuDe: 'Mời Dũng một ly cà phê', ten: 'NGUYEN DUC DUNG', nganHang: 'BIDV', maNH: 'BIDV',
-          soTk: '3210256468', noiDung: 'Moi Dung ca phe', paypal: 'ndd.phateco@gmail.com', paypalMe: '' }
+  cafe: { tieuDe: 'Mời Dũng một ly cà phê', ten: 'NGUYEN DUC DUNG', nganHang: 'SHB', maNH: 'SHB',
+          soTk: '0983041223', noiDung: 'Moi Dung ca phe', paypal: 'ndd.phateco@gmail.com', paypalMe: '' }
 };
 */
