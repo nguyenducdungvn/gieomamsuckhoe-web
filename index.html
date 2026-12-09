@@ -103,28 +103,28 @@ footer a{display:block;text-decoration:none;padding:3px 0;color:var(--mute)}
 .card.post.pin{border:2px solid #0F8A5F}
 .demo{background:var(--heart);color:#1b1a12;text-align:center;font-size:13.5px;padding:6px 12px}
 
-/* Tra cứu nghe lại: dải đỏ luôn hiện dưới căn phòng */
+/* Tra cứu nghe lại: dải màu xanh mầm luôn hiện (chỉ nút trên là đỏ) dưới căn phòng */
 .go a.tc{background:#C62828;color:#fff;border-color:#C62828;font-weight:800}
 .go a.tc:hover{background:#a51f1f}
-.tracuu{background:#C62828;color:#fff;border-radius:24px;padding:clamp(18px,3vw,30px);display:grid;gap:14px;box-shadow:0 10px 30px -12px rgba(198,40,40,.55)}
-.tracuu .tag{display:inline-flex;align-items:center;gap:6px;background:#fff;color:#C62828;font-weight:800;font-size:13px;border-radius:99px;padding:4px 12px}
-.tracuu h2{color:#fff;margin:8px 0 4px;font-size:clamp(24px,3.2vw,34px);line-height:1.2}
-.tracuu p{margin:0;color:#ffe9e6}
-.tracuu p b{color:#fff}
+.tracuu{background:light-dark(#eaf6ef,#12291f);color:var(--ink);border:2px solid #0F8A5F;border-radius:24px;padding:clamp(18px,3vw,30px);display:grid;gap:14px}
+.tracuu .tag{display:inline-flex;align-items:center;gap:6px;background:#0F8A5F;color:#fff;font-weight:700;font-size:13px;border-radius:99px;padding:4px 12px}
+.tracuu h2{color:var(--ink);margin:8px 0 4px;font-size:clamp(24px,3.2vw,34px);line-height:1.2}
+.tracuu p{margin:0;color:var(--mute)}
+.tracuu p b{color:var(--gm)}
 .tracuu form{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.tracuu input{flex:1 1 260px;min-height:52px;border-radius:14px;border:0;padding:0 16px;font:500 17px "Be Vietnam Pro",sans-serif;color:#12302A;background:#fff}
-.tracuu input:focus{outline:3px solid #FFD27A;outline-offset:2px}
-.tracuu button{min-height:52px;padding:0 22px;border-radius:14px;border:0;background:#12302A;color:#fff;font:800 17px "Be Vietnam Pro",sans-serif;cursor:pointer}
-.tracuu button:hover{background:#000}
-.tracuu .tc-goi{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:14px;color:#ffe9e6}
-.tracuu .tc-goi button{min-height:36px;padding:0 14px;border-radius:99px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.55);font:600 14px "Be Vietnam Pro",sans-serif}
-.tracuu .tc-goi button:hover{background:#fff;color:#C62828}
-.tracuu .tc-so{background:rgba(0,0,0,.14);border-radius:16px;padding:12px}
+.tracuu input{flex:1 1 260px;min-height:52px;border-radius:14px;border:1.5px solid var(--line);padding:0 16px;font:500 17px "Be Vietnam Pro",sans-serif;color:var(--ink);background:var(--card)}
+.tracuu input:focus{outline:3px solid #F2A93B;outline-offset:2px;border-color:#0F8A5F}
+.tracuu button{min-height:52px;padding:0 22px;border-radius:14px;border:0;background:#0F8A5F;color:#fff;font:700 17px "Be Vietnam Pro",sans-serif;cursor:pointer}
+.tracuu button:hover{background:#0b6a49}
+.tracuu .tc-goi{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:14px;color:var(--mute)}
+.tracuu .tc-goi button{min-height:36px;padding:0 14px;border-radius:99px;background:var(--card);color:var(--ink);border:1px solid var(--line);font:600 14px "Be Vietnam Pro",sans-serif}
+.tracuu .tc-goi button:hover{border-color:#0F8A5F;color:var(--gm);background:var(--card)}
+.tracuu .tc-so{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px}
 .tracuu .tc-so label{font-weight:700;flex:1 1 100%}
 .tracuu .tc-so input{flex:0 1 160px}
-.tracuu .tc-so a,.tracuu .tc-lk a{color:#fff;font-weight:700}
+.tracuu .tc-so a,.tracuu .tc-lk a{color:var(--gm);font-weight:700}
 .tracuu .tc-lk{font-size:14px}
-.tracuu .tc-mien{font-size:13px;color:#ffd9d4}
+.tracuu .tc-mien{font-size:13px;color:var(--mute)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 </style>
 <script>if(location.hash==="#so-tay")history.replaceState(null,"","#tra-cuu");</script>
