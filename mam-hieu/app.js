@@ -229,12 +229,12 @@ const buildSchedule = p => {
 
 /* ---------- Khung tab ---------- */
 const TABS = [['hom-nay', 'Hôm nay'], ['tu', 'Tủ vi chất'], ['soi-nhan', 'Soi nhãn lọ'], ['xet-nghiem', 'Xét nghiệm'], ['hieu-dung', 'Đọc xét nghiệm & hiểu lầm'], ['ho-so', 'Hồ sơ sức khoẻ'], ['thu-vien', 'Thư viện'], ['mo-phong', 'Phòng mô phỏng'], ['chan-dung', 'Chân dung Bs. Phúc'], ['giao-duc', 'Giáo dục'], ['phuong-trinh', 'Phương trình'], ['ban-do', 'Bản đồ bệnh'], ['tra-cuu', 'Tra cứu & nghe lại'], ['lich', 'Lịch & thói quen'], ['ket-noi', 'Kết nối & cài đặt'], ['huong-dan', 'Hướng dẫn sử dụng'], ['gioi-thieu', 'Giới thiệu & mời cà phê']];
-let tab = (location.hash || '').slice(1); if (/^tra-cuu\/so-\d+$/.test(tab)) { window.__soDeep = tab.slice(11).padStart(4, '0'); tab = 'tra-cuu'; } if (tab.startsWith('mo-phong/')) { window.__simDeep = decodeURIComponent(tab.slice(9)); tab = 'mo-phong'; } if (!TABS.find(t => t[0] === tab)) tab = 'hom-nay';
+let tab = (location.hash || '').slice(1); if (tab.startsWith('tra-cuu/tim=')) { try { window.__qDeep = decodeURIComponent(tab.slice(12)); } catch (e) {} tab = 'tra-cuu'; } if (/^tra-cuu\/so-\d+$/.test(tab)) { window.__soDeep = tab.slice(11).padStart(4, '0'); tab = 'tra-cuu'; } if (tab.startsWith('mo-phong/')) { window.__simDeep = decodeURIComponent(tab.slice(9)); tab = 'mo-phong'; } if (!TABS.find(t => t[0] === tab)) tab = 'hom-nay';
 const renderTabs = () => { $('#tabs').innerHTML = TABS.filter(([k]) => !(window.MH_PUBLIC && k === 'thu-vien')).map(([k, n]) => `<button role="tab" data-t="${k}" aria-selected="${k === tab}">${n}</button>`).join(''); };
 const renderPeople = () => { $('#who').textContent = ME().name + (relatives().length ? ' · nhắc ' + relatives().length + ' người thân' : ''); };
 const go = t => { tab = t; try { history.replaceState(null, '', '#' + t); } catch (e) {} renderTabs(); render(); window.scrollTo(0, 0); };
 document.addEventListener('click', e => { const b = e.target.closest('[data-t]'); if (b) go(b.dataset.t); const h = e.target.closest('[data-hdx]'); if (h) { hdView.mode = h.dataset.hdx === 'pyc' ? 'pyc' : 'xn'; go('hieu-dung'); } });
-window.addEventListener('hashchange', () => { const t = location.hash.slice(1); if (t.startsWith('mo-phong/')) { openSim(decodeURIComponent(t.slice(9))); return; } if (/^tra-cuu\/so-\d+$/.test(t)) { traView.mode = 'so'; traView.ep = t.slice(11).padStart(4, '0'); if (tab === 'tra-cuu') render(); else go('tra-cuu'); return; } if (TABS.find(x => x[0] === t) && t !== tab) go(t); });
+window.addEventListener('hashchange', () => { const t = location.hash.slice(1); if (t.startsWith('tra-cuu/tim=')) { try { window.__qDeep = decodeURIComponent(t.slice(12)); } catch (e) {} traView.mode = 'tu'; if (tab === 'tra-cuu') render(); else go('tra-cuu'); return; } if (t.startsWith('mo-phong/')) { openSim(decodeURIComponent(t.slice(9))); return; } if (/^tra-cuu\/so-\d+$/.test(t)) { traView.mode = 'so'; traView.ep = t.slice(11).padStart(4, '0'); if (tab === 'tra-cuu') render(); else go('tra-cuu'); return; } if (TABS.find(x => x[0] === t) && t !== tab) go(t); });
 
 let sample = null, downloads = null;
 let simCleanup = null;
@@ -1344,6 +1344,7 @@ const vNgheLai = v => {
 const pickEp = id => { traView.ep = id; try { history.replaceState(null, '', '#tra-cuu/so-' + id); } catch (e) {} vNgheLai($('#view')); window.scrollTo(0, 0); };
 const vSearch = v => {
   if (window.__soDeep) traView.mode = 'so';
+  if (window.__qDeep != null) { lastQ = window.__qDeep; window.__qDeep = null; traView.mode = 'tu'; window.__soDeep = null; }
   const modeBar = `<div class="chips" role="group" aria-label="Cách tra cứu"><button class="chip ${traView.mode !== 'so' ? 'on' : ''}" data-tm="tu">Tìm theo từ khoá</button><button class="chip ${traView.mode === 'so' ? 'on' : ''}" data-tm="so">Nghe lại theo từng số</button></div>`;
   if (traView.mode === 'so') {
     const eps = KB.episodes.slice().sort((a, b) => b.id.localeCompare(a.id));
