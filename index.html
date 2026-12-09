@@ -14,7 +14,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://gieomamsuckhoe.com/img/og/trang-chu.jpg">
 <meta property="og:type" content="website"><meta property="og:title" content="Gieo Mầm Sức Khỏe – hiểu từ tế bào đến sức khoẻ toàn diện">
-<meta property="og:description" content="Căn phòng mỗi ngày: Thân khoẻ, Tâm an, Trí sáng. Bài học tế bào, an toàn trong nhà, gia đình, sổ tay viên thuốc kiến thức.">
+<meta property="og:description" content="Căn phòng mỗi ngày: Thân khoẻ, Tâm an, Trí sáng. Bài học tế bào, an toàn trong nhà, gia đình, tra cứu nghe lại đúng phút các buổi phát sóng.">
 <meta property="og:url" content="https://gieomamsuckhoe.com/"><meta property="og:site_name" content="Gieo Mầm Sức Khỏe"><meta property="og:locale" content="vi_VN">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' rx='44' fill='%230F8A5F'/%3E%3Ccircle cx='100' cy='42' r='16' fill='%23fff'/%3E%3Cpath d='M64 34 Q80 62 100 82 Q120 62 136 34' fill='none' stroke='%23fff' stroke-width='15' stroke-linecap='round'/%3E%3Cpath d='M100 82 C100 112 94 138 100 170' fill='none' stroke='%23fff' stroke-width='13' stroke-linecap='round'/%3E%3Cpath transform='translate(100 97) scale(1.12)' d='M0 16 C-20 2 -16 -14 0 -6 C16 -14 20 2 0 16 Z' fill='%23F2A93B'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -23,7 +23,7 @@
 <style>
 /* VOICE: ấm, chậm – một người bạn mở cửa mời vào nhà.
    IDEA: căn phòng buổi sáng; mỗi đồ vật là một góc, bấm vào thì góc đó toả ra thành cả căn phòng.
-   PICTURE: căn phòng SVG: cửa sổ (trời đổi theo giờ), ba chậu Thân–Tâm–Trí, kính hiển vi, tủ sơ cứu, ảnh gia đình, tivi, sổ tay, ly cà phê, cửa sang bếp.
+   PICTURE: căn phòng SVG: cửa sổ (trời đổi theo giờ), ba chậu Thân–Tâm–Trí, kính hiển vi, tủ sơ cứu, ảnh gia đình, tivi, sổ tra cứu nghe lại (đỏ), ly cà phê, cửa sang bếp.
    COLOUR and TYPE: xanh mầm chủ đạo, tim cam nhấn, ba màu trụ; Be Vietnam Pro (tiêu đề 800, thân 400) – phông làm cho tiếng Việt, dấu dựng sẵn không ghép.
    LAYOUT: dải ba nhà, tiêu đề + tờ lịch, căn phòng đầy dải, rồi danh sách góc, tuần này, bộ đếm, chân trang. */
 :root{color-scheme:light dark;
@@ -102,7 +102,32 @@ footer a{display:block;text-decoration:none;padding:3px 0;color:var(--mute)}
 .ghim .logo{display:flex;gap:14px;align-items:center;margin-bottom:12px}.ghim .logo img{width:64px;height:64px;border-radius:16px}
 .card.post.pin{border:2px solid #0F8A5F}
 .demo{background:var(--heart);color:#1b1a12;text-align:center;font-size:13.5px;padding:6px 12px}
+
+/* Tra cứu nghe lại: dải đỏ luôn hiện dưới căn phòng */
+.go a.tc{background:#C62828;color:#fff;border-color:#C62828;font-weight:800}
+.go a.tc:hover{background:#a51f1f}
+.tracuu{background:#C62828;color:#fff;border-radius:24px;padding:clamp(18px,3vw,30px);display:grid;gap:14px;box-shadow:0 10px 30px -12px rgba(198,40,40,.55)}
+.tracuu .tag{display:inline-flex;align-items:center;gap:6px;background:#fff;color:#C62828;font-weight:800;font-size:13px;border-radius:99px;padding:4px 12px}
+.tracuu h2{color:#fff;margin:8px 0 4px;font-size:clamp(24px,3.2vw,34px);line-height:1.2}
+.tracuu p{margin:0;color:#ffe9e6}
+.tracuu p b{color:#fff}
+.tracuu form{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.tracuu input{flex:1 1 260px;min-height:52px;border-radius:14px;border:0;padding:0 16px;font:500 17px "Be Vietnam Pro",sans-serif;color:#12302A;background:#fff}
+.tracuu input:focus{outline:3px solid #FFD27A;outline-offset:2px}
+.tracuu button{min-height:52px;padding:0 22px;border-radius:14px;border:0;background:#12302A;color:#fff;font:800 17px "Be Vietnam Pro",sans-serif;cursor:pointer}
+.tracuu button:hover{background:#000}
+.tracuu .tc-goi{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:14px;color:#ffe9e6}
+.tracuu .tc-goi button{min-height:36px;padding:0 14px;border-radius:99px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.55);font:600 14px "Be Vietnam Pro",sans-serif}
+.tracuu .tc-goi button:hover{background:#fff;color:#C62828}
+.tracuu .tc-so{background:rgba(0,0,0,.14);border-radius:16px;padding:12px}
+.tracuu .tc-so label{font-weight:700;flex:1 1 100%}
+.tracuu .tc-so input{flex:0 1 160px}
+.tracuu .tc-so a,.tracuu .tc-lk a{color:#fff;font-weight:700}
+.tracuu .tc-lk{font-size:14px}
+.tracuu .tc-mien{font-size:13px;color:#ffd9d4}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 </style>
+<script>if(location.hash==="#so-tay")history.replaceState(null,"","#tra-cuu");</script>
 <script>
 /* TẠM ẨN KÊNH YOUTUBE (05/12/2026): người xem bấm nhầm đăng ký. Muốn hiện lại: đổi true thành false. */
 window.AN_KENH_YOUTUBE=true;
@@ -193,10 +218,10 @@ cafe:{tieuDe:'Mời Dũng một ly cà phê',loi:'Trang và các ứng dụng mi
 <g class="obj" tabindex="0" role="button" aria-label="Chậu Trí sáng" data-mo="tri" transform="translate(720 400)">
 <ellipse class="hl" cx="0" cy="-70" rx="80" ry="100" fill="#4B5FA8" opacity=".18"/><path d="M0 -8 C-2 -50 2 -90 0 -120" stroke="#0b6a49" stroke-width="7" fill="none"/><path d="M0 -62 c26 -6 44 -26 46 -46 c-26 2 -42 22 -46 46z" fill="#3DBE8B"/><g transform="translate(0 -138)"><circle r="18" fill="#fff6d6" stroke="#4B5FA8" stroke-width="5"/><g stroke="#F2A93B" stroke-width="5" stroke-linecap="round"><line y1="-28" y2="-36"/><line x1="23" y1="-18" x2="29" y2="-24"/><line x1="-23" y1="-18" x2="-29" y2="-24"/></g></g><path d="M-44 -12 h88 l-10 58 h-68z" fill="#4B5FA8"/><rect x="-50" y="-16" width="100" height="14" rx="6" fill="#36468a"/>
 <g class="lb" transform="translate(0 74)"><rect x="-40" y="-16" width="80" height="26" rx="13"/><text text-anchor="middle" y="2">Trí</text></g></g>
-<!-- sổ tay -->
-<g class="obj" tabindex="0" role="button" aria-label="Sổ viên thuốc kiến thức – chỉ mục BS Trần Văn Phúc" data-mo="so-tay" transform="translate(830 380)">
-<rect class="hl" x="-14" y="-24" width="128" height="62" rx="12" fill="#0F8A5F" opacity=".16"/><rect x="0" y="-10" width="100" height="26" rx="4" fill="#0F8A5F" transform="rotate(-4 50 3)"/><rect x="4" y="-14" width="92" height="6" fill="#fff" transform="rotate(-4 50 -11)"/>
-<g class="lb" transform="translate(50 54)"><rect x="-46" y="-16" width="92" height="26" rx="13"/><text text-anchor="middle" y="2">Sổ tay</text></g></g>
+<!-- sổ tra cứu nghe lại (đỏ) -> dải #tra-cuu -->
+<a href="#tra-cuu" aria-label="Tra cứu nghe lại – nghe đúng phút các buổi phát sóng của BS. Trần Văn Phúc"><g class="obj" transform="translate(830 380)">
+<rect class="hl" x="-14" y="-24" width="128" height="62" rx="12" fill="#C62828" opacity=".2"/><rect x="0" y="-10" width="100" height="26" rx="4" fill="#C62828" transform="rotate(-4 50 3)"/><rect x="4" y="-14" width="92" height="6" fill="#fff" transform="rotate(-4 50 -11)"/><path d="M44 -4 l14 8 l-14 8z" fill="#fff" transform="rotate(-4 50 3)"/>
+<g class="lb" transform="translate(50 54)"><rect x="-72" y="-16" width="144" height="26" rx="13" fill="#C62828"/><text text-anchor="middle" y="2" fill="#fff">Tra cứu nghe lại</text></g></g></a>
 <!-- ly cà phê -->
 <g class="obj" tabindex="0" role="button" aria-label="Ly cà phê – mời Dũng một ly" data-mo="cafe" transform="translate(990 400)">
 <ellipse class="hl" cx="20" cy="-30" rx="50" ry="50" fill="#a8743f" opacity=".2"/><path d="M0 -44 h40 l-5 42 h-30z" fill="#fff" stroke="#a8743f" stroke-width="3"/><path d="M40 -36 q16 2 12 16 q-3 8 -14 8" fill="none" stroke="#a8743f" stroke-width="4"/><path d="M14 -56 q-6 -8 0 -16 M26 -56 q-6 -8 0 -16" stroke="#a8743f" stroke-width="3" fill="none" opacity=".6"/>
@@ -215,7 +240,20 @@ cafe:{tieuDe:'Mời Dũng một ly cà phê',loi:'Trang và các ứng dụng mi
 <a href="https://bepcoky.com" aria-label="Cửa sang Bếp Cô Kỹ"><g class="obj" transform="translate(1110 250)"><rect x="0" y="0" width="80" height="220" rx="6" fill="#B5462E"/><circle cx="64" cy="118" r="5" fill="#F2A93B"/><g class="lb" transform="translate(40 -20)"><rect x="-44" y="-16" width="88" height="26" rx="13"/><text text-anchor="middle" y="2">Sang bếp</text></g></g></a>
 </svg>
 <div class="go" aria-label="Đi tới các góc">
-<a class="mh" href="mam-hieu/"><img src="mam-hieu/logo.svg" alt="">Mầm Hiểu</a><a href="#ghim-mam-hieu"><span class="d"></span>Bài ghim: Mầm Hiểu là gì</a><a href="khan-gia/"><span class="d"></span>Khán giả hỏi – Bác sĩ đáp</a><button data-mo="than" style="--c:var(--than)"><span class="d"></span>Thân khoẻ</button><button data-mo="tam" style="--c:var(--tam)"><span class="d"></span>Tâm an</button><button data-mo="tri" style="--c:var(--tri)"><span class="d"></span>Trí sáng</button><button data-mo="te-bao"><span class="d"></span>Tế bào</button><button data-mo="an-toan" style="--c:#c0392b"><span class="d"></span>An toàn</button><button data-mo="gia-dinh" style="--c:var(--tam)"><span class="d"></span>Gia đình</button><button data-mo="so-tay"><span class="d"></span>Sổ tay BS Phúc</button><a href="#bai-moi"><span class="d" style="--c:#12302A"></span>Kệ bài viết</a><button data-mo="kenh" data-kenh="nut" style="--c:#e62117"><span class="d"></span>Kênh YouTube</button><button data-mo="cafe" style="--c:#a8743f"><span class="d"></span>Mời cà phê</button>
+<a class="mh" href="mam-hieu/"><img src="mam-hieu/logo.svg" alt="">Mầm Hiểu</a><a class="tc" href="#tra-cuu">▶ Tra cứu nghe lại</a><a href="#ghim-mam-hieu"><span class="d"></span>Bài ghim: Mầm Hiểu là gì</a><a href="khan-gia/"><span class="d"></span>Khán giả hỏi – Bác sĩ đáp</a><button data-mo="than" style="--c:var(--than)"><span class="d"></span>Thân khoẻ</button><button data-mo="tam" style="--c:var(--tam)"><span class="d"></span>Tâm an</button><button data-mo="tri" style="--c:var(--tri)"><span class="d"></span>Trí sáng</button><button data-mo="te-bao"><span class="d"></span>Tế bào</button><button data-mo="an-toan" style="--c:#c0392b"><span class="d"></span>An toàn</button><button data-mo="gia-dinh" style="--c:var(--tam)"><span class="d"></span>Gia đình</button><a href="#bai-moi"><span class="d" style="--c:#12302A"></span>Kệ bài viết</a><button data-mo="kenh" data-kenh="nut" style="--c:#e62117"><span class="d"></span>Kênh YouTube</button><button data-mo="cafe" style="--c:#a8743f"><span class="d"></span>Mời cà phê</button>
+</div>
+</div></section>
+
+<section class="band" id="tra-cuu" aria-labelledby="h-tc" style="padding-bottom:0"><div class="wrap">
+<div class="tracuu">
+<div><span class="tag">▶ Tra cứu nghe lại</span>
+<h2 id="h-tc">Nghe lại đúng phút, đúng giây lời BS. Trần Văn Phúc</h2>
+<p>Gõ bệnh, triệu chứng hay vi chất: kết quả dẫn tới đúng đoạn trong <b data-so="so">143</b> số phát sóng, <b data-so="trich">3.241</b> trích đoạn có mốc giây, mở thẳng video gốc.</p></div>
+<form id="tcTim" role="search" action="mam-hieu/"><label class="sr" for="tcQ">Từ khoá cần tra</label><input id="tcQ" type="search" placeholder="Ví dụ: chuột rút ban đêm, magie, gan nhiễm mỡ" autocomplete="off" enterkeyhint="search"><button type="submit">Tìm và nghe</button></form>
+<div class="tc-goi"><span>Hay được tìm:</span><button type="button" data-tc="chuột rút ban đêm">chuột rút ban đêm</button><button type="button" data-tc="magie">magie</button><button type="button" data-tc="canxi">canxi</button><button type="button" data-tc="vitamin D">vitamin D</button><button type="button" data-tc="gan nhiễm mỡ">gan nhiễm mỡ</button><button type="button" data-tc="mất ngủ">mất ngủ</button><button type="button" data-tc="axit uric">axit uric</button><button type="button" data-tc="thoái hoá khớp">thoái hoá khớp</button></div>
+<form class="tc-so" id="tcSo"><label for="tcN">Nghe lại theo từng số, đoạn nối đoạn theo đúng thứ tự buổi phát</label><input id="tcN" type="number" min="1" inputmode="numeric" placeholder="Số (vd. 143)"><button type="submit">Mở số</button><a href="mam-hieu/#tra-cuu/so-0143" id="tcMoi">Nghe số mới nhất: số <span data-so="so_moi">143</span> →</a></form>
+<p class="tc-lk">Hoặc: <a href="khan-gia/">Khán giả hỏi – Bác sĩ đáp</a> · <a href="bai-viet/khan-gia-hoi-1-cau-nhieu-nhat.html">Câu khán giả hỏi nhiều nhất</a> · <a href="mam-hieu/#tra-cuu">Mở đầy đủ trong Mầm Hiểu</a></p>
+<p class="tc-mien">Chỉ mục do Nguyễn Đức Dũng tự lập để tiện tra cứu, không phải trang của BS. Trần Văn Phúc, không đại diện cho bác sĩ hay chương trình. Mọi lời của bác sĩ hãy nghe trực tiếp ở video gốc.</p>
 </div>
 </div></section>
 
@@ -240,7 +278,7 @@ cafe:{tieuDe:'Mời Dũng một ly cà phê',loi:'Trang và các ứng dụng mi
 <section class="band" id="bai-moi"><div class="wrap">
 <h2>Kệ bài viết</h2>
 <p class="mute">Bài đọc kỹ, có mô phỏng để tự thử. Mỗi bài là khung cho một video sau này.</p>
-<div class="grid"><a class="card post pin" href="bai-viet/mam-hieu-vien-thuoc-hieu-biet.html"><span class="k">📌 Ghim · Sổ tay</span><h3>Mầm Hiểu: tìm đúng đoạn, nghe cho trọn</h3><p class="s mute">Vì sao mình làm Mầm Hiểu, chỉ mục tham chiếu là gì và dùng ra sao.</p><span class="more">Đọc bài →</span></a><a class="card post" href="bai-viet/khan-gia-hoi-bac-si.html"><span class="k">Khán giả hỏi · Mới · 20 bài</span><h3>20 câu khán giả hỏi nhiều nhất</h3><p class="s mute">Bác sĩ học gì, mua vi chất ở đâu, canxi và sỏi thận, khám định kỳ, kẽm, mất ngủ… Trả lời gọn, kèm phút nghe lại và minh hoạ bấm thử.</p><span class="more">Đọc chuỗi bài →</span></a><a class="card post" href="bai-viet/nau-an-di-cho.html"><span class="k">Chuyên mục mới · Nấu ăn – đi chợ</span><h3>Căn bếp trong lời bác sĩ Phúc</h3><p class="s mute">91 đoạn về đi chợ, chọn thịt, dầu mỡ, bí quyết nấu, bảo quản và ký ức chợ quê, bấm là nghe đúng phút.</p><span class="more">Mở chuyên mục →</span></a><a class="card post" href="bai-viet/chon-thit-lon.html"><span class="k">Bếp và sức khoẻ · Mới</span><h3>Chọn thịt lợn: phần nào ngon, hợp món gì</h3><p class="s mute">Sơ đồ bấm thử 15 vùng thịt theo lời bác sĩ: thăn trong, ba chỉ bụng, mông sấn, nọng… và cách chọn miếng thịt tươi.</p><span class="more">Đọc bài →</span></a><a class="card post" href="bai-viet/chuan-bi-ho-so-gui-bac-si.html"><span class="k">Hướng dẫn · Mới</span><h3>Muốn bác sĩ xem hồ sơ: chuẩn bị những gì?</h3><p class="s mute">Tám mảng thông tin, cách đo ba vòng, bảy xét nghiệm cơ bản, chụp phiếu gốc và giữ riêng tư. Có mô phỏng tự thử.</p><span class="more">Đọc bài →</span></a><a class="card post" href="bai-viet/song-ky-luat-van-mang-sieu-thi-benh.html"><span class="k">Thân · Số 143</span><h3>Sống rất kỷ luật vẫn mang “siêu thị bệnh”?</h3><p class="s mute">Hai sát thủ vô hình: oxy hoá, viêm mạn và người thổi lửa là căng thẳng. Có mô phỏng tự thử.</p><span class="more">Đọc bài →</span></a><a class="card post" href="bai-viet/tho-4-7-8-truoc-khi-ngu.html"><span class="k">Tâm</span><h3>Thở 4–7–8 trước khi ngủ</h3><p class="s mute">Cách làm từng bước, có khung thở 4 vòng ngay trong bài.</p><span class="more">Đọc bài →</span></a><a class="card post" href="bai-viet/no-khi-gas-va-no-binh-gas.html"><span class="k">An toàn</span><h3>Nổ khí gas hay nổ bình gas?</h3><p class="s mute">Hiểu đúng để giữ an toàn căn bếp.</p><span class="more">Đọc bài →</span></a><a class="card post" href="bai-viet/so-cuu-bong-dung-cach.html"><span class="k">An toàn</span><h3>Sơ cứu bỏng đúng cách</h3><p class="s mute">20 phút nước mát và những thứ không được bôi.</p><span class="more">Đọc bài →</span></a><a class="card post" href="bai-viet/thoat-nan-chay-chung-cu.html"><span class="k">An toàn</span><h3>Thoát nạn khi cháy chung cư</h3><p class="s mute">Khói đi đường nào và bạn nên đi đường nào.</p><span class="more">Đọc bài →</span></a><a class="card post" href="bai-viet/binh-chua-chay-trong-nha.html"><span class="k">An toàn</span><h3>Bình chữa cháy trong nhà</h3><p class="s mute">Chọn đúng, dùng đúng, biết lúc nào phải chạy.</p><span class="more">Đọc bài →</span></a><a class="card post" href="bai-viet/ngoi-nha-mo-uoc.html"><span class="k">Gia đình</span><h3>Ngôi nhà mơ ước</h3><p class="s mute">Phong cách, lối sống và những lựa chọn.</p><span class="more">Đọc bài →</span></a><a class="card post" href="bai-viet/vong-xoan-ulam-so-nguyen-to.html"><span class="k">Trí</span><h3>Vòng xoắn Ulam</h3><p class="s mute">Khi con mắt gặp số nguyên tố.</p><span class="more">Đọc bài →</span></a><a class="card post" href="bai-viet/ham-so-hay-quan-so.html"><span class="k">Trí</span><h3>Hàm số hay Quan số?</h3><p class="s mute">Người Việt và người Nhật dịch toán học bằng chữ Hán.</p><span class="more">Đọc bài →</span></a><a class="card post" href="bai-viet/nguoi-gieo-vien-thuoc-hieu-biet.html"><span class="k">Sổ tay</span><h3>Người gieo “viên thuốc hiểu biết”</h3><p class="s mute">Chân dung BS. Trần Văn Phúc và cảm hứng ra đời trang.</p><span class="more">Đọc bài →</span></a></div>
+<div class="grid"><a class="card post pin" href="bai-viet/mam-hieu-vien-thuoc-hieu-biet.html"><span class="k">📌 Ghim · Mầm Hiểu</span><h3>Mầm Hiểu: tìm đúng đoạn, nghe cho trọn</h3><p class="s mute">Vì sao mình làm Mầm Hiểu, chỉ mục tham chiếu là gì và dùng ra sao.</p><span class="more">Đọc bài →</span></a><a class="card post" href="bai-viet/khan-gia-hoi-1-cau-nhieu-nhat.html"><span class="k">Khán giả hỏi · Chuỗi bậc thang</span><h3>Khán giả hỏi nhiều nhất: 1 · 5 · 10 · 20 câu</h3><p class="s mute">Bắt đầu từ câu được hỏi nhiều nhất, rồi mở dần: bài 5 câu, 10 câu, 20 câu, mỗi bài chỉ thêm phần mới. Trả lời gọn, kèm phút nghe lại.</p><span class="more">Đọc từ câu số 1 →</span></a><a class="card post" href="bai-viet/nau-an-di-cho.html"><span class="k">Chuyên mục mới · Nấu ăn – đi chợ</span><h3>Căn bếp trong lời bác sĩ Phúc</h3><p class="s mute">91 đoạn về đi chợ, chọn thịt, dầu mỡ, bí quyết nấu, bảo quản và ký ức chợ quê, bấm là nghe đúng phút.</p><span class="more">Mở chuyên mục →</span></a><a class="card post" href="bai-viet/chon-thit-lon.html"><span class="k">Bếp và sức khoẻ · Mới</span><h3>Chọn thịt lợn: phần nào ngon, hợp món gì</h3><p class="s mute">Sơ đồ bấm thử 15 vùng thịt theo lời bác sĩ: thăn trong, ba chỉ bụng, mông sấn, nọng… và cách chọn miếng thịt tươi.</p><span class="more">Đọc bài →</span></a><a class="card post" href="bai-viet/chuan-bi-ho-so-gui-bac-si.html"><span class="k">Hướng dẫn · Mới</span><h3>Muốn bác sĩ xem hồ sơ: chuẩn bị những gì?</h3><p class="s mute">Tám mảng thông tin, cách đo ba vòng, bảy xét nghiệm cơ bản, chụp phiếu gốc và giữ riêng tư. Có mô phỏng tự thử.</p><span class="more">Đọc bài →</span></a><a class="card post" href="bai-viet/song-ky-luat-van-mang-sieu-thi-benh.html"><span class="k">Thân · Số 143</span><h3>Sống rất kỷ luật vẫn mang “siêu thị bệnh”?</h3><p class="s mute">Hai sát thủ vô hình: oxy hoá, viêm mạn và người thổi lửa là căng thẳng. Có mô phỏng tự thử.</p><span class="more">Đọc bài →</span></a><a class="card post" href="bai-viet/tho-4-7-8-truoc-khi-ngu.html"><span class="k">Tâm</span><h3>Thở 4–7–8 trước khi ngủ</h3><p class="s mute">Cách làm từng bước, có khung thở 4 vòng ngay trong bài.</p><span class="more">Đọc bài →</span></a><a class="card post" href="bai-viet/no-khi-gas-va-no-binh-gas.html"><span class="k">An toàn</span><h3>Nổ khí gas hay nổ bình gas?</h3><p class="s mute">Hiểu đúng để giữ an toàn căn bếp.</p><span class="more">Đọc bài →</span></a><a class="card post" href="bai-viet/so-cuu-bong-dung-cach.html"><span class="k">An toàn</span><h3>Sơ cứu bỏng đúng cách</h3><p class="s mute">20 phút nước mát và những thứ không được bôi.</p><span class="more">Đọc bài →</span></a><a class="card post" href="bai-viet/thoat-nan-chay-chung-cu.html"><span class="k">An toàn</span><h3>Thoát nạn khi cháy chung cư</h3><p class="s mute">Khói đi đường nào và bạn nên đi đường nào.</p><span class="more">Đọc bài →</span></a><a class="card post" href="bai-viet/binh-chua-chay-trong-nha.html"><span class="k">An toàn</span><h3>Bình chữa cháy trong nhà</h3><p class="s mute">Chọn đúng, dùng đúng, biết lúc nào phải chạy.</p><span class="more">Đọc bài →</span></a><a class="card post" href="bai-viet/ngoi-nha-mo-uoc.html"><span class="k">Gia đình</span><h3>Ngôi nhà mơ ước</h3><p class="s mute">Phong cách, lối sống và những lựa chọn.</p><span class="more">Đọc bài →</span></a><a class="card post" href="bai-viet/vong-xoan-ulam-so-nguyen-to.html"><span class="k">Trí</span><h3>Vòng xoắn Ulam</h3><p class="s mute">Khi con mắt gặp số nguyên tố.</p><span class="more">Đọc bài →</span></a><a class="card post" href="bai-viet/ham-so-hay-quan-so.html"><span class="k">Trí</span><h3>Hàm số hay Quan số?</h3><p class="s mute">Người Việt và người Nhật dịch toán học bằng chữ Hán.</p><span class="more">Đọc bài →</span></a><a class="card post" href="bai-viet/nguoi-gieo-vien-thuoc-hieu-biet.html"><span class="k">Câu chuyện · Trí</span><h3>Người gieo “viên thuốc hiểu biết”</h3><p class="s mute">Chân dung BS. Trần Văn Phúc và cảm hứng ra đời trang.</p><span class="more">Đọc bài →</span></a></div>
 </div></section>
 
 <!-- ============ CÁC PHÒNG TOẢ RA ============ -->
@@ -248,6 +286,11 @@ cafe:{tieuDe:'Mời Dũng một ly cà phê',loi:'Trang và các ứng dụng mi
 <p class="kick">Chậu thứ nhất</p><h2 id="h-than">Thân khoẻ</h2>
 <p class="mute">Vận động, giấc ngủ, dinh dưỡng. Mỗi ngày một động tác nhỏ, làm được ngay trong phòng khách.</p>
 <div class="grid" id="moveBox"></div>
+<h3>Nghe bác sĩ nói</h3>
+<div class="grid">
+<div class="card"><span class="k">Nghe lại · Canxi</span><h3>Canxi là “xe ôm công nghệ” của 75.000 tỷ tế bào</h3><a class="more" href="https://www.youtube.com/watch?v=WOUKie_9i38&t=880s">Nghe đoạn này · Tập 2, 14:40 →</a></div>
+<div class="card"><span class="k">Nghe lại · Giấc ngủ</span><h3>Ngủ bao nhiêu là đủ?</h3><a class="more" href="https://www.youtube.com/watch?v=NSyC-NbYato&t=310s">Nghe đoạn này · Tập 23, 05:10 →</a></div>
+</div>
 <p class="s mute">Muốn biết ăn gì cho đủ vi chất? Sang <a href="https://bepcoky.com">Bếp Cô Kỹ</a>. Muốn chơi một môn thể thao? Ra <a href="https://hlvsuckhoe.com/">sân HLV</a>, nhớ đọc bài khởi động.</p>
 <div data-nha="tim" data-slug="gm-than" data-title="Thân khoẻ – Gieo Mầm Sức Khỏe" data-hash="#than"></div>
 </section>
@@ -275,6 +318,7 @@ cafe:{tieuDe:'Mời Dũng một ly cà phê',loi:'Trang và các ứng dụng mi
 <div class="card"><span class="k">Bầu trời</span><h3 id="mtT">Mưa sao băng sắp tới</h3><p class="s mute" id="mtP"></p><a class="more" href="https://thienvan.hlvsuckhoe.com/">Xưởng kính thiên văn →</a></div>
 <div class="card"><span class="k">Toán vui</span><h3>Vòng xoắn Ulam</h3><p class="s mute">Số nguyên tố xếp hình xoắn ốc lộ ra những đường chéo lạ.</p><a class="more" href="bai-viet/vong-xoan-ulam-so-nguyen-to.html">Đọc bài →</a></div>
 <div class="card"><span class="k">Chữ nghĩa</span><h3>Hàm số hay Quan số?</h3><p class="s mute">Thuật ngữ toán Việt, Nhật, Trung qua chữ Hán.</p><a class="more" href="bai-viet/ham-so-hay-quan-so.html">Đọc bài →</a></div>
+<div class="card"><span class="k">Câu chuyện</span><h3>Người gieo “viên thuốc hiểu biết”</h3><p class="s mute">Chân dung BS. Trần Văn Phúc: đọc, tổng hợp và cảm hứng ra đời trang.</p><a class="more" href="bai-viet/nguoi-gieo-vien-thuoc-hieu-biet.html">Đọc bài →</a></div>
 </div>
 <div data-nha="tim" data-slug="gm-tri" data-title="Trí sáng – Gieo Mầm Sức Khỏe" data-hash="#tri"></div>
 </section>
@@ -283,6 +327,10 @@ cafe:{tieuDe:'Mời Dũng một ly cà phê',loi:'Trang và các ứng dụng mi
 <p class="kick">Kính hiển vi</p><h2 id="h-tb">Bài học tế bào</h2>
 <p class="mute">Mỗi ngày một điều cơ thể đang làm ở cấp độ tế bào – gốc của cả ba chậu cây.</p>
 <div class="grid" id="cellBox"></div>
+<div class="grid">
+<div class="card"><span class="k">Nghe lại · Máu</span><h3>Tủy xương – nhà máy đủ tạo máu cho 800 năm</h3><a class="more" href="https://www.youtube.com/watch?v=dsncOjH6uss&t=1680s">Nghe đoạn này · Tập 4, 28:00 →</a></div>
+<div class="card"><span class="k">Ứng dụng</span><h3>Mầm Hiểu</h3><p class="s mute">Soi nhãn lọ, xếp lịch uống vi chất, theo dõi xét nghiệm, hồ sơ sức khoẻ, <span data-so="mo_phong">46</span> mô phỏng cơ chế, phương trình và bản đồ bệnh. Chỉ để tham khảo.</p><a class="more" href="mam-hieu/">Mở ứng dụng →</a></div>
+</div>
 <div data-nha="tim" data-slug="gm-te-bao" data-title="Bài học tế bào – Gieo Mầm Sức Khỏe" data-hash="#te-bao"></div>
 </section>
 
@@ -308,26 +356,12 @@ cafe:{tieuDe:'Mời Dũng một ly cà phê',loi:'Trang và các ứng dụng mi
 <div data-nha="tim" data-slug="gm-gia-dinh" data-title="Gia đình – Gieo Mầm Sức Khỏe" data-hash="#gia-dinh"></div>
 </section>
 
-<section class="nha-phong" id="so-tay" aria-labelledby="h-st">
-<p class="kick">Sổ viên thuốc kiến thức</p><h2 id="h-st">Chỉ mục các buổi phát sóng của BS. Trần Văn Phúc</h2>
-<p class="nha-mien-tru" style="font-size:15px">Đây là chỉ mục do Nguyễn Đức Dũng tự lập để tiện tra cứu. Trang này không phải của BS. Trần Văn Phúc, không đại diện cho bác sĩ hay chương trình; mọi lời của bác sĩ hãy nghe trực tiếp ở video gốc.</p>
-<p class="mute"><span data-so="trich">3.241</span> trích đoạn, <span data-so="so">143</span> số phát sóng, <span data-so="chuyen_muc">21</span> chuyên mục – mỗi trích đoạn dẫn đúng phút trong video. Trang chỉ dẫn liên kết, không chép lời.</p>
-<div class="grid">
-<div class="card"><span class="k">Thân · VC02</span><h3>Canxi là “xe ôm công nghệ” của 75.000 tỷ tế bào</h3><a class="more" href="https://www.youtube.com/watch?v=WOUKie_9i38&t=880s">Nghe đoạn này · Tập 2, 14:40 →</a></div>
-<div class="card"><span class="k">Thân · GN01</span><h3>Ngủ bao nhiêu là đủ?</h3><a class="more" href="https://www.youtube.com/watch?v=NSyC-NbYato&t=310s">Nghe đoạn này · Tập 23, 05:10 →</a></div>
-<div class="card"><span class="k">Trí · LH01</span><h3>Tủy xương – nhà máy đủ tạo máu cho 800 năm</h3><a class="more" href="https://www.youtube.com/watch?v=dsncOjH6uss&t=1680s">Nghe đoạn này · Tập 4, 28:00 →</a></div>
-<div class="card"><span class="k">Ứng dụng</span><h3>Mầm Hiểu</h3><p class="s mute">Soi nhãn lọ, xếp lịch uống vi chất, theo dõi xét nghiệm, hồ sơ sức khoẻ, <span data-so="mo_phong">46</span> mô phỏng cơ chế, phương trình và bản đồ bệnh. Chỉ để tham khảo.</p><a class="more" href="mam-hieu/">Mở ứng dụng →</a></div>
-<div class="card"><span class="k">Câu chuyện</span><h3>Người gieo “viên thuốc hiểu biết”</h3><p class="s mute">Chân dung BS. Trần Văn Phúc và cảm hứng ra đời trang.</p><a class="more" href="bai-viet/nguoi-gieo-vien-thuoc-hieu-biet.html">Đọc bài →</a></div>
-</div>
-<p class="s mute">Tra đủ chỉ mục, có ô tìm và nút nghe đúng giây: <a href="mam-hieu/#tra-cuu">Mầm Hiểu – Tra cứu &amp; nghe lại</a>.</p>
-<div data-nha="tim" data-slug="gm-so-tay" data-title="Sổ viên thuốc kiến thức – Gieo Mầm" data-hash="#so-tay"></div>
-</section>
 
 <section class="nha-phong" id="kenh" data-kenh="phong" style="--c:#e62117" aria-labelledby="h-k">
 <p class="kick">Tivi</p><h2 id="h-k">Kênh YouTube @gieomamsuckhoe</h2>
-<p class="mute">Kênh đi theo đúng căn phòng: mỗi đồ vật là một danh sách phát – Tế bào, Thân khoẻ, Tâm an, Trí sáng, An toàn trong nhà, Gia đình, Sổ tay. Video đang được chuẩn bị; khi có, mỗi góc trên trang sẽ có nút xem clip tương ứng.</p>
+<p class="mute">Kênh đi theo đúng căn phòng: mỗi đồ vật là một danh sách phát – Tế bào, Thân khoẻ, Tâm an, Trí sáng, An toàn trong nhà, Gia đình. Video đang được chuẩn bị; khi có, mỗi góc trên trang sẽ có nút xem clip tương ứng.</p>
 <div class="yt"><span>Đăng ký trước để được báo khi có video mới</span><a href="https://www.youtube.com/@gieomamsuckhoe?sub_confirmation=1">Mở kênh</a></div>
-<p class="s mute">Trong lúc chờ: các bài hát của Dũng ở góc <a href="#tam" data-mo="tam">Tâm an</a> và các đoạn phát sóng của BS. Trần Văn Phúc ở <a href="#so-tay" data-mo="so-tay">Sổ tay</a>.</p>
+<p class="s mute">Trong lúc chờ: các bài hát của Dũng ở góc <a href="#tam" data-mo="tam">Tâm an</a> và các đoạn phát sóng của BS. Trần Văn Phúc ở <a href="#tra-cuu">Tra cứu nghe lại</a>.</p>
 </section>
 
 <section class="nha-phong" id="lich" aria-labelledby="h-l">
@@ -373,5 +407,17 @@ if(hr<5||hr>=19){sky.setAttribute('fill','#1d2a4a');sun.setAttribute('fill','#f4
 });
 </script>
 <!-- CLOUDFLARE WEB ANALYTICS: dán mã beacon của trang gieomamsuckhoe.com vào đây -->
+<script>
+(function(){
+  var MH='mam-hieu/#tra-cuu';
+  function tim(q){q=(q||'').trim();location.href=q?MH+'/tim='+encodeURIComponent(q):MH;}
+  var f=document.getElementById('tcTim');if(!f)return;
+  f.addEventListener('submit',function(e){e.preventDefault();tim(document.getElementById('tcQ').value);});
+  document.querySelectorAll('[data-tc]').forEach(function(b){b.addEventListener('click',function(){tim(b.getAttribute('data-tc'));});});
+  function so(n){n=parseInt(n,10);if(n>0)location.href=MH+'/so-'+String(n).padStart(4,'0');}
+  document.getElementById('tcSo').addEventListener('submit',function(e){e.preventDefault();so(document.getElementById('tcN').value);});
+  var moi=document.getElementById('tcMoi');var sm=moi.querySelector('[data-so]');if(sm){var n=parseInt(sm.textContent.replace(/\D/g,''),10);if(n>0)moi.href=MH+'/so-'+String(n).padStart(4,'0');}
+})();
+</script>
 </body>
 </html>
