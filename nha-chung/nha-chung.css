@@ -70,3 +70,5 @@ html.nha-dang-mo{overflow:hidden}
 .nha-tt-kq{flex-basis:100%;display:flex;flex-wrap:wrap;gap:6px;font-size:13.5px;color:var(--nha-mute)}
 .nha-rieng{background:var(--nha-card);border:1px solid var(--nha-line);border-radius:16px;padding:10px 14px;color:var(--nha-ink);border-top:1px solid var(--nha-line)}
 .nha-mien-tru{font-size:13.5px;line-height:1.55;color:var(--nha-mute);border-left:3px solid var(--nha-nhan);padding:6px 0 6px 12px;margin:14px 0;max-width:75ch}
+/* Tạm ẩn mời cà phê: lớp .an-cafe do nha-chung.js gắn khi AN_CAFE = true */
+.an-cafe [data-nha="cafe"],.an-cafe #cafe,.an-cafe [data-mo="cafe"],.an-cafe a[href$="#cafe"]{display:none!important}

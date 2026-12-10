@@ -21,6 +21,11 @@
 (function () {
   'use strict';
   var C = window.NHA_CONFIG || {};
+  /* TẠM ẨN MỜI CÀ PHÊ (11/12/2026, theo lời anh Dũng). BẬT LẠI: đổi true thành false ở dòng AN_CAFE dưới
+     (hoặc đặt NHA_CONFIG.anCafe = false cho riêng một trang). Khi ẩn: khối [data-nha="cafe"], phòng #cafe,
+     đồ vật [data-mo="cafe"] và liên kết tới #cafe đều không hiện (xem .an-cafe trong nha-chung.css). */
+  var AN_CAFE = C.anCafe !== undefined ? !!C.anCafe : true;
+  if (AN_CAFE) document.documentElement.classList.add('an-cafe');
   /* Bản dự phòng: nguyenducdungvn.github.io/<nhà>/ – không đếm thêm, liên kết giữa các nhà đi trong bản dự phòng */
   var DU_PHONG = /(^|\.)nguyenducdungvn\.github\.io$/.test(location.hostname);
   var GOC = { gieomam: 'https://gieomamsuckhoe.com', bepcoky: 'https://bepcoky.com', hlv: 'https://hlvsuckhoe.com' };
@@ -301,7 +306,7 @@
     $$('[data-nha="chuoi"]').forEach(veChuoi); $$('[data-nha="ngay"]').forEach(veNgay); $$('[data-nha="dem"]').forEach(veDem);
     $$('[data-nha="thoi-tiet"]').forEach(function (el) { el.classList.add('nha-tt', 'nha-rieng'); veThoiTiet(el); });
     $$('[data-nha="le"]').forEach(function (el) { var h = nextHoliday(vnNow()); if (!h) return; el.classList.add('nha-le', 'nha-rieng'); el.innerHTML = '<span class="nha-nhan">Nghỉ lễ gần nhất</span><b>' + esc(h.ten) + '</b> · ' + ('0' + h.d[0]).slice(-2) + '/' + ('0' + h.d[1]).slice(-2) + '<span class="nha-con">' + (h.con === 0 ? 'Hôm nay' : 'còn ' + h.con + ' ngày') + '</span>' + (h.dot ? '<small>Công chức nghỉ ' + h.dot.tu.slice(8) + '/' + h.dot.tu.slice(5, 7) + ' – ' + h.dot.den.slice(8) + '/' + h.dot.den.slice(5, 7) + '</small>' : ''); });
-    $$('[data-nha="tim"]').forEach(veTim); $$('[data-nha="cafe"]').forEach(veCafe);
+    $$('[data-nha="tim"]').forEach(veTim); if (!AN_CAFE) $$('[data-nha="cafe"]').forEach(veCafe);
     $$('[data-nha="mien-tru"]').forEach(veMienTru);
     if (C.mienTru && C.mienTruPhong) $$('.nha-phong').forEach(function (p) { if (!p.querySelector('.nha-mien-tru')) { var m = document.createElement('p'); m.className = 'nha-mien-tru'; m.textContent = C.mienTru; p.appendChild(m); } });
     $$('.nha-phong').forEach(function (p) { p.hidden = true; p.setAttribute('role', 'dialog'); p.setAttribute('aria-modal', 'true'); });
