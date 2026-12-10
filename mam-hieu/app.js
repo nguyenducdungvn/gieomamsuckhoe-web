@@ -228,7 +228,10 @@ const buildSchedule = p => {
 };
 
 /* ---------- Khung tab ---------- */
-const TABS = [['hom-nay', 'Hôm nay'], ['tu', 'Tủ vi chất'], ['soi-nhan', 'Soi nhãn lọ'], ['xet-nghiem', 'Xét nghiệm'], ['hieu-dung', 'Đọc xét nghiệm & hiểu lầm'], ['ho-so', 'Hồ sơ sức khoẻ'], ['thu-vien', 'Thư viện'], ['mo-phong', 'Phòng mô phỏng'], ['chan-dung', 'Chân dung Bs. Phúc'], ['giao-duc', 'Giáo dục'], ['phuong-trinh', 'Phương trình'], ['ban-do', 'Bản đồ bệnh'], ['tra-cuu', 'Tra cứu & nghe lại'], ['lich', 'Lịch & thói quen'], ['ket-noi', 'Kết nối & cài đặt'], ['huong-dan', 'Hướng dẫn sử dụng'], ['gioi-thieu', 'Giới thiệu & mời cà phê']];
+/* TẠM ẨN MỜI CÀ PHÊ (11/12/2026, theo lời anh Dũng). BẬT LẠI: đổi AN_CAFE thành false. */
+const AN_CAFE = true;
+if (AN_CAFE) document.documentElement.classList.add('an-cafe');
+const TABS = [['hom-nay', 'Hôm nay'], ['tu', 'Tủ vi chất'], ['soi-nhan', 'Soi nhãn lọ'], ['xet-nghiem', 'Xét nghiệm'], ['hieu-dung', 'Đọc xét nghiệm & hiểu lầm'], ['ho-so', 'Hồ sơ sức khoẻ'], ['thu-vien', 'Thư viện'], ['mo-phong', 'Phòng mô phỏng'], ['chan-dung', 'Chân dung Bs. Phúc'], ['giao-duc', 'Giáo dục'], ['phuong-trinh', 'Phương trình'], ['ban-do', 'Bản đồ bệnh'], ['tra-cuu', 'Tra cứu & nghe lại'], ['lich', 'Lịch & thói quen'], ['ket-noi', 'Kết nối & cài đặt'], ['huong-dan', 'Hướng dẫn sử dụng'], ['gioi-thieu', AN_CAFE ? 'Giới thiệu' : 'Giới thiệu & mời cà phê']];
 let tab = (location.hash || '').slice(1); if (tab.startsWith('tra-cuu/tim=')) { try { window.__qDeep = decodeURIComponent(tab.slice(12)); } catch (e) {} tab = 'tra-cuu'; } if (/^tra-cuu\/so-\d+$/.test(tab)) { window.__soDeep = tab.slice(11).padStart(4, '0'); tab = 'tra-cuu'; } if (tab.startsWith('mo-phong/')) { window.__simDeep = decodeURIComponent(tab.slice(9)); tab = 'mo-phong'; } if (!TABS.find(t => t[0] === tab)) tab = 'hom-nay';
 const renderTabs = () => { $('#tabs').innerHTML = TABS.filter(([k]) => !(window.MH_PUBLIC && k === 'thu-vien')).map(([k, n]) => `<button role="tab" data-t="${k}" aria-selected="${k === tab}">${n}</button>`).join(''); };
 const renderPeople = () => { $('#who').textContent = ME().name + (relatives().length ? ' · nhắc ' + relatives().length + ' người thân' : ''); };
@@ -1803,7 +1806,7 @@ const GUIDE = [
   ['Dữ liệu và quyền riêng tư', ['Dữ liệu của bạn nằm trên máy và trên Google Sheet, Drive của chính bạn; chủ ứng dụng không xem được.', 'Khi dùng AI, ảnh hồ sơ được gửi tới dịch vụ AI để đọc; dùng key riêng nếu muốn tự quản lý.', 'Xoá dữ liệu: tab Kết nối & cài đặt → Xoá dữ liệu.']]
 ];
 const vAbout = v => {
-  v.innerHTML = `<h1>Giới thiệu & mời cà phê</h1>${quoteHTML(true)}
+  v.innerHTML = `<h1>${AN_CAFE ? 'Giới thiệu' : 'Giới thiệu & mời cà phê'}</h1>${quoteHTML(true)}
   <div class="grid2">
    <div>
     <div class="card"><h3>Mầm Hiểu là gì</h3>
@@ -1811,12 +1814,12 @@ const vAbout = v => {
      <p>Mầm Hiểu là một ứng dụng của <a href="https://gieomamsuckhoe.com" target="_blank" rel="noopener">Gieo Mầm Sức Khỏe</a>, theo tinh thần “Gieo – Chăm – Lớn”: mỗi ngày hiểu thêm một chút về cơ thể mình, từ tế bào đến sức khoẻ toàn diện (Thân khỏe · Tâm an · Trí sáng).</p>
      <p class="note">Ứng dụng tổng hợp từ ${KB.episodes.length} số phát sóng công khai, có đối chiếu y văn và sổ đính chính. Ứng dụng không phải sản phẩm chính thức của Bs. Phúc hay chương trình, không thay khám bệnh, không chẩn đoán, không kê liều.</p>
      <p class="note">${window.MH_PUBLIC ? 'Bản rút gọn' : 'Bản đầy đủ'} · bộ tri thức ${esc(KB.version)} · cập nhật ${esc(KB.updated)} · <b>đủ ${KB.stats?.withCard ?? KB.episodes.length}/${KB.episodes.length} số</b> (0001–${esc(KB.episodes[KB.episodes.length - 1].id)}), số mới được bổ sung hằng tuần.</p><p class="note">Người làm ứng dụng: ${OWNER.name} · <a href="mailto:${OWNER.email}">${OWNER.email}</a></p></div>${legalHTML()}
-    ${coffeeCardHTML()}
+    ${AN_CAFE ? '' : coffeeCardHTML()}
    </div>
    <div class="card"><div class="row" style="justify-content:space-between"><h3 style="margin:0">Hướng dẫn nhanh</h3><button class="btn sm" data-t="huong-dan">Xem hướng dẫn đầy đủ</button></div>${GUIDE.map(([h, items], i) => `<details ${i === 0 ? 'open' : ''}><summary>${esc(h)}</summary><ol class="simy">${items.map(t => `<li>${esc(t)}</li>`).join('')}</ol></details>`).join('')}</div>
   </div>`;
   v.querySelectorAll('[data-cp]').forEach(b => b.onclick = async () => { try { await navigator.clipboard.writeText(b.dataset.cp); b.textContent = 'Đã chép'; } catch (e) { b.textContent = b.dataset.cp; } });
-  bindCoffee(v);
+  if (!AN_CAFE) bindCoffee(v);
 };
 const aiText = async (prompt, onText, tier) => {
   const mode = aiMode(); if (!mode) throw { code: 'no_ai' };
