@@ -1,8 +1,8 @@
 {
  "schema": "bs-phuc-kb/2.0",
- "version": "2.2.0",
- "updated": "2026-12-05",
- "title": "Bộ tri thức Bác sĩ Trần Văn Phúc (số 0001–0143)",
+ "version": "2.3.0",
+ "updated": "2026-12-13",
+ "title": "Bộ tri thức Bác sĩ Trần Văn Phúc (số 0001–0144)",
  "owner": "anh Dũng (chủ kho)",
  "disclaimer": "Tài liệu tổng hợp để học và tra cứu, không thay chẩn đoán hay đơn thuốc. Không ghi liều như chỉ định, không khuyên bỏ hay đổi thuốc. Nhận định đối chiếu y văn là của người biên tập/Claude, không phải lời Bs. Phúc.",
  "labels": {
@@ -41,15 +41,15 @@
   "MH": "Minh hoạ – mô phỏng"
  },
  "stats": {
-  "episodes": 143,
-  "withCard": 143,
+  "episodes": 144,
+  "withCard": 144,
   "corrections": {
-   "A": 90,
-   "B": 151,
-   "C": 113,
-   "D": 11
+   "A": 107,
+   "B": 161,
+   "C": 121,
+   "D": 16
   },
-  "topics": 340
+  "topics": 359
  },
  "episodes": [
   {
@@ -18771,12 +18771,12 @@
     },
     {
      "claim": "Nguyên tắc 4: đau vú thì dùng nội tiết \"bôi, hoặc miếng dán vào tại vị trí đau\"; \"nhiều người đau vú tưởng ung thư… nhưng đấy là thiếu nội tiết tố\".",
-     "evidence": "Miếng dán và gel estradiol bôi da là đường toàn thân. Với người có tiền sử ung thư vú, MHT toàn thân chống chỉ định; (rủi ro cao) (từ Góp ý 0142, xếp 04/12/2026)",
+     "evidence": "Miếng dán và gel estradiol bôi da là đường toàn thân. Với người có tiền sử ung thư vú, MHT toàn thân chống chỉ định; (rủi ro cao) (từ Góp ý 0142, xếp 04/12/2026) [rà lại 13/12/2026: FDA 10/11/2025 bỏ cảnh báo đóng khung trên nhãn thuốc nội tiết mãn kinh; câu bài giảng vẫn lệch y văn – giữ nhóm A]",
      "status": "dinh_chinh"
     },
     {
      "claim": "Nguyên tắc 5: \"chúng ta bổ sung có thể rơi vào tình trạng ví dụ như là loãng xương… ung thư, có những khối u\"",
-     "evidence": "MHT phòng mất xương và giảm gãy xương (NAMS 2022). Nguy cơ thật cần theo dõi: ung thư vú (phối hợp progestogen, dùng lâu), huyết khối tĩnh mạch, đột quỵ, ung thư nội mạc nếu dùng estrogen đơn độc khi còn tử cung (rủi ro cao) (từ Góp ý 0142, xếp 04/12/2026)",
+     "evidence": "MHT phòng mất xương và giảm gãy xương (NAMS 2022). Nguy cơ thật cần theo dõi: ung thư vú (phối hợp progestogen, dùng lâu), huyết khối tĩnh mạch, đột quỵ, ung thư nội mạc nếu dùng estrogen đơn độc khi còn tử cung (rủi ro cao) (từ Góp ý 0142, xếp 04/12/2026) [rà lại 13/12/2026: FDA 10/11/2025 bỏ cảnh báo đóng khung trên nhãn thuốc nội tiết mãn kinh; câu bài giảng vẫn lệch y văn – giữ nhóm A]",
      "status": "dinh_chinh"
     },
     {
@@ -19273,7 +19273,7 @@
     },
     {
      "claim": "[HP \"mặc kệ\"] \"HP mặc kệ nó… sống vui vẻ đi một thời gian hết thôi\"",
-     "evidence": "Maastricht VI/Kyoto – điều trị tiệt trừ mọi trường hợp nhiễm HP đã xác định; kiểm tra lại sau điều trị; HP là tác nhân gây ung thư nhóm 1. (rủi ro cao)",
+     "evidence": "Maastricht VI/Kyoto – điều trị tiệt trừ mọi trường hợp nhiễm HP đã xác định; kiểm tra lại sau điều trị; HP là tác nhân gây ung thư nhóm 1. (rủi ro cao) [rà lại 13/12/2026: ACG 2024, Taipei Global Consensus II 2025 – điều trị mọi nhiễm HP xác định, kiểm tra tiệt trừ – giữ nhóm A]",
      "status": "dinh_chinh"
     },
     {
@@ -19377,6 +19377,390 @@
      "status": "chua_du_bang_chung"
     }
    ]
+  },
+  {
+   "id": "0144",
+   "title": "Quay trái hay quay phải – thứ quyết định hiệu quả chữa lành",
+   "subtitle": "QUAY TRÁI HAY QUAY PHẢI – THỦ TÍNH – THỨ QUYẾT ĐỊNH HIỆU QUẢ CHỮA LÀNH – vì sao hai phân tử giống nhau như hai bàn tay lại có thể một bên là thuốc, một bên vô dụng hay độc hại",
+   "airDate": "2026-12-12",
+   "corePoints": [
+    {
+     "text": "Thủ tính là tính chất \"hai bàn tay\": hai phân tử có cùng công thức, nhìn như ảnh soi gương của nhau nhưng không thể chồng khít lên nhau.",
+     "labels": [
+      "yvan"
+     ]
+    },
+    {
+     "text": "Cơ thể là một hệ thống ổ khoá – chìa khoá cũng có thủ tính: enzyme và thụ thể \"nhận mặt\" đúng một dạng đồng phân. Dạng kia có thể vô tác dụng, kém tác dụng, hoặc (hiếm hơn) gây hại – như bài học thalidomide.",
+     "labels": [
+      "yvan"
+     ]
+    },
+    {
+     "text": "Tự nhiên gần như chỉ chọn một chiều: protein dùng axit amin dạng L, ADN – ARN dùng đường dạng D. Giải Nobel Hoá học 2026 (Henri Kagan, Kenso Soai) giải thích một cơ chế \"khuếch đại một chiều\" có thể góp phần lý giải sự lựa chọn đó.",
+     "labels": [
+      "yvan"
+     ]
+    },
+    {
+     "text": "Khi đọc nhãn, chữ D/L (hoặc R/S) nói về cấu hình không gian, còn (+)/(−) mới là chiều quay ánh sáng. Hai thứ này không trùng nhau: vitamin C có hoạt tính tên là L-ascorbic acid nhưng lại quay phải. Đừng thấy chữ \"L\" mà tưởng \"quay trái là sai\".",
+     "labels": [
+      "yvan"
+     ]
+    },
+    {
+     "text": "Những dạng nên tìm trên nhãn: vitamin E tự nhiên d-alpha-tocopherol (RRR); vitamin C L-ascorbic acid; B5 D-pantothenat / D-panthenol; folate hoạt động L-methylfolate (6S); axit amin dạng L-.",
+     "labels": [
+      "yvan"
+     ]
+    },
+    {
+     "text": "Hội chứng đau bàng quang, tay chân lạnh, chóng mặt do sỏi tai… đều có cơ chế rõ ràng. Hiểu cơ chế giúp mình phối hợp với bác sĩ, không thay thế bác sĩ.",
+     "labels": [
+      "quandiem"
+     ]
+    },
+    {
+     "text": "\"Viên thuốc quan trọng nhất là viên thuốc kiến thức\": học đến nơi đến chốn trước khi tìm \"cao thủ\".",
+     "labels": [
+      "quandiem"
+     ]
+    }
+   ],
+   "actionsToday": [
+    "Lấy các lọ vitamin đang dùng ra, đối chiếu với bảng \"Đọc nhãn đồng phân\" ở Chặng 5 (vitamin E, C, B5, folate).",
+    "Ghi tổng lượng từng vi chất từ mọi nguồn (viên đơn, viên tổng hợp, thực phẩm tăng cường) vào phiếu theo dõi – mang theo khi đi khám.",
+    "Nếu có thuốc kê đơn ghi tên bắt đầu bằng \"es-\", \"levo-\", \"dex-\"…: tiếp tục dùng đúng đơn, không tự đổi sang dạng khác."
+   ],
+   "cardStatus": "bo_sung_2026-12-14",
+   "pillars": [
+    "than",
+    "tri",
+    "tam"
+   ],
+   "topics": [
+    "đồng phân",
+    "thủ tính",
+    "đọc nhãn vi chất",
+    "vitamin E",
+    "folate",
+    "vitamin B5",
+    "vitamin C",
+    "thalidomide",
+    "L-DOPA",
+    "Nobel Hoá học 2026",
+    "phản hồi dương",
+    "hội chứng đau bàng quang",
+    "viêm bàng quang kẽ",
+    "lạnh tay chân",
+    "tiền đình",
+    "sỏi tai",
+    "BPPV",
+    "tiền đái tháo đường",
+    "mỡ máu",
+    "canxi",
+    "omega-3",
+    "vitamin B12"
+   ],
+   "summary": "Lấy Nobel Hoá học 2026 (Kagan – Soai: hiệu ứng phi tuyến và tự xúc tác bất đối) làm cớ, Bs. Phúc giảng thủ tính – tính 'hai bàn tay' của phân tử – từ con ốc, tua bầu bí, ánh sáng phân cực, Pasteur, cacbon tứ diện đến thalidomide, L-DOPA, vitamin E: enzyme và thụ thể như ổ khoá chỉ nhận đúng một đồng phân; tự nhiên chọn L-axit amin, D-đường, và phản hồi dương có thể biến một lợi thế nhỏ thành 100/0 (đàn kiến, nấm nhầy, hai quán phở). Lời khuyên thực hành: khi mua vi chất phải xem đồng phân – nhưng đọc theo tên trên nhãn (d-alpha-tocopherol, L-ascorbic acid, D-pantothenat, L-methylfolate 6S), vì chữ D/L là cấu hình chứ không phải chiều quay. Phần giao lưu: hội chứng đau bàng quang bốn tầng (GAG – mast – uroplakin – sợi C), vì sao phụ nữ lạnh tay chân, 'viên thuốc kiến thức'. Hồ sơ một phụ nữ ngoài 55 tuổi tiền tiểu đường, LDL cao, chóng mặt tư thế mở ra bài giảng tai trong và sỏi tai (BPPV, nghiệm pháp Epley).",
+   "labs": [
+    "hba1c",
+    "glucose",
+    "ldl",
+    "hdl",
+    "triglyceride",
+    "non_hdl",
+    "hct",
+    "urinalysis",
+    "alt",
+    "b12",
+    "folate",
+    "ferritin",
+    "iron",
+    "transferrin",
+    "tibc",
+    "vitd",
+    "urine_calcium"
+   ],
+   "nutrients": [
+    "vitamin E",
+    "vitamin C",
+    "vitamin B5",
+    "folate",
+    "magie",
+    "canxi",
+    "vitamin D3",
+    "vitamin K2",
+    "omega-3",
+    "vitamin B12",
+    "sắt",
+    "kẽm",
+    "L-carnitine",
+    "axit alpha-lipoic"
+   ],
+   "redFlags": [
+    "Chóng mặt kèm yếu hoặc tê nửa người, méo miệng, nói khó, nhìn đôi, đau đầu dữ dội đột ngột, đi không vững dù nằm im – nghĩ đột quỵ, gọi 115",
+    "Ù tai, giảm thính lực một bên kéo dài – khám tai mũi họng, có thể cần chụp cộng hưởng từ",
+    "Đau bàng quang, tiểu buốt kéo dài, tiểu máu – khám tiết niệu để loại trừ trước khi nghĩ hội chứng đau bàng quang",
+    "Có sỏi thận mà đang dùng canxi, vitamin D – hỏi bác sĩ tiết niệu về canxi niệu",
+    "LDL cao kèm tiền đái tháo đường, tuổi trung niên – nhờ bác sĩ đánh giá nguy cơ tim mạch trước khi quyết định có dùng thuốc hay không",
+    "Phụ nữ mang thai hoặc có thể mang thai: không tự dùng thuốc, thảo dược, sản phẩm 'tự nhiên' khi chưa hỏi bác sĩ",
+    "Thuốc tên es-, levo-, dex-: dùng đúng đơn, không tự đổi sang dạng khác"
+   ],
+   "stories": [
+    "Pasteur năm 1848 dùng kính lúp và kẹp nhỏ tách hai kiểu tinh thể tartrat ảnh gương; hai dung dịch quay ánh sáng ngược chiều, trộn 50–50 thì triệt tiêu – lần đầu tách được hai đối quang.",
+    "Thảm hoạ thalidomide (bán từ 1957, rút 1961–1962): một đối quang gây dị tật chi, và hai đối quang chuyển đổi trong cơ thể nên tách riêng cũng không hết nguy cơ; thảm hoạ thay đổi luật dược toàn cầu.",
+    "Hai quán phở giống hệt nhau: vài khách đầu tình cờ vào một quán, khách sau thấy đông cũng vào – đến trưa quán kia đóng cửa. Hình ảnh của bác sĩ cho phản hồi dương biến 50/50 thành 100/0.",
+    "Hồ sơ chị P. L. (ẩn danh, ngoài 55 tuổi): BMI bình thường nhưng mỡ dồn bụng, tiền tiểu đường nhiều năm, LDL cao, B12 rất cao sau bổ sung, chóng mặt tư thế – bài học xét nghiệm đủ bộ, cộng tổng vi chất, khám tai mũi họng và đánh giá nguy cơ tim mạch.",
+    "Bác sĩ kể chuyện niệu liệu pháp thời phổ thông để cảnh báo: đừng bắt chước uống nước tiểu – không có kiến thức thì rất dễ bị dẫn dụ."
+   ],
+   "general": [
+    {
+     "subject": "hoa",
+     "fact": "D/L và R/S chỉ cấu hình không gian; (+)/(−) chỉ chiều quay ánh sáng phân cực đo bằng máy. L-ascorbic acid và L-alanin quay phải; D-fructose quay trái."
+    },
+    {
+     "subject": "ly",
+     "fact": "Malus phát hiện ánh sáng phân cực do phản xạ năm 1808; ánh sáng phản xạ ở góc Brewster (khoảng 56–57° với thuỷ tinh) phân cực gần như hoàn toàn."
+    },
+    {
+     "subject": "hoa",
+     "fact": "Năm 1874 van 't Hoff và Le Bel độc lập đề xuất cacbon tứ diện; Lord Kelvin đặt từ chirality (giảng 1893, in 1894), gốc Hy Lạp kheir – bàn tay."
+    },
+    {
+     "subject": "hoa",
+     "fact": "Nobel Hoá học: 2001 Knowles, Noyori, Sharpless (xúc tác bất đối); 2021 List, MacMillan (xúc tác hữu cơ bất đối); 2026 Kagan, Soai (hiệu ứng phi tuyến, tự xúc tác bất đối). Mô hình ổ khoá – chìa khoá là của Emil Fischer 1894."
+    },
+    {
+     "subject": "sinh",
+     "fact": "Nấm nhầy là sinh vật nguyên sinh (Amoebozoa), không phải thực vật; não người có khoảng 86 tỷ tế bào thần kinh."
+    },
+    {
+     "subject": "hoa",
+     "fact": "Glucose α và β là hai anome (khác vị trí OH ở C1 khi đóng vòng), không phải đồng phân cis–trans."
+    }
+   ],
+   "evidence": "trung_binh",
+   "keyPoints": [
+    "Thủ tính là tính chất \"hai bàn tay\": hai phân tử có cùng công thức, nhìn như ảnh soi gương của nhau nhưng không thể chồng khít lên nhau.",
+    "Cơ thể là một hệ thống ổ khoá – chìa khoá cũng có thủ tính: enzyme và thụ thể \"nhận mặt\" đúng một dạng đồng phân. Dạng kia có thể vô tác dụng, kém tác dụng, hoặc (hiếm hơn) gây hại – như bài học thalidomide.",
+    "Tự nhiên gần như chỉ chọn một chiều: protein dùng axit amin dạng L, ADN – ARN dùng đường dạng D. Giải Nobel Hoá học 2026 (Henri Kagan, Kenso Soai) giải thích một cơ chế \"khuếch đại một chiều\" có thể góp phần lý giải sự lựa chọn đó.",
+    "Khi đọc nhãn, chữ D/L (hoặc R/S) nói về cấu hình không gian, còn (+)/(−) mới là chiều quay ánh sáng. Hai thứ này không trùng nhau: vitamin C có hoạt tính tên là L-ascorbic acid nhưng lại quay phải. Đừng thấy chữ \"L\" mà tưởng \"quay trái là sai\".",
+    "Những dạng nên tìm trên nhãn: vitamin E tự nhiên d-alpha-tocopherol (RRR); vitamin C L-ascorbic acid; B5 D-pantothenat / D-panthenol; folate hoạt động L-methylfolate (6S); axit amin dạng L-.",
+    "Hội chứng đau bàng quang, tay chân lạnh, chóng mặt do sỏi tai… đều có cơ chế rõ ràng. Hiểu cơ chế giúp mình phối hợp với bác sĩ, không thay thế bác sĩ.",
+    "\"Viên thuốc quan trọng nhất là viên thuốc kiến thức\": học đến nơi đến chốn trước khi tìm \"cao thủ\"."
+   ],
+   "actions": [
+    "Lấy các lọ vitamin đang dùng ra, đối chiếu với bảng \"Đọc nhãn đồng phân\" ở Chặng 5 (vitamin E, C, B5, folate).",
+    "Ghi tổng lượng từng vi chất từ mọi nguồn (viên đơn, viên tổng hợp, thực phẩm tăng cường) vào phiếu theo dõi – mang theo khi đi khám.",
+    "Nếu có thuốc kê đơn ghi tên bắt đầu bằng \"es-\", \"levo-\", \"dex-\"…: tiếp tục dùng đúng đơn, không tự đổi sang dạng khác."
+   ],
+   "phucViews": [
+    "Hội chứng đau bàng quang, tay chân lạnh, chóng mặt do sỏi tai… đều có cơ chế rõ ràng. Hiểu cơ chế giúp mình phối hợp với bác sĩ, không thay thế bác sĩ.",
+    "\"Viên thuốc quan trọng nhất là viên thuốc kiến thức\": học đến nơi đến chốn trước khi tìm \"cao thủ\"."
+   ],
+   "corrections": [
+    {
+     "claim": "[Kegel và đau bàng quang] tập Kegel (\"nhíu hậu môn\") là biện pháp cấp 1 cho hội chứng đau bàng quang, \"bất cứ ai tập cũng đều tốt\" (2:45:45)",
+     "evidence": "AUA IC/BPS 2022 – nhiều người bệnh có sàn chậu tăng trương lực; khuyên vật lý trị liệu thả lỏng sàn chậu, tránh bài tập tăng cường kiểu Kegel. Kiểm lại 13/12/2026: hướng dẫn 2022 vẫn hiện hành. (rủi ro cao)",
+     "status": "dinh_chinh"
+    },
+    {
+     "claim": "[Thuốc thần kinh 90–95%] thuốc thần kinh làm \"90 đến 95%\" triệu chứng đau bàng quang ổn đi; cấp 2–3 \"chỉ là triệu chứng, lệ thuộc\" (2:49:07)",
+     "evidence": "đáp ứng với amitriptylin, gabapentinoid khoảng 30–60% tuỳ nghiên cứu; AUA 2022 điều trị đa mô thức, cá thể hoá, không trì hoãn điều trị chuyên khoa. (rủi ro cao)",
+     "status": "dinh_chinh"
+    },
+    {
+     "claim": "[Omega-3 và mỡ máu] dùng omega-3 trên một mức \"có thể sẽ gây ra tình trạng mỡ máu tăng\" (4:54:40)",
+     "evidence": "EPA+DHA làm giảm triglycerid; DHA có thể làm LDL tăng nhẹ ở người TG cao – nên theo dõi LDL (AHA Science Advisory 2019).",
+     "status": "dinh_chinh"
+    },
+    {
+     "claim": "[Thalidomide] phát hiện dị tật \"những năm 1956, 1957\", \"từ đó trở đi cấm hẳn\" (5:05:36)",
+     "evidence": "bán từ 10/1957, rút 1961–1962; nay vẫn dùng có kiểm soát thai nghén nghiêm ngặt (đa u tuỷ, hồng ban nút do phong); hai đối quang chuyển đổi trong cơ thể (FDA; Vargesson 2015).",
+     "status": "dinh_chinh"
+    },
+    {
+     "claim": "[B12 cao] B12 > 2.000 pg/mL có thể \"dương tính giả\" do coban gây nhiễu (3:46:10)",
+     "evidence": "ở người đang bổ sung, B12 cao do bổ sung; đã ngừng vài tuần mà vẫn rất cao cần tìm bệnh gan, máu, thận.",
+     "status": "dinh_chinh"
+    },
+    {
+     "claim": "[Máu cô đặc] HCT tăng nhẹ + tỷ trọng nước tiểu thấp = \"máu cô đặc\" (3:43:14)",
+     "evidence": "hai chỉ số đi ngược nhau; thiếu nước thường làm cả hai cùng tăng; cần đọc trong bối cảnh.",
+     "status": "dinh_chinh"
+    },
+    {
+     "claim": "[HCT – MCV] 46,7% gọi là \"thể tích trung bình hồng cầu\" (3:53:03)",
+     "evidence": "46,7% là hematocrit (thể tích khối hồng cầu); MCV đo bằng fL.",
+     "status": "dinh_chinh"
+    },
+    {
+     "claim": "[Omega-9] \"omega-9 nữa… gây viêm rất nhiều\" (4:56:30)",
+     "evidence": "axit oleic (omega-9) không được xếp là chất gây viêm; chế độ Địa Trung Hải giàu oleic có lợi tim mạch (PREDIMED 2018).",
+     "status": "dinh_chinh"
+    },
+    {
+     "claim": "[Anome glucose] glucose α và β giải thích như đồng phân cis–trans (5:00:14)",
+     "evidence": "α/β là anome (vị trí OH ở C1 khi đóng vòng), chuyển qua lại trong nước; ví dụ cis–trans đúng là chất béo trans, K2 all-trans.",
+     "status": "dinh_chinh"
+    },
+    {
+     "claim": "[Nobel 2001/2021] giải 2001 và 2021 là giải về \"ổ khoá – chìa khoá\", có lúc gọi \"Nobel y học\" (5:07:32; 5:10:12)",
+     "evidence": "cả hai là Nobel Hoá học về xúc tác bất đối (2001 Knowles, Noyori, Sharpless; 2021 List, MacMillan); mô hình ổ khoá – chìa khoá là của Emil Fischer 1894 (nobelprize.org).",
+     "status": "dinh_chinh"
+    },
+    {
+     "claim": "[Vitamin E tổng hợp] dạng vitamin E tổng hợp/\"quay trái\" là \"độc\" (5:14:10)",
+     "evidence": "all-rac-α-tocopherol có hoạt tính khoảng ½ dạng RRR theo khối lượng; không độc ở lượng thông thường (IOM 2000; NIH ODS).",
+     "status": "dinh_chinh"
+    },
+    {
+     "claim": "[Nấm nhầy] nấm nhầy \"thuộc về thực vật\" (5:35:47)",
+     "evidence": "sinh vật nguyên sinh (Amoebozoa), không phải thực vật hay nấm.",
+     "status": "dinh_chinh"
+    },
+    {
+     "claim": "[Số neuron] người có \"khoảng 68 tỷ\" tế bào thần kinh (5:36:10)",
+     "evidence": "khoảng 86 tỷ (Azevedo 2009).",
+     "status": "dinh_chinh"
+    },
+    {
+     "claim": "[Nhiệt độ nữ] nhiệt độ trung tâm nữ \"cao hơn đàn ông cỡ 1,2 °C\" (2:57:58)",
+     "evidence": "chênh lệch vài phần mười độ, dao động theo chu kỳ (progesteron tăng 0,3–0,5 °C sau rụng trứng).",
+     "status": "dinh_chinh"
+    },
+    {
+     "claim": "[Tuổi vũ trụ] \"vũ trụ của chúng ta cách đây 4 tỷ năm\" (27:08)",
+     "evidence": "vũ trụ khoảng 13,8 tỷ năm; Trái Đất khoảng 4,54 tỷ năm; sự sống sớm nhất khoảng 3,5–4 tỷ năm.",
+     "status": "dinh_chinh"
+    },
+    {
+     "claim": "[Jim Rohn, 15/85] Jim Rohn là \"nhà kinh tế học\"; câu 15% kiến thức – 85% kỹ năng từ \"quỹ tài trợ mang tên\" Dale Carnegie (1:32:40; 1:45:50)",
+     "evidence": "Jim Rohn là doanh nhân, diễn giả; câu 15/85 thường dẫn từ báo cáo Mann 1918 của Carnegie Foundation for the Advancement of Teaching (quỹ của Andrew Carnegie).",
+     "status": "dinh_chinh"
+    },
+    {
+     "claim": "[Beethoven] Beethoven \"chọn người thầy là Bach\" (1:51:14)",
+     "evidence": "Bach mất 1750, Beethoven sinh 1770; thầy là Neefe, Haydn, Albrechtsberger, Salieri.",
+     "status": "dinh_chinh"
+    },
+    {
+     "claim": "[D/L và chiều quay] khi mua vitamin chọn dạng \"quay phải\" (E, B5, C), B9 \"quay trái\"; axit amin gọi là \"quay trái\" (4:59:17; 5:22:48)",
+     "evidence": "D/L và R/S là cấu hình không gian; (+)/(−) là chiều quay ánh sáng; không suy chiều quay từ chữ L/D. L-ascorbic acid (vitamin C đúng) quay phải; L-alanin quay phải; D-fructose quay trái; vitamin E tự nhiên ghi d- (RRR); folate hoạt động (6S)-L-5-MTHF (IUPAC; NIH ODS). Người nghe có thể né nhầm dạng đúng. (rủi ro cao)",
+     "status": "mot_phan"
+    },
+    {
+     "claim": "[Tự ngừng thuốc, corticoid quảng cáo] đọc thư khán giả tự bỏ đợt thuốc giun thứ hai, tự dùng thuốc bôi quảng cáo trên mạng có corticoid mà không nhắc gì; phần phê phán chỉ dựa vào kháng thể là đúng (1:17:41)",
+     "evidence": "không tự ngừng thuốc – hỏi lại bác sĩ; corticoid không rõ nguồn dùng kéo dài gây teo da, nhiễm nấm, phụ thuộc corticoid. (rủi ro cao)",
+     "status": "mot_phan"
+    },
+    {
+     "claim": "[Canxi trái ý bác sĩ khác] khuyên khán giả tiếp tục viên canxi, trái ý một bác sĩ điều trị khác (4:49:32)",
+     "evidence": "khác biệt giữa các bác sĩ cần giải quyết qua bác sĩ đang theo dõi trực tiếp, mang kết quả mật độ xương, canxi niệu.",
+     "status": "mot_phan"
+    },
+    {
+     "claim": "[Canxi trong bản nhận xét] bản nhận xét vừa nói \"chỉ dùng D3K2, không cần canxi viên liều cao là hợp lý\", vừa nói \"có thể kết hợp uống viên canxi mỗi ngày\" (3:58:02)",
+     "evidence": "hai ý dễ hiểu thành mâu thuẫn; ưu tiên canxi thực phẩm, viên bù phần thiếu theo bác sĩ.",
+     "status": "mot_phan"
+    },
+    {
+     "claim": "[Vòng cổ] vòng cổ nữ 32 cm \"sát ngưỡng cảnh báo kháng insulin\" (3:39:51)",
+     "evidence": "ngưỡng hay dùng cho nữ khoảng 34–35 cm; 32 cm dưới ngưỡng.",
+     "status": "mot_phan"
+    },
+    {
+     "claim": "[Đường quay trái] đường \"quay trái gần như không có giá trị\" (5:12:51)",
+     "evidence": "D-fructose (levulose) quay trái mạnh và vẫn là đường dinh dưỡng; L-glucose mới là dạng không chuyển hoá.",
+     "status": "mot_phan"
+    },
+    {
+     "claim": "[D-DOPA] \"D-DOPA rất độc, rất nguy hiểm\"; các loại đậu \"toàn bộ là L-DOPA\" (5:13:44)",
+     "evidence": "D-DOPA kém/không hiệu quả; dạng raxemic DL-DOPA nhiều tác dụng phụ hơn; chỉ một số loài đậu (đậu tằm, đậu mèo) giàu L-DOPA.",
+     "status": "mot_phan"
+    },
+    {
+     "claim": "[Vách vi khuẩn] vỏ \"protein\" vi khuẩn là đồng phân quay phải nên enzyme không diệt được (5:23:35)",
+     "evidence": "vách peptidoglycan chứa D-alanin, D-glutamat; không phải \"vỏ protein\", không nên mở rộng thành \"vi khuẩn toàn quay phải\".",
+     "status": "mot_phan"
+    },
+    {
+     "claim": "[Thạch nhĩ] thạch nhĩ \"không bao giờ sản xuất nữa\" sau vài tháng đầu đời (4:17:23)",
+     "evidence": "chủ yếu hình thành trước sinh nhưng có quay vòng, tái khoáng hoá chậm; sỏi lạc vào ống bán khuyên thường tự tan.",
+     "status": "mot_phan"
+    },
+    {
+     "claim": "[Ménière] Ménière liên quan lectin; cơn \"vài tiếng\" (4:42:40)",
+     "evidence": "vai trò lectin chưa có bằng chứng; cơn Ménière 20 phút – 12 giờ (Bárány Society 2015).",
+     "status": "mot_phan"
+    },
+    {
+     "claim": "[Canxi viên – sỏi thận] hồ sơ nam có sỏi thận đang tự dùng canxi, magie, D3 đều đặn 4 tháng – không được bình luận (1:21:46)",
+     "evidence": "canxi bổ sung (nhất là uống xa bữa) tăng nhẹ nguy cơ sỏi (WHI); người có sỏi cần đánh giá canxi niệu 24 giờ, canxi viên nếu dùng thì uống cùng bữa, hỏi bác sĩ tiết niệu (AUA sỏi thận 2014/2019). (rủi ro cao)",
+     "status": "chua_du_bang_chung"
+    },
+    {
+     "claim": "[Thuốc hạ mỡ máu] bản nhận xét: \"không cần phải hoảng sợ hay vội vã dùng thuốc hạ mỡ máu\" (LDL 4,15 mmol/L, HbA1c 6,4%, ngoài 55 tuổi) (3:50:35)",
+     "evidence": "quyết định statin theo tổng nguy cơ tim mạch 10 năm (ESC/EAS 2019, cập nhật trọng tâm 2025; ACC/AHA 2018); tiền đái tháo đường + LDL > 4 + tuổi là yếu tố cộng dồn – cần bác sĩ điều trị đánh giá. (rủi ro cao)",
+     "status": "chua_du_bang_chung"
+    },
+    {
+     "claim": "[Dược sĩ] khen khán giả ra hiệu thuốc \"không cần phải nghe dược sĩ hướng dẫn nữa\" (1:44:08)",
+     "evidence": "dược sĩ là người kiểm tra tương tác thuốc – vi chất; nên diễn đạt \"hỏi lại dược sĩ bằng kiến thức\", không phải \"không cần nghe\". (rủi ro cao)",
+     "status": "chua_du_bang_chung"
+    },
+    {
+     "claim": "[Phòng tái phát sỏi tai] NAC, coenzyme Q10, NMN giúp phòng tái phát sỏi tai (4:31:37)",
+     "evidence": "chưa có thử nghiệm ở người; phòng tái phát BPPV có bằng chứng hạn chế với vitamin D ở người thiếu (Jeong 2020).",
+     "status": "chua_du_bang_chung"
+    },
+    {
+     "claim": "[BPPV hai bên] nghiêng hai bên đều chóng mặt → cả hai tai đều bị → do lão hoá (4:34:28)",
+     "evidence": "BPPV hai bên ít gặp; cần nghiệm pháp Dix–Hallpike, roll test và loại trừ nguyên nhân trung ương (AAO-HNS 2017).",
+     "status": "chua_du_bang_chung"
+    },
+    {
+     "claim": "[Sỏi tự tan] sỏi tự tiêu \"trung bình 6 tuần\" (ống bán khuyên), \"1 tuần\" (xoan nang) (4:25:25)",
+     "evidence": "không thấy nguồn cho con số; BPPV thường tự khỏi trong vài tuần ở nhiều người.",
+     "status": "chua_du_bang_chung"
+    },
+    {
+     "claim": "[Tỉ lệ chóng mặt] tỉ lệ \"30–30–30–10\" nguyên nhân chóng mặt (4:46:19)",
+     "evidence": "không có nguồn chuẩn; BPPV là nguyên nhân tiền đình ngoại biên hay gặp nhất.",
+     "status": "chua_du_bang_chung"
+    },
+    {
+     "claim": "[Uroplakin – lectin] đau bàng quang là viêm tự miễn tấn công uroplakin do lectin (2:39:24)",
+     "evidence": "giả thuyết; vai trò lectin chưa có bằng chứng ở người.",
+     "status": "chua_du_bang_chung"
+    },
+    {
+     "claim": "Ý kiến lâm sàng: [Bộ 18 sản phẩm] khuyến khích nền tảng \"ít nhất 18 sản phẩm\" vi chất (4:00:39)",
+     "evidence": "dùng nhiều sản phẩm chồng lấn dễ cộng dồn vượt UL với vitamin D, A, sắt, kẽm, B6, selen; cộng tổng từ mọi nguồn và rà cùng bác sĩ, dược sĩ.",
+     "status": "y_kien_lieu"
+    },
+    {
+     "claim": "Ý kiến lâm sàng: [Magie] magie bổ sung nên cao hơn mức trần từ viên, tính cả viên tổng hợp, vì hấp thu không hết (4:50:21)",
+     "evidence": "RDA nữ trên 50 tuổi 320 mg (tổng ăn + bổ sung); UL 350 mg/ngày chỉ tính từ viên bổ sung, đã tính hấp thu (NIH ODS); chia liều, dạng dễ hấp thu, giảm khi tiêu chảy; người suy thận không tự dùng.",
+     "status": "y_kien_lieu"
+    },
+    {
+     "claim": "Ý kiến lâm sàng: [Canxi viên] giữ viên canxi hằng ngày ở phụ nữ sau mãn kinh (4:49:58)",
+     "evidence": "RDA nữ trên 50 tuổi 1.200 mg từ tổng ăn + bổ sung, UL 2.000 mg; ưu tiên thực phẩm, viên chia lần cùng bữa; người có sỏi thận, bệnh tim mạch hỏi bác sĩ (NIH ODS).",
+     "status": "y_kien_lieu"
+    },
+    {
+     "claim": "Ý kiến lâm sàng: [Omega-3] nâng omega-3 lên mức EPA+DHA hằng ngày cao hơn và dò theo xét nghiệm mỡ máu sau 3 tháng (4:51:38)",
+     "evidence": "EFSA 2012: đến 5 g/ngày EPA+DHA không gây lo ngại an toàn ở người lớn; người dùng thuốc chống đông báo bác sĩ.",
+     "status": "y_kien_lieu"
+    },
+    {
+     "claim": "Ý kiến lâm sàng: [Giảm B12] B12 > 2.000 pg/mL: giảm bổ sung rồi xét nghiệm lại (3:46:10)",
+     "evidence": "phù hợp; B12 ít độc, giảm khi không cần là hợp lý.",
+     "status": "y_kien_lieu"
+    }
+   ]
   }
  ],
  "corrections": [
@@ -19413,7 +19797,7 @@
    "group": "A",
    "groupKey": "dinh_chinh",
    "claim": "Không nên phụ thuộc thuốc Tây y hạ mỡ máu vì nhiều tác dụng phụ; nên dùng vi chất.",
-   "evidence": "Statin giảm rõ nhồi máu cơ tim, đột quỵ và tử vong ở người có chỉ định; tác dụng phụ nặng hiếm. Vi chất chỉ hỗ trợ, không thay thuốc.",
+   "evidence": "Statin giảm rõ nhồi máu cơ tim, đột quỵ và tử vong ở người có chỉ định; tác dụng phụ nặng hiếm. Vi chất chỉ hỗ trợ, không thay thuốc. [rà lại 13/12/2026: ESC/EAS 2025 Focused Update giữ chiến lược theo nguy cơ, không nới mục tiêu LDL – giữ nhóm A]",
    "risk": null
   },
   {
@@ -19854,7 +20238,7 @@
    "group": "A",
    "groupKey": "dinh_chinh",
    "claim": "Nguyên tắc 4: đau vú thì dùng nội tiết \"bôi, hoặc miếng dán vào tại vị trí đau\"; \"nhiều người đau vú tưởng ung thư… nhưng đấy là thiếu nội tiết tố\".",
-   "evidence": "Miếng dán và gel estradiol bôi da là đường toàn thân. Với người có tiền sử ung thư vú, MHT toàn thân chống chỉ định; (rủi ro cao) (từ Góp ý 0142, xếp 04/12/2026)",
+   "evidence": "Miếng dán và gel estradiol bôi da là đường toàn thân. Với người có tiền sử ung thư vú, MHT toàn thân chống chỉ định; (rủi ro cao) (từ Góp ý 0142, xếp 04/12/2026) [rà lại 13/12/2026: FDA 10/11/2025 bỏ cảnh báo đóng khung trên nhãn thuốc nội tiết mãn kinh; câu bài giảng vẫn lệch y văn – giữ nhóm A]",
    "risk": "cao"
   },
   {
@@ -19863,7 +20247,7 @@
    "group": "A",
    "groupKey": "dinh_chinh",
    "claim": "Nguyên tắc 5: \"chúng ta bổ sung có thể rơi vào tình trạng ví dụ như là loãng xương… ung thư, có những khối u\"",
-   "evidence": "MHT phòng mất xương và giảm gãy xương (NAMS 2022). Nguy cơ thật cần theo dõi: ung thư vú (phối hợp progestogen, dùng lâu), huyết khối tĩnh mạch, đột quỵ, ung thư nội mạc nếu dùng estrogen đơn độc khi còn tử cung (rủi ro cao) (từ Góp ý 0142, xếp 04/12/2026)",
+   "evidence": "MHT phòng mất xương và giảm gãy xương (NAMS 2022). Nguy cơ thật cần theo dõi: ung thư vú (phối hợp progestogen, dùng lâu), huyết khối tĩnh mạch, đột quỵ, ung thư nội mạc nếu dùng estrogen đơn độc khi còn tử cung (rủi ro cao) (từ Góp ý 0142, xếp 04/12/2026) [rà lại 13/12/2026: FDA 10/11/2025 bỏ cảnh báo đóng khung trên nhãn thuốc nội tiết mãn kinh; câu bài giảng vẫn lệch y văn – giữ nhóm A]",
    "risk": "cao"
   },
   {
@@ -20061,7 +20445,7 @@
    "group": "A",
    "groupKey": "dinh_chinh",
    "claim": "[HP \"mặc kệ\"] \"HP mặc kệ nó… sống vui vẻ đi một thời gian hết thôi\"",
-   "evidence": "Maastricht VI/Kyoto – điều trị tiệt trừ mọi trường hợp nhiễm HP đã xác định; kiểm tra lại sau điều trị; HP là tác nhân gây ung thư nhóm 1. (rủi ro cao)",
+   "evidence": "Maastricht VI/Kyoto – điều trị tiệt trừ mọi trường hợp nhiễm HP đã xác định; kiểm tra lại sau điều trị; HP là tác nhân gây ung thư nhóm 1. (rủi ro cao) [rà lại 13/12/2026: ACG 2024, Taipei Global Consensus II 2025 – điều trị mọi nhiễm HP xác định, kiểm tra tiệt trừ – giữ nhóm A]",
    "risk": "cao"
   },
   {
@@ -20188,6 +20572,159 @@
    "groupKey": "dinh_chinh",
    "claim": "[Na Uy] cấm học sinh dưới 13 tuổi dùng AI, máy tính, mạng xã hội",
    "evidence": "đề xuất luật giới hạn tuổi mạng xã hội (15, sau đó 16).",
+   "risk": null
+  },
+  {
+   "episode": "0144",
+   "episodeTitle": "Quay trái hay quay phải (thủ tính)",
+   "group": "A",
+   "groupKey": "dinh_chinh",
+   "claim": "[Kegel và đau bàng quang] tập Kegel (\"nhíu hậu môn\") là biện pháp cấp 1 cho hội chứng đau bàng quang, \"bất cứ ai tập cũng đều tốt\" (2:45:45)",
+   "evidence": "AUA IC/BPS 2022 – nhiều người bệnh có sàn chậu tăng trương lực; khuyên vật lý trị liệu thả lỏng sàn chậu, tránh bài tập tăng cường kiểu Kegel. Kiểm lại 13/12/2026: hướng dẫn 2022 vẫn hiện hành. (rủi ro cao)",
+   "risk": "cao"
+  },
+  {
+   "episode": "0144",
+   "episodeTitle": "Quay trái hay quay phải (thủ tính)",
+   "group": "A",
+   "groupKey": "dinh_chinh",
+   "claim": "[Thuốc thần kinh 90–95%] thuốc thần kinh làm \"90 đến 95%\" triệu chứng đau bàng quang ổn đi; cấp 2–3 \"chỉ là triệu chứng, lệ thuộc\" (2:49:07)",
+   "evidence": "đáp ứng với amitriptylin, gabapentinoid khoảng 30–60% tuỳ nghiên cứu; AUA 2022 điều trị đa mô thức, cá thể hoá, không trì hoãn điều trị chuyên khoa. (rủi ro cao)",
+   "risk": "cao"
+  },
+  {
+   "episode": "0144",
+   "episodeTitle": "Quay trái hay quay phải (thủ tính)",
+   "group": "A",
+   "groupKey": "dinh_chinh",
+   "claim": "[Omega-3 và mỡ máu] dùng omega-3 trên một mức \"có thể sẽ gây ra tình trạng mỡ máu tăng\" (4:54:40)",
+   "evidence": "EPA+DHA làm giảm triglycerid; DHA có thể làm LDL tăng nhẹ ở người TG cao – nên theo dõi LDL (AHA Science Advisory 2019).",
+   "risk": null
+  },
+  {
+   "episode": "0144",
+   "episodeTitle": "Quay trái hay quay phải (thủ tính)",
+   "group": "A",
+   "groupKey": "dinh_chinh",
+   "claim": "[Thalidomide] phát hiện dị tật \"những năm 1956, 1957\", \"từ đó trở đi cấm hẳn\" (5:05:36)",
+   "evidence": "bán từ 10/1957, rút 1961–1962; nay vẫn dùng có kiểm soát thai nghén nghiêm ngặt (đa u tuỷ, hồng ban nút do phong); hai đối quang chuyển đổi trong cơ thể (FDA; Vargesson 2015).",
+   "risk": null
+  },
+  {
+   "episode": "0144",
+   "episodeTitle": "Quay trái hay quay phải (thủ tính)",
+   "group": "A",
+   "groupKey": "dinh_chinh",
+   "claim": "[B12 cao] B12 > 2.000 pg/mL có thể \"dương tính giả\" do coban gây nhiễu (3:46:10)",
+   "evidence": "ở người đang bổ sung, B12 cao do bổ sung; đã ngừng vài tuần mà vẫn rất cao cần tìm bệnh gan, máu, thận.",
+   "risk": null
+  },
+  {
+   "episode": "0144",
+   "episodeTitle": "Quay trái hay quay phải (thủ tính)",
+   "group": "A",
+   "groupKey": "dinh_chinh",
+   "claim": "[Máu cô đặc] HCT tăng nhẹ + tỷ trọng nước tiểu thấp = \"máu cô đặc\" (3:43:14)",
+   "evidence": "hai chỉ số đi ngược nhau; thiếu nước thường làm cả hai cùng tăng; cần đọc trong bối cảnh.",
+   "risk": null
+  },
+  {
+   "episode": "0144",
+   "episodeTitle": "Quay trái hay quay phải (thủ tính)",
+   "group": "A",
+   "groupKey": "dinh_chinh",
+   "claim": "[HCT – MCV] 46,7% gọi là \"thể tích trung bình hồng cầu\" (3:53:03)",
+   "evidence": "46,7% là hematocrit (thể tích khối hồng cầu); MCV đo bằng fL.",
+   "risk": null
+  },
+  {
+   "episode": "0144",
+   "episodeTitle": "Quay trái hay quay phải (thủ tính)",
+   "group": "A",
+   "groupKey": "dinh_chinh",
+   "claim": "[Omega-9] \"omega-9 nữa… gây viêm rất nhiều\" (4:56:30)",
+   "evidence": "axit oleic (omega-9) không được xếp là chất gây viêm; chế độ Địa Trung Hải giàu oleic có lợi tim mạch (PREDIMED 2018).",
+   "risk": null
+  },
+  {
+   "episode": "0144",
+   "episodeTitle": "Quay trái hay quay phải (thủ tính)",
+   "group": "A",
+   "groupKey": "dinh_chinh",
+   "claim": "[Anome glucose] glucose α và β giải thích như đồng phân cis–trans (5:00:14)",
+   "evidence": "α/β là anome (vị trí OH ở C1 khi đóng vòng), chuyển qua lại trong nước; ví dụ cis–trans đúng là chất béo trans, K2 all-trans.",
+   "risk": null
+  },
+  {
+   "episode": "0144",
+   "episodeTitle": "Quay trái hay quay phải (thủ tính)",
+   "group": "A",
+   "groupKey": "dinh_chinh",
+   "claim": "[Nobel 2001/2021] giải 2001 và 2021 là giải về \"ổ khoá – chìa khoá\", có lúc gọi \"Nobel y học\" (5:07:32; 5:10:12)",
+   "evidence": "cả hai là Nobel Hoá học về xúc tác bất đối (2001 Knowles, Noyori, Sharpless; 2021 List, MacMillan); mô hình ổ khoá – chìa khoá là của Emil Fischer 1894 (nobelprize.org).",
+   "risk": null
+  },
+  {
+   "episode": "0144",
+   "episodeTitle": "Quay trái hay quay phải (thủ tính)",
+   "group": "A",
+   "groupKey": "dinh_chinh",
+   "claim": "[Vitamin E tổng hợp] dạng vitamin E tổng hợp/\"quay trái\" là \"độc\" (5:14:10)",
+   "evidence": "all-rac-α-tocopherol có hoạt tính khoảng ½ dạng RRR theo khối lượng; không độc ở lượng thông thường (IOM 2000; NIH ODS).",
+   "risk": null
+  },
+  {
+   "episode": "0144",
+   "episodeTitle": "Quay trái hay quay phải (thủ tính)",
+   "group": "A",
+   "groupKey": "dinh_chinh",
+   "claim": "[Nấm nhầy] nấm nhầy \"thuộc về thực vật\" (5:35:47)",
+   "evidence": "sinh vật nguyên sinh (Amoebozoa), không phải thực vật hay nấm.",
+   "risk": null
+  },
+  {
+   "episode": "0144",
+   "episodeTitle": "Quay trái hay quay phải (thủ tính)",
+   "group": "A",
+   "groupKey": "dinh_chinh",
+   "claim": "[Số neuron] người có \"khoảng 68 tỷ\" tế bào thần kinh (5:36:10)",
+   "evidence": "khoảng 86 tỷ (Azevedo 2009).",
+   "risk": null
+  },
+  {
+   "episode": "0144",
+   "episodeTitle": "Quay trái hay quay phải (thủ tính)",
+   "group": "A",
+   "groupKey": "dinh_chinh",
+   "claim": "[Nhiệt độ nữ] nhiệt độ trung tâm nữ \"cao hơn đàn ông cỡ 1,2 °C\" (2:57:58)",
+   "evidence": "chênh lệch vài phần mười độ, dao động theo chu kỳ (progesteron tăng 0,3–0,5 °C sau rụng trứng).",
+   "risk": null
+  },
+  {
+   "episode": "0144",
+   "episodeTitle": "Quay trái hay quay phải (thủ tính)",
+   "group": "A",
+   "groupKey": "dinh_chinh",
+   "claim": "[Tuổi vũ trụ] \"vũ trụ của chúng ta cách đây 4 tỷ năm\" (27:08)",
+   "evidence": "vũ trụ khoảng 13,8 tỷ năm; Trái Đất khoảng 4,54 tỷ năm; sự sống sớm nhất khoảng 3,5–4 tỷ năm.",
+   "risk": null
+  },
+  {
+   "episode": "0144",
+   "episodeTitle": "Quay trái hay quay phải (thủ tính)",
+   "group": "A",
+   "groupKey": "dinh_chinh",
+   "claim": "[Jim Rohn, 15/85] Jim Rohn là \"nhà kinh tế học\"; câu 15% kiến thức – 85% kỹ năng từ \"quỹ tài trợ mang tên\" Dale Carnegie (1:32:40; 1:45:50)",
+   "evidence": "Jim Rohn là doanh nhân, diễn giả; câu 15/85 thường dẫn từ báo cáo Mann 1918 của Carnegie Foundation for the Advancement of Teaching (quỹ của Andrew Carnegie).",
+   "risk": null
+  },
+  {
+   "episode": "0144",
+   "episodeTitle": "Quay trái hay quay phải (thủ tính)",
+   "group": "A",
+   "groupKey": "dinh_chinh",
+   "claim": "[Beethoven] Beethoven \"chọn người thầy là Bach\" (1:51:14)",
+   "evidence": "Bach mất 1750, Beethoven sinh 1770; thầy là Neefe, Haydn, Albrechtsberger, Salieri.",
    "risk": null
   },
   {
@@ -21550,6 +22087,96 @@
    "risk": null
   },
   {
+   "episode": "0144",
+   "episodeTitle": "Quay trái hay quay phải (thủ tính)",
+   "group": "B",
+   "groupKey": "dung_mot_phan",
+   "claim": "[D/L và chiều quay] khi mua vitamin chọn dạng \"quay phải\" (E, B5, C), B9 \"quay trái\"; axit amin gọi là \"quay trái\" (4:59:17; 5:22:48)",
+   "evidence": "D/L và R/S là cấu hình không gian; (+)/(−) là chiều quay ánh sáng; không suy chiều quay từ chữ L/D. L-ascorbic acid (vitamin C đúng) quay phải; L-alanin quay phải; D-fructose quay trái; vitamin E tự nhiên ghi d- (RRR); folate hoạt động (6S)-L-5-MTHF (IUPAC; NIH ODS). Người nghe có thể né nhầm dạng đúng. (rủi ro cao)",
+   "risk": "cao"
+  },
+  {
+   "episode": "0144",
+   "episodeTitle": "Quay trái hay quay phải (thủ tính)",
+   "group": "B",
+   "groupKey": "dung_mot_phan",
+   "claim": "[Tự ngừng thuốc, corticoid quảng cáo] đọc thư khán giả tự bỏ đợt thuốc giun thứ hai, tự dùng thuốc bôi quảng cáo trên mạng có corticoid mà không nhắc gì; phần phê phán chỉ dựa vào kháng thể là đúng (1:17:41)",
+   "evidence": "không tự ngừng thuốc – hỏi lại bác sĩ; corticoid không rõ nguồn dùng kéo dài gây teo da, nhiễm nấm, phụ thuộc corticoid. (rủi ro cao)",
+   "risk": "cao"
+  },
+  {
+   "episode": "0144",
+   "episodeTitle": "Quay trái hay quay phải (thủ tính)",
+   "group": "B",
+   "groupKey": "dung_mot_phan",
+   "claim": "[Canxi trái ý bác sĩ khác] khuyên khán giả tiếp tục viên canxi, trái ý một bác sĩ điều trị khác (4:49:32)",
+   "evidence": "khác biệt giữa các bác sĩ cần giải quyết qua bác sĩ đang theo dõi trực tiếp, mang kết quả mật độ xương, canxi niệu.",
+   "risk": null
+  },
+  {
+   "episode": "0144",
+   "episodeTitle": "Quay trái hay quay phải (thủ tính)",
+   "group": "B",
+   "groupKey": "dung_mot_phan",
+   "claim": "[Canxi trong bản nhận xét] bản nhận xét vừa nói \"chỉ dùng D3K2, không cần canxi viên liều cao là hợp lý\", vừa nói \"có thể kết hợp uống viên canxi mỗi ngày\" (3:58:02)",
+   "evidence": "hai ý dễ hiểu thành mâu thuẫn; ưu tiên canxi thực phẩm, viên bù phần thiếu theo bác sĩ.",
+   "risk": null
+  },
+  {
+   "episode": "0144",
+   "episodeTitle": "Quay trái hay quay phải (thủ tính)",
+   "group": "B",
+   "groupKey": "dung_mot_phan",
+   "claim": "[Vòng cổ] vòng cổ nữ 32 cm \"sát ngưỡng cảnh báo kháng insulin\" (3:39:51)",
+   "evidence": "ngưỡng hay dùng cho nữ khoảng 34–35 cm; 32 cm dưới ngưỡng.",
+   "risk": null
+  },
+  {
+   "episode": "0144",
+   "episodeTitle": "Quay trái hay quay phải (thủ tính)",
+   "group": "B",
+   "groupKey": "dung_mot_phan",
+   "claim": "[Đường quay trái] đường \"quay trái gần như không có giá trị\" (5:12:51)",
+   "evidence": "D-fructose (levulose) quay trái mạnh và vẫn là đường dinh dưỡng; L-glucose mới là dạng không chuyển hoá.",
+   "risk": null
+  },
+  {
+   "episode": "0144",
+   "episodeTitle": "Quay trái hay quay phải (thủ tính)",
+   "group": "B",
+   "groupKey": "dung_mot_phan",
+   "claim": "[D-DOPA] \"D-DOPA rất độc, rất nguy hiểm\"; các loại đậu \"toàn bộ là L-DOPA\" (5:13:44)",
+   "evidence": "D-DOPA kém/không hiệu quả; dạng raxemic DL-DOPA nhiều tác dụng phụ hơn; chỉ một số loài đậu (đậu tằm, đậu mèo) giàu L-DOPA.",
+   "risk": null
+  },
+  {
+   "episode": "0144",
+   "episodeTitle": "Quay trái hay quay phải (thủ tính)",
+   "group": "B",
+   "groupKey": "dung_mot_phan",
+   "claim": "[Vách vi khuẩn] vỏ \"protein\" vi khuẩn là đồng phân quay phải nên enzyme không diệt được (5:23:35)",
+   "evidence": "vách peptidoglycan chứa D-alanin, D-glutamat; không phải \"vỏ protein\", không nên mở rộng thành \"vi khuẩn toàn quay phải\".",
+   "risk": null
+  },
+  {
+   "episode": "0144",
+   "episodeTitle": "Quay trái hay quay phải (thủ tính)",
+   "group": "B",
+   "groupKey": "dung_mot_phan",
+   "claim": "[Thạch nhĩ] thạch nhĩ \"không bao giờ sản xuất nữa\" sau vài tháng đầu đời (4:17:23)",
+   "evidence": "chủ yếu hình thành trước sinh nhưng có quay vòng, tái khoáng hoá chậm; sỏi lạc vào ống bán khuyên thường tự tan.",
+   "risk": null
+  },
+  {
+   "episode": "0144",
+   "episodeTitle": "Quay trái hay quay phải (thủ tính)",
+   "group": "B",
+   "groupKey": "dung_mot_phan",
+   "claim": "[Ménière] Ménière liên quan lectin; cơn \"vài tiếng\" (4:42:40)",
+   "evidence": "vai trò lectin chưa có bằng chứng; cơn Ménière 20 phút – 12 giờ (Bárány Society 2015).",
+   "risk": null
+  },
+  {
    "episode": "0002",
    "episodeTitle": "Thiếu canxi và cách bổ sung đúng",
    "group": "C",
@@ -22567,6 +23194,78 @@
    "risk": null
   },
   {
+   "episode": "0144",
+   "episodeTitle": "Quay trái hay quay phải (thủ tính)",
+   "group": "C",
+   "groupKey": "chua_du_bang_chung",
+   "claim": "[Canxi viên – sỏi thận] hồ sơ nam có sỏi thận đang tự dùng canxi, magie, D3 đều đặn 4 tháng – không được bình luận (1:21:46)",
+   "evidence": "canxi bổ sung (nhất là uống xa bữa) tăng nhẹ nguy cơ sỏi (WHI); người có sỏi cần đánh giá canxi niệu 24 giờ, canxi viên nếu dùng thì uống cùng bữa, hỏi bác sĩ tiết niệu (AUA sỏi thận 2014/2019). (rủi ro cao)",
+   "risk": "cao"
+  },
+  {
+   "episode": "0144",
+   "episodeTitle": "Quay trái hay quay phải (thủ tính)",
+   "group": "C",
+   "groupKey": "chua_du_bang_chung",
+   "claim": "[Thuốc hạ mỡ máu] bản nhận xét: \"không cần phải hoảng sợ hay vội vã dùng thuốc hạ mỡ máu\" (LDL 4,15 mmol/L, HbA1c 6,4%, ngoài 55 tuổi) (3:50:35)",
+   "evidence": "quyết định statin theo tổng nguy cơ tim mạch 10 năm (ESC/EAS 2019, cập nhật trọng tâm 2025; ACC/AHA 2018); tiền đái tháo đường + LDL > 4 + tuổi là yếu tố cộng dồn – cần bác sĩ điều trị đánh giá. (rủi ro cao)",
+   "risk": "cao"
+  },
+  {
+   "episode": "0144",
+   "episodeTitle": "Quay trái hay quay phải (thủ tính)",
+   "group": "C",
+   "groupKey": "chua_du_bang_chung",
+   "claim": "[Dược sĩ] khen khán giả ra hiệu thuốc \"không cần phải nghe dược sĩ hướng dẫn nữa\" (1:44:08)",
+   "evidence": "dược sĩ là người kiểm tra tương tác thuốc – vi chất; nên diễn đạt \"hỏi lại dược sĩ bằng kiến thức\", không phải \"không cần nghe\". (rủi ro cao)",
+   "risk": "cao"
+  },
+  {
+   "episode": "0144",
+   "episodeTitle": "Quay trái hay quay phải (thủ tính)",
+   "group": "C",
+   "groupKey": "chua_du_bang_chung",
+   "claim": "[Phòng tái phát sỏi tai] NAC, coenzyme Q10, NMN giúp phòng tái phát sỏi tai (4:31:37)",
+   "evidence": "chưa có thử nghiệm ở người; phòng tái phát BPPV có bằng chứng hạn chế với vitamin D ở người thiếu (Jeong 2020).",
+   "risk": null
+  },
+  {
+   "episode": "0144",
+   "episodeTitle": "Quay trái hay quay phải (thủ tính)",
+   "group": "C",
+   "groupKey": "chua_du_bang_chung",
+   "claim": "[BPPV hai bên] nghiêng hai bên đều chóng mặt → cả hai tai đều bị → do lão hoá (4:34:28)",
+   "evidence": "BPPV hai bên ít gặp; cần nghiệm pháp Dix–Hallpike, roll test và loại trừ nguyên nhân trung ương (AAO-HNS 2017).",
+   "risk": null
+  },
+  {
+   "episode": "0144",
+   "episodeTitle": "Quay trái hay quay phải (thủ tính)",
+   "group": "C",
+   "groupKey": "chua_du_bang_chung",
+   "claim": "[Sỏi tự tan] sỏi tự tiêu \"trung bình 6 tuần\" (ống bán khuyên), \"1 tuần\" (xoan nang) (4:25:25)",
+   "evidence": "không thấy nguồn cho con số; BPPV thường tự khỏi trong vài tuần ở nhiều người.",
+   "risk": null
+  },
+  {
+   "episode": "0144",
+   "episodeTitle": "Quay trái hay quay phải (thủ tính)",
+   "group": "C",
+   "groupKey": "chua_du_bang_chung",
+   "claim": "[Tỉ lệ chóng mặt] tỉ lệ \"30–30–30–10\" nguyên nhân chóng mặt (4:46:19)",
+   "evidence": "không có nguồn chuẩn; BPPV là nguyên nhân tiền đình ngoại biên hay gặp nhất.",
+   "risk": null
+  },
+  {
+   "episode": "0144",
+   "episodeTitle": "Quay trái hay quay phải (thủ tính)",
+   "group": "C",
+   "groupKey": "chua_du_bang_chung",
+   "claim": "[Uroplakin – lectin] đau bàng quang là viêm tự miễn tấn công uroplakin do lectin (2:39:24)",
+   "evidence": "giả thuyết; vai trò lectin chưa có bằng chứng ở người.",
+   "risk": null
+  },
+  {
    "episode": "0043",
    "episodeTitle": "Vợ magie, chồng canxi: cặp đôi vi chất",
    "group": "D",
@@ -22664,9 +23363,60 @@
    "claim": "Ý kiến lâm sàng: nhu cầu tối thiểu khoảng 600 mg/ngày; bổ sung 400 mg nguyên tố/ngày, có thể thêm magie oxit 150–250 mg.",
    "evidence": "RDA 310–420 mg (tổng), mức trần 350 mg từ viên bổ sung; tổng 550–650 mg nên có bác sĩ theo dõi. Riêng lời khuyên cho người suy thận (\"uống một nửa\") vẫn là đính chính rủi ro cao. (mới)",
    "risk": null
+  },
+  {
+   "episode": "0144",
+   "episodeTitle": "Quay trái hay quay phải (thủ tính)",
+   "group": "D",
+   "groupKey": "y_kien_lieu",
+   "claim": "Ý kiến lâm sàng: [Bộ 18 sản phẩm] khuyến khích nền tảng \"ít nhất 18 sản phẩm\" vi chất (4:00:39)",
+   "evidence": "dùng nhiều sản phẩm chồng lấn dễ cộng dồn vượt UL với vitamin D, A, sắt, kẽm, B6, selen; cộng tổng từ mọi nguồn và rà cùng bác sĩ, dược sĩ.",
+   "risk": null
+  },
+  {
+   "episode": "0144",
+   "episodeTitle": "Quay trái hay quay phải (thủ tính)",
+   "group": "D",
+   "groupKey": "y_kien_lieu",
+   "claim": "Ý kiến lâm sàng: [Magie] magie bổ sung nên cao hơn mức trần từ viên, tính cả viên tổng hợp, vì hấp thu không hết (4:50:21)",
+   "evidence": "RDA nữ trên 50 tuổi 320 mg (tổng ăn + bổ sung); UL 350 mg/ngày chỉ tính từ viên bổ sung, đã tính hấp thu (NIH ODS); chia liều, dạng dễ hấp thu, giảm khi tiêu chảy; người suy thận không tự dùng.",
+   "risk": null
+  },
+  {
+   "episode": "0144",
+   "episodeTitle": "Quay trái hay quay phải (thủ tính)",
+   "group": "D",
+   "groupKey": "y_kien_lieu",
+   "claim": "Ý kiến lâm sàng: [Canxi viên] giữ viên canxi hằng ngày ở phụ nữ sau mãn kinh (4:49:58)",
+   "evidence": "RDA nữ trên 50 tuổi 1.200 mg từ tổng ăn + bổ sung, UL 2.000 mg; ưu tiên thực phẩm, viên chia lần cùng bữa; người có sỏi thận, bệnh tim mạch hỏi bác sĩ (NIH ODS).",
+   "risk": null
+  },
+  {
+   "episode": "0144",
+   "episodeTitle": "Quay trái hay quay phải (thủ tính)",
+   "group": "D",
+   "groupKey": "y_kien_lieu",
+   "claim": "Ý kiến lâm sàng: [Omega-3] nâng omega-3 lên mức EPA+DHA hằng ngày cao hơn và dò theo xét nghiệm mỡ máu sau 3 tháng (4:51:38)",
+   "evidence": "EFSA 2012: đến 5 g/ngày EPA+DHA không gây lo ngại an toàn ở người lớn; người dùng thuốc chống đông báo bác sĩ.",
+   "risk": null
+  },
+  {
+   "episode": "0144",
+   "episodeTitle": "Quay trái hay quay phải (thủ tính)",
+   "group": "D",
+   "groupKey": "y_kien_lieu",
+   "claim": "Ý kiến lâm sàng: [Giảm B12] B12 > 2.000 pg/mL: giảm bổ sung rồi xét nghiệm lại (3:46:10)",
+   "evidence": "phù hợp; B12 ít độc, giảm khi không cần là hợp lý.",
+   "risk": null
   }
  ],
  "topicIndex": {
+  "BPPV": [
+   "0144"
+  ],
+  "L-DOPA": [
+   "0144"
+  ],
   "LPS": [
    "0143"
   ],
@@ -22685,6 +23435,9 @@
   ],
   "NR": [
    "0139"
+  ],
+  "Nobel Hoá học 2026": [
+   "0144"
   ],
   "Nrf2": [
    "0143"
@@ -22804,7 +23557,8 @@
    "0059",
    "0088",
    "0093",
-   "0099"
+   "0099",
+   "0144"
   ],
   "carbohydrate": [
    "0095"
@@ -23018,6 +23772,9 @@
   "estrogen": [
    "0125"
   ],
+  "folate": [
+   "0144"
+  ],
   "gan": [
    "0028",
    "0044",
@@ -23147,6 +23904,9 @@
    "0078",
    "0121"
   ],
+  "hội chứng đau bàng quang": [
+   "0144"
+  ],
   "i-ốt": [
    "0080"
   ],
@@ -23239,6 +23999,9 @@
   "lòng lợn": [
    "0063"
   ],
+  "lạnh tay chân": [
+   "0144"
+  ],
   "lẩu": [
    "0047"
   ],
@@ -23317,7 +24080,8 @@
    "0031",
    "0046",
    "0096",
-   "0141"
+   "0141",
+   "0144"
   ],
   "mụn trứng cá": [
    "0075"
@@ -23416,7 +24180,8 @@
    "0070",
    "0091",
    "0093",
-   "0143"
+   "0143",
+   "0144"
   ],
   "omega-6": [
    "0071",
@@ -23434,6 +24199,9 @@
   ],
   "phòng bệnh từ gốc": [
    "0140"
+  ],
+  "phản hồi dương": [
+   "0144"
   ],
   "protein": [
    "0097"
@@ -23521,6 +24289,9 @@
    "0052",
    "0055"
   ],
+  "sỏi tai": [
+   "0144"
+  ],
   "sỏi thận": [
    "0006"
   ],
@@ -23550,6 +24321,9 @@
   ],
   "thai kỳ": [
    "0111"
+  ],
+  "thalidomide": [
+   "0144"
   ],
   "thiếu máu": [
    "0072",
@@ -23594,6 +24368,9 @@
   ],
   "thịt gà": [
    "0057"
+  ],
+  "thủ tính": [
+   "0144"
   ],
   "thực phẩm bổ sung": [
    "0034",
@@ -23673,6 +24450,12 @@
   ],
   "tiền liệt tuyến": [
    "0021"
+  ],
+  "tiền đái tháo đường": [
+   "0144"
+  ],
+  "tiền đình": [
+   "0144"
   ],
   "tiểu đêm": [
    "0143"
@@ -23854,11 +24637,23 @@
   "vitamin": [
    "0017"
   ],
+  "vitamin B12": [
+   "0144"
+  ],
   "vitamin B3": [
    "0138"
   ],
+  "vitamin B5": [
+   "0144"
+  ],
   "vitamin B6": [
    "0141"
+  ],
+  "vitamin C": [
+   "0144"
+  ],
+  "vitamin E": [
+   "0144"
   ],
   "vitamin c": [
    "0061"
@@ -23887,6 +24682,9 @@
   "viêm": [
    "0119",
    "0124"
+  ],
+  "viêm bàng quang kẽ": [
+   "0144"
   ],
   "viêm mạn tính": [
    "0098",
@@ -24017,11 +24815,17 @@
    "0139",
    "0141"
   ],
+  "đọc nhãn vi chất": [
+   "0144"
+  ],
   "đồ dùng trẻ em": [
    "0066"
   ],
   "đồ uống": [
    "0009"
+  ],
+  "đồng phân": [
+   "0144"
   ],
   "đột quỵ": [
    "0005",

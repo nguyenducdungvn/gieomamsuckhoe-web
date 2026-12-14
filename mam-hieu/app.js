@@ -231,9 +231,9 @@ const buildSchedule = p => {
 /* TẠM ẨN MỜI CÀ PHÊ (11/12/2026, theo lời anh Dũng). BẬT LẠI: đổi AN_CAFE thành false. */
 const AN_CAFE = true;
 if (AN_CAFE) document.documentElement.classList.add('an-cafe');
-const TABS = [['hom-nay', 'Hôm nay'], ['tu', 'Tủ vi chất'], ['soi-nhan', 'Soi nhãn lọ'], ['xet-nghiem', 'Xét nghiệm'], ['hieu-dung', 'Đọc xét nghiệm & hiểu lầm'], ['ho-so', 'Hồ sơ sức khoẻ'], ['thu-vien', 'Thư viện'], ['mo-phong', 'Phòng mô phỏng'], ['chan-dung', 'Chân dung Bs. Phúc'], ['giao-duc', 'Giáo dục'], ['phuong-trinh', 'Phương trình'], ['ban-do', 'Bản đồ bệnh'], ['tra-cuu', 'Tra cứu & nghe lại'], ['lich', 'Lịch & thói quen'], ['ket-noi', 'Kết nối & cài đặt'], ['huong-dan', 'Hướng dẫn sử dụng'], ['gioi-thieu', AN_CAFE ? 'Giới thiệu' : 'Giới thiệu & mời cà phê']];
+const TABS = [['hom-nay', 'Hôm nay'], ['tu', 'Tủ vi chất'], ['soi-nhan', 'Soi nhãn lọ'], ['mua-gi', 'Mua gì trước'], ['xet-nghiem', 'Xét nghiệm'], ['hieu-dung', 'Đọc xét nghiệm & hiểu lầm'], ['ho-so', 'Hồ sơ sức khoẻ'], ['thu-vien', 'Thư viện'], ['mo-phong', 'Phòng mô phỏng'], ['chan-dung', 'Chân dung Bs. Phúc'], ['giao-duc', 'Giáo dục'], ['phuong-trinh', 'Phương trình'], ['ban-do', 'Bản đồ bệnh'], ['tra-cuu', 'Tra cứu & nghe lại'], ['lich', 'Lịch & thói quen'], ['ket-noi', 'Kết nối & cài đặt'], ['huong-dan', 'Hướng dẫn sử dụng'], ['gioi-thieu', AN_CAFE ? 'Giới thiệu' : 'Giới thiệu & mời cà phê']];
 let tab = (location.hash || '').slice(1); if (tab.startsWith('tra-cuu/tim=')) { try { window.__qDeep = decodeURIComponent(tab.slice(12)); } catch (e) {} tab = 'tra-cuu'; } if (/^tra-cuu\/so-\d+$/.test(tab)) { window.__soDeep = tab.slice(11).padStart(4, '0'); tab = 'tra-cuu'; } if (tab.startsWith('mo-phong/')) { window.__simDeep = decodeURIComponent(tab.slice(9)); tab = 'mo-phong'; } if (!TABS.find(t => t[0] === tab)) tab = 'hom-nay';
-const renderTabs = () => { $('#tabs').innerHTML = TABS.filter(([k]) => !(window.MH_PUBLIC && k === 'thu-vien')).map(([k, n]) => `<button role="tab" data-t="${k}" aria-selected="${k === tab}">${n}</button>`).join(''); };
+const renderTabs = () => { $('#tabs').innerHTML = TABS.map(([k, n]) => `<button role="tab" data-t="${k}" aria-selected="${k === tab}">${n}</button>`).join(''); };
 const renderPeople = () => { $('#who').textContent = ME().name + (relatives().length ? ' · nhắc ' + relatives().length + ' người thân' : ''); };
 const go = t => { tab = t; try { history.replaceState(null, '', '#' + t); } catch (e) {} renderTabs(); render(); window.scrollTo(0, 0); };
 document.addEventListener('click', e => { const b = e.target.closest('[data-t]'); if (b) go(b.dataset.t); const h = e.target.closest('[data-hdx]'); if (h) { hdView.mode = h.dataset.hdx === 'pyc' ? 'pyc' : 'xn'; go('hieu-dung'); } });
@@ -241,7 +241,7 @@ window.addEventListener('hashchange', () => { const t = location.hash.slice(1); 
 
 let sample = null, downloads = null;
 let simCleanup = null;
-const render = () => { const v = $('#view'); if (!KB) return; if (simCleanup) { try { simCleanup(); } catch (e) {} simCleanup = null; } ({ 'hom-nay': vToday, 'soi-nhan': vLabel, 'tu': vCabinet, 'xet-nghiem': vLabs, 'lich': vSchedule, 'ho-so': vProfile, 'tra-cuu': vSearch, 'thu-vien': vLibrary, 'mo-phong': vSim, 'ket-noi': vSettings, 'gioi-thieu': vAbout, 'hieu-dung': vHieuDung, 'huong-dan': vGuide, 'chan-dung': vPortrait, 'giao-duc': vEducation, 'phuong-trinh': vEquations, 'ban-do': vMatrix })[tab](v); };
+const render = () => { const v = $('#view'); if (!KB) return; if (simCleanup) { try { simCleanup(); } catch (e) {} simCleanup = null; } ({ 'hom-nay': vToday, 'soi-nhan': vLabel, 'mua-gi': vBuy, 'tu': vCabinet, 'xet-nghiem': vLabs, 'lich': vSchedule, 'ho-so': vProfile, 'tra-cuu': vSearch, 'thu-vien': vLibrary, 'mo-phong': vSim, 'ket-noi': vSettings, 'gioi-thieu': vAbout, 'hieu-dung': vHieuDung, 'huong-dan': vGuide, 'chan-dung': vPortrait, 'giao-duc': vEducation, 'phuong-trinh': vEquations, 'ban-do': vMatrix })[tab](v); };
 
 /* ================= HÔM NAY ================= */
 const vToday = v => {
@@ -407,7 +407,7 @@ let draft = null;
 const vLabel = v => {
   v.innerHTML = `
   <h1>Soi nhãn lọ vi chất</h1>
-  <p class="lede">Dán chữ trên mặt sau của lọ (bảng Supplement Facts và Other ingredients), hoặc chụp ảnh nhãn để AI đọc. Ứng dụng chấm theo 7 điểm soi nhãn của chương trình (0122, 0141), dò phụ gia nên cân nhắc và so với mức trần y văn. Bên dưới là <a href="#cam-nang-soi-nhan" data-snj="sn-buoc">Cẩm nang soi nhãn</a>: các bước kiểm tra, tiêu chí, từng vi chất, phụ gia, máy tính omega-3 và thứ tự mua theo ngân sách.</p>
+  <p class="lede">Dán chữ trên mặt sau của lọ (bảng Supplement Facts và Other ingredients), hoặc chụp ảnh nhãn để AI đọc. Ứng dụng chấm theo 7 điểm soi nhãn của chương trình (0122, 0141), dò phụ gia nên cân nhắc và so với mức trần y văn. Bên dưới là <a href="#cam-nang-soi-nhan" data-snj="sn-buoc">Cẩm nang soi nhãn</a>: các bước kiểm tra, tiêu chí, từng vi chất, phụ gia, máy tính omega-3. Thứ tự mua theo ngân sách ở tab <a href="#mua-gi" data-t="mua-gi">Mua gì trước</a>.</p>
   <div class="grid2">
    <div class="card">
      <label for="lbtxt">Chữ trên nhãn</label>
@@ -574,7 +574,7 @@ const snGuide = box => {
   box.innerHTML = `
   <h2 id="cam-nang-soi-nhan" style="margin-top:28px">Cẩm nang soi nhãn: kiểm tra, tìm hiểu và đánh giá</h2>
   <p class="note">Tổng hợp theo quan điểm Bs. Trần Văn Phúc trên chương trình (chủ yếu các số 122, 141, 139, 142, 91), có ghi chú đối chiếu y văn. Chỉ để tham khảo, không thay lời khuyên của bác sĩ điều trị; người có bệnh nền, đang dùng thuốc, mang thai hãy hỏi bác sĩ trước khi dùng. Bấm ▶ để nghe đúng đoạn bác sĩ nói.</p>
-  <div class="chips sntoc">${[['sn-buoc', '1. Các bước kiểm tra'], ['sn-tieuchi', '2. Tiêu chí đánh giá'], ['sn-tim', '3. Tìm hiểu về hãng'], ['sn-vichat', '4. Từng vi chất, dạng hoạt chất'], ['sn-phugia', '5. Phụ gia nên tránh'], ['sn-omega', '6. Tính % omega-3'], ['sn-nguyento', '7. Đổi hợp chất ra nguyên tố'], ['sn-ngansach', '8. Ưu tiên theo ngân sách']].map(([id, t]) => `<a class="chip sm" href="#${id}" data-snj="${id}">${t}</a>`).join('')}</div>
+  <div class="chips sntoc">${[['sn-buoc', '1. Các bước kiểm tra'], ['sn-tieuchi', '2. Tiêu chí đánh giá'], ['sn-tim', '3. Tìm hiểu về hãng'], ['sn-vichat', '4. Từng vi chất, dạng hoạt chất'], ['sn-phugia', '5. Phụ gia nên tránh'], ['sn-omega', '6. Tính % omega-3'], ['sn-nguyento', '7. Đổi hợp chất ra nguyên tố']].map(([id, t]) => `<a class="chip sm" href="#${id}" data-snj="${id}">${t}</a>`).join('')}</div>
 
   <details id="sn-buoc" open><summary>1. Chín bước kiểm tra một lọ vi chất</summary>
    <ol class="snsteps">${SN_STEPS.map(([h, d, s]) => `<li><b>${esc(h)}</b><p class="note">${esc(d)}</p>${SN_SRC(s)}</li>`).join('')}</ol>
@@ -647,12 +647,7 @@ Nếu không tìm được thông tin, hãy nói rõ là không tìm được, k
    ${SN_SRC(['0141-TO01', '0122-TO01'])}
   </details>
 
-  <details id="sn-ngansach" open><summary>8. Mua gì trước khi tài chính hạn chế, mở rộng ra sao</summary>
-   <p class="note">Kéo thanh để chọn mức ngân sách; danh sách cộng dồn từ trên xuống (riêng mức 1 là lựa chọn khi chỉ mua được một lọ; từ mức 2 trở đi nhóm B vào ở mức 3). Thứ tự “mua gì trước” (0141) khác với thứ tự “nâng hạng chất lượng” (0122): mức 5 nói về việc đổi sang hàng tốt hơn.</p>
-   <label for="bg-r">Mức ngân sách: <b id="bg-l"></b></label><input type="range" id="bg-r" min="0" max="6" value="2" style="width:100%">
-   <div id="bg-out"></div>
-   <div class="corr"><b>Đối chiếu:</b> người ăn uống đủ chất, khoẻ mạnh có thể không cần bổ sung nhiều. Nên xét nghiệm trước khi bổ sung sắt, vitamin D liều cao. Thứ tự trên là quan điểm của chương trình, không phải khuyến cáo của hội chuyên môn.</div>
-  </details>`;
+  <div class="alert g" style="margin-top:16px"><b>Mua gì trước, nâng hạng ra sao?</b> Thứ tự mua theo ngân sách, gợi ý theo tủ của bạn và cách đọc dạng đồng phân khi mua đã chuyển sang tab riêng. <button class="btn sm" data-t="mua-gi">Mở tab Mua gì trước</button></div>`;
 
   // nhảy tới mục
   box.querySelectorAll('[data-snj]').forEach(a => a.onclick = e => { e.preventDefault(); const d = box.querySelector('#' + a.dataset.snj); if (d) { d.open = true; d.scrollIntoView({ behavior: 'smooth', block: 'start' }); } });
@@ -703,10 +698,54 @@ Nếu không tìm được thông tin, hãy nói rõ là không tìm được, k
   // nguyên tố
   const elCalc = () => { const e = SN_ELEM[+$('#el-f', box).value], mg = num('#el-mg') || 0, n = num('#el-n') || 1, per = mg * e[2] / 100; $('#el-res', box).innerHTML = `≈ <b>${fmtVN(per, 0)} mg ${e[1]}</b> mỗi viên · <b>${fmtVN(per * n, 0)} mg</b>/ngày`; };
   ['#el-f', '#el-mg', '#el-n'].forEach(id => $(id, box).oninput = elCalc); elCalc();
-  // ngân sách
-  const bg = () => { const lv = +$('#bg-r', box).value; $('#bg-l', box).textContent = SN_BUDGET[lv].h;
-    $('#bg-out', box).innerHTML = SN_BUDGET.filter(b => b.n <= lv && (lv === 1 || b.n !== 1)).map(b => `<div class="snbud ${b.n === lv ? 'cur' : ''}"><span class="rn">${b.n}</span><div><b>${esc(b.h)}</b><ul class="snlist">${b.items.map(t => `<li>${esc(t)}</li>`).join('')}</ul><p class="note">${esc(b.why)}</p>${SN_SRC(b.src)}</div></div>`).join(''); };
-  $('#bg-r', box).oninput = bg; bg();
+};
+
+/* ================= MUA GÌ TRƯỚC (tách khỏi Soi nhãn, bản 17) ================= */
+const BUY_ISO = [
+  ['Vitamin E', 'Ưu tiên "d-alpha-tocopherol" (dạng tự nhiên, RRR). "dl-alpha-tocopherol" là dạng tổng hợp (all-rac), chỉ một phần tám dạng trong đó giống dạng tự nhiên nên cần lượng nhiều hơn cho cùng tác dụng. Không có dạng nào "độc" ở mức thường dùng.', ['0144-TD02']],
+  ['Vitamin C', '"L-ascorbic acid" chính là vitamin C cơ thể dùng. Chữ L ở đây là cấu hình phân tử, không có nghĩa là "kém" hay "quay trái".', ['0144-TD02']],
+  ['Folat (B9)', '"L-methylfolate", "(6S)-5-MTHF" hay "L-5-MTHF" là dạng hoạt động; "folic acid" là dạng tổng hợp phải chuyển hoá. Cả hai đều dùng được; người có biến thể MTHFR hay được khuyên dạng hoạt động.', ['0144-TD02']],
+  ['Vitamin B5', '"D-pantothenat" (calci D-pantothenat) là dạng có tác dụng; "DL-panthenol" là hỗn hợp, chỉ nửa có tác dụng.', ['0144-TD02']],
+  ['Thuốc', 'Một số thuốc là một đồng phân tinh khiết (ví dụ esomeprazol, levocetirizin, levodopa). Đổi giữa dạng hỗn hợp và dạng tinh khiết là việc của bác sĩ, dược sĩ; không tự đổi. Bài học thalidomide cho thấy vì sao ngành dược chuyển dần sang một đồng phân.', ['0144-LS04']]
+];
+const vBuy = v => {
+  const p = P(), buy = buyHints(p), pl = plan(p);
+  v.innerHTML = `
+  <h1>Mua gì trước</h1>
+  <p class="lede">Ba câu hỏi trước khi mua một lọ vi chất: tủ nhà mình đang thiếu nhóm nào, ngân sách cho phép tới đâu, và mua dạng nào cho đúng. Thứ tự dưới đây là quan điểm của chương trình (chủ yếu các số 122, 139, 141, 144), có đối chiếu y văn; chỉ để tham khảo, không thay lời khuyên của bác sĩ điều trị.</p>
+  <div class="chips sntoc">${[['mg-tu', '1. Tủ của bạn còn thiếu'], ['mg-ngansach', '2. Theo ngân sách'], ['mg-dongphan', '3. Đọc đúng dạng khi mua'], ['mg-hang', '4. Chọn hãng, nơi mua']].map(([id, t]) => `<a class="chip sm" href="#${id}" data-mgj="${id}">${t}</a>`).join('')}</div>
+
+  <section id="mg-tu" class="card" style="margin-top:14px"><h2 style="margin-top:0">1. Tủ của ${esc(p.name)} còn thiếu nhóm nào</h2>
+   <div class="kpis">${Object.entries(GROUPS7).map(([g, n]) => { const has = Object.keys(pl.sup).some(k => NUT[k].group === +g); return `<div class="kpi"><b class="${has ? 'ok' : 'note'}">${has ? '✓' : '○'}</b><span>${esc(n)}</span></div>`; }).join('')}</div>
+   ${buy.length ? `<p class="note">Theo thứ tự ưu tiên của chương trình: tam giác vàng magie – canxi – D3 trước, rồi nhóm B, C, kẽm, omega-3 (0122, 0141).</p>${buy.map((x, n) => `<p style="margin:8px 0"><b>${n + 1}. ${esc(x.n)}</b><br><span class="note">${esc(x.tip)}</span></p>`).join('')}` : '<div class="alert g">Tủ đã đủ bảy nhóm nền. Bước tiếp theo là nâng chất lượng (mức 5 ở mục 2), không phải mua thêm.</div>'}
+   <div class="row" style="margin-top:8px"><button class="btn ghost sm" data-t="tu">Mở Tủ vi chất</button><button class="btn ghost sm" data-t="soi-nhan">Soi nhãn trước khi mua</button></div>
+   ${/levodopa|warfarin/i.test(p.meds || '') || (S.labs[p.id] || []).some(l => l.k === 'egfr' && l.v < 60) ? '<div class="alert r"><b>Cần bác sĩ duyệt trước khi mua thêm:</b> đang dùng thuốc hoặc có chỉ số thận thuộc nhóm rủi ro cao.</div>' : ''}
+  </section>
+
+  <section id="mg-ngansach" class="card" style="margin-top:14px"><h2 style="margin-top:0">2. Mua gì trước khi tài chính hạn chế, mở rộng ra sao</h2>
+   <p class="note">Kéo thanh để chọn mức ngân sách; danh sách cộng dồn từ trên xuống (riêng mức 1 là lựa chọn khi chỉ mua được một lọ; từ mức 2 trở đi nhóm B vào ở mức 3). Thứ tự “mua gì trước” (0141) khác với thứ tự “nâng hạng chất lượng” (0122): mức 5 nói về việc đổi sang hàng tốt hơn.</p>
+   <label for="bg-r">Mức ngân sách: <b id="bg-l"></b></label><input type="range" id="bg-r" min="0" max="6" value="2" style="width:100%">
+   <div id="bg-out"></div>
+   <div class="corr"><b>Đối chiếu:</b> người ăn uống đủ chất, khoẻ mạnh có thể không cần bổ sung nhiều. Nên xét nghiệm trước khi bổ sung sắt, vitamin D liều cao. Thứ tự trên là quan điểm của chương trình, không phải khuyến cáo của hội chuyên môn.</div>
+  </section>
+
+  <section id="mg-dongphan" class="card" style="margin-top:14px"><h2 style="margin-top:0">3. Đọc đúng dạng khi mua: “quay trái hay quay phải” (số 144)</h2>
+   <p class="note">Nhiều phân tử có hai dạng như hai bàn tay (đồng phân quang học). Cơ thể là hệ “ổ khoá – chìa khoá” nên thường chỉ nhận đúng một dạng. Lưu ý quan trọng: chữ <b>D/L</b> (hay R/S) trên nhãn là ký hiệu <b>cấu hình</b> phân tử, <b>không</b> phải chiều quay ánh sáng (+)/(−); đừng né một sản phẩm chỉ vì thấy chữ “L”.</p>
+   <ul class="snlist">${BUY_ISO.map(([h, d, src]) => `<li><b>${esc(h)}:</b> ${esc(d)}${SN_SRC(src)}</li>`).join('')}</ul>
+   <div class="row"><button class="btn sm" data-sim="thutinh">Mô phỏng: hai bàn tay phân tử</button></div>
+   <div class="corr"><b>Đối chiếu:</b> trên sóng có chỗ dùng lẫn D/L với chiều quay (+)/(−) (Góp ý số 144). Phần trên viết theo danh pháp IUPAC và NIH ODS (vitamin E, folat).</div>
+  </section>
+
+  <section id="mg-hang" class="card" style="margin-top:14px"><h2 style="margin-top:0">4. Chọn hãng, nơi mua</h2>
+   <p class="note">Ba nhóm hãng (cao cấp tự sản xuất, thương mại thuê gia công, “logistics” dán nhãn), ba câu hỏi gửi trợ lý AI, chín bước kiểm tra một lọ và máy tính % omega-3 nằm ở tab Soi nhãn lọ.</p>
+   <div class="row"><button class="btn ghost sm" data-snt="sn-tim">Ba nhóm hãng, ba câu hỏi</button><button class="btn ghost sm" data-snt="sn-buoc">Chín bước kiểm tra</button><button class="btn ghost sm" data-snt="sn-omega">Tính % omega-3</button></div>
+  </section>`;
+  const bg = () => { const lv = +$('#bg-r', v).value; $('#bg-l', v).textContent = SN_BUDGET[lv].h;
+    $('#bg-out', v).innerHTML = SN_BUDGET.filter(b => b.n <= lv && (lv === 1 || b.n !== 1)).map(b => `<div class="snbud ${b.n === lv ? 'cur' : ''}"><span class="rn">${b.n}</span><div><b>${esc(b.h)}</b><ul class="snlist">${b.items.map(t => `<li>${esc(t)}</li>`).join('')}</ul><p class="note">${esc(b.why)}</p>${SN_SRC(b.src)}</div></div>`).join(''); };
+  $('#bg-r', v).oninput = bg; bg();
+  v.querySelectorAll('[data-mgj]').forEach(a => a.onclick = e => { e.preventDefault(); const d = v.querySelector('#' + a.dataset.mgj); if (d) d.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
+  v.querySelectorAll('[data-sim]').forEach(b => b.onclick = () => openSim(b.dataset.sim));
+  v.querySelectorAll('[data-snt]').forEach(b => b.onclick = () => { const id = b.dataset.snt; go('soi-nhan'); setTimeout(() => { const d = document.getElementById(id); if (d) { d.open = true; d.scrollIntoView({ behavior: 'smooth', block: 'start' }); } }, 60); });
 };
 
 /* ================= TỦ VI CHẤT ================= */
@@ -869,13 +908,13 @@ const vLibrary = async v => {
   v.innerHTML = '<h1>Thư viện</h1><p class="loading">Đang mở thư viện…</p>';
   let ix; try { ix = await libIndex(); } catch (e) { v.innerHTML = '<h1>Thư viện</h1><div class="alert r">Chưa mở được thư viện: ' + esc(e.message) + '</div>'; return; }
   const V = libView, cats = [...new Set(ix.ex.filter(x => x.k === 'cd').map(x => x.cat))];
-  const modes = [['so', 'Theo số phát sóng'], ['cd', 'Chuyên đề'], ['kg', 'Phản hồi khán giả'], ['mh', 'Minh hoạ – mô phỏng'], ['hs', 'Hồ sơ ẩn danh'], ['th', 'Tổng hợp'], ['tk', 'Thống kê phát sóng']].concat(PUBLIC ? [] : [['sl', 'Chỗ chưa rõ [?]']]);
+  const modes = [['so', 'Theo số phát sóng'], ['cd', 'Chuyên đề'], ['kg', 'Phản hồi khán giả'], ['mh', 'Minh hoạ – mô phỏng'], ['hs', 'Hồ sơ ẩn danh'], ].concat(PUBLIC ? [] : [['th', 'Tổng hợp']]).concat([['tk', 'Thống kê phát sóng']]).concat(PUBLIC ? [] : [['sl', 'Chỗ chưa rõ [?]']]);
   if (V.ep || V.code) return libReader(v, ix);
   const q = norm(V.q);
   let list = '';
   if (V.mode === 'so') {
     const eps = KB.episodes.filter(e => !q || e._n.includes(q) || e.id.includes(q)).slice().reverse();
-    list = `<div class="eplist">${eps.map(e => { const s = ix.eps[e.id] || {}; return `<button class="epi" data-open="${esc(e.id)}"><span class="code">${esc(e.id)}</span><span><b>${esc(e.title)}</b><span class="note">${esc(new Date(e.airDate + 'T00:00').toLocaleDateString('vi-VN'))} · ${PUBLIC ? 'Cẩm nang · Cấu trúc số' : 'Đối thoại · Cẩm nang · Góp ý'} · ${s.ex || 0} trích đoạn${s.hs ? ' · ' + s.hs + ' hồ sơ' : ''}</span></span></button>`; }).join('')}</div>`;
+    list = `<div class="eplist">${eps.map(e => { const s = ix.eps[e.id] || {}; return `<button class="epi" data-open="${esc(e.id)}"><span class="code">${esc(e.id)}</span><span><b>${esc(e.title)}</b><span class="note">${esc(new Date(e.airDate + 'T00:00').toLocaleDateString('vi-VN'))} · ${PUBLIC ? 'Đối thoại (chép lời)' : 'Đối thoại · Cẩm nang · Góp ý'} · ${s.ex || 0} trích đoạn${s.hs ? ' · ' + s.hs + ' hồ sơ' : ''}</span></span></button>`; }).join('')}</div>`;
   } else if (V.mode === 'tk') { list = durChart();
   } else if (V.mode === 'sl') { list = '<div id="ucbox"></div>';
   } else if (V.mode === 'th') {
@@ -887,7 +926,7 @@ const vLibrary = async v => {
       `<p class="note">${items.length} bài</p><div class="eplist">${items.slice(0, 300).map(x => { const sm = simFor(x.c); return `<button class="epi" data-code="${esc(x.c)}"><span class="code">${esc(x.c)}</span><span><b>${esc(x.t)}</b><span class="note">${esc(CATVN[x.cat] || x.cat)}${x.moc ? ' · ' + esc(x.moc) : ''}${sm ? ` · <span class="simtag">Mô phỏng ${esc(sm.dim)}</span>` : ''}</span></span></button>`; }).join('')}</div>${items.length > 300 ? '<p class="note">Gõ từ khoá để thu hẹp.</p>' : ''}`;
   }
   v.innerHTML = `<h1>Thư viện</h1>
-   <p class="lede">${PUBLIC ? `Tra cứu nhanh ${KB.episodes.length} số phát sóng: Cẩm nang một trang, cấu trúc từng số và ${ix.ex.length.toLocaleString('vi-VN')} trích đoạn theo chủ đề. Bản công khai không chép lời bác sĩ; mỗi mục có nút ▶ mở đúng giây trên YouTube để bạn nghe trực tiếp.` : `Đọc thay vì nghe: ${KB.episodes.length} bản Đối thoại, ${KB.episodes.length} Cẩm nang, ${KB.episodes.length} Góp ý biên tập và ${ix.ex.length.toLocaleString('vi-VN')} bài trích đoạn (chuyên đề, phản hồi khán giả, minh hoạ, hồ sơ ẩn danh). Mỗi chương, mỗi đoạn có nút ▶ mở đúng giây trên YouTube.`}</p>
+   <p class="lede">${PUBLIC ? `Vừa nghe vừa đọc: bản chép lời ${KB.episodes.length} số phát sóng (đã biên tập chỉ mục, chia chương theo mốc) và ${ix.ex.length.toLocaleString('vi-VN')} trích đoạn theo chủ đề. Mỗi chương, mỗi đoạn có nút ▶ mở đúng giây trên YouTube; khi không xem được video vẫn có lời để đọc và ghi chép. Cẩm nang do người biên soạn viết lại nằm ở mục <a href="../cam-nang/">Cẩm nang</a> của trang Gieo Mầm Sức Khỏe.` : `Đọc thay vì nghe: ${KB.episodes.length} bản Đối thoại, ${KB.episodes.length} Cẩm nang, ${KB.episodes.length} Góp ý biên tập và ${ix.ex.length.toLocaleString('vi-VN')} bài trích đoạn (chuyên đề, phản hồi khán giả, minh hoạ, hồ sơ ẩn danh). Mỗi chương, mỗi đoạn có nút ▶ mở đúng giây trên YouTube.`}</p>
    <div class="chips">${modes.map(([k, n]) => `<button class="chip ${V.mode === k ? 'on' : ''}" data-mode="${k}">${n}</button>`).join('')}</div>
    ${!['th', 'tk', 'sl'].includes(V.mode) ? `<div class="sbox" style="margin:8px 0 12px"><input id="lq" placeholder="Lọc theo tên, mã số, từ khoá" value="${esc(V.q)}" aria-label="Lọc"></div>` : ''}
    ${list}`;
@@ -912,19 +951,20 @@ const libReader = async (v, ix) => {
   }
   const e = EPI[V.ep]; v.innerHTML = '<p class="loading">Đang mở số ' + esc(V.ep) + '…</p>';
   let b; try { b = await libEp(V.ep); } catch (err) { v.innerHTML = '<div class="alert r">Chưa mở được: ' + esc(err.message) + '</div>'; return; }
-  const docs = PUBLIC ? [['dt', 'Cấu trúc số'], ['cn', 'Cẩm nang'], ['ex', 'Trích đoạn (' + b.ex.length + ')']].concat(b.hs.length ? [['hs', 'Hồ sơ ẩn danh (' + b.hs.length + ')']] : []) : [['dt', 'Đối thoại'], ['cn', 'Cẩm nang'], ['gy', 'Góp ý biên tập'], ['ex', 'Trích đoạn (' + b.ex.length + ')']].concat(b.hs.length ? [['hs', 'Hồ sơ ẩn danh (' + b.hs.length + ')']] : []);
+  const docs = PUBLIC ? [['dt', 'Đối thoại (chép lời)'], ['ex', 'Trích đoạn (' + b.ex.length + ')']].concat(b.hs.length ? [['hs', 'Hồ sơ ẩn danh (' + b.hs.length + ')']] : []) : [['dt', 'Đối thoại'], ['cn', 'Cẩm nang'], ['gy', 'Góp ý biên tập'], ['ex', 'Trích đoạn (' + b.ex.length + ')']].concat(b.hs.length ? [['hs', 'Hồ sơ ẩn danh (' + b.hs.length + ')']] : []);
   const clipOf = c => CLIPS.find(x => x.c === c);
   let body = '';
   if (V.doc === 'ex' || V.doc === 'hs') {
     const arr = V.doc === 'ex' ? b.ex : b.hs; const cur = arr.find(x => x.c === V.code) || null;
     body = `<div class="reader"><nav class="toc">${arr.map(x => `<a href="#" data-c="${esc(x.c)}" class="${cur && cur.c === x.c ? 'on' : ''}"><b>${esc(x.c.slice(5))}</b> ${esc(x.t)}<span class="note"> · ${esc(KIND[x.k] || '')}</span></a>`).join('')}</nav><article class="md" id="art">${cur ? `<p class="note">${esc(KIND[cur.k])} · ${esc(CATVN[cur.cat] || cur.cat)}${cur.moc ? ' · ' + esc(cur.moc) : ''}</p>${clipOf(cur.c) && /^https:\/\//.test(clipOf(cur.c).u) ? `<p><a class="play" href="${esc(clipOf(cur.c).u)}" target="_blank" rel="noopener">▶ Nghe đoạn này</a></p>` : ''}${simFor(cur.c) ? `<p><button class="btn sm" data-sim="${esc(simFor(cur.c).id)}">Mở mô phỏng tương tác ${esc(simFor(cur.c).dim)}: ${esc(simFor(cur.c).title)}</button></p>` : ''}${mdHTML(cur.md, V.ep)}` : '<p class="note">Chọn một bài ở cột bên.</p>'}</article></div>`;
   } else {
-    body = `<div class="reader"><nav class="toc" id="toc"></nav><article class="md" id="art">${b[V.doc] ? mdHTML(V.doc === 'dt' ? applyFixes(V.ep, 'dt', b.dt) : b[V.doc], V.ep) : '<p class="note">Số này chưa có bản này.</p>'}</article></div>`;
+    body = `<div class="reader"><nav class="toc" id="toc"></nav><article class="md" id="art">${b[V.doc] ? mdHTML(V.doc === 'dt' ? applyFixes(V.ep, 'dt', b.dt) : V.doc === 'cn' ? cnNoCafe(b.cn) : b[V.doc], V.ep) : '<p class="note">Số này chưa có bản này.</p>'}</article></div>`;
   }
   v.innerHTML = `<button class="btn ghost sm" id="back">← Thư viện</button>
    <h1 style="margin-top:10px">Số ${esc(V.ep)} · ${esc(e ? e.title : '')}</h1>
    <p class="lede">${e ? esc(new Date(e.airDate + 'T00:00').toLocaleDateString('vi-VN')) : ''} ${VIDS[V.ep] && /^https:\/\//.test(VIDS[V.ep].u) ? `· <a class="play" href="${esc(VIDS[V.ep].u)}" target="_blank" rel="noopener">▶ Cả số trên YouTube</a>` : ''}</p>
-   <div class="chips">${docs.map(([k, n]) => `<button class="chip ${V.doc === k ? 'on' : ''}" data-doc="${k}">${n}</button>`).join('')}</div>
+   <div class="chips">${docs.map(([k, n]) => `<button class="chip ${V.doc === k ? 'on' : ''}" data-doc="${k}">${n}</button>`).join('')}${PUBLIC ? `<a class="chip" href="../cam-nang/#so-${esc(V.ep)}">Cẩm nang số này ↗</a>` : ''}</div>
+   ${PUBLIC && V.doc === 'dt' ? '<div class="alert g">Bản chép lời chương trình, đã biên tập chỉ mục (bỏ từ đệm, chia chương theo mốc, không sửa ý). Tên khán giả viết tắt; liều thuốc, vi chất cụ thể và chi tiết nhận dạng đã được lược. Nghe bản gốc bằng nút ▶ ở từng chương.</div>' : ''}
    ${V.doc === 'gy' ? '<div class="alert o">Góp ý là phần đối chiếu y văn của người biên tập, không phải lời Bs. Phúc.</div>' : ''}
    ${body}`;
   $('#back').onclick = () => { V.ep = null; V.code = null; vLibrary(v); };
@@ -943,11 +983,11 @@ const buildToc = () => {
 
 /* ================= PHÒNG MÔ PHỎNG ================= */
 const SIMS = () => window.HK_SIMS || [];
-const SIMSHORT = { thalas: 'Di truyền thalassemia', soi: 'Sỏi canxi oxalat', mengan: 'Bốn men gan', b12: 'Bốn khâu B12', mgnt: 'Magie nguyên tố', khungan: 'Đồng hồ khung ăn', capdo: 'Năm cấp độ bệnh', goctudo: 'Ba tuyến chống gốc tự do', pellagra: 'Thiếu B3, pellagra', than: 'Thận giữ nước', vitd: 'Vitamin D', canxi: 'Canxi máu', insulin: 'Đường và insulin', tithe: 'Ti thể', tim: 'Tim, điện tâm đồ', mg: 'Magie, kênh ion', lipo: 'Lipoprotein', sot: 'Cơn sốt', sat: 'Bộ tứ sắt', lectin: 'Lectin trong đậu', uric: 'Axit uric, gút', gl: 'GI và GL', diadem: 'Đĩa đệm', goi: 'Khớp gối', nhiptim: 'Nhịp tim khi tập', cortisol: 'Cortisol 24 giờ', thamchieu: 'Khoảng tham chiếu', phu: 'Albumin và phù', daday: 'pH tiêu hoá', nuoc: 'Hai cốc nước', hap: 'Bình nén khí, huyết áp', domo: 'Mỡ đi đâu', lactose: 'Lactose, lactase', tho: 'Hơi thở, nhân xanh', bacua: 'Ba cửa kẽm, đồng, sắt', trung: 'Trứng mới, trứng cũ' };
+const SIMSHORT = { thutinh: 'Thủ tính, phân cực', phanhoi: 'Phản hồi dương', bangquang: 'Đau bàng quang', lanhtay: 'Lạnh tay chân', thalas: 'Di truyền thalassemia', soi: 'Sỏi canxi oxalat', mengan: 'Bốn men gan', b12: 'Bốn khâu B12', mgnt: 'Magie nguyên tố', khungan: 'Đồng hồ khung ăn', capdo: 'Năm cấp độ bệnh', goctudo: 'Ba tuyến chống gốc tự do', pellagra: 'Thiếu B3, pellagra', than: 'Thận giữ nước', vitd: 'Vitamin D', canxi: 'Canxi máu', insulin: 'Đường và insulin', tithe: 'Ti thể', tim: 'Tim, điện tâm đồ', mg: 'Magie, kênh ion', lipo: 'Lipoprotein', sot: 'Cơn sốt', sat: 'Bộ tứ sắt', lectin: 'Lectin trong đậu', uric: 'Axit uric, gút', gl: 'GI và GL', diadem: 'Đĩa đệm', goi: 'Khớp gối', nhiptim: 'Nhịp tim khi tập', cortisol: 'Cortisol 24 giờ', thamchieu: 'Khoảng tham chiếu', phu: 'Albumin và phù', daday: 'pH tiêu hoá', nuoc: 'Hai cốc nước', hap: 'Bình nén khí, huyết áp', domo: 'Mỡ đi đâu', lactose: 'Lactose, lactase', tho: 'Hơi thở, nhân xanh', bacua: 'Ba cửa kẽm, đồng, sắt', trung: 'Trứng mới, trứng cũ' };
 const simFor = code => SIMS().find(s => s.codes.includes(code));
 let simView = { id: window.__simDeep || null };
 const openSim = id => { simView.id = id; if (tab !== 'mo-phong') go('mo-phong'); else render(); window.scrollTo(0, 0); };
-const SIMICON = { thalas: 'M14 10a4 4 0 1 0 .1 0M34 10a4 4 0 1 0 .1 0M8 24h32M24 24v8M12 32h24v12H12zM24 32v12', soi: 'M16 6c-8 4-10 20-2 30 6 6 16 4 18-4M30 20l4 4-4 4-4-4z', mengan: 'M10 16l14-8 14 8v16l-14 8-14-8zM24 20a4 4 0 1 0 .1 0M38 18h6M38 30h6', b12: 'M6 24h8M18 24h8M30 24h8M14 20v8M26 20v8M38 20v8M42 24h2', mgnt: 'M10 18h28v12H10zM10 18h8v12M8 38h32M8 38l4-4M40 38l-4-4', khungan: 'M24 6a18 18 0 1 0 .1 0M24 14v10l7 5', capdo: 'M8 40h32M12 32h24M16 24h16M20 16h8M24 6v6', goctudo: 'M10 24a3 3 0 1 0 .1 0M18 14a3 3 0 1 0 .1 0M18 34a3 3 0 1 0 .1 0M28 8v32M34 8v32M40 8v32', pellagra: 'M10 14h10v10H10zM28 14h10v10H28zM19 30h10v10H19zM15 24l6 6M33 24l-6 6', trung: 'M24 6c-8 0-14 12-14 22a14 14 0 0 0 28 0C38 18 32 6 24 6M16 30h16', nuoc: 'M10 10h12l-2 28h-8zM28 10h12l-2 28h-8M12 20h8M30 26h8', hap: 'M8 34h8l4-16 6 22 4-14h10M30 12a6 6 0 1 0 0.1 0', domo: 'M24 8a5 5 0 1 0 0.1 0M18 18h12l2 14H16zM34 10c4 0 6-3 6-6M38 16c3 0 5-2 5-4', lactose: 'M16 8h16v6l4 6v20H12V20l4-6zM12 26h24', tho: 'M16 12c-6 4-8 14-6 24h10V14M32 12c6 4 8 14 6 24H28V14M24 6v14', bacua: 'M6 14h36M12 14v6M24 14v6M36 14v6M8 22h32v16H8z', sot: 'M20 8a4 4 0 0 1 8 0v20a8 8 0 1 1-8 0zM24 18v14', sat: 'M8 30h28l4-8H12zM14 30a3 3 0 1 0 0 6a3 3 0 1 0 0-6M32 30a3 3 0 1 0 0 6a3 3 0 1 0 0-6M16 22v-6h8v6', lectin: 'M12 22c0-8 6-12 12-12s12 4 12 12-6 14-12 14-12-6-12-14M20 20c2 2 6 2 8 0', uric: 'M8 34c6-4 10-14 16-14s10 10 16 14M14 14l2 4M24 8v6M34 14l-2 4', gl: 'M6 38c8 0 8-26 16-26s8 26 20 26M6 38h36', diadem: 'M24 6v36M16 12h16M14 20h20M16 28h16M18 36h12', goi: 'M18 6v16l-4 4v16M30 6v16l4 4v16M14 24h20', nhiptim: 'M6 26h8l4-10 6 20 4-12 3 2h11', cortisol: 'M6 34c4-20 8-24 12-24s10 16 24 20M6 38h36', thamchieu: 'M6 36c8 0 10-26 18-26s10 26 18 26M16 36v-8M32 36v-8', phu: 'M6 18h36M6 28h36M14 30v6M24 30v8M34 30v6', daday: 'M16 8c0 8-6 10-6 18a12 12 0 0 0 24 0c0-6-4-6-4-12', than: 'M8 30c0-12 8-20 14-20s8 6 6 12-6 8-6 14 4 10 10 10', vitd: 'M24 6v6M24 36v6M6 24h6M36 24h6M11 11l4 4M33 33l4 4M11 37l4-4M33 15l4-4M24 16a8 8 0 1 0 0 16a8 8 0 1 0 0-16', canxi: 'M12 10c4 0 4 6 8 6h8c4 0 4-6 8-6s4 8 0 10c4 2 4 10 0 10s-4-6-8-6h-8c-4 0-4 6-8 6s-4-8 0-10c-4-2-4-10 0-10', insulin: 'M6 34c6 0 8-20 14-20s8 14 12 14 6-8 10-8', tithe: 'M6 24c0-8 8-14 18-14s18 6 18 14-8 14-18 14S6 32 6 24M12 24c2-4 4 4 6 0s4 4 6 0 4 4 6 0 4 4 6 0', tim: 'M24 40S8 30 8 18a8 8 0 0 1 16-2a8 8 0 0 1 16 2c0 12-16 22-16 22M10 24h8l3-6 4 12 3-6h10', mg: 'M24 8a16 16 0 1 0 0 32a16 16 0 1 0 0-32M24 8v6M40 24h-6M24 40v-6M8 24h6', lipo: 'M14 24a6 6 0 1 0 0.1 0M30 20a9 9 0 1 0 0.1 0M40 34a3 3 0 1 0 0.1 0' };
+const SIMICON = { thutinh: 'M24 6v36M14 12l-6 14 8 8M14 12l2 22M34 12l6 14-8 8M34 12l-2 22', phanhoi: 'M6 24c8-16 28-16 36 0M6 24c8 16 28 16 36 0M6 24a3 3 0 1 0 .1 0M42 24a3 3 0 1 0 .1 0', bangquang: 'M6 12h36M6 18h36M6 26h36M14 26l2 16M30 26l-2 16M22 32a3 3 0 1 0 .1 0', lanhtay: 'M10 40V22a3 3 0 0 1 6 0v-8a3 3 0 0 1 6 0v8a3 3 0 0 1 6 0v18M36 8v18a4 4 0 1 0 4 0V8', thalas: 'M14 10a4 4 0 1 0 .1 0M34 10a4 4 0 1 0 .1 0M8 24h32M24 24v8M12 32h24v12H12zM24 32v12', soi: 'M16 6c-8 4-10 20-2 30 6 6 16 4 18-4M30 20l4 4-4 4-4-4z', mengan: 'M10 16l14-8 14 8v16l-14 8-14-8zM24 20a4 4 0 1 0 .1 0M38 18h6M38 30h6', b12: 'M6 24h8M18 24h8M30 24h8M14 20v8M26 20v8M38 20v8M42 24h2', mgnt: 'M10 18h28v12H10zM10 18h8v12M8 38h32M8 38l4-4M40 38l-4-4', khungan: 'M24 6a18 18 0 1 0 .1 0M24 14v10l7 5', capdo: 'M8 40h32M12 32h24M16 24h16M20 16h8M24 6v6', goctudo: 'M10 24a3 3 0 1 0 .1 0M18 14a3 3 0 1 0 .1 0M18 34a3 3 0 1 0 .1 0M28 8v32M34 8v32M40 8v32', pellagra: 'M10 14h10v10H10zM28 14h10v10H28zM19 30h10v10H19zM15 24l6 6M33 24l-6 6', trung: 'M24 6c-8 0-14 12-14 22a14 14 0 0 0 28 0C38 18 32 6 24 6M16 30h16', nuoc: 'M10 10h12l-2 28h-8zM28 10h12l-2 28h-8M12 20h8M30 26h8', hap: 'M8 34h8l4-16 6 22 4-14h10M30 12a6 6 0 1 0 0.1 0', domo: 'M24 8a5 5 0 1 0 0.1 0M18 18h12l2 14H16zM34 10c4 0 6-3 6-6M38 16c3 0 5-2 5-4', lactose: 'M16 8h16v6l4 6v20H12V20l4-6zM12 26h24', tho: 'M16 12c-6 4-8 14-6 24h10V14M32 12c6 4 8 14 6 24H28V14M24 6v14', bacua: 'M6 14h36M12 14v6M24 14v6M36 14v6M8 22h32v16H8z', sot: 'M20 8a4 4 0 0 1 8 0v20a8 8 0 1 1-8 0zM24 18v14', sat: 'M8 30h28l4-8H12zM14 30a3 3 0 1 0 0 6a3 3 0 1 0 0-6M32 30a3 3 0 1 0 0 6a3 3 0 1 0 0-6M16 22v-6h8v6', lectin: 'M12 22c0-8 6-12 12-12s12 4 12 12-6 14-12 14-12-6-12-14M20 20c2 2 6 2 8 0', uric: 'M8 34c6-4 10-14 16-14s10 10 16 14M14 14l2 4M24 8v6M34 14l-2 4', gl: 'M6 38c8 0 8-26 16-26s8 26 20 26M6 38h36', diadem: 'M24 6v36M16 12h16M14 20h20M16 28h16M18 36h12', goi: 'M18 6v16l-4 4v16M30 6v16l4 4v16M14 24h20', nhiptim: 'M6 26h8l4-10 6 20 4-12 3 2h11', cortisol: 'M6 34c4-20 8-24 12-24s10 16 24 20M6 38h36', thamchieu: 'M6 36c8 0 10-26 18-26s10 26 18 26M16 36v-8M32 36v-8', phu: 'M6 18h36M6 28h36M14 30v6M24 30v8M34 30v6', daday: 'M16 8c0 8-6 10-6 18a12 12 0 0 0 24 0c0-6-4-6-4-12', than: 'M8 30c0-12 8-20 14-20s8 6 6 12-6 8-6 14 4 10 10 10', vitd: 'M24 6v6M24 36v6M6 24h6M36 24h6M11 11l4 4M33 33l4 4M11 37l4-4M33 15l4-4M24 16a8 8 0 1 0 0 16a8 8 0 1 0 0-16', canxi: 'M12 10c4 0 4 6 8 6h8c4 0 4-6 8-6s4 8 0 10c4 2 4 10 0 10s-4-6-8-6h-8c-4 0-4 6-8 6s-4-8 0-10c-4-2-4-10 0-10', insulin: 'M6 34c6 0 8-20 14-20s8 14 12 14 6-8 10-8', tithe: 'M6 24c0-8 8-14 18-14s18 6 18 14-8 14-18 14S6 32 6 24M12 24c2-4 4 4 6 0s4 4 6 0 4 4 6 0 4 4 6 0', tim: 'M24 40S8 30 8 18a8 8 0 0 1 16-2a8 8 0 0 1 16 2c0 12-16 22-16 22M10 24h8l3-6 4 12 3-6h10', mg: 'M24 8a16 16 0 1 0 0 32a16 16 0 1 0 0-32M24 8v6M40 24h-6M24 40v-6M8 24h6', lipo: 'M14 24a6 6 0 1 0 0.1 0M30 20a9 9 0 1 0 0.1 0M40 34a3 3 0 1 0 0.1 0' };
 /* tốc độ hoạt hình: dùng chung cho mọi mô phỏng (đồng hồ H.clock trong sims.js) */
 const SPEEDS = [[.25, 'Rất chậm'], [.5, 'Chậm'], [1, 'Vừa'], [1.5, 'Nhanh']];
 const bindSimSpeed = s => {
@@ -1814,13 +1854,57 @@ const vAbout = v => {
      <p>Mầm Hiểu là một ứng dụng của <a href="https://gieomamsuckhoe.com" target="_blank" rel="noopener">Gieo Mầm Sức Khỏe</a>, theo tinh thần “Gieo – Chăm – Lớn”: mỗi ngày hiểu thêm một chút về cơ thể mình, từ tế bào đến sức khoẻ toàn diện (Thân khỏe · Tâm an · Trí sáng).</p>
      <p class="note">Ứng dụng tổng hợp từ ${KB.episodes.length} số phát sóng công khai, có đối chiếu y văn và sổ đính chính. Ứng dụng không phải sản phẩm chính thức của Bs. Phúc hay chương trình, không thay khám bệnh, không chẩn đoán, không kê liều.</p>
      <p class="note">${window.MH_PUBLIC ? 'Bản rút gọn' : 'Bản đầy đủ'} · bộ tri thức ${esc(KB.version)} · cập nhật ${esc(KB.updated)} · <b>đủ ${KB.stats?.withCard ?? KB.episodes.length}/${KB.episodes.length} số</b> (0001–${esc(KB.episodes[KB.episodes.length - 1].id)}), số mới được bổ sung hằng tuần.</p><p class="note">Người làm ứng dụng: ${OWNER.name} · <a href="mailto:${OWNER.email}">${OWNER.email}</a></p></div>${legalHTML()}
-    ${AN_CAFE ? '' : coffeeCardHTML()}
+    ${AN_CAFE ? shareCardHTML() : coffeeCardHTML()}
    </div>
    <div class="card"><div class="row" style="justify-content:space-between"><h3 style="margin:0">Hướng dẫn nhanh</h3><button class="btn sm" data-t="huong-dan">Xem hướng dẫn đầy đủ</button></div>${GUIDE.map(([h, items], i) => `<details ${i === 0 ? 'open' : ''}><summary>${esc(h)}</summary><ol class="simy">${items.map(t => `<li>${esc(t)}</li>`).join('')}</ol></details>`).join('')}</div>
   </div>`;
   v.querySelectorAll('[data-cp]').forEach(b => b.onclick = async () => { try { await navigator.clipboard.writeText(b.dataset.cp); b.textContent = 'Đã chép'; } catch (e) { b.textContent = b.dataset.cp; } });
-  if (!AN_CAFE) bindCoffee(v);
+  if (!AN_CAFE) bindCoffee(v); else bindShare(v);
 };
+/* ================= CHIA SẺ (thay mời cà phê khi AN_CAFE) + BỘ ĐẾM (bản 17) ================= */
+const SHARE_URL = 'https://gieomamsuckhoe.com/mam-hieu/';
+const SHARE_TXT = 'Nếu bạn thấy Mầm Hiểu hữu ích, hãy chia sẻ cho bạn bè và người thân cùng xem.';
+const shareCardHTML = () => `<div class="card share" id="chia-se" style="margin-top:14px"><h3>Chia sẻ Mầm Hiểu</h3>
+  <p>${SHARE_TXT} Ứng dụng miễn phí, không quảng cáo.</p>
+  <div class="row">${navigator.share ? '<button class="btn sm" data-sh="native">Chia sẻ qua Zalo, Messenger…</button>' : ''}<a class="btn ghost sm" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(SHARE_URL)}">Facebook</a><a class="btn ghost sm" target="_blank" rel="noopener" href="https://sp.zalo.me/share_inline?url=${encodeURIComponent(SHARE_URL)}">Zalo</a><button class="btn ghost sm" data-sh="copy">Chép đường link</button></div>
+  <p class="note" id="shst" role="status">Hoặc tìm trên Google: <b>Mầm Hiểu Gieo Mầm Sức Khỏe</b>.</p></div>`;
+const bindShare = v => {
+  v.querySelectorAll('[data-sh]').forEach(b => b.onclick = async () => {
+    const st = $('#shst', v);
+    if (b.dataset.sh === 'native') { try { await navigator.share({ title: 'Mầm Hiểu – Gieo Mầm Sức Khỏe', text: SHARE_TXT, url: SHARE_URL }); } catch (e) {} return; }
+    try { await navigator.clipboard.writeText(SHARE_URL); st.textContent = 'Đã chép: ' + SHARE_URL; } catch (e) { st.textContent = SHARE_URL; }
+  });
+};
+/* Bỏ phần mời người biên soạn một ly nước trong phụ lục Cẩm nang khi đang tạm ẩn mời cà phê */
+const cnNoCafe = md => !AN_CAFE || !md ? md : md
+  .replace(/^- \*\*Nếu muốn động viên người biên soạn\*\*[^\n]*\n/m, '- **Nếu thấy hữu ích, hãy chia sẻ** cho bạn bè và người thân cùng xem.\n')
+  .replace(/^\[\[MA_QR\]\]\s*\n/m, '')
+  .replace(/^> \*\*☕ MỜI NGƯỜI BIÊN SOẠN[^\n]*\n(?:>[^\n]*\n)*/m, '');
+/* Bộ đếm: bản công khai đếm ở Worker dùng chung của các trang (site "mamhieu"); bản đầy đủ trên mạng đếm riêng;
+   bản chạy trên máy (localhost, file) chỉ đếm số lần mở trên máy này và đọc số của bản công khai nếu có mạng. */
+const COUNTER_API = 'https://hlv-dem.nddzungx.workers.dev';
+const counterSite = () => /(^|\.)gieomamsuckhoe\.com$/.test(location.hostname) ? (location.hostname.startsWith('hieu.') ? 'mamhieu-daydu' : 'mamhieu') : null;
+const counterVid = () => { let x = localStorage.getItem('nha_vid'); if (!x) { x = Date.now().toString(36) + Math.random().toString(36).slice(2, 10); try { localStorage.setItem('nha_vid', x); } catch (e) {} } return x; };
+const renderCounter = () => {
+  const el = $('#mhdem'); if (!el) return;
+  const f = n => (+n || 0).toLocaleString('vi-VN');
+  const paint = (d, note) => { el.innerHTML = `<span>Hôm nay <b>${f(d.today)}</b></span><span>Cộng dồn <b>${f(d.total)}</b></span>${d.online != null ? `<span><i class="live"></i>Đang xem <b>${f(d.online)}</b></span>` : ''}${note ? `<small>${note}</small>` : ''}`; };
+  const site = counterSite();
+  if (site) {
+    const hit = () => fetch(COUNTER_API + '/hit', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ site, vid: counterVid() }) }).then(r => { if (!r.ok) throw r; return r.json(); });
+    hit().then(d => paint(d, 'Lượt truy cập Mầm Hiểu')).catch(() => { el.innerHTML = '<small>Chưa kết nối được bộ đếm</small>'; });
+    setInterval(() => { if (document.visibilityState === 'visible') fetch(COUNTER_API + '/ping', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ site, vid: counterVid() }) }).then(r => r.ok && r.json()).then(d => d && paint(d, 'Lượt truy cập Mầm Hiểu')).catch(() => {}); }, 120000);
+    return;
+  }
+  /* chạy trên máy: đếm tại chỗ */
+  let L = {}; try { L = JSON.parse(localStorage.getItem('mh_dem_may') || '{}'); } catch (e) {}
+  const day = new Date().toISOString().slice(0, 10);
+  L.total = (L.total || 0) + 1; L.today = L.day === day ? (L.today || 0) + 1 : 1; L.day = day;
+  try { localStorage.setItem('mh_dem_may', JSON.stringify(L)); } catch (e) {}
+  paint({ today: L.today, total: L.total }, 'Số lần mở trên máy này');
+  if (navigator.onLine) fetch(COUNTER_API + '/stats?site=mamhieu').then(r => { if (!r.ok) throw r; return r.json(); }).then(d => el.insertAdjacentHTML('beforeend', `<small>Bản công khai trên mạng: hôm nay ${f(d.today)} · cộng dồn ${f(d.total)} lượt</small>`)).catch(() => {});
+};
+
 const aiText = async (prompt, onText, tier) => {
   const mode = aiMode(); if (!mode) throw { code: 'no_ai' };
   if (mode === 'claude') return sample(prompt, { modelTier: tier || 'default', onText });
@@ -1948,7 +2032,8 @@ const GUIDE2 = [
   ['bat-dau', 'Bắt đầu trong 3 phút', null, ['Vào “Kết nối & cài đặt”, sửa dòng đầu thành tên, năm sinh, giới, cân nặng của bạn. Thêm người thân nếu muốn nhắc bố mẹ.', 'Vào “Soi nhãn lọ”, chụp nhãn từng lọ đang có; lọ đạt tiêu chí thì bấm thêm vào tủ.', 'Vào “Tủ vi chất”, tích những lọ đang uống; chọn Cách 1 (tự đặt số viên) hoặc Cách 2 (nhập lượng cần, ứng dụng tính số viên).', 'Mở “Hôm nay”: bấm “Đã uống” mỗi lần uống. Bấm “Bật nhắc trên máy này”, hoặc tải lịch .ics ở tab “Lịch & thói quen” để điện thoại tự nhắc.']],
   ['hom-nay', 'Hôm nay', 'hom-nay', ['Mỗi lần uống hiện giờ, số viên, lọ và lượng từng chất; vòng tròn bên phải đếm số viên đã uống.', 'Quá giờ 30 phút chưa uống: hiện “Uống bù bây giờ” hoặc “Bỏ lần này” kèm lời khuyên (gần lần sau, gần giờ ngủ thì nên bỏ, không uống gộp).', 'Uống muộn thì các lần canxi, sắt, kẽm, magie sau đó tự dời giờ để giữ khoảng cách 2–3 giờ; dòng “↻ dời” ghi rõ lý do.', 'Mục “Nhắc người thân” để nhắc bố mẹ khi ở cạnh.']],
   ['tu', 'Tủ vi chất', 'tu', ['Mỗi lọ hiện số tiêu chí đạt, số viên còn, thời gian đã dùng, nhắc đổi loại khi dùng lâu.', 'Bảng tổng lượng: Thừa, Thấp, Cân nhắc hay Chấp nhận so với khuyến nghị theo tuổi, giới và mức trần (UL).', 'Cách 2: nhập lượng cần mỗi ngày, ứng dụng tính ngược số viên ở từng lọ đang có để bạn tích chọn.', 'Cuối trang: lưu ý bảo quản, sử dụng, vận chuyển từng loại.']],
-  ['soi-nhan', 'Soi nhãn lọ', 'soi-nhan', ['Chụp mặt “Supplement Facts” hoặc dán chữ trên nhãn; AI hoặc bộ đọc có sẵn tách hoạt chất, dạng muối, hàm lượng, tá dược.', 'Mười tiêu chí của chương trình (khẩu phần, dạng hoạt động, tá dược “phản diện”, mức trần, kiểm định độc lập, omega-3…) chấm đạt hay chưa.', 'Cẩm nang soi nhãn ở cuối trang: 9 bước kiểm tra, bảng tiêu chí, ba câu hỏi về hãng, từng vi chất và dạng hoạt chất, phụ gia nên tránh, máy tính % omega-3, đổi hợp chất ra nguyên tố, thứ tự mua theo ngân sách.']],
+  ['mua-gi', 'Mua gì trước', 'mua-gi', ['Xem tủ của bạn còn thiếu nhóm nào trong bảy nhóm nền, theo thứ tự ưu tiên của chương trình.', 'Kéo thanh ngân sách: chỉ mua được một lọ, bộ khởi đầu, đủ bảy nhóm, rồi nâng hạng chất lượng.', 'Đọc đúng dạng đồng phân khi mua (số 144): d-alpha-tocopherol, L-ascorbic acid, L-methylfolate; chữ D/L không phải chiều quay ánh sáng.']],
+  ['soi-nhan', 'Soi nhãn lọ', 'soi-nhan', ['Chụp mặt “Supplement Facts” hoặc dán chữ trên nhãn; AI hoặc bộ đọc có sẵn tách hoạt chất, dạng muối, hàm lượng, tá dược.', 'Mười tiêu chí của chương trình (khẩu phần, dạng hoạt động, tá dược “phản diện”, mức trần, kiểm định độc lập, omega-3…) chấm đạt hay chưa.', 'Cẩm nang soi nhãn ở cuối trang: 9 bước kiểm tra, bảng tiêu chí, ba câu hỏi về hãng, từng vi chất và dạng hoạt chất, phụ gia nên tránh, máy tính % omega-3, đổi hợp chất ra nguyên tố. Thứ tự mua theo ngân sách ở tab Mua gì trước.']],
   ['xet-nghiem', 'Xét nghiệm', 'xet-nghiem', ['Chụp hoặc tải phiếu; AI đọc các chỉ số, vẽ biểu đồ theo thời gian, nhắc ngày làm lại và việc cần chuẩn bị.', 'Muốn hiểu từng chỉ số: mở tab “Đọc xét nghiệm & hiểu lầm”.']],
   ['ho-so', 'Hồ sơ sức khoẻ', 'ho-so', ['Mục “Tình trạng của tôi”: ghi cảm nhận, triệu chứng (0–3), cân nặng, huyết áp, giấc ngủ trước khi bắt đầu uống vi chất, rồi 4 tuần một lần; biểu đồ và bảng so sánh trước – gần nhất.', 'Mục “Xuất hồ sơ”: tải Excel 7 trang tính hoặc in, lưu PDF để gửi chương trình, bác sĩ.', 'Chọn “Hồ sơ của tôi” hoặc từng người thân ở hàng trên cùng; bấm vào ảnh tròn để tải ảnh và cắt khung.', 'Điền hồ sơ theo mục của chuyên mục “Sức khoẻ của bạn” rồi bấm “Chạy tư vấn thử” để có bản nhận xét tham khảo.', 'Kho hồ sơ: tải phiếu, đơn thuốc, giấy ra viện; AI nhận dạng và ghi số liệu vào Google Sheet, tệp gốc vào Drive (bản độc lập).', 'Cuối trang: 32 hồ sơ ẩn danh đã được phân tích trên chương trình để tham khảo cách đọc.']],
   ['hieu-dung', 'Đọc xét nghiệm & hiểu lầm', 'hieu-dung', ['Bảy quy tắc đọc phiếu, mười một nhóm xét nghiệm (công thức máu, bộ tứ sắt, đường huyết, mỡ máu, men gan, thận, giáp, vitamin, khoáng chất, viêm, huyết áp), công cụ đọc bộ sắt và đổi đơn vị.', 'Hơn 80 hiểu lầm hay gặp đã được bác sĩ giải đáp, lọc theo chủ đề, có nhãn đối chiếu y văn và nút nghe lại.', 'Phiếu yêu cầu xét nghiệm: chọn bộ tối thiểu theo chương trình, khám định kỳ, vi chất hoặc “theo tủ vi chất của tôi”; in A4, lưu PDF, mở chữ lớn đưa nhân viên xem hoặc chép gửi Zalo. Có sẵn lời dặn chuẩn bị (nhịn ăn, biotin, sắt). Phiếu tự lập, không phải chỉ định của bác sĩ.']],
@@ -2360,7 +2445,9 @@ const LIFE = [
   ['7/2/2026', 'kenh', 'Số 100: cam kết 10 năm', 'Kênh không bán sản phẩm, không nhận quảng cáo; chương trình dài dần từ 40 phút lên hơn bốn tiếng.', '0100-CD01'],
   ['Trước khi mở chuyên mục', 'kenh', 'Hơn 30 bản nhận xét thử nghiệm', 'Trước khi có chuyên mục “Sức khoẻ của bạn”, ông viết gần 35 bản nhận xét sức khoẻ toàn diện cho người không quen, rồi hỏi lại vợ chồng, con cái, bạn bè họ để kiểm chứng.', '0143-CD06'],
   ['14/11/2026', 're', 'Số 140: “đi từ dưới lên”', 'Tóm lại ngã rẽ tư duy: từ chữa ở cấp cơ quan sang phòng từ cấp phân tử.', '0140-CD02'],
-  ['5/12/2026', 'kenh', 'Số 143: bị chê “lôi toán lý hoá vào”', 'Có người chê bác sĩ đem toán, hoá, sinh, văn vào nói sức khoẻ. Ông giữ quan điểm sức khoẻ toàn diện phải đi từ nhiều môn và nên dạy từ mẫu giáo, tiểu học; hạnh phúc là bữa trưa 12 quả trứng cùng ê-kíp.', '0143-CD05']
+  ['5/12/2026', 'kenh', 'Số 143: bị chê “lôi toán lý hoá vào”', 'Có người chê bác sĩ đem toán, hoá, sinh, văn vào nói sức khoẻ. Ông giữ quan điểm sức khoẻ toàn diện phải đi từ nhiều môn và nên dạy từ mẫu giáo, tiểu học; hạnh phúc là bữa trưa 12 quả trứng cùng ê-kíp.', '0143-CD05'],
+  ['Thời phổ thông', 'tho', 'Thầy cô và “niệu liệu pháp”', 'Thời học phổ thông, ông thấy có thầy cô uống nước tiểu theo phong trào lúc đó. Kể lại để nói về một thời thiếu hiểu biết và nhắc tuyệt đối không bắt chước.', '0144-CD03'],
+  ['12/12/2026', 'kenh', 'Số 144: “tôi không kê đơn”', 'Ông nhắc bác sĩ không kê đơn, không điều trị qua kênh; viên thuốc quan trọng nhất là kiến thức của chính người bệnh. Trẻ cần được gieo ước mơ, thần tượng; quan niệm “bác sĩ chỉ cần nói y khoa” là sai.', '0144-CD02']
 ];
 const LIFECAT = { tho: ['Tuổi thơ', '#c98a2b'], hoc: ['Học hành', '#3a7bd5'], nghe: ['Nghề y', '#0F8A5F'], re: ['Ngã rẽ', '#c0392b'], suc: ['Sức khoẻ bản thân', '#8e44ad'], kenh: ['Kênh và chương trình', '#16a085'] };
 let pdView = { turn: 'binh', cat: '' };
@@ -2593,11 +2680,12 @@ Object.assign(SIMICON, { krebs: 'M24 8a16 16 0 1 0 .1 0M24 4v8M36 12l-4 5M40 24h
 (() => {
   const i = GUIDE2.findIndex(g => g[0] === 'chan-dung'), at = i < 0 ? GUIDE2.length : i + 1;
   GUIDE2.splice(at, 0, ['giao-duc', 'Giáo dục', 'giao-duc', ['Những lần bác sĩ kể chuyện làm gia sư, đứng lớp miền núi, dạy con, và các lớp học ở Thuỵ Điển, Mỹ, Nhật Bản…; mỗi mục có ▶ nghe đúng mốc phút.', 'Phần “Những ý hay nhắc”: ba lứa tuổi, đừng gắn mác học dốt, học từ đời sống, dạy người khác là cách học tốt nhất.', 'Có ghi chú biên tập ở chỗ bác sĩ dẫn nghiên cứu chưa rõ nguồn.']]);
+  if (window.MH_PUBLIC) { const t = GUIDE2.find(x => x[0] === 'thu-vien'); if (t) t[3] = ['Vừa nghe vừa đọc: bản chép lời (đã biên tập chỉ mục) của {SO} số, chuyên đề, phản hồi khán giả, Minh hoạ, Hồ sơ ẩn danh; mỗi chương, mỗi đoạn có nút ▶ mở đúng giây trên YouTube.', 'Cẩm nang do người biên soạn viết lại nằm ở mục Cẩm nang của trang gieomamsuckhoe.com; trong Thư viện có nút “Cẩm nang số này ↗”.', '“Thống kê phát sóng”: biểu đồ thời lượng từng số và phân bố.']; }
   if (window.MH_PUBLIC) { const g = GUIDE2.find(x => x[0] === 'ho-so'); if (g) g[3] = g[3].filter(s => !/tư vấn thử/.test(s)).concat(['Điền hồ sơ theo mục của chuyên mục “Sức khoẻ của bạn” rồi bấm “Lưu hồ sơ”; hồ sơ nằm trên máy của bạn, xuất Excel hoặc PDF khi cần gửi bác sĩ.']); }
 })();
 
 /* ---------- Khởi động ---------- */
-renderTabs(); renderPeople();
+renderTabs(); renderPeople(); try { renderCounter(); } catch (e) {}
 loadData().then(render).catch(err => { $('#view').innerHTML = '<div class="alert r">Không mở được bộ tri thức: ' + esc(err.message) + '</div>'; });
 (async () => {
   try { sample = await window.claude?.use?.('sample'); } catch (e) { sample = null; }

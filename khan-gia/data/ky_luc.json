@@ -1,260 +1,260 @@
 {
- "capNhat": "2026-12-08",
+ "capNhat": "2026-12-14",
  "tong": {
-  "binhLuan": 380765,
-  "nguoi": 64497,
-  "luotThich": 899136,
-  "kenhViet": 7684,
-  "tyLeKenhTraLoi": 2.36,
-  "soSo": 143,
-  "nguoiTu10So": 6404
+  "binhLuan": 384486,
+  "nguoi": 64929,
+  "luotThich": 903208,
+  "kenhViet": 7685,
+  "tyLeKenhTraLoi": 2.33,
+  "soSo": 144,
+  "nguoiTu10So": 6452
  },
  "theoSo": [
   {
    "so": "0001",
    "tieuDe": "Trò chuyện với Bác sĩ Trần Văn Phúc|",
-   "binhLuan": 1839,
-   "nguoi": 1432
+   "binhLuan": 1859,
+   "nguoi": 1449
   },
   {
    "so": "0002",
    "tieuDe": "Thiếu Canxi|",
-   "binhLuan": 3318,
-   "nguoi": 2560
+   "binhLuan": 3341,
+   "nguoi": 2575
   },
   {
    "so": "0003",
    "tieuDe": "Hiểu đúng về ung thư #bacsitranvanphucofficial",
-   "binhLuan": 1707,
-   "nguoi": 1392
+   "binhLuan": 1712,
+   "nguoi": 1397
   },
   {
    "so": "0004",
    "tieuDe": "Hiến máu để chia sẻ sự sống",
-   "binhLuan": 307,
-   "nguoi": 238
+   "binhLuan": 309,
+   "nguoi": 239
   },
   {
    "so": "0005",
    "tieuDe": "Người trẻ chết đột ngột",
-   "binhLuan": 722,
-   "nguoi": 575
+   "binhLuan": 725,
+   "nguoi": 578
   },
   {
    "so": "0006",
    "tieuDe": "Uống nước đúng cách",
-   "binhLuan": 2355,
-   "nguoi": 1936
+   "binhLuan": 2362,
+   "nguoi": 1942
   },
   {
    "so": "0007",
    "tieuDe": "Bệnh tiểu đường",
-   "binhLuan": 1695,
-   "nguoi": 1290
+   "binhLuan": 1704,
+   "nguoi": 1299
   },
   {
    "so": "0008",
    "tieuDe": "Cảnh báo thiếu Magie",
-   "binhLuan": 6286,
-   "nguoi": 4443
+   "binhLuan": 6296,
+   "nguoi": 4453
   },
   {
    "so": "0009",
    "tieuDe": "Những hiểu lầm về uống nước",
-   "binhLuan": 1378,
-   "nguoi": 1060
+   "binhLuan": 1380,
+   "nguoi": 1062
   },
   {
    "so": "0010",
    "tieuDe": "Hôi miệng",
-   "binhLuan": 962,
-   "nguoi": 700
+   "binhLuan": 965,
+   "nguoi": 703
   },
   {
    "so": "0011",
    "tieuDe": "Ngủ ngáy: Cẩn thận gây tai nạn!",
-   "binhLuan": 681,
-   "nguoi": 494
+   "binhLuan": 685,
+   "nguoi": 498
   },
   {
    "so": "0012",
    "tieuDe": "Sốt: những câu hỏi quan trọng",
-   "binhLuan": 694,
-   "nguoi": 568
+   "binhLuan": 697,
+   "nguoi": 571
   },
   {
    "so": "0013",
    "tieuDe": "Tuổi thọ của con người",
-   "binhLuan": 685,
-   "nguoi": 501
+   "binhLuan": 691,
+   "nguoi": 505
   },
   {
    "so": "0014",
    "tieuDe": "Ung thư tuyến giáp",
-   "binhLuan": 2168,
-   "nguoi": 1600
+   "binhLuan": 2173,
+   "nguoi": 1604
   },
   {
    "so": "0015",
    "tieuDe": "Sa sút trí tuệ",
-   "binhLuan": 1033,
-   "nguoi": 761
+   "binhLuan": 1036,
+   "nguoi": 763
   },
   {
    "so": "0016",
    "tieuDe": "Đau khớp gối",
-   "binhLuan": 4047,
-   "nguoi": 3170
+   "binhLuan": 4071,
+   "nguoi": 3188
   },
   {
    "so": "0017",
    "tieuDe": "Bạn biết gì về Vitamin?",
-   "binhLuan": 1939,
-   "nguoi": 1535
+   "binhLuan": 1946,
+   "nguoi": 1542
   },
   {
    "so": "0018",
    "tieuDe": "Cảnh báo 45 “tội ác” của đường!",
-   "binhLuan": 1713,
-   "nguoi": 1360
+   "binhLuan": 1717,
+   "nguoi": 1364
   },
   {
    "so": "0019",
    "tieuDe": "Ngộ độc Xyanua",
-   "binhLuan": 391,
-   "nguoi": 258
+   "binhLuan": 392,
+   "nguoi": 259
   },
   {
    "so": "0020",
    "tieuDe": "Bệnh bạch hầu đáng sợ bạn cần biết",
-   "binhLuan": 307,
-   "nguoi": 226
+   "binhLuan": 309,
+   "nguoi": 228
   },
   {
    "so": "0021",
    "tieuDe": "Đàn ông nên đái ngồi #bacsitranvanphucofficial",
-   "binhLuan": 1477,
-   "nguoi": 1019
+   "binhLuan": 1480,
+   "nguoi": 1022
   },
   {
    "so": "0022",
    "tieuDe": "Làm sạch ruột #bacsitranvanphucofficial",
-   "binhLuan": 3827,
-   "nguoi": 2950
+   "binhLuan": 3845,
+   "nguoi": 2964
   },
   {
    "so": "0023",
    "tieuDe": "Giấc ngủ: Họa mi hay chim cú",
-   "binhLuan": 876,
-   "nguoi": 617
+   "binhLuan": 881,
+   "nguoi": 621
   },
   {
    "so": "0024",
    "tieuDe": "Lây bệnh từ nhà vệ sinh #bacsitranvanphucofficial",
-   "binhLuan": 817,
-   "nguoi": 562
+   "binhLuan": 820,
+   "nguoi": 564
   },
   {
    "so": "0025",
    "tieuDe": "Giàu ăn Yến - Nghèo ăn Trứng",
-   "binhLuan": 3391,
-   "nguoi": 2072
+   "binhLuan": 3392,
+   "nguoi": 2073
   },
   {
    "so": "0026",
    "tieuDe": "UNG THƯ TIM: NHỮNG BÀI HỌC QUÝ! #bacsitranvanphucofficial",
-   "binhLuan": 868,
-   "nguoi": 642
+   "binhLuan": 870,
+   "nguoi": 644
   },
   {
    "so": "0027",
    "tieuDe": "Bác sĩ X-Quang điều trị bệnh gì? #Bacsi #Xquang",
-   "binhLuan": 1311,
-   "nguoi": 871
+   "binhLuan": 1312,
+   "nguoi": 872
   },
   {
    "so": "0028",
    "tieuDe": "CHẤT GÂY UNG THƯ",
-   "binhLuan": 3395,
-   "nguoi": 2790
+   "binhLuan": 3405,
+   "nguoi": 2800
   },
   {
    "so": "0029",
    "tieuDe": "BỘT NGỌT CÓ PHẢI “CHẤT ĐỘC HẠI” GÂY UNG THƯ?#bacsitranvanphucofficial #botngot #bacsi",
-   "binhLuan": 2632,
-   "nguoi": 2044
+   "binhLuan": 2634,
+   "nguoi": 2046
   },
   {
    "so": "0030",
    "tieuDe": "XÉT NGHIỆM QUAN TRỌNG NHẤT ĐỂ BIẾT THẬN TỐT HAY KHÔNG?",
-   "binhLuan": 3494,
-   "nguoi": 2557
+   "binhLuan": 3508,
+   "nguoi": 2571
   },
   {
    "so": "0031",
    "tieuDe": "RỐI LOẠN MỠ MÁU",
-   "binhLuan": 2663,
-   "nguoi": 1967
+   "binhLuan": 2672,
+   "nguoi": 1975
   },
   {
    "so": "0032",
    "tieuDe": "ĂN GÌ VÀ ĂN BAO NHIÊU MỖI NGÀY? #bacsitranvanphucofficial",
-   "binhLuan": 2140,
-   "nguoi": 1783
+   "binhLuan": 2147,
+   "nguoi": 1789
   },
   {
    "so": "0033",
    "tieuDe": "THOÁT VỊ ĐĨA ĐỆM CỘT SỐNG THẮT LƯNG",
-   "binhLuan": 2333,
-   "nguoi": 1672
+   "binhLuan": 2338,
+   "nguoi": 1676
   },
   {
    "so": "0034",
    "tieuDe": "Tìm hiểu bí quyết Sống khỏe và Sống lâu với bác sĩ Trần Văn Phúc",
-   "binhLuan": 4558,
-   "nguoi": 3187
+   "binhLuan": 4568,
+   "nguoi": 3194
   },
   {
    "so": "0035",
    "tieuDe": "Tìm hiểu về Sỏi tiết niệu với Bác sĩ Trần Văn Phúc",
-   "binhLuan": 1084,
-   "nguoi": 825
+   "binhLuan": 1085,
+   "nguoi": 826
   },
   {
    "so": "0036",
    "tieuDe": "Bác sĩ Trần Văn Phúc bất ngờ lên tiếng \"Giải độc\" cho cà chua",
-   "binhLuan": 2779,
-   "nguoi": 2073
+   "binhLuan": 2781,
+   "nguoi": 2075
   },
   {
    "so": "0037",
    "tieuDe": "Bạn có thể chưa biết: Thể dục là Con dao hai lưỡi?",
-   "binhLuan": 2966,
-   "nguoi": 2357
+   "binhLuan": 2969,
+   "nguoi": 2360
   },
   {
    "so": "0038",
    "tieuDe": "Thuốc kích thích rau củ quả có nguy hiểm không?",
-   "binhLuan": 2043,
-   "nguoi": 1574
+   "binhLuan": 2047,
+   "nguoi": 1578
   },
   {
    "so": "0039",
    "tieuDe": "Trứng là siêu thực phẩm - Ăn bao nhiêu, Ăn như thế nào?",
-   "binhLuan": 4945,
-   "nguoi": 3938
+   "binhLuan": 4964,
+   "nguoi": 3956
   },
   {
    "so": "0040",
    "tieuDe": "Những sự thật khoa học về Dư lượng thuốc trừ sâu trong rau củ quả",
-   "binhLuan": 1033,
-   "nguoi": 825
+   "binhLuan": 1040,
+   "nguoi": 831
   },
   {
    "so": "0041",
    "tieuDe": "Bác sĩ Trần Văn Phúc kê \"đơn thuốc\" Tập thể dục An toàn và Hiệu quả",
-   "binhLuan": 2408,
-   "nguoi": 1954
+   "binhLuan": 2413,
+   "nguoi": 1959
   },
   {
    "so": "0042",
@@ -265,38 +265,38 @@
   {
    "so": "0043",
    "tieuDe": "Nghe bác sĩ kể \"chuyện tình\": Vợ Magie - Chồng Canxi",
-   "binhLuan": 4329,
-   "nguoi": 3255
+   "binhLuan": 4340,
+   "nguoi": 3262
   },
   {
    "so": "0044",
    "tieuDe": "Cuối năm hay nhậu, bác sĩ Trần Văn Phúc cảnh báo về Rượu độc",
-   "binhLuan": 542,
-   "nguoi": 411
+   "binhLuan": 543,
+   "nguoi": 412
   },
   {
    "so": "0045",
    "tieuDe": "Bác sĩ Phúc: Những điều không được quên khi bổ sung Canxi - Magie và các vi chất",
-   "binhLuan": 11963,
-   "nguoi": 8494
+   "binhLuan": 12038,
+   "nguoi": 8560
   },
   {
    "so": "0046",
    "tieuDe": "Sự thật: Ăn Mỡ lợn hay ăn Dầu thực vật tốt cho sức khỏe?",
-   "binhLuan": 2415,
-   "nguoi": 1885
+   "binhLuan": 2418,
+   "nguoi": 1888
   },
   {
    "so": "0047",
    "tieuDe": "Lẩu và Karaoke tác động đến sức khỏe như thế nào?",
-   "binhLuan": 1070,
-   "nguoi": 818
+   "binhLuan": 1071,
+   "nguoi": 819
   },
   {
    "so": "0048",
    "tieuDe": "Bác sĩ Phúc nói về Bệnh Gút: Khớp đau như địa ngục",
-   "binhLuan": 1012,
-   "nguoi": 776
+   "binhLuan": 1014,
+   "nguoi": 778
   },
   {
    "so": "0049",
@@ -307,38 +307,38 @@
   {
    "so": "0050",
    "tieuDe": "Bác sĩ Phúc nói về Cúm - Bệnh gây tử vong nhiều nhất trong lịch sử",
-   "binhLuan": 1052,
-   "nguoi": 844
+   "binhLuan": 1055,
+   "nguoi": 847
   },
   {
    "so": "0051",
    "tieuDe": "Điều gì sẽ xảy ra khi cạo gió bằng đồng bạc để loại bỏ độc tố?",
-   "binhLuan": 977,
-   "nguoi": 797
+   "binhLuan": 980,
+   "nguoi": 800
   },
   {
    "so": "0052",
    "tieuDe": "Bác sĩ Phúc nói về Nguyên nhân Sỏi túi mật",
-   "binhLuan": 1214,
-   "nguoi": 956
+   "binhLuan": 1217,
+   "nguoi": 959
   },
   {
    "so": "0053",
    "tieuDe": "Bác sĩ Phúc cảnh báo những trào lưu thi nhau... Ngất xỉu (Phần 1)",
-   "binhLuan": 1135,
-   "nguoi": 656
+   "binhLuan": 1136,
+   "nguoi": 657
   },
   {
    "so": "0054",
    "tieuDe": "Bác sĩ Phúc cảnh báo những tình huống Ngất xỉu cực kỳ nguy hiểm",
-   "binhLuan": 839,
-   "nguoi": 602
+   "binhLuan": 841,
+   "nguoi": 604
   },
   {
    "so": "0055",
    "tieuDe": "Bác sĩ Tiêu hóa Chia Sẻ Bí Quyết Chẩn Đoán Sỏi Túi Mật",
-   "binhLuan": 914,
-   "nguoi": 597
+   "binhLuan": 916,
+   "nguoi": 599
   },
   {
    "so": "0056",
@@ -349,56 +349,56 @@
   {
    "so": "0057",
    "tieuDe": "Bác sĩ Phúc: THỊT GÀ là Kho báu - Nhưng có 3 thứ KHÔNG NÊN ĂN",
-   "binhLuan": 2345,
-   "nguoi": 1865
+   "binhLuan": 2348,
+   "nguoi": 1868
   },
   {
    "so": "0058",
    "tieuDe": "Phương Pháp Điều Trị Sỏi Túi Mật HIỆU QUẢ",
-   "binhLuan": 879,
-   "nguoi": 688
+   "binhLuan": 885,
+   "nguoi": 693
   },
   {
    "so": "0059",
    "tieuDe": "Bác sĩ Phúc giải đáp CÂU HỎI QUAN TRỌNG của khán giả về Canxi - Magie",
-   "binhLuan": 3916,
-   "nguoi": 2755
+   "binhLuan": 3929,
+   "nguoi": 2765
   },
   {
    "so": "0060",
    "tieuDe": "Sự thật về món quà sức khỏe mang tên \"THUỐC BỔ NÃO\"",
-   "binhLuan": 2563,
-   "nguoi": 2028
+   "binhLuan": 2566,
+   "nguoi": 2031
   },
   {
    "so": "0061",
    "tieuDe": "GIẢI MÃ LỜI ĐỒN: UỐNG NƯỚC CỐT CHANH CHỮA BÁCH BỆNH",
-   "binhLuan": 2619,
-   "nguoi": 2073
+   "binhLuan": 2621,
+   "nguoi": 2075
   },
   {
    "so": "0062",
    "tieuDe": "Cảnh báo Vi nhựa xâm nhập đến não rồi: Cách thoát khỏi thảm họa nhựa!",
-   "binhLuan": 2113,
-   "nguoi": 1571
+   "binhLuan": 2115,
+   "nguoi": 1573
   },
   {
    "so": "0063",
    "tieuDe": "LÒNG XE ĐIẾU ĐANG HOT?– ĂN THỊT LỢN THẾ NÀO ĐỂ KHÔNG ĐỘC HẠI?",
-   "binhLuan": 1235,
-   "nguoi": 959
+   "binhLuan": 1236,
+   "nguoi": 960
   },
   {
    "so": "0064",
    "tieuDe": "GIẢM BÉO PHẦN 1 | Hiểu rõ nguyên lý chuyển hóa chất béo cùng Bác sĩ Trần Văn Phúc",
-   "binhLuan": 1683,
-   "nguoi": 1274
+   "binhLuan": 1689,
+   "nguoi": 1280
   },
   {
    "so": "0065",
    "tieuDe": "GIẢM BÉO Phần 2: CHUYỂN HOÁ CHẤT BÉO TRONG CƠ THỂ | Giảm béo đúng cách cùng bác sĩ Trần Văn Phúc",
-   "binhLuan": 1773,
-   "nguoi": 1254
+   "binhLuan": 1775,
+   "nguoi": 1256
   },
   {
    "so": "0066",
@@ -409,170 +409,170 @@
   {
    "so": "0067",
    "tieuDe": "Giảm béo Phần 3: Bác sĩ Phúc \"giải mã\" Chu trình Krebs - Dễ hiểu nhất",
-   "binhLuan": 1757,
-   "nguoi": 1329
+   "binhLuan": 1766,
+   "nguoi": 1335
   },
   {
    "so": "0068",
    "tieuDe": "GIẢM BÉO Phần 4: Tối ưu Tăng cơ, Giảm mỡ với Ứng dụng Chu trình Krebs cùng bác sĩ Trần Văn Phúc",
-   "binhLuan": 2013,
-   "nguoi": 1479
+   "binhLuan": 2018,
+   "nguoi": 1484
   },
   {
    "so": "0069",
    "tieuDe": "Gạo Nào Tốt Nhất Cho Sức Khỏe Bạn Nên Biết!",
-   "binhLuan": 1500,
-   "nguoi": 1166
+   "binhLuan": 1501,
+   "nguoi": 1167
   },
   {
    "so": "0070",
    "tieuDe": "Bạn Có Đang BỎ LỠ Lợi Ích Của Omega-3?",
-   "binhLuan": 5389,
-   "nguoi": 3728
+   "binhLuan": 5414,
+   "nguoi": 3746
   },
   {
    "so": "0071",
    "tieuDe": "Dầu ăn và Omega 6: Hướng dẫn từ bác sĩ để không gây hại sức khỏe",
-   "binhLuan": 2843,
-   "nguoi": 2071
+   "binhLuan": 2845,
+   "nguoi": 2073
   },
   {
    "so": "0072",
    "tieuDe": "Những điều bác sĩ chưa nói với bạn về Ý nghĩa xét nghiệm công thức máu",
-   "binhLuan": 2454,
-   "nguoi": 1787
+   "binhLuan": 2458,
+   "nguoi": 1791
   },
   {
    "so": "0073",
    "tieuDe": "Khám sức khỏe - Phần 2: Xét nghiệm đánh giá tổn thương tế bào gan",
-   "binhLuan": 2732,
-   "nguoi": 1874
+   "binhLuan": 2734,
+   "nguoi": 1876
   },
   {
    "so": "0074",
    "tieuDe": "Khám sức khoẻ Phần 3: Xét nghiệm Gan ứ mật",
-   "binhLuan": 2107,
-   "nguoi": 1486
+   "binhLuan": 2109,
+   "nguoi": 1488
   },
   {
    "so": "0075",
    "tieuDe": "Bác sĩ Trần Văn Phúc: Vitamin D - Các bệnh về da và Làn da đẹp",
-   "binhLuan": 4420,
-   "nguoi": 3193
+   "binhLuan": 4428,
+   "nguoi": 3199
   },
   {
    "so": "0076",
    "tieuDe": "Khám sức khoẻ Phần 4: Vì sao Albumin lại \"đắt hơn vàng\"?",
-   "binhLuan": 2303,
-   "nguoi": 1650
+   "binhLuan": 2310,
+   "nguoi": 1653
   },
   {
    "so": "0077",
    "tieuDe": "Trái tim bệnh nhân và Trái tim bác sĩ: Những điều ít ai nói với bạn",
-   "binhLuan": 1930,
-   "nguoi": 1355
+   "binhLuan": 1932,
+   "nguoi": 1357
   },
   {
    "so": "0078",
    "tieuDe": "Tầm quan trọng của Vitamin D với Não bộ",
-   "binhLuan": 3257,
-   "nguoi": 2255
+   "binhLuan": 3268,
+   "nguoi": 2261
   },
   {
    "so": "0079",
    "tieuDe": "Tầm quan trọng đặc biệt của Magie với các bệnh về Não",
-   "binhLuan": 3312,
-   "nguoi": 2299
+   "binhLuan": 3315,
+   "nguoi": 2302
   },
   {
    "so": "0080",
    "tieuDe": "Tuyến Giáp hoạt động như thế nào?",
-   "binhLuan": 2060,
-   "nguoi": 1536
+   "binhLuan": 2064,
+   "nguoi": 1539
   },
   {
    "so": "0081",
    "tieuDe": "Sức Khoẻ Tuyến Giáp Bắt Đầu Từ Đường Ruột Bạn Nên Biết!",
-   "binhLuan": 2174,
-   "nguoi": 1649
+   "binhLuan": 2180,
+   "nguoi": 1654
   },
   {
    "so": "0082",
    "tieuDe": "Đường truyền thống và Đường cồn: Hiểu rõ để có sức khoẻ tốt!",
-   "binhLuan": 1830,
-   "nguoi": 1274
+   "binhLuan": 1831,
+   "nguoi": 1275
   },
   {
    "so": "0083",
    "tieuDe": "Bác sĩ Trần Văn Phúc: Miễn dịch là gì và cải thiện hệ miễn dịch như thế nào?",
-   "binhLuan": 2493,
-   "nguoi": 1728
+   "binhLuan": 2494,
+   "nguoi": 1729
   },
   {
    "so": "0084",
    "tieuDe": "Bạn có biết: Kẽm - Trạm xăng của nam giới và Thẩm mỹ viện của nữ giới?",
-   "binhLuan": 3469,
-   "nguoi": 2536
+   "binhLuan": 3476,
+   "nguoi": 2542
   },
   {
    "so": "0085",
    "tieuDe": "Giải Nobel Y học năm 2025: Khả năng dung nạp Miễn dịch ngoại vi- Bác sĩ Trần Văn Phúc Official",
-   "binhLuan": 1797,
-   "nguoi": 1297
+   "binhLuan": 1799,
+   "nguoi": 1298
   },
   {
    "so": "0086",
    "tieuDe": "Tìm hiểu về Axit dạ dày: Những điều nhiều chuyên gia chưa nói với bạn!",
-   "binhLuan": 2643,
-   "nguoi": 1860
+   "binhLuan": 2649,
+   "nguoi": 1866
   },
   {
    "so": "0087",
    "tieuDe": "Bạn có biết: Bổ sung Magie: Vẻ đẹp bất ngờ",
-   "binhLuan": 5486,
-   "nguoi": 3820
+   "binhLuan": 5506,
+   "nguoi": 3838
   },
   {
    "so": "0088",
    "tieuDe": "Hướng dẫn bạn: Bổ sung Canxi - Vi chất được mong đợi nhiều nhất",
-   "binhLuan": 3571,
-   "nguoi": 2591
+   "binhLuan": 3584,
+   "nguoi": 2600
   },
   {
    "so": "0089",
    "tieuDe": "CẢNH BÁO: Trào ngược dạ dày thực quản - Căn bệnh của thời thượng",
-   "binhLuan": 5163,
-   "nguoi": 3626
+   "binhLuan": 5187,
+   "nguoi": 3647
   },
   {
    "so": "0090",
    "tieuDe": "Vitamin D: Cách bổ sung và các yếu tố hiệp đồng - Tìm hiểu cùng bác sĩ Trần Văn Phúc",
-   "binhLuan": 3562,
-   "nguoi": 2554
+   "binhLuan": 3575,
+   "nguoi": 2565
   },
   {
    "so": "0091",
    "tieuDe": "Những Mẹo Chọn Thực Phẩm Bổ Sung Omega 3 Hiệu Quả",
-   "binhLuan": 3891,
-   "nguoi": 2689
+   "binhLuan": 3913,
+   "nguoi": 2708
   },
   {
    "so": "0092",
    "tieuDe": "Nên hay không nên Nhịn ăn gián đoạn: Giải đáp của bác sĩ",
-   "binhLuan": 3470,
-   "nguoi": 2599
+   "binhLuan": 3472,
+   "nguoi": 2601
   },
   {
    "so": "0093",
    "tieuDe": "Hướng dẫn Bổ sung 7 vi chất cơ bản hiệu quả cùng bác sĩ Trần Văn Phúc",
-   "binhLuan": 6429,
-   "nguoi": 4592
+   "binhLuan": 6452,
+   "nguoi": 4613
   },
   {
    "so": "0094",
    "tieuDe": "GẶP NHAU CUỐI NĂM – BÁC SĨ TRẦN VĂN PHÚC NÓI VỀ \"SỨC KHOẺ TOÀN DIỆN\"",
-   "binhLuan": 4160,
-   "nguoi": 2830
+   "binhLuan": 4162,
+   "nguoi": 2832
   },
   {
    "so": "0095",
@@ -583,92 +583,92 @@
   {
    "so": "0096",
    "tieuDe": "Con đường đi của Chất béo: Hiểu đúng để không sợ Mỡ",
-   "binhLuan": 2389,
-   "nguoi": 1676
+   "binhLuan": 2390,
+   "nguoi": 1677
   },
   {
    "so": "0097",
    "tieuDe": "Protein được tiêu hoá, hấp thu và chuyển hoá như thế nào trong cơ thể?",
-   "binhLuan": 3435,
-   "nguoi": 2314
+   "binhLuan": 3439,
+   "nguoi": 2318
   },
   {
    "so": "0098",
    "tieuDe": "Viêm mãn tính - Nguồn gốc của mọi bệnh tật",
-   "binhLuan": 3908,
-   "nguoi": 2731
+   "binhLuan": 3915,
+   "nguoi": 2736
   },
   {
    "so": "0099",
    "tieuDe": "Số 99: Bác sĩ Phúc chia sẻ với đồng nghiệp về Sử dụng vi chất thiết yếu",
-   "binhLuan": 2579,
-   "nguoi": 1913
+   "binhLuan": 2585,
+   "nguoi": 1918
   },
   {
    "so": "0100",
    "tieuDe": "Số 100: Sức khoẻ đường Tiêu hoá",
-   "binhLuan": 2848,
-   "nguoi": 1997
+   "binhLuan": 2851,
+   "nguoi": 2000
   },
   {
    "so": "0101",
    "tieuDe": "Số 101: Ăn uống và Sức khoẻ: Bệnh từ Miệng mà vào",
-   "binhLuan": 1920,
-   "nguoi": 1416
+   "binhLuan": 1927,
+   "nguoi": 1420
   },
   {
    "so": "0102",
    "tieuDe": "Số 102: Màu thời gian in trên Mái tóc - Vì sao tóc rụng, bạc, hói khi còn trẻ?",
-   "binhLuan": 3340,
-   "nguoi": 2516
+   "binhLuan": 3344,
+   "nguoi": 2519
   },
   {
    "so": "0103",
    "tieuDe": "Số 103: HUYẾT ÁP ĐƯỢC TẠO RA NHƯ THẾ NÀO? – HÀNH TRÌNH 244 NĂM GIẢI MÃ \"SÁT THỦ THẦM LẶNG\"",
-   "binhLuan": 2492,
-   "nguoi": 1862
+   "binhLuan": 2493,
+   "nguoi": 1863
   },
   {
    "so": "0104",
    "tieuDe": "Số 104: Nội tiết tố HGH - Giám đốc điều hành của toàn bộ cơ thể",
-   "binhLuan": 2932,
-   "nguoi": 2124
+   "binhLuan": 2933,
+   "nguoi": 2125
   },
   {
    "so": "0105",
    "tieuDe": "Số 105: SẮT - VŨ KHÍ BÍ MẬT CỦA SỨC KHỎE | Giải Mã Cùng Bác Sĩ Trần Văn Phúc & BTV Khánh Lành",
-   "binhLuan": 2682,
-   "nguoi": 1881
+   "binhLuan": 2684,
+   "nguoi": 1883
   },
   {
    "so": "0106",
    "tieuDe": "Số 106: QUẢN TRỊ VẬN MAY – ĐỪNG BIẾN CƠ THỂ THÀNH XƯỞNG HÓA CHẤT",
-   "binhLuan": 2448,
-   "nguoi": 1725
+   "binhLuan": 2450,
+   "nguoi": 1727
   },
   {
    "so": "0107",
    "tieuDe": "Số 107: VITAMIN B1 – NGƯỜI HÙNG THẦM LẶNG BÊN TRONG CƠ THỂ",
-   "binhLuan": 2729,
-   "nguoi": 2000
+   "binhLuan": 2739,
+   "nguoi": 2005
   },
   {
    "so": "0108",
    "tieuDe": "Số 108: Cortisol - \"Kẻ đánh cắp\" bình yên",
-   "binhLuan": 2227,
-   "nguoi": 1576
+   "binhLuan": 2240,
+   "nguoi": 1579
   },
   {
    "so": "0109",
    "tieuDe": "Số 109: Vitamin b6 – từ Thân khoẻ đến Tâm an & Trí sáng",
-   "binhLuan": 3415,
-   "nguoi": 2379
+   "binhLuan": 3431,
+   "nguoi": 2389
   },
   {
    "so": "0110",
    "tieuDe": "Số 110: Vitamin B12: Bộ tứ Cobalamin và Nghịch lý tại Phòng khám",
-   "binhLuan": 2897,
-   "nguoi": 2085
+   "binhLuan": 2906,
+   "nguoi": 2091
   },
   {
    "so": "0111",
@@ -679,38 +679,38 @@
   {
    "so": "0112",
    "tieuDe": "Số 112: XÉT NGHIỆM 11 VI CHẤT THIẾT YẾU - CẠM BẪY CHỈ SỐ BÌNH THƯỜNG VÀ BẤT THƯỜNG.",
-   "binhLuan": 3245,
-   "nguoi": 2445
+   "binhLuan": 3250,
+   "nguoi": 2449
   },
   {
    "so": "0113",
    "tieuDe": "Số 113: Vitamin B2: Sắc tố huỳnh quang cho Thân khỏe - Tâm an - Trí sáng",
-   "binhLuan": 2713,
-   "nguoi": 1921
+   "binhLuan": 2715,
+   "nguoi": 1923
   },
   {
    "so": "0114",
    "tieuDe": "Số 114: Vitamin B3 - Điểm tựa cân bằng nội môi",
-   "binhLuan": 2913,
-   "nguoi": 2066
+   "binhLuan": 2926,
+   "nguoi": 2071
   },
   {
    "so": "0115",
    "tieuDe": "Số 115: Vitamin B5 - Sự hiện diện thầm lặng và khiêm cung",
-   "binhLuan": 2540,
-   "nguoi": 1787
+   "binhLuan": 2544,
+   "nguoi": 1791
   },
   {
    "so": "0116",
    "tieuDe": "Số 116: Giải mã Độc tính của Lectin",
-   "binhLuan": 4507,
-   "nguoi": 3264
+   "binhLuan": 4517,
+   "nguoi": 3273
   },
   {
    "so": "0117",
    "tieuDe": "Số 117: Làm chủ Nhân xanh - Phương pháp thở đều đặn giúp hạ huyết áp và khơi thông trí tuệ",
-   "binhLuan": 4001,
-   "nguoi": 2751
+   "binhLuan": 4003,
+   "nguoi": 2753
   },
   {
    "so": "0118",
@@ -727,20 +727,20 @@
   {
    "so": "0120",
    "tieuDe": "Số 120: Hơi thở của Ý thức - Kích hoạt sóng não Theta trong Khí công và Yoga",
-   "binhLuan": 3219,
-   "nguoi": 2326
+   "binhLuan": 3220,
+   "nguoi": 2327
   },
   {
    "so": "0121",
    "tieuDe": "Số 121: Kỹ thuật thở 4 - 7 - 8 Sóng não Delta và Thiền định",
-   "binhLuan": 2890,
-   "nguoi": 2105
+   "binhLuan": 2892,
+   "nguoi": 2107
   },
   {
    "so": "0122",
    "tieuDe": "Số 122: Ma trận vi chất - Dùng kiến thức để lựa chọn sản phẩm",
-   "binhLuan": 4574,
-   "nguoi": 3196
+   "binhLuan": 4600,
+   "nguoi": 3218
   },
   {
    "so": "0123",
@@ -751,26 +751,26 @@
   {
    "so": "0124",
    "tieuDe": "Số 124: Tràn dịch khớp gối",
-   "binhLuan": 3316,
-   "nguoi": 2386
+   "binhLuan": 3321,
+   "nguoi": 2391
   },
   {
    "so": "0125",
    "tieuDe": "Số 125: Hormone buồng trứng Estrogen: Kiến tạo Nữ tính - Định hình Nam bản",
-   "binhLuan": 2597,
+   "binhLuan": 2598,
    "nguoi": 1905
   },
   {
    "so": "0126",
    "tieuDe": "Sự thật về tổn thương sụn chêm khớp gối: đừng vội mổ khi chưa biết những điều này! Số 126",
-   "binhLuan": 2668,
-   "nguoi": 1980
+   "binhLuan": 2673,
+   "nguoi": 1984
   },
   {
    "so": "0127",
    "tieuDe": "Hiểu cơ thể để sống tự nhiên: khi sản phẩm giải độc, thải độc chỉ là chiêu trò thương mại - Số 127",
-   "binhLuan": 3304,
-   "nguoi": 2378
+   "binhLuan": 3312,
+   "nguoi": 2384
   },
   {
    "so": "0128",
@@ -781,8 +781,8 @@
   {
    "so": "0129",
    "tieuDe": "Số 129: Adenovirus: Thủ phạm gây viêm phổi và viêm đường ruột",
-   "binhLuan": 2923,
-   "nguoi": 2105
+   "binhLuan": 2935,
+   "nguoi": 2109
   },
   {
    "so": "0130",
@@ -793,8 +793,8 @@
   {
    "so": "0131",
    "tieuDe": "Số 131: Hôi miệng, hôi nách, hôi chân – Cách xử lý",
-   "binhLuan": 4264,
-   "nguoi": 2906
+   "binhLuan": 4273,
+   "nguoi": 2914
   },
   {
    "so": "0132",
@@ -805,20 +805,20 @@
   {
    "so": "0133",
    "tieuDe": "Số 133: Silic và Boron – Mắt xích vàng bị lãng quên trong làng vi chất",
-   "binhLuan": 3672,
-   "nguoi": 2618
+   "binhLuan": 3681,
+   "nguoi": 2624
   },
   {
    "so": "0134",
    "tieuDe": "Số 134: GLP-1 và trục Não – Ruột – Miễn dịch: Đỉnh cao y học chuyển hoá và tự chữa lành",
-   "binhLuan": 3632,
-   "nguoi": 2609
+   "binhLuan": 3642,
+   "nguoi": 2615
   },
   {
    "so": "0135",
    "tieuDe": "Số 135: GLUTATHIONE: CÂN BẰNG OXY HÓA - KHỬ, PHỤC HỒI TY THỂ VÀ BẢO VỆ TẾ BÀO TỪ CẤP ĐỘ PHÂN TỬ",
-   "binhLuan": 3731,
-   "nguoi": 2639
+   "binhLuan": 3739,
+   "nguoi": 2643
   },
   {
    "so": "0136",
@@ -829,44 +829,50 @@
   {
    "so": "0137",
    "tieuDe": "Số 137: COQ10: BÍ MẬT NĂNG LƯỢNG TẾ BÀO – TRẺ HÓA TIM MẠCH, CHUYỂN HÓA MỠ MÁU VÀ ĐẮP LẠI SỨC SỐNG",
-   "binhLuan": 3741,
-   "nguoi": 2713
+   "binhLuan": 3749,
+   "nguoi": 2718
   },
   {
    "so": "0138",
    "tieuDe": "Số 138: Bản chất của sự sập nguồn tế bào – Bí mật phân tử NAD+",
-   "binhLuan": 3325,
-   "nguoi": 2493
+   "binhLuan": 3365,
+   "nguoi": 2499
   },
   {
    "so": "0139",
    "tieuDe": "Số 139: SỰ THẬT NMN: Cách kích hoạt \"nhà máy\" năng lượng đảo ngược tuổi sinh học",
-   "binhLuan": 3231,
-   "nguoi": 2346
+   "binhLuan": 3240,
+   "nguoi": 2355
   },
   {
    "so": "0140",
    "tieuDe": "Số 140: Bí mật về NAC – “Vũ khí” tối thượng tái tạo tế bào, giải độc gan và trẻ hoá",
-   "binhLuan": 2810,
-   "nguoi": 2030
+   "binhLuan": 2829,
+   "nguoi": 2043
   },
   {
    "so": "0141",
    "tieuDe": "Số 141: Đẩy lùi “siêu thị bệnh”, hồi sinh tế bào nhờ 7 nhóm vi chất cơ bản",
-   "binhLuan": 4474,
-   "nguoi": 3187
+   "binhLuan": 4551,
+   "nguoi": 3239
   },
   {
    "so": "0142",
    "tieuDe": "Số 142: Giải mã sức khoẻ toàn diện – Tại sao chất xơ là chìa khoá vàng vực dậy cả tế bào cơ thể?",
-   "binhLuan": 2858,
-   "nguoi": 2101
+   "binhLuan": 2900,
+   "nguoi": 2133
   },
   {
    "so": "0143",
    "tieuDe": "Số 143: Sống rất lành mạnh, tập luyện chăm chỉ, ăn uống kiêng khem nhưng vẫn mang \"siêu thị bệnh\"",
-   "binhLuan": 3390,
-   "nguoi": 2282
+   "binhLuan": 3878,
+   "nguoi": 2610
+  },
+  {
+   "so": "0144",
+   "tieuDe": "Số 144: Quay trái hay quay phải? Thứ quyết định hiệu quả chữa lành",
+   "binhLuan": 2174,
+   "nguoi": 1668
   }
  ],
  "theoThang": [
@@ -1037,46 +1043,46 @@
   }
  ],
  "theoGio": [
-  2516,
-  1816,
-  1771,
-  2161,
-  3701,
-  7037,
-  9450,
-  11939,
-  16625,
-  36935,
-  31237,
-  27439,
-  28584,
-  24939,
-  26128,
-  22811,
-  17972,
-  14042,
-  13612,
-  16281,
-  18752,
-  18854,
-  12963,
-  5516
+  2536,
+  1829,
+  1798,
+  2183,
+  3738,
+  7114,
+  9538,
+  12052,
+  16796,
+  37400,
+  31581,
+  27688,
+  28856,
+  25158,
+  26372,
+  23085,
+  18138,
+  14170,
+  13734,
+  16468,
+  18942,
+  19007,
+  13070,
+  5548
  ],
  "theoThu": [
-  38171,
-  33522,
-  30806,
-  32788,
-  37913,
-  145361,
-  54520
+  38280,
+  33605,
+  31160,
+  33230,
+  38376,
+  147105,
+  55045
  ],
  "trungThanh": {
-  "1 số": 35333,
-  "2-4 số": 16733,
-  "5-9 số": 6027,
-  "10-29 số": 4729,
-  "30+ số": 1675
+  "1 số": 35578,
+  "2-4 số": 16825,
+  "5-9 số": 6074,
+  "10-29 số": 4741,
+  "30+ số": 1711
  },
  "nguoi": [
   {
@@ -1085,7 +1091,7 @@
    "top": [
     {
      "ten": "NiênN…",
-     "giaTri": 2872
+     "giaTri": 2896
     },
     {
      "ten": "lucky…",
@@ -1093,7 +1099,7 @@
     },
     {
      "ten": "ĐàoV…",
-     "giaTri": 1128
+     "giaTri": 1136
     },
     {
      "ten": "VuHu…",
@@ -1101,7 +1107,7 @@
     },
     {
      "ten": "trinhnguye…",
-     "giaTri": 910
+     "giaTri": 911
     }
    ]
   },
@@ -1111,23 +1117,23 @@
    "top": [
     {
      "ten": "NhungN…",
-     "giaTri": 143
+     "giaTri": 144
     },
     {
      "ten": "LyNguyen…",
-     "giaTri": 142
+     "giaTri": 143
     },
     {
      "ten": "NiênN…",
-     "giaTri": 135
+     "giaTri": 136
     },
     {
      "ten": "toinh…",
-     "giaTri": 129
+     "giaTri": 130
     },
     {
-     "ten": "Tuye…",
-     "giaTri": 126
+     "ten": "vt1v…",
+     "giaTri": 127
     }
    ]
   },
@@ -1145,7 +1151,7 @@
     },
     {
      "ten": "TungN…",
-     "giaTri": 603
+     "giaTri": 604
     },
     {
      "ten": "MinhThu…",
@@ -1189,7 +1195,7 @@
    "top": [
     {
      "ten": "Hien…",
-     "giaTri": 5978
+     "giaTri": 5980
     },
     {
      "ten": "nguyend…",
@@ -1215,7 +1221,7 @@
    "top": [
     {
      "ten": "giangv…",
-     "giaTri": 345
+     "giaTri": 375
     },
     {
      "ten": "lucky…",
@@ -1223,11 +1229,11 @@
     },
     {
      "ten": "ĐàoV…",
-     "giaTri": 132
+     "giaTri": 133
     },
     {
      "ten": "tuyet…",
-     "giaTri": 101
+     "giaTri": 105
     },
     {
      "ten": "VănH…",
