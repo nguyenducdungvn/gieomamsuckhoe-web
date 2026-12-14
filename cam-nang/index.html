@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- Gieo Mầm Sức Khỏe – Cẩm nang theo từng số (14/12/2026) -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cẩm nang theo từng số phát sóng | Gieo Mầm Sức Khỏe</title>
+<meta name="description" data-so-mau="Cẩm nang thực hành biên soạn lại từ {so} số phát sóng của kênh Bác sĩ Trần Văn Phúc Official: một trang để nhớ, cơ chế, việc làm ngay, khi nào đi khám, có mốc nghe lại đúng giây. Do người theo dõi kênh biên soạn, chỉ để tham khảo." content="Cẩm nang thực hành biên soạn lại từ 144 số phát sóng của kênh Bác sĩ Trần Văn Phúc Official: một trang để nhớ, cơ chế, việc làm ngay, khi nào đi khám, có mốc nghe lại đúng giây. Do người theo dõi kênh biên soạn, chỉ để tham khảo.">
+<meta name="theme-color" content="#0F8A5F">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cẩm nang theo từng số – Gieo Mầm Sức Khỏe">
+<meta property="og:description" content="Mỗi số phát sóng một cuốn cẩm nang: một trang để nhớ, cơ chế, việc làm ngay, khi nào đi khám.">
+<meta property="og:url" content="https://gieomamsuckhoe.com/cam-nang/">
+<meta property="og:site_name" content="Gieo Mầm Sức Khỏe">
+<meta property="og:locale" content="vi_VN">
+<link rel="canonical" href="https://gieomamsuckhoe.com/cam-nang/">
+<link rel="icon" href="../img/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f6f4ee; --card:#ffffff; --ink:#1a2a22; --muted:#5d6b63; --line:#e2e0d6;
+  --forest:#0f6a4b; --leaf:#19c08a; --sun:#f2a516; --wash:#eaf3ee; --warn:#b4442f; --warnwash:#fbece8;
+  --display:"Noto Serif", Georgia, serif;
+  --body:"Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root{--paper:#101814;--card:#17211c;--ink:#e8eee9;--muted:#9aaba1;--line:#26332c;--forest:#3fcf98;--sun:#f5b73b;--wash:#14261d;--warn:#ff8a73;--warnwash:#2a1714;color-scheme:dark}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 var(--body);overflow-x:clip}
+a{color:var(--forest)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--sun);outline-offset:2px;border-radius:6px}
+h1,h2,h3{font-family:var(--display);line-height:1.2;margin:0;text-wrap:balance}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(18px,4vw)}
+header.top{background:var(--forest);color:#fff;padding:14px 0}
+header.top .wrap{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+header.top a{color:#fff;text-decoration:none;font-weight:600}
+.crumbs a{opacity:.9;margin-right:14px}
+.hero{padding:34px 0 18px}
+.hero h1{font-size:clamp(30px,4.6vw,48px)}
+.hero p{color:var(--muted);max-width:72ch;margin:10px 0 0}
+.note{font-size:14px;color:var(--muted)}
+.alert{background:var(--wash);border-left:4px solid var(--forest);padding:10px 14px;border-radius:8px;margin:14px 0;font-size:15px}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
+.tools input{flex:1 1 260px;font:inherit;padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin:8px 0 40px}
+.bk{display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:12px;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;cursor:pointer;font:inherit;color:inherit;text-decoration:none}
+.bk:hover{border-color:var(--forest)}
+.bk .so{font-family:var(--display);font-weight:700;font-size:22px;color:var(--forest);font-variant-numeric:tabular-nums}
+.bk b{display:block;line-height:1.35}
+.bk small{display:block;color:var(--muted);font-size:13px;margin-top:4px}
+.reader{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:28px;margin:10px 0 40px}
+.toc{position:sticky;top:12px;align-self:start;max-height:calc(100vh - 24px);overflow:auto;font-size:14px;border-right:1px solid var(--line);padding-right:12px}
+.toc a{display:block;padding:4px 0;text-decoration:none;color:var(--muted)}
+.toc a.sub{padding-left:12px;font-size:13px}
+.toc a:hover{color:var(--forest)}
+article.md{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:clamp(18px,3vw,36px);overflow-wrap:anywhere}
+article.md h1{font-size:clamp(24px,3vw,32px);margin:28px 0 12px;color:var(--forest)}
+article.md h1:first-child{margin-top:0}
+article.md h2{font-size:22px;margin:22px 0 10px}
+article.md h3{font-size:18px;margin:18px 0 8px}
+article.md blockquote{margin:14px 0;padding:10px 16px;background:var(--wash);border-left:4px solid var(--forest);border-radius:8px}
+article.md table{border-collapse:collapse;width:100%;font-size:15px;display:block;overflow-x:auto}
+article.md th,article.md td{border:1px solid var(--line);padding:6px 10px;vertical-align:top}
+.bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:16px 0 8px}
+.btn{display:inline-flex;align-items:center;gap:6px;font:inherit;font-weight:600;font-size:15px;padding:8px 14px;border-radius:999px;border:1px solid var(--forest);background:var(--forest);color:#fff;text-decoration:none;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--forest)}
+.share{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 40px}
+footer{border-top:1px solid var(--line);padding:22px 0 40px;font-size:14px;color:var(--muted)}
+@media(max-width:860px){.reader{grid-template-columns:minmax(0,1fr)}.toc{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line);padding:0 0 10px}.toc:not(.open) a:nth-child(n+8){display:none}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><a href="../">← Gieo Mầm Sức Khỏe</a><nav class="crumbs" aria-label="Đi tới"><a href="../mam-hieu/">Mầm Hiểu</a><a href="../khan-gia/">Khán giả hỏi</a><a href="../#tra-cuu">Tra cứu nghe lại</a></nav></div></header>
+<main class="wrap" id="main">
+ <section class="hero">
+  <h1>Cẩm nang theo từng số</h1>
+  <p>Mỗi số phát sóng của kênh <b>Bác sĩ Trần Văn Phúc Official</b> được biên soạn lại thành một cuốn cẩm nang: một trang để nhớ, giải thích cơ chế theo đúng hình ảnh bác sĩ dùng, việc làm ngay, ai cần thận trọng, khi nào phải đi khám, kèm mốc nghe lại đúng giây.</p>
+  <div class="alert"><b>Đây là bản biên soạn lại, không phải lời gốc của bác sĩ.</b> Cẩm nang do người theo dõi kênh (Nguyễn Đức Dũng) tự viết, có đối chiếu y văn và gắn nhãn mức chứng cứ; bác sĩ không biên soạn, không duyệt. Muốn đọc lời gốc, mở bản chép lời trong <a href="../mam-hieu/#thu-vien">Mầm Hiểu → Thư viện</a> hoặc xem video. Chỉ để tham khảo, không thay khám, chẩn đoán và điều trị.</div>
+ </section>
+ <div id="view"><p class="note">Đang mở danh sách…</p></div>
+ <section class="share" id="chia-se">
+  <h2 style="font-size:20px">Thấy hữu ích?</h2>
+  <p>Nếu bạn thấy hữu ích, hãy chia sẻ cho bạn bè và người thân cùng xem.</p>
+  <div class="bar"><button class="btn" id="shn" hidden>Chia sẻ qua Zalo, Messenger…</button><a class="btn ghost" id="shf" target="_blank" rel="noopener" href="#">Facebook</a><a class="btn ghost" id="shz" target="_blank" rel="noopener" href="#">Zalo</a><button class="btn ghost" id="shc">Chép đường link</button><span class="note" id="shs" role="status"></span></div>
+ </section>
+</main>
+<footer><div class="wrap">Gieo Mầm Sức Khỏe là trang cá nhân của Nguyễn Đức Dũng, không phải trang của BS. Trần Văn Phúc và không do bác sĩ duyệt. Nội dung để tham khảo, không thay thế khám, chẩn đoán và điều trị; không tự dùng thuốc hay vi chất theo trang – hãy hỏi bác sĩ, dược sĩ. Góp ý, báo lỗi: <a href="mailto:nddzungx@gmail.com">nddzungx@gmail.com</a></div></footer>
+<script src="../mam-hieu/vendor/marked.min.js"></script>
+<script src="../mam-hieu/vendor/purify.min.js"></script>
+<script>
+(() => {
+'use strict';
+/* TẠM ẨN MỜI CÀ PHÊ (14/12/2026, theo lời anh Dũng). BẬT LẠI: đổi AN_CAFE thành false. */
+const AN_CAFE = true;
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').replace(/đ/g, 'd');
+const fmtD = d => d ? d.split('-').reverse().join('/') : '';
+const view = $('#view');
+let IX = [], q = '';
+const noCafe = md => !AN_CAFE ? md : md
+  .replace(/^- \*\*Nếu muốn động viên người biên soạn\*\*[^\n]*\n/m, '- **Nếu thấy hữu ích, hãy chia sẻ** cho bạn bè và người thân cùng xem.\n')
+  .replace(/^\[\[MA_QR\]\]\s*\n/m, '')
+  .replace(/^> \*\*☕ MỜI NGƯỜI BIÊN SOẠN[^\n]*\n(?:>[^\n]*\n)*/m, '');
+const list = () => {
+  const n = norm(q.trim());
+  const r = IX.filter(e => !n || norm(e.id + ' ' + e.t + ' ' + e.s + ' ' + e.tp.join(' ')).includes(n)).slice().reverse();
+  view.innerHTML = `<div class="tools"><input id="q" type="search" placeholder="Tìm cẩm nang: vitamin D, mỡ máu, thủ tính, 0144…" aria-label="Tìm cẩm nang" value="${esc(q)}"></div>
+   <p class="note">${r.length} cẩm nang${n ? ' khớp' : ''} · mới nhất ở đầu</p>
+   <div class="grid">${r.map(e => `<a class="bk" href="#so-${e.id}"><span class="so">${+e.id}</span><span><b>${esc(e.t)}</b><small>Phát sóng ${fmtD(e.d)}${e.tp.length ? ' · ' + esc(e.tp.slice(0, 3).join(', ')) : ''}</small></span></a>`).join('')}</div>`;
+  const i = $('#q'); i.oninput = () => { q = i.value; list(); const j = $('#q'); j.focus(); j.setSelectionRange(j.value.length, j.value.length); };
+};
+const read = async id => {
+  const e = IX.find(x => x.id === id); if (!e) { location.hash = ''; return; }
+  view.innerHTML = '<p class="note">Đang mở cẩm nang số ' + esc(+id) + '…</p>';
+  let d; try { d = await (await fetch('data/' + id + '.json')).json(); } catch (err) { view.innerHTML = '<p class="alert">Chưa mở được cẩm nang này. Kiểm tra mạng rồi thử lại.</p>'; return; }
+  let h = window.marked ? marked.parse(noCafe(d.cn), { mangle: false, headerIds: false }) : '<pre>' + esc(d.cn) + '</pre>';
+  h = window.DOMPurify ? DOMPurify.sanitize(h, { ADD_ATTR: ['target'] }) : esc(d.cn);
+  const i = IX.indexOf(e), prev = IX[i - 1], next = IX[i + 1];
+  view.innerHTML = `<div class="bar"><a class="btn ghost" href="#">← Tất cả cẩm nang</a>${e.u ? `<a class="btn" href="${esc(e.u)}" target="_blank" rel="noopener">▶ Xem số ${+id} trên YouTube</a>` : ''}<a class="btn ghost" href="../mam-hieu/#thu-vien">Đọc bản chép lời trong Mầm Hiểu</a></div>
+   <h2 style="font-size:clamp(22px,3vw,30px);margin:8px 0 2px">Số ${+id} · ${esc(e.t)}</h2><p class="note">Phát sóng ${fmtD(e.d)} · bản biên soạn lại, không phải lời gốc của bác sĩ</p>
+   <div class="reader"><nav class="toc" id="toc" aria-label="Mục lục"></nav><article class="md" id="art">${h}</article></div>
+   <div class="bar">${prev ? `<a class="btn ghost" href="#so-${prev.id}">← Số ${+prev.id}</a>` : ''}${next ? `<a class="btn ghost" href="#so-${next.id}">Số ${+next.id} →</a>` : ''}</div>`;
+  const art = $('#art'); art.querySelectorAll('a[href^="http"]').forEach(a => { a.target = '_blank'; a.rel = 'noopener'; });
+  const hs = [...art.querySelectorAll('h1,h2')]; hs.forEach((x, k) => x.id = 'm' + k);
+  $('#toc').innerHTML = hs.map((x, k) => `<a href="#" data-m="${k}" class="${x.tagName === 'H2' ? 'sub' : ''}">${esc(x.textContent)}</a>`).join('') + (hs.length > 7 ? '<a href="#" data-all class="sub">Xem cả mục lục…</a>' : '');
+  $('#toc').onclick = ev => { const a = ev.target.closest('a'); if (!a) return; ev.preventDefault(); if (a.hasAttribute('data-all')) { $('#toc').classList.add('open'); a.remove(); return; } document.getElementById('m' + a.dataset.m).scrollIntoView({ behavior: 'smooth', block: 'start' }); };
+  document.title = 'Cẩm nang số ' + (+id) + ': ' + e.t + ' | Gieo Mầm Sức Khỏe';
+  window.scrollTo(0, 0);
+};
+const route = () => { const m = location.hash.match(/^#so-(\d{1,4})$/); if (m) read(m[1].padStart(4, '0')); else { document.title = 'Cẩm nang theo từng số phát sóng | Gieo Mầm Sức Khỏe'; list(); } };
+fetch('data/index.json').then(r => r.json()).then(d => { IX = d; route(); }).catch(() => { view.innerHTML = '<p class="alert">Chưa mở được danh sách cẩm nang.</p>'; });
+addEventListener('hashchange', route);
+/* chia sẻ */
+const url = () => location.href.split('#')[0] + (location.hash.startsWith('#so-') ? location.hash : '');
+if (navigator.share) { $('#shn').hidden = false; $('#shn').onclick = () => navigator.share({ title: document.title, url: url() }).catch(() => {}); }
+$('#shf').onclick = () => { $('#shf').href = 'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(url()); };
+$('#shz').onclick = () => { $('#shz').href = 'https://sp.zalo.me/share_inline?url=' + encodeURIComponent(url()); };
+$('#shc').onclick = async () => { try { await navigator.clipboard.writeText(url()); $('#shs').textContent = 'Đã chép đường link'; } catch (e) { $('#shs').textContent = url(); } };
+})();
+</script>
+</body>
+</html>
