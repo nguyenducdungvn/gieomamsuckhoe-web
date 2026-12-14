@@ -1891,9 +1891,18 @@ const renderCounter = () => {
   const paint = (d, note) => { el.innerHTML = `<span>Hôm nay <b>${f(d.today)}</b></span><span>Cộng dồn <b>${f(d.total)}</b></span>${d.online != null ? `<span><i class="live"></i>Đang xem <b>${f(d.online)}</b></span>` : ''}${note ? `<small>${note}</small>` : ''}`; };
   const site = counterSite();
   if (site) {
-    const hit = () => fetch(COUNTER_API + '/hit', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ site, vid: counterVid() }) }).then(r => { if (!r.ok) throw r; return r.json(); });
-    hit().then(d => paint(d, 'Lượt truy cập Mầm Hiểu')).catch(() => { el.innerHTML = '<small>Chưa kết nối được bộ đếm</small>'; });
-    setInterval(() => { if (document.visibilityState === 'visible') fetch(COUNTER_API + '/ping', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ site, vid: counterVid() }) }).then(r => r.ok && r.json()).then(d => d && paint(d, 'Lượt truy cập Mầm Hiểu')).catch(() => {}); }, 120000);
+    /* Worker chỉ nhận các tên trang có trong danh sách SITES. Khi "mamhieu" chưa được thêm (Worker trả 400),
+       tạm đếm chung với trang chủ ("gieomam") để vẫn có số; Worker cập nhật xong thì tự chuyển về số riêng. */
+    const call = (p, s) => fetch(COUNTER_API + p, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ site: s, vid: counterVid() }) }).then(r => { if (!r.ok) throw r; return r.json(); });
+    let s = site, note = 'Lượt truy cập Mầm Hiểu';
+    call('/hit', s).catch(e => {
+      if (!(e && e.status === 400)) throw e;
+      s = 'gieomam'; note = 'Lượt truy cập Gieo Mầm Sức Khỏe (cả trang)';
+      return call('/hit', s);
+    }).then(d => {
+      paint(d, note);
+      setInterval(() => { if (document.visibilityState === 'visible') call('/ping', s).then(d => paint(d, note)).catch(() => {}); }, 120000);
+    }).catch(() => { el.innerHTML = '<small>Chưa kết nối được bộ đếm</small>'; });
     return;
   }
   /* chạy trên máy: đếm tại chỗ */
@@ -1902,7 +1911,8 @@ const renderCounter = () => {
   L.total = (L.total || 0) + 1; L.today = L.day === day ? (L.today || 0) + 1 : 1; L.day = day;
   try { localStorage.setItem('mh_dem_may', JSON.stringify(L)); } catch (e) {}
   paint({ today: L.today, total: L.total }, 'Số lần mở trên máy này');
-  if (navigator.onLine) fetch(COUNTER_API + '/stats?site=mamhieu').then(r => { if (!r.ok) throw r; return r.json(); }).then(d => el.insertAdjacentHTML('beforeend', `<small>Bản công khai trên mạng: hôm nay ${f(d.today)} · cộng dồn ${f(d.total)} lượt</small>`)).catch(() => {});
+  const st = s => fetch(COUNTER_API + '/stats?site=' + s).then(r => { if (!r.ok) throw r; return r.json(); });
+  if (navigator.onLine) st('mamhieu').catch(() => st('gieomam')).then(d => el.insertAdjacentHTML('beforeend', `<small>Bản công khai trên mạng: hôm nay ${f(d.today)} · cộng dồn ${f(d.total)} lượt</small>`)).catch(() => {});
 };
 
 const aiText = async (prompt, onText, tier) => {
