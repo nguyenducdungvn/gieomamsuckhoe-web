@@ -1,25 +1,25 @@
 {
- "capNhat": "2026-12-14",
+ "capNhat": "2026-12-18",
  "cachDoc": "Mức A ≥10 người khác nhau kể cùng tình trạng và cùng hướng kết quả; B 5–9; C 2–4; D 1. Lời kể tự báo cáo, chưa kiểm chứng, không phải bằng chứng điều trị.",
- "soLoiKe": 1896,
- "soNguoi": 1416,
+ "soLoiKe": 2071,
+ "soNguoi": 1549,
  "ketQua": {
-  "tốt hơn": 1657,
-  "xấu đi": 79,
-  "lẫn lộn": 67,
-  "không đổi": 51,
-  "không rõ": 42
+  "tốt hơn": 1789,
+  "xấu đi": 96,
+  "lẫn lộn": 78,
+  "không đổi": 62,
+  "không rõ": 46
  },
  "nhom": [
   {
    "tinhTrang": "mất ngủ",
    "ketQua": "tốt hơn",
-   "soNguoi": 266,
+   "soNguoi": 276,
    "mucTinCay": "A",
-   "soSo": 114,
+   "soSo": 116,
    "coXetNghiem": 22,
    "dangDieuTriKhac": 5,
-   "noiKhoiHan": 72,
+   "noiKhoiHan": 73,
    "canThiepHayGap": [
     "magie",
     "canxi",
@@ -31,12 +31,12 @@
   {
    "tinhTrang": "đau đầu/đau nửa đầu",
    "ketQua": "tốt hơn",
-   "soNguoi": 80,
+   "soNguoi": 85,
    "mucTinCay": "A",
-   "soSo": 62,
+   "soSo": 64,
    "coXetNghiem": 7,
    "dangDieuTriKhac": 0,
-   "noiKhoiHan": 37,
+   "noiKhoiHan": 38,
    "canThiepHayGap": [
     "magie",
     "canxi",
@@ -48,24 +48,41 @@
   {
    "tinhTrang": "trào ngược dạ dày",
    "ketQua": "tốt hơn",
-   "soNguoi": 66,
+   "soNguoi": 73,
    "mucTinCay": "A",
-   "soSo": 48,
+   "soSo": 50,
    "coXetNghiem": 10,
-   "dangDieuTriKhac": 1,
-   "noiKhoiHan": 38,
+   "dangDieuTriKhac": 2,
+   "noiKhoiHan": 40,
    "canThiepHayGap": [
     "magie",
-    "canxi",
     "7 vi chất",
+    "canxi",
     "vi chất",
     "thay đổi ăn uống"
    ]
   },
   {
+   "tinhTrang": "chuột rút/co cơ",
+   "ketQua": "tốt hơn",
+   "soNguoi": 71,
+   "mucTinCay": "A",
+   "soSo": 57,
+   "coXetNghiem": 11,
+   "dangDieuTriKhac": 0,
+   "noiKhoiHan": 38,
+   "canThiepHayGap": [
+    "canxi",
+    "magie",
+    "7 vi chất",
+    "vitamin d3",
+    "vi chất"
+   ]
+  },
+  {
    "tinhTrang": "đau khớp gối",
    "ketQua": "tốt hơn",
-   "soNguoi": 66,
+   "soNguoi": 68,
    "mucTinCay": "A",
    "soSo": 51,
    "coXetNghiem": 7,
@@ -80,28 +97,11 @@
    ]
   },
   {
-   "tinhTrang": "chuột rút/co cơ",
-   "ketQua": "tốt hơn",
-   "soNguoi": 65,
-   "mucTinCay": "A",
-   "soSo": 54,
-   "coXetNghiem": 11,
-   "dangDieuTriKhac": 0,
-   "noiKhoiHan": 36,
-   "canThiepHayGap": [
-    "canxi",
-    "magie",
-    "7 vi chất",
-    "vitamin d3",
-    "vi chất"
-   ]
-  },
-  {
    "tinhTrang": "mệt mỏi",
    "ketQua": "tốt hơn",
-   "soNguoi": 54,
+   "soNguoi": 57,
    "mucTinCay": "A",
-   "soSo": 47,
+   "soSo": 49,
    "coXetNghiem": 5,
    "dangDieuTriKhac": 0,
    "noiKhoiHan": 12,
@@ -116,9 +116,9 @@
   {
    "tinhTrang": "đau lưng",
    "ketQua": "tốt hơn",
-   "soNguoi": 50,
+   "soNguoi": 51,
    "mucTinCay": "A",
-   "soSo": 39,
+   "soSo": 40,
    "coXetNghiem": 5,
    "dangDieuTriKhac": 0,
    "noiKhoiHan": 24,
@@ -126,16 +126,16 @@
     "canxi",
     "magie",
     "7 vi chất",
-    "vi chất",
-    "vitamin d3"
+    "vitamin d3",
+    "vi chất"
    ]
   },
   {
    "tinhTrang": "táo bón",
    "ketQua": "tốt hơn",
-   "soNguoi": 46,
+   "soNguoi": 48,
    "mucTinCay": "A",
-   "soSo": 37,
+   "soSo": 39,
    "coXetNghiem": 6,
    "dangDieuTriKhac": 1,
    "noiKhoiHan": 24,
@@ -145,6 +145,23 @@
     "7 vi chất",
     "vận động",
     "vi chất"
+   ]
+  },
+  {
+   "tinhTrang": "mỡ máu cao",
+   "ketQua": "tốt hơn",
+   "soNguoi": 45,
+   "mucTinCay": "A",
+   "soSo": 31,
+   "coXetNghiem": 24,
+   "dangDieuTriKhac": 0,
+   "noiKhoiHan": 15,
+   "canThiepHayGap": [
+    "7 vi chất",
+    "vi chất",
+    "magie",
+    "canxi",
+    "thay đổi ăn uống"
    ]
   },
   {
@@ -165,52 +182,35 @@
    ]
   },
   {
-   "tinhTrang": "mỡ máu cao",
-   "ketQua": "tốt hơn",
-   "soNguoi": 39,
-   "mucTinCay": "A",
-   "soSo": 29,
-   "coXetNghiem": 21,
-   "dangDieuTriKhac": 0,
-   "noiKhoiHan": 12,
-   "canThiepHayGap": [
-    "7 vi chất",
-    "vi chất",
-    "canxi",
-    "magie",
-    "thay đổi ăn uống"
-   ]
-  },
-  {
    "tinhTrang": "đau xương khớp",
    "ketQua": "tốt hơn",
-   "soNguoi": 38,
+   "soNguoi": 42,
    "mucTinCay": "A",
-   "soSo": 32,
-   "coXetNghiem": 6,
+   "soSo": 36,
+   "coXetNghiem": 7,
    "dangDieuTriKhac": 2,
-   "noiKhoiHan": 4,
+   "noiKhoiHan": 5,
    "canThiepHayGap": [
-    "canxi",
     "magie",
-    "vi chất",
+    "canxi",
     "7 vi chất",
+    "vi chất",
     "omega-3"
    ]
   },
   {
    "tinhTrang": "thoát vị đĩa đệm",
    "ketQua": "tốt hơn",
-   "soNguoi": 28,
+   "soNguoi": 29,
    "mucTinCay": "A",
-   "soSo": 21,
+   "soSo": 22,
    "coXetNghiem": 5,
    "dangDieuTriKhac": 0,
    "noiKhoiHan": 7,
    "canThiepHayGap": [
     "vi chất",
-    "canxi",
     "7 vi chất",
+    "canxi",
     "magie",
     "vitamin nhóm b"
    ]
@@ -218,9 +218,9 @@
   {
    "tinhTrang": "tiểu đường",
    "ketQua": "tốt hơn",
-   "soNguoi": 24,
+   "soNguoi": 27,
    "mucTinCay": "A",
-   "soSo": 21,
+   "soSo": 23,
    "coXetNghiem": 14,
    "dangDieuTriKhac": 2,
    "noiKhoiHan": 5,
@@ -230,6 +230,40 @@
     "magie",
     "uống thuốc tiểu đường",
     "canxi"
+   ]
+  },
+  {
+   "tinhTrang": "viêm họng/ốm vặt",
+   "ketQua": "tốt hơn",
+   "soNguoi": 22,
+   "mucTinCay": "A",
+   "soSo": 18,
+   "coXetNghiem": 5,
+   "dangDieuTriKhac": 0,
+   "noiKhoiHan": 10,
+   "canThiepHayGap": [
+    "7 vi chất",
+    "vi chất",
+    "vitamin d3",
+    "canxi",
+    "magie"
+   ]
+  },
+  {
+   "tinhTrang": "mất ngủ",
+   "ketQua": "lẫn lộn",
+   "soNguoi": 21,
+   "mucTinCay": "A",
+   "soSo": 21,
+   "coXetNghiem": 6,
+   "dangDieuTriKhac": 3,
+   "noiKhoiHan": 0,
+   "canThiepHayGap": [
+    "magie",
+    "canxi",
+    "vitamin d3",
+    "kẽm",
+    "vitamin b6"
    ]
   },
   {
@@ -250,6 +284,23 @@
    ]
   },
   {
+   "tinhTrang": "trầm cảm",
+   "ketQua": "tốt hơn",
+   "soNguoi": 20,
+   "mucTinCay": "A",
+   "soSo": 18,
+   "coXetNghiem": 1,
+   "dangDieuTriKhac": 1,
+   "noiKhoiHan": 4,
+   "canThiepHayGap": [
+    "canxi",
+    "magie",
+    "vi chất",
+    "vitamin d3",
+    "vi chất theo hướng dẫn"
+   ]
+  },
+  {
    "tinhTrang": "đau đầu gối",
    "ketQua": "tốt hơn",
    "soNguoi": 20,
@@ -264,6 +315,23 @@
     "vitamin d3",
     "7 vi chất",
     "vi chất"
+   ]
+  },
+  {
+   "tinhTrang": "chóng mặt",
+   "ketQua": "tốt hơn",
+   "soNguoi": 19,
+   "mucTinCay": "A",
+   "soSo": 16,
+   "coXetNghiem": 3,
+   "dangDieuTriKhac": 1,
+   "noiKhoiHan": 6,
+   "canThiepHayGap": [
+    "canxi",
+    "magie",
+    "vi chất",
+    "7 vi chất",
+    "bổ sung vi chất"
    ]
   },
   {
@@ -284,54 +352,71 @@
    ]
   },
   {
-   "tinhTrang": "viêm họng/ốm vặt",
+   "tinhTrang": "huyết áp cao",
    "ketQua": "tốt hơn",
-   "soNguoi": 19,
+   "soNguoi": 18,
    "mucTinCay": "A",
-   "soSo": 16,
-   "coXetNghiem": 3,
+   "soSo": 14,
+   "coXetNghiem": 4,
    "dangDieuTriKhac": 0,
-   "noiKhoiHan": 9,
+   "noiKhoiHan": 5,
    "canThiepHayGap": [
     "vi chất",
     "7 vi chất",
     "canxi",
-    "vitamin d3",
-    "magie"
+    "magie",
+    "thay đổi ăn uống"
    ]
   },
   {
-   "tinhTrang": "chóng mặt",
+   "tinhTrang": "tê tay",
    "ketQua": "tốt hơn",
-   "soNguoi": 17,
+   "soNguoi": 18,
+   "mucTinCay": "A",
+   "soSo": 17,
+   "coXetNghiem": 2,
+   "dangDieuTriKhac": 0,
+   "noiKhoiHan": 6,
+   "canThiepHayGap": [
+    "magie",
+    "canxi",
+    "7 vi chất",
+    "vitamin nhóm b",
+    "vi chất"
+   ]
+  },
+  {
+   "tinhTrang": "đau khớp",
+   "ketQua": "tốt hơn",
+   "soNguoi": 18,
    "mucTinCay": "A",
    "soSo": 15,
-   "coXetNghiem": 3,
+   "coXetNghiem": 2,
    "dangDieuTriKhac": 1,
-   "noiKhoiHan": 4,
+   "noiKhoiHan": 7,
    "canThiepHayGap": [
     "canxi",
     "magie",
-    "vi chất",
     "7 vi chất",
-    "bổ sung vi chất"
+    "omega-3",
+    "vitamin d3"
    ]
   },
   {
-   "tinhTrang": "mất ngủ",
-   "ketQua": "lẫn lộn",
-   "soNguoi": 17,
+   "tinhTrang": "đau nhức xương khớp",
+   "ketQua": "tốt hơn",
+   "soNguoi": 18,
    "mucTinCay": "A",
-   "soSo": 18,
-   "coXetNghiem": 4,
-   "dangDieuTriKhac": 3,
-   "noiKhoiHan": 0,
+   "soSo": 16,
+   "coXetNghiem": 1,
+   "dangDieuTriKhac": 1,
+   "noiKhoiHan": 6,
    "canThiepHayGap": [
-    "magie",
     "canxi",
-    "kẽm",
-    "vitamin c",
-    "vi chất"
+    "magie",
+    "vi chất theo hướng dẫn",
+    "vi chất",
+    "7 vi chất"
    ]
   },
   {
@@ -352,82 +437,14 @@
    ]
   },
   {
-   "tinhTrang": "trầm cảm",
-   "ketQua": "tốt hơn",
-   "soNguoi": 17,
-   "mucTinCay": "A",
-   "soSo": 16,
-   "coXetNghiem": 1,
-   "dangDieuTriKhac": 1,
-   "noiKhoiHan": 4,
-   "canThiepHayGap": [
-    "canxi",
-    "magie",
-    "vi chất",
-    "vitamin d3",
-    "vi chất theo hướng dẫn"
-   ]
-  },
-  {
-   "tinhTrang": "đau khớp",
-   "ketQua": "tốt hơn",
-   "soNguoi": 17,
-   "mucTinCay": "A",
-   "soSo": 14,
-   "coXetNghiem": 2,
-   "dangDieuTriKhac": 1,
-   "noiKhoiHan": 7,
-   "canThiepHayGap": [
-    "canxi",
-    "magie",
-    "7 vi chất",
-    "omega-3",
-    "vitamin d3"
-   ]
-  },
-  {
-   "tinhTrang": "đau nhức xương khớp",
-   "ketQua": "tốt hơn",
-   "soNguoi": 17,
-   "mucTinCay": "A",
-   "soSo": 15,
-   "coXetNghiem": 1,
-   "dangDieuTriKhac": 1,
-   "noiKhoiHan": 6,
-   "canThiepHayGap": [
-    "canxi",
-    "magie",
-    "vi chất theo hướng dẫn",
-    "7 vi chất",
-    "vi chất"
-   ]
-  },
-  {
-   "tinhTrang": "tê tay",
+   "tinhTrang": "gan nhiễm mỡ",
    "ketQua": "tốt hơn",
    "soNguoi": 16,
    "mucTinCay": "A",
-   "soSo": 15,
-   "coXetNghiem": 2,
-   "dangDieuTriKhac": 0,
-   "noiKhoiHan": 6,
-   "canThiepHayGap": [
-    "magie",
-    "canxi",
-    "7 vi chất",
-    "vitamin nhóm b",
-    "vi chất"
-   ]
-  },
-  {
-   "tinhTrang": "gan nhiễm mỡ",
-   "ketQua": "tốt hơn",
-   "soNguoi": 15,
-   "mucTinCay": "A",
-   "soSo": 13,
+   "soSo": 14,
    "coXetNghiem": 9,
    "dangDieuTriKhac": 1,
-   "noiKhoiHan": 6,
+   "noiKhoiHan": 7,
    "canThiepHayGap": [
     "7 vi chất",
     "vi chất",
@@ -437,37 +454,54 @@
    ]
   },
   {
-   "tinhTrang": "huyết áp cao",
+   "tinhTrang": "sỏi thận",
    "ketQua": "tốt hơn",
-   "soNguoi": 15,
+   "soNguoi": 16,
    "mucTinCay": "A",
-   "soSo": 13,
-   "coXetNghiem": 4,
-   "dangDieuTriKhac": 0,
-   "noiKhoiHan": 3,
+   "soSo": 14,
+   "coXetNghiem": 11,
+   "dangDieuTriKhac": 1,
+   "noiKhoiHan": 9,
    "canThiepHayGap": [
-    "vi chất",
-    "7 vi chất",
     "canxi",
     "magie",
-    "thay đổi ăn uống"
+    "7 vi chất",
+    "vitamin c",
+    "nước kiềm"
    ]
   },
   {
    "tinhTrang": "tiểu đêm",
    "ketQua": "tốt hơn",
-   "soNguoi": 15,
+   "soNguoi": 16,
    "mucTinCay": "A",
-   "soSo": 13,
+   "soSo": 14,
    "coXetNghiem": 1,
    "dangDieuTriKhac": 0,
-   "noiKhoiHan": 7,
+   "noiKhoiHan": 8,
    "canThiepHayGap": [
     "7 vi chất",
     "canxi",
     "magie",
     "vi chất",
     "đi tiểu ngồi"
+   ]
+  },
+  {
+   "tinhTrang": "hội chứng ruột kích thích",
+   "ketQua": "tốt hơn",
+   "soNguoi": 15,
+   "mucTinCay": "A",
+   "soSo": 13,
+   "coXetNghiem": 2,
+   "dangDieuTriKhac": 1,
+   "noiKhoiHan": 7,
+   "canThiepHayGap": [
+    "magie",
+    "7 vi chất",
+    "canxi",
+    "vi chất theo hướng dẫn",
+    "vitamin d3"
    ]
   },
   {
@@ -488,37 +522,20 @@
    ]
   },
   {
-   "tinhTrang": "hội chứng ruột kích thích",
+   "tinhTrang": "cao huyết áp",
    "ketQua": "tốt hơn",
    "soNguoi": 14,
    "mucTinCay": "A",
    "soSo": 12,
-   "coXetNghiem": 2,
+   "coXetNghiem": 3,
    "dangDieuTriKhac": 1,
-   "noiKhoiHan": 7,
+   "noiKhoiHan": 2,
    "canThiepHayGap": [
-    "magie",
+    "vi chất",
     "7 vi chất",
-    "canxi",
-    "vi chất theo hướng dẫn",
-    "vitamin d3"
-   ]
-  },
-  {
-   "tinhTrang": "sỏi thận",
-   "ketQua": "tốt hơn",
-   "soNguoi": 14,
-   "mucTinCay": "A",
-   "soSo": 12,
-   "coXetNghiem": 10,
-   "dangDieuTriKhac": 1,
-   "noiKhoiHan": 8,
-   "canThiepHayGap": [
-    "canxi",
-    "magie",
-    "vitamin c",
-    "7 vi chất",
-    "nước kiềm"
+    "thay đổi ăn uống",
+    "vi chất",
+    "áp dụng hướng dẫn của kênh"
    ]
   },
   {
@@ -539,20 +556,20 @@
    ]
   },
   {
-   "tinhTrang": "cao huyết áp",
+   "tinhTrang": "bệnh xương khớp",
    "ketQua": "tốt hơn",
    "soNguoi": 12,
    "mucTinCay": "A",
-   "soSo": 11,
-   "coXetNghiem": 3,
+   "soSo": 12,
+   "coXetNghiem": 1,
    "dangDieuTriKhac": 1,
    "noiKhoiHan": 2,
    "canThiepHayGap": [
+    "canxi",
+    "magie",
+    "vitamin d3",
     "vi chất",
-    "7 vi chất",
-    "thay đổi ăn uống",
-    "vi chất",
-    "áp dụng hướng dẫn của kênh"
+    "tự nghiên cứu, y học cổ truyền"
    ]
   },
   {
@@ -570,6 +587,40 @@
     "vitamin d3",
     "vitamin c",
     "khoáng chất, vi chất, vitamin"
+   ]
+  },
+  {
+   "tinhTrang": "rối loạn tiền đình",
+   "ketQua": "tốt hơn",
+   "soNguoi": 12,
+   "mucTinCay": "A",
+   "soSo": 8,
+   "coXetNghiem": 1,
+   "dangDieuTriKhac": 0,
+   "noiKhoiHan": 6,
+   "canThiepHayGap": [
+    "7 vi chất",
+    "canxi",
+    "magie",
+    "vitamin d3",
+    "vi chất"
+   ]
+  },
+  {
+   "tinhTrang": "viêm xoang",
+   "ketQua": "tốt hơn",
+   "soNguoi": 12,
+   "mucTinCay": "A",
+   "soSo": 11,
+   "coXetNghiem": 0,
+   "dangDieuTriKhac": 0,
+   "noiKhoiHan": 8,
+   "canThiepHayGap": [
+    "7 vi chất",
+    "nước chanh pha đường",
+    "4 loại vi chất",
+    "vận động",
+    "vi chất"
    ]
   },
   {
@@ -607,20 +658,37 @@
    ]
   },
   {
-   "tinhTrang": "bệnh xương khớp",
+   "tinhTrang": "cảm cúm",
    "ketQua": "tốt hơn",
    "soNguoi": 11,
    "mucTinCay": "A",
-   "soSo": 11,
+   "soSo": 9,
    "coXetNghiem": 1,
-   "dangDieuTriKhac": 1,
-   "noiKhoiHan": 2,
+   "dangDieuTriKhac": 0,
+   "noiKhoiHan": 6,
+   "canThiepHayGap": [
+    "vi chất",
+    "vitamin c",
+    "7 vi chất",
+    "magie",
+    "nước chanh mật ong ấm buổi sáng"
+   ]
+  },
+  {
+   "tinhTrang": "đau chân",
+   "ketQua": "tốt hơn",
+   "soNguoi": 11,
+   "mucTinCay": "A",
+   "soSo": 9,
+   "coXetNghiem": 1,
+   "dangDieuTriKhac": 0,
+   "noiKhoiHan": 7,
    "canThiepHayGap": [
     "canxi",
+    "7 vi chất",
     "magie",
-    "vi chất",
-    "tự nghiên cứu, y học cổ truyền",
-    "vitamin d3"
+    "vitamin d3",
+    "tập thở, đọc, ghi chép"
    ]
   },
   {
@@ -658,20 +726,37 @@
    ]
   },
   {
-   "tinhTrang": "rối loạn tiền đình",
+   "tinhTrang": "mất ngủ",
+   "ketQua": "không đổi",
+   "soNguoi": 10,
+   "mucTinCay": "A",
+   "soSo": 10,
+   "coXetNghiem": 0,
+   "dangDieuTriKhac": 0,
+   "noiKhoiHan": 0,
+   "canThiepHayGap": [
+    "canxi",
+    "magie",
+    "7 vi chất",
+    "điều trị ion âm tại phòng khám",
+    "omega-3"
+   ]
+  },
+  {
+   "tinhTrang": "thiếu vitamin d",
    "ketQua": "tốt hơn",
    "soNguoi": 10,
    "mucTinCay": "A",
-   "soSo": 7,
-   "coXetNghiem": 1,
+   "soSo": 10,
+   "coXetNghiem": 10,
    "dangDieuTriKhac": 0,
-   "noiKhoiHan": 4,
+   "noiKhoiHan": 2,
    "canThiepHayGap": [
-    "7 vi chất",
+    "vitamin d3",
     "canxi",
     "magie",
-    "vitamin d3",
-    "vi chất"
+    "vi chất",
+    "vitamin d"
    ]
   },
   {
@@ -692,37 +777,20 @@
    ]
   },
   {
-   "tinhTrang": "viêm xoang",
-   "ketQua": "tốt hơn",
+   "tinhTrang": "trào ngược dạ dày",
+   "ketQua": "lẫn lộn",
    "soNguoi": 10,
    "mucTinCay": "A",
-   "soSo": 9,
+   "soSo": 10,
    "coXetNghiem": 0,
-   "dangDieuTriKhac": 0,
-   "noiKhoiHan": 7,
+   "dangDieuTriKhac": 1,
+   "noiKhoiHan": 2,
    "canThiepHayGap": [
-    "7 vi chất",
-    "nước chanh pha đường",
-    "4 loại vi chất",
-    "vận động",
-    "vi chất"
-   ]
-  },
-  {
-   "tinhTrang": "đau chân",
-   "ketQua": "tốt hơn",
-   "soNguoi": 10,
-   "mucTinCay": "A",
-   "soSo": 8,
-   "coXetNghiem": 1,
-   "dangDieuTriKhac": 0,
-   "noiKhoiHan": 7,
-   "canThiepHayGap": [
-    "canxi",
-    "7 vi chất",
     "magie",
-    "vitamin d3",
-    "tập thở, đọc, ghi chép"
+    "vi chất",
+    "canxi",
+    "thay đổi ăn uống",
+    "vitamin c"
    ]
   },
   {
@@ -743,20 +811,20 @@
    ]
   },
   {
-   "tinhTrang": "thiếu vitamin d",
+   "tinhTrang": "sốt",
    "ketQua": "tốt hơn",
    "soNguoi": 9,
    "mucTinCay": "B",
-   "soSo": 9,
-   "coXetNghiem": 9,
+   "soSo": 6,
+   "coXetNghiem": 0,
    "dangDieuTriKhac": 0,
-   "noiKhoiHan": 2,
+   "noiKhoiHan": 7,
    "canThiepHayGap": [
-    "vitamin d3",
-    "canxi",
-    "magie",
-    "vi chất",
-    "vitamin d"
+    "nước gừng đường",
+    "chanh chà thái dương và lòng bàn chân",
+    "kháng sinh",
+    "ăn cháo đỗ xanh",
+    "uống nhiều nước"
    ]
   },
   {
@@ -764,7 +832,7 @@
    "ketQua": "tốt hơn",
    "soNguoi": 9,
    "mucTinCay": "B",
-   "soSo": 9,
+   "soSo": 10,
    "coXetNghiem": 1,
    "dangDieuTriKhac": 0,
    "noiKhoiHan": 7,
@@ -794,37 +862,71 @@
    ]
   },
   {
-   "tinhTrang": "cảm cúm",
+   "tinhTrang": "bệnh dạ dày",
    "ketQua": "tốt hơn",
    "soNguoi": 8,
    "mucTinCay": "B",
-   "soSo": 7,
-   "coXetNghiem": 0,
+   "soSo": 8,
+   "coXetNghiem": 1,
    "dangDieuTriKhac": 0,
-   "noiKhoiHan": 4,
+   "noiKhoiHan": 2,
    "canThiepHayGap": [
-    "vitamin c",
+    "vi chất",
     "7 vi chất",
+    "ngậm lá trầu không với muối",
+    "lá chanh",
+    "áp dụng hướng dẫn của kênh"
+   ]
+  },
+  {
+   "tinhTrang": "dị ứng",
+   "ketQua": "tốt hơn",
+   "soNguoi": 8,
+   "mucTinCay": "B",
+   "soSo": 6,
+   "coXetNghiem": 2,
+   "dangDieuTriKhac": 0,
+   "noiKhoiHan": 3,
+   "canThiepHayGap": [
+    "canxi",
     "magie",
     "vi chất",
-    "nước chanh mật ong ấm buổi sáng"
+    "vitamin",
+    "vận động"
+   ]
+  },
+  {
+   "tinhTrang": "huyết áp thấp",
+   "ketQua": "tốt hơn",
+   "soNguoi": 8,
+   "mucTinCay": "B",
+   "soSo": 9,
+   "coXetNghiem": 3,
+   "dangDieuTriKhac": 0,
+   "noiKhoiHan": 2,
+   "canThiepHayGap": [
+    "canxi",
+    "magie",
+    "vi chất",
+    "vi chất",
+    "vận động"
    ]
   },
   {
    "tinhTrang": "mất ngủ",
-   "ketQua": "không đổi",
+   "ketQua": "xấu đi",
    "soNguoi": 8,
    "mucTinCay": "B",
-   "soSo": 8,
-   "coXetNghiem": 0,
-   "dangDieuTriKhac": 0,
+   "soSo": 7,
+   "coXetNghiem": 2,
+   "dangDieuTriKhac": 2,
    "noiKhoiHan": 0,
    "canThiepHayGap": [
-    "canxi",
     "magie",
-    "7 vi chất",
-    "điều trị ion âm tại phòng khám",
-    "omega-3"
+    "canxi",
+    "tiêm bổ não",
+    "paracetamol",
+    "vitamin tổng hợp"
    ]
   },
   {
@@ -862,23 +964,6 @@
    ]
   },
   {
-   "tinhTrang": "sốt",
-   "ketQua": "tốt hơn",
-   "soNguoi": 8,
-   "mucTinCay": "B",
-   "soSo": 5,
-   "coXetNghiem": 0,
-   "dangDieuTriKhac": 0,
-   "noiKhoiHan": 6,
-   "canThiepHayGap": [
-    "nước gừng đường",
-    "chanh chà thái dương và lòng bàn chân",
-    "kháng sinh",
-    "ăn cháo đỗ xanh",
-    "uống nhiều nước"
-   ]
-  },
-  {
    "tinhTrang": "thoái hóa đốt sống cổ",
    "ketQua": "tốt hơn",
    "soNguoi": 8,
@@ -896,54 +981,20 @@
    ]
   },
   {
-   "tinhTrang": "trào ngược dạ dày",
-   "ketQua": "lẫn lộn",
+   "tinhTrang": "ù tai",
+   "ketQua": "tốt hơn",
    "soNguoi": 8,
    "mucTinCay": "B",
-   "soSo": 8,
-   "coXetNghiem": 0,
-   "dangDieuTriKhac": 0,
-   "noiKhoiHan": 1,
-   "canThiepHayGap": [
-    "magie",
-    "vi chất",
-    "thay đổi ăn uống",
-    "canxi",
-    "vitamin c"
-   ]
-  },
-  {
-   "tinhTrang": "bệnh dạ dày",
-   "ketQua": "tốt hơn",
-   "soNguoi": 7,
-   "mucTinCay": "B",
-   "soSo": 7,
+   "soSo": 9,
    "coXetNghiem": 1,
    "dangDieuTriKhac": 0,
-   "noiKhoiHan": 2,
-   "canThiepHayGap": [
-    "vi chất",
-    "ngậm lá trầu không với muối",
-    "lá chanh",
-    "áp dụng hướng dẫn của kênh",
-    "7 vi chất"
-   ]
-  },
-  {
-   "tinhTrang": "dị ứng",
-   "ketQua": "tốt hơn",
-   "soNguoi": 7,
-   "mucTinCay": "B",
-   "soSo": 5,
-   "coXetNghiem": 2,
-   "dangDieuTriKhac": 0,
-   "noiKhoiHan": 3,
+   "noiKhoiHan": 4,
    "canThiepHayGap": [
     "canxi",
     "magie",
-    "vi chất",
-    "vitamin",
-    "vận động"
+    "vitamin nhóm b",
+    "trứng gà với ngải cứu",
+    "làm theo kiến thức của bác sĩ phúc"
    ]
   },
   {
@@ -961,23 +1012,6 @@
     "vi chất",
     "nước kiềm",
     "giảm chạy bộ"
-   ]
-  },
-  {
-   "tinhTrang": "huyết áp thấp",
-   "ketQua": "tốt hơn",
-   "soNguoi": 7,
-   "mucTinCay": "B",
-   "soSo": 8,
-   "coXetNghiem": 3,
-   "dangDieuTriKhac": 0,
-   "noiKhoiHan": 1,
-   "canThiepHayGap": [
-    "canxi",
-    "magie",
-    "vi chất",
-    "vi chất",
-    "vận động"
    ]
   },
   {
@@ -1047,23 +1081,6 @@
    ]
   },
   {
-   "tinhTrang": "ù tai",
-   "ketQua": "tốt hơn",
-   "soNguoi": 7,
-   "mucTinCay": "B",
-   "soSo": 8,
-   "coXetNghiem": 1,
-   "dangDieuTriKhac": 0,
-   "noiKhoiHan": 3,
-   "canThiepHayGap": [
-    "canxi",
-    "magie",
-    "vitamin nhóm b",
-    "trứng gà với ngải cứu",
-    "làm theo kiến thức của bác sĩ phúc"
-   ]
-  },
-  {
    "tinhTrang": "giãn tĩnh mạch",
    "ketQua": "tốt hơn",
    "soNguoi": 6,
@@ -1130,6 +1147,23 @@
    ]
   },
   {
+   "tinhTrang": "thoát vị đĩa đệm",
+   "ketQua": "lẫn lộn",
+   "soNguoi": 6,
+   "mucTinCay": "B",
+   "soSo": 6,
+   "coXetNghiem": 1,
+   "dangDieuTriKhac": 0,
+   "noiKhoiHan": 1,
+   "canThiepHayGap": [
+    "canxi",
+    "magie",
+    "vitamin d3",
+    "vitamin tổng hợp",
+    "tiêm"
+   ]
+  },
+  {
    "tinhTrang": "tiêu chảy",
    "ketQua": "tốt hơn",
    "soNguoi": 6,
@@ -1161,6 +1195,57 @@
     "thuốc bổ theo khuyến nghị của kênh",
     "các loại vi chất theo tư vấn",
     "8 vi chất"
+   ]
+  },
+  {
+   "tinhTrang": "viêm đa khớp dạng thấp",
+   "ketQua": "tốt hơn",
+   "soNguoi": 6,
+   "mucTinCay": "B",
+   "soSo": 6,
+   "coXetNghiem": 1,
+   "dangDieuTriKhac": 1,
+   "noiKhoiHan": 0,
+   "canThiepHayGap": [
+    "canxi",
+    "magie",
+    "vi khoáng chất",
+    "vi chất",
+    "vi chất"
+   ]
+  },
+  {
+   "tinhTrang": "đau bụng kinh",
+   "ketQua": "tốt hơn",
+   "soNguoi": 6,
+   "mucTinCay": "B",
+   "soSo": 6,
+   "coXetNghiem": 2,
+   "dangDieuTriKhac": 1,
+   "noiKhoiHan": 2,
+   "canThiepHayGap": [
+    "vi chất",
+    "canxi",
+    "magie",
+    "theo hướng dẫn bác sĩ",
+    "vi chất và vitamin"
+   ]
+  },
+  {
+   "tinhTrang": "đau khớp gối",
+   "ketQua": "lẫn lộn",
+   "soNguoi": 6,
+   "mucTinCay": "B",
+   "soSo": 6,
+   "coXetNghiem": 0,
+   "dangDieuTriKhac": 0,
+   "noiKhoiHan": 0,
+   "canThiepHayGap": [
+    "canxi",
+    "magie",
+    "vi chất",
+    "7 vi chất",
+    "thay đổi ăn uống"
    ]
   },
   {
@@ -1232,6 +1317,23 @@
    ]
   },
   {
+   "tinhTrang": "bệnh đại tràng",
+   "ketQua": "tốt hơn",
+   "soNguoi": 5,
+   "mucTinCay": "B",
+   "soSo": 5,
+   "coXetNghiem": 0,
+   "dangDieuTriKhac": 0,
+   "noiKhoiHan": 3,
+   "canThiepHayGap": [
+    "canxi",
+    "magie",
+    "ăn lá mơ với trứng gà",
+    "uống nước mật ong ngâm hoa đu đủ",
+    "theo hướng dẫn bác sĩ"
+   ]
+  },
+  {
    "tinhTrang": "chảy máu chân răng",
    "ketQua": "tốt hơn",
    "soNguoi": 5,
@@ -1246,6 +1348,40 @@
     "vi chất theo hướng dẫn",
     "omega-3",
     "vitamin c"
+   ]
+  },
+  {
+   "tinhTrang": "giấc ngủ kém",
+   "ketQua": "tốt hơn",
+   "soNguoi": 5,
+   "mucTinCay": "B",
+   "soSo": 5,
+   "coXetNghiem": 1,
+   "dangDieuTriKhac": 0,
+   "noiKhoiHan": 0,
+   "canThiepHayGap": [
+    "vi chất",
+    "canxi",
+    "magie",
+    "vitamin d3",
+    "các vi chất còn thiếu"
+   ]
+  },
+  {
+   "tinhTrang": "ho",
+   "ketQua": "tốt hơn",
+   "soNguoi": 5,
+   "mucTinCay": "B",
+   "soSo": 5,
+   "coXetNghiem": 0,
+   "dangDieuTriKhac": 0,
+   "noiKhoiHan": 3,
+   "canThiepHayGap": [
+    "vi chất",
+    "theo chương trình",
+    "sữa phù hợp",
+    "men vi sinh",
+    "7 vi chất"
    ]
   },
   {
@@ -1300,20 +1436,20 @@
    ]
   },
   {
-   "tinhTrang": "mất ngủ",
-   "ketQua": "xấu đi",
+   "tinhTrang": "mề đay",
+   "ketQua": "tốt hơn",
    "soNguoi": 5,
    "mucTinCay": "B",
-   "soSo": 5,
+   "soSo": 6,
    "coXetNghiem": 1,
-   "dangDieuTriKhac": 1,
-   "noiKhoiHan": 0,
+   "dangDieuTriKhac": 0,
+   "noiKhoiHan": 4,
    "canThiepHayGap": [
-    "magie",
     "canxi",
-    "tiêm bổ não",
-    "paracetamol",
-    "vitamin tổng hợp"
+    "magie",
+    "vitamin d3",
+    "vitamin c",
+    "kẽm"
    ]
   },
   {
@@ -1351,20 +1487,20 @@
    ]
   },
   {
-   "tinhTrang": "thoát vị đĩa đệm",
-   "ketQua": "lẫn lộn",
+   "tinhTrang": "tiền tiểu đường",
+   "ketQua": "tốt hơn",
    "soNguoi": 5,
    "mucTinCay": "B",
    "soSo": 5,
-   "coXetNghiem": 1,
+   "coXetNghiem": 3,
    "dangDieuTriKhac": 0,
-   "noiKhoiHan": 1,
+   "noiKhoiHan": 5,
    "canThiepHayGap": [
-    "canxi",
-    "magie",
-    "vitamin tổng hợp",
-    "tiêm",
-    "bấm huyệt châm cứu"
+    "thay đổi ăn uống",
+    "vận động",
+    "ngủ theo hướng dẫn",
+    "vi chất",
+    "8 vi chất"
    ]
   },
   {
@@ -1402,20 +1538,37 @@
    ]
   },
   {
-   "tinhTrang": "viêm đa khớp dạng thấp",
+   "tinhTrang": "tê bì tay",
    "ketQua": "tốt hơn",
    "soNguoi": 5,
    "mucTinCay": "B",
    "soSo": 5,
-   "coXetNghiem": 0,
+   "coXetNghiem": 1,
    "dangDieuTriKhac": 0,
-   "noiKhoiHan": 0,
+   "noiKhoiHan": 3,
    "canThiepHayGap": [
-    "canxi",
     "magie",
-    "vi khoáng chất",
-    "vi chất",
-    "vi chất"
+    "canxi",
+    "vitamin d3",
+    "vitamin c",
+    "vitamin tổng hợp"
+   ]
+  },
+  {
+   "tinhTrang": "viêm đại tràng",
+   "ketQua": "tốt hơn",
+   "soNguoi": 5,
+   "mucTinCay": "B",
+   "soSo": 5,
+   "coXetNghiem": 1,
+   "dangDieuTriKhac": 0,
+   "noiKhoiHan": 3,
+   "canThiepHayGap": [
+    "vi chất theo hướng dẫn",
+    "magie",
+    "thay đổi ăn uống",
+    "bỏ đường",
+    "canxi"
    ]
   },
   {
@@ -1433,40 +1586,6 @@
     "vitamin c",
     "kẽm",
     "canxi"
-   ]
-  },
-  {
-   "tinhTrang": "đau bụng kinh",
-   "ketQua": "tốt hơn",
-   "soNguoi": 5,
-   "mucTinCay": "B",
-   "soSo": 5,
-   "coXetNghiem": 2,
-   "dangDieuTriKhac": 1,
-   "noiKhoiHan": 1,
-   "canThiepHayGap": [
-    "canxi",
-    "magie",
-    "theo hướng dẫn bác sĩ",
-    "vi chất và vitamin",
-    "vi chất"
-   ]
-  },
-  {
-   "tinhTrang": "đau khớp gối",
-   "ketQua": "lẫn lộn",
-   "soNguoi": 5,
-   "mucTinCay": "B",
-   "soSo": 5,
-   "coXetNghiem": 0,
-   "dangDieuTriKhac": 0,
-   "noiKhoiHan": 0,
-   "canThiepHayGap": [
-    "canxi",
-    "vi chất",
-    "magie",
-    "7 vi chất",
-    "thay đổi ăn uống"
    ]
   },
   {
@@ -1503,6 +1622,23 @@
    ]
   },
   {
+   "tinhTrang": "đường huyết cao",
+   "ketQua": "tốt hơn",
+   "soNguoi": 5,
+   "mucTinCay": "B",
+   "soSo": 5,
+   "coXetNghiem": 3,
+   "dangDieuTriKhac": 0,
+   "noiKhoiHan": 0,
+   "canThiepHayGap": [
+    "vi chất",
+    "khí công y đạo",
+    "uống nước mía",
+    "thay đổi ăn uống",
+    "vận động"
+   ]
+  },
+  {
    "tinhTrang": "đầy hơi",
    "ketQua": "tốt hơn",
    "soNguoi": 5,
@@ -1520,20 +1656,20 @@
    ]
   },
   {
-   "tinhTrang": "bệnh đại tràng",
+   "tinhTrang": "bệnh tim mạch",
    "ketQua": "tốt hơn",
    "soNguoi": 4,
    "mucTinCay": "C",
    "soSo": 4,
    "coXetNghiem": 0,
-   "dangDieuTriKhac": 0,
-   "noiKhoiHan": 3,
+   "dangDieuTriKhac": 1,
+   "noiKhoiHan": 0,
    "canThiepHayGap": [
-    "canxi",
-    "magie",
-    "ăn lá mơ với trứng gà",
-    "uống nước mật ong ngâm hoa đu đủ",
-    "theo hướng dẫn bác sĩ"
+    "thay đổi ăn uống",
+    "bỏ đường",
+    "áp dụng hướng dẫn của kênh",
+    "vi chất",
+    "magie"
    ]
   },
   {
@@ -1587,24 +1723,41 @@
    ]
   },
   {
-   "tinhTrang": "giấc ngủ kém",
+   "tinhTrang": "hen suyễn",
    "ketQua": "tốt hơn",
+   "soNguoi": 4,
+   "mucTinCay": "C",
+   "soSo": 3,
+   "coXetNghiem": 0,
+   "dangDieuTriKhac": 0,
+   "noiKhoiHan": 1,
+   "canThiepHayGap": [
+    "vi chất theo chương trình",
+    "vi chất theo hướng dẫn",
+    "tập thở",
+    "vi chất",
+    "áp dụng kiến thức của bác sĩ (không nêu rõ)"
+   ]
+  },
+  {
+   "tinhTrang": "huyết áp cao",
+   "ketQua": "xấu đi",
    "soNguoi": 4,
    "mucTinCay": "C",
    "soSo": 4,
    "coXetNghiem": 1,
-   "dangDieuTriKhac": 0,
+   "dangDieuTriKhac": 2,
    "noiKhoiHan": 0,
    "canThiepHayGap": [
-    "vi chất",
-    "canxi",
-    "magie",
-    "vitamin d3",
-    "các vi chất còn thiếu"
+    "thuốc bột nam",
+    "tiêm bổ não",
+    "paracetamol",
+    "vitamin tổng hợp",
+    "magie"
    ]
   },
   {
-   "tinhTrang": "ho",
+   "tinhTrang": "huyết áp không ổn định",
    "ketQua": "tốt hơn",
    "soNguoi": 4,
    "mucTinCay": "C",
@@ -1613,10 +1766,11 @@
    "dangDieuTriKhac": 0,
    "noiKhoiHan": 3,
    "canThiepHayGap": [
-    "vi chất",
-    "theo chương trình",
-    "sữa phù hợp",
-    "men vi sinh"
+    "canxi",
+    "magie",
+    "vitamin",
+    "theo hướng dẫn bác sĩ",
+    "vi chất theo hướng dẫn của bác sĩ"
    ]
   },
   {
@@ -1669,20 +1823,20 @@
    ]
   },
   {
-   "tinhTrang": "tiền tiểu đường",
+   "tinhTrang": "thiếu máu",
    "ketQua": "tốt hơn",
    "soNguoi": 4,
    "mucTinCay": "C",
    "soSo": 4,
    "coXetNghiem": 3,
    "dangDieuTriKhac": 0,
-   "noiKhoiHan": 4,
+   "noiKhoiHan": 0,
    "canThiepHayGap": [
-    "thay đổi ăn uống",
-    "vận động",
-    "ngủ theo hướng dẫn",
+    "magie",
+    "vitamin nhóm b",
+    "canxi",
     "vi chất",
-    "8 vi chất"
+    "thay đổi ăn uống"
    ]
   },
   {
@@ -1717,22 +1871,6 @@
     "vitamin tổng hợp",
     "vitamin d3",
     "bổ sung vi chất"
-   ]
-  },
-  {
-   "tinhTrang": "tê bì tay",
-   "ketQua": "tốt hơn",
-   "soNguoi": 4,
-   "mucTinCay": "C",
-   "soSo": 4,
-   "coXetNghiem": 0,
-   "dangDieuTriKhac": 0,
-   "noiKhoiHan": 2,
-   "canThiepHayGap": [
-    "magie",
-    "canxi",
-    "vitamin d3",
-    "vitamin c"
    ]
   },
   {
@@ -1786,19 +1924,19 @@
    ]
   },
   {
-   "tinhTrang": "viêm đại tràng",
+   "tinhTrang": "viêm dạ dày",
    "ketQua": "tốt hơn",
    "soNguoi": 4,
    "mucTinCay": "C",
    "soSo": 4,
    "coXetNghiem": 1,
    "dangDieuTriKhac": 0,
-   "noiKhoiHan": 2,
+   "noiKhoiHan": 1,
    "canThiepHayGap": [
-    "vi chất theo hướng dẫn",
-    "thay đổi ăn uống",
-    "bỏ đường",
-    "canxi",
+    "nước chanh pha đường vàng",
+    "vận động",
+    "các vi chất",
+    "bộ ba vi chất",
     "magie"
    ]
   },
@@ -1815,6 +1953,40 @@
     "canxi",
     "vi chất",
     "magie"
+   ]
+  },
+  {
+   "tinhTrang": "đau nhức cơ thể",
+   "ketQua": "tốt hơn",
+   "soNguoi": 4,
+   "mucTinCay": "C",
+   "soSo": 4,
+   "coXetNghiem": 0,
+   "dangDieuTriKhac": 0,
+   "noiKhoiHan": 3,
+   "canThiepHayGap": [
+    "canxi",
+    "vitamin tổng hợp",
+    "vitamin c",
+    "magie",
+    "áp dụng lời khuyên của kênh"
+   ]
+  },
+  {
+   "tinhTrang": "đau răng",
+   "ketQua": "tốt hơn",
+   "soNguoi": 4,
+   "mucTinCay": "C",
+   "soSo": 4,
+   "coXetNghiem": 0,
+   "dangDieuTriKhac": 0,
+   "noiKhoiHan": 1,
+   "canThiepHayGap": [
+    "ngậm lá trầu không với muối",
+    "lá chanh",
+    "magie",
+    "canxi",
+    "vi chất"
    ]
   },
   {
@@ -1851,20 +2023,20 @@
    ]
   },
   {
-   "tinhTrang": "đường huyết cao",
-   "ketQua": "tốt hơn",
+   "tinhTrang": "đau đầu/đau nửa đầu",
+   "ketQua": "lẫn lộn",
    "soNguoi": 4,
    "mucTinCay": "C",
-   "soSo": 4,
+   "soSo": 3,
    "coXetNghiem": 2,
    "dangDieuTriKhac": 0,
    "noiKhoiHan": 0,
    "canThiepHayGap": [
-    "vi chất",
-    "khí công y đạo",
-    "uống nước mía",
-    "thay đổi ăn uống",
-    "vận động"
+    "canxi",
+    "magie",
+    "vitamin d3",
+    "omega-3",
+    "vitamin tổng hợp"
    ]
   },
   {
@@ -1930,22 +2102,6 @@
    ]
   },
   {
-   "tinhTrang": "bệnh tim mạch",
-   "ketQua": "tốt hơn",
-   "soNguoi": 3,
-   "mucTinCay": "C",
-   "soSo": 3,
-   "coXetNghiem": 0,
-   "dangDieuTriKhac": 0,
-   "noiKhoiHan": 0,
-   "canThiepHayGap": [
-    "thay đổi ăn uống",
-    "bỏ đường",
-    "áp dụng hướng dẫn của kênh",
-    "vi chất"
-   ]
-  },
-  {
    "tinhTrang": "bệnh tuyến giáp",
    "ketQua": "tốt hơn",
    "soNguoi": 3,
@@ -1959,6 +2115,23 @@
     "magie",
     "vi chất theo bác sĩ",
     "vi chất theo hướng dẫn"
+   ]
+  },
+  {
+   "tinhTrang": "chuột rút/co cơ",
+   "ketQua": "lẫn lộn",
+   "soNguoi": 3,
+   "mucTinCay": "C",
+   "soSo": 3,
+   "coXetNghiem": 1,
+   "dangDieuTriKhac": 0,
+   "noiKhoiHan": 0,
+   "canThiepHayGap": [
+    "thuốc theo hướng dẫn bác sĩ",
+    "vi chất",
+    "magie",
+    "canxi",
+    "vitamin d3"
    ]
   },
   {
@@ -1993,40 +2166,7 @@
    ]
   },
   {
-   "tinhTrang": "hen suyễn",
-   "ketQua": "tốt hơn",
-   "soNguoi": 3,
-   "mucTinCay": "C",
-   "soSo": 3,
-   "coXetNghiem": 0,
-   "dangDieuTriKhac": 0,
-   "noiKhoiHan": 1,
-   "canThiepHayGap": [
-    "vi chất theo chương trình",
-    "vi chất theo hướng dẫn",
-    "tập thở",
-    "vi chất"
-   ]
-  },
-  {
-   "tinhTrang": "huyết áp cao",
-   "ketQua": "xấu đi",
-   "soNguoi": 3,
-   "mucTinCay": "C",
-   "soSo": 3,
-   "coXetNghiem": 0,
-   "dangDieuTriKhac": 1,
-   "noiKhoiHan": 0,
-   "canThiepHayGap": [
-    "thuốc bột nam",
-    "tiêm bổ não",
-    "paracetamol",
-    "vitamin tổng hợp",
-    "magie"
-   ]
-  },
-  {
-   "tinhTrang": "huyết áp không ổn định",
+   "tinhTrang": "hen phế quản",
    "ketQua": "tốt hơn",
    "soNguoi": 3,
    "mucTinCay": "C",
@@ -2035,10 +2175,11 @@
    "dangDieuTriKhac": 0,
    "noiKhoiHan": 2,
    "canThiepHayGap": [
+    "vitamin c",
     "canxi",
     "magie",
-    "vitamin",
-    "theo hướng dẫn bác sĩ"
+    "kẽm",
+    "vitamin d3"
    ]
   },
   {
@@ -2088,23 +2229,6 @@
     "omega-3",
     "theo chương trình",
     "vi chất"
-   ]
-  },
-  {
-   "tinhTrang": "mề đay",
-   "ketQua": "tốt hơn",
-   "soNguoi": 3,
-   "mucTinCay": "C",
-   "soSo": 4,
-   "coXetNghiem": 1,
-   "dangDieuTriKhac": 0,
-   "noiKhoiHan": 2,
-   "canThiepHayGap": [
-    "canxi",
-    "magie",
-    "vitamin d3",
-    "vitamin c",
-    "kẽm"
    ]
   },
   {
@@ -2258,6 +2382,21 @@
    ]
   },
   {
+   "tinhTrang": "sổ mũi",
+   "ketQua": "tốt hơn",
+   "soNguoi": 3,
+   "mucTinCay": "C",
+   "soSo": 3,
+   "coXetNghiem": 0,
+   "dangDieuTriKhac": 1,
+   "noiKhoiHan": 2,
+   "canThiepHayGap": [
+    "magie",
+    "canxi",
+    "7 vi chất"
+   ]
+  },
+  {
    "tinhTrang": "sụt cân",
    "ketQua": "tốt hơn",
    "soNguoi": 3,
@@ -2275,20 +2414,37 @@
    ]
   },
   {
-   "tinhTrang": "thiếu máu",
+   "tinhTrang": "thoái hóa cột sống",
    "ketQua": "tốt hơn",
    "soNguoi": 3,
    "mucTinCay": "C",
    "soSo": 3,
-   "coXetNghiem": 2,
+   "coXetNghiem": 1,
    "dangDieuTriKhac": 0,
-   "noiKhoiHan": 0,
+   "noiKhoiHan": 1,
    "canThiepHayGap": [
     "canxi",
-    "magie",
-    "vi chất",
-    "thay đổi ăn uống",
+    "vận động",
+    "kiểm soát cân nặng",
+    "các loại vi chất theo tư vấn",
     "7 vi chất"
+   ]
+  },
+  {
+   "tinhTrang": "thoái hóa khớp",
+   "ketQua": "tốt hơn",
+   "soNguoi": 3,
+   "mucTinCay": "C",
+   "soSo": 3,
+   "coXetNghiem": 1,
+   "dangDieuTriKhac": 1,
+   "noiKhoiHan": 0,
+   "canThiepHayGap": [
+    "theo kiến thức của kênh",
+    "omega-3",
+    "ăn trứng",
+    "magie",
+    "canxi"
    ]
   },
   {
@@ -2325,6 +2481,23 @@
    ]
   },
   {
+   "tinhTrang": "thoát vị đĩa đệm",
+   "ketQua": "không rõ",
+   "soNguoi": 3,
+   "mucTinCay": "C",
+   "soSo": 3,
+   "coXetNghiem": 2,
+   "dangDieuTriKhac": 0,
+   "noiKhoiHan": 0,
+   "canThiepHayGap": [
+    "canxi",
+    "magie",
+    "vitamin d",
+    "vi chất bổ sung",
+    "thuốc đồng vận gnrh"
+   ]
+  },
+  {
    "tinhTrang": "tiểu đường type 2",
    "ketQua": "tốt hơn",
    "soNguoi": 3,
@@ -2339,6 +2512,20 @@
     "thảo dược",
     "thay đổi ăn uống theo bs",
     "giảm cân"
+   ]
+  },
+  {
+   "tinhTrang": "trào ngược dạ dày",
+   "ketQua": "không đổi",
+   "soNguoi": 3,
+   "mucTinCay": "C",
+   "soSo": 3,
+   "coXetNghiem": 0,
+   "dangDieuTriKhac": 0,
+   "noiKhoiHan": 0,
+   "canThiepHayGap": [
+    "điều trị nhiều bệnh viện",
+    "trị liệu và thuốc nam"
    ]
   },
   {
@@ -2374,6 +2561,23 @@
    ]
   },
   {
+   "tinhTrang": "trầm cảm",
+   "ketQua": "lẫn lộn",
+   "soNguoi": 3,
+   "mucTinCay": "C",
+   "soSo": 3,
+   "coXetNghiem": 2,
+   "dangDieuTriKhac": 1,
+   "noiKhoiHan": 0,
+   "canThiepHayGap": [
+    "magie",
+    "canxi",
+    "vitamin d",
+    "phơi nắng",
+    "vitamin d3"
+   ]
+  },
+  {
    "tinhTrang": "táo bón",
    "ketQua": "lẫn lộn",
    "soNguoi": 3,
@@ -2387,6 +2591,21 @@
     "phẫu thuật kích thích não sâu",
     "canxi",
     "magie"
+   ]
+  },
+  {
+   "tinhTrang": "tê chân",
+   "ketQua": "tốt hơn",
+   "soNguoi": 3,
+   "mucTinCay": "C",
+   "soSo": 2,
+   "coXetNghiem": 0,
+   "dangDieuTriKhac": 0,
+   "noiKhoiHan": 2,
+   "canThiepHayGap": [
+    "khí công",
+    "đông y",
+    "7 vi chất"
    ]
   },
   {
@@ -2470,19 +2689,20 @@
    ]
   },
   {
-   "tinhTrang": "viêm dạ dày",
+   "tinhTrang": "viêm khớp dạng thấp",
    "ketQua": "tốt hơn",
    "soNguoi": 3,
    "mucTinCay": "C",
-   "soSo": 3,
-   "coXetNghiem": 1,
-   "dangDieuTriKhac": 0,
-   "noiKhoiHan": 0,
+   "soSo": 4,
+   "coXetNghiem": 0,
+   "dangDieuTriKhac": 1,
+   "noiKhoiHan": 1,
    "canThiepHayGap": [
-    "nước chanh pha đường vàng",
-    "vận động",
-    "các vi chất",
-    "bộ ba vi chất"
+    "canxi",
+    "magie",
+    "omega-3",
+    "vi chất",
+    "18 vi chất"
    ]
   },
   {
@@ -2533,6 +2753,21 @@
    ]
   },
   {
+   "tinhTrang": "đau khớp tay",
+   "ketQua": "tốt hơn",
+   "soNguoi": 3,
+   "mucTinCay": "C",
+   "soSo": 3,
+   "coXetNghiem": 0,
+   "dangDieuTriKhac": 0,
+   "noiKhoiHan": 1,
+   "canThiepHayGap": [
+    "canxi",
+    "magie",
+    "áp dụng kiến thức của bác sĩ (không nêu rõ)"
+   ]
+  },
+  {
    "tinhTrang": "đau ngực",
    "ketQua": "tốt hơn",
    "soNguoi": 3,
@@ -2547,22 +2782,6 @@
     "vitamin c",
     "vi chất",
     "theo hướng dẫn về sắt"
-   ]
-  },
-  {
-   "tinhTrang": "đau nhức cơ thể",
-   "ketQua": "tốt hơn",
-   "soNguoi": 3,
-   "mucTinCay": "C",
-   "soSo": 3,
-   "coXetNghiem": 0,
-   "dangDieuTriKhac": 0,
-   "noiKhoiHan": 3,
-   "canThiepHayGap": [
-    "canxi",
-    "vitamin tổng hợp",
-    "vitamin c",
-    "magie"
    ]
   },
   {
@@ -2583,20 +2802,35 @@
    ]
   },
   {
-   "tinhTrang": "đau răng",
+   "tinhTrang": "đau thần kinh toạ",
    "ketQua": "tốt hơn",
    "soNguoi": 3,
    "mucTinCay": "C",
    "soSo": 3,
-   "coXetNghiem": 0,
+   "coXetNghiem": 1,
    "dangDieuTriKhac": 0,
-   "noiKhoiHan": 1,
+   "noiKhoiHan": 0,
    "canThiepHayGap": [
-    "ngậm lá trầu không với muối",
-    "lá chanh",
+    "7 vi chất",
+    "vi chất",
+    "vi chất bổ sung"
+   ]
+  },
+  {
+   "tinhTrang": "đau xương khớp",
+   "ketQua": "lẫn lộn",
+   "soNguoi": 3,
+   "mucTinCay": "C",
+   "soSo": 3,
+   "coXetNghiem": 0,
+   "dangDieuTriKhac": 1,
+   "noiKhoiHan": 0,
+   "canThiepHayGap": [
     "magie",
-    "canxi",
-    "vi chất"
+    "7 vi chất",
+    "canxi citrate",
+    "nhịn ăn gián đoạn",
+    "canxi"
    ]
   },
   {
@@ -2675,6 +2909,20 @@
     "magie",
     "kẽm",
     "vitamin d3"
+   ]
+  },
+  {
+   "tinhTrang": "bệnh dạ dày",
+   "ketQua": "không đổi",
+   "soNguoi": 2,
+   "mucTinCay": "C",
+   "soSo": 2,
+   "coXetNghiem": 0,
+   "dangDieuTriKhac": 0,
+   "noiKhoiHan": 0,
+   "canThiepHayGap": [
+    "vi chất theo bác sĩ",
+    "điều trị nhiều (không nêu rõ)"
    ]
   },
   {
@@ -2820,20 +3068,6 @@
    ]
   },
   {
-   "tinhTrang": "chuột rút/co cơ",
-   "ketQua": "lẫn lộn",
-   "soNguoi": 2,
-   "mucTinCay": "C",
-   "soSo": 2,
-   "coXetNghiem": 1,
-   "dangDieuTriKhac": 0,
-   "noiKhoiHan": 0,
-   "canThiepHayGap": [
-    "thuốc theo hướng dẫn bác sĩ",
-    "vi chất"
-   ]
-  },
-  {
    "tinhTrang": "chân yếu",
    "ketQua": "tốt hơn",
    "soNguoi": 2,
@@ -2859,6 +3093,21 @@
    "noiKhoiHan": 0,
    "canThiepHayGap": [
     "đặt stent"
+   ]
+  },
+  {
+   "tinhTrang": "chóng mặt",
+   "ketQua": "không đổi",
+   "soNguoi": 2,
+   "mucTinCay": "C",
+   "soSo": 2,
+   "coXetNghiem": 1,
+   "dangDieuTriKhac": 1,
+   "noiKhoiHan": 0,
+   "canThiepHayGap": [
+    "thuốc tây",
+    "vi chất",
+    "tiêm và truyền thuốc bổ não"
    ]
   },
   {
@@ -2921,6 +3170,20 @@
    ]
   },
   {
+   "tinhTrang": "da sạm",
+   "ketQua": "tốt hơn",
+   "soNguoi": 2,
+   "mucTinCay": "C",
+   "soSo": 2,
+   "coXetNghiem": 1,
+   "dangDieuTriKhac": 0,
+   "noiKhoiHan": 0,
+   "canThiepHayGap": [
+    "vi khoáng chất",
+    "7 vi chất"
+   ]
+  },
+  {
    "tinhTrang": "dị ứng ngứa",
    "ketQua": "tốt hơn",
    "soNguoi": 2,
@@ -2980,23 +3243,6 @@
    "canThiepHayGap": [
     "bổ sung vi chất",
     "18 loại vi chất theo hướng dẫn"
-   ]
-  },
-  {
-   "tinhTrang": "hen phế quản",
-   "ketQua": "tốt hơn",
-   "soNguoi": 2,
-   "mucTinCay": "C",
-   "soSo": 2,
-   "coXetNghiem": 0,
-   "dangDieuTriKhac": 0,
-   "noiKhoiHan": 1,
-   "canThiepHayGap": [
-    "vitamin c",
-    "canxi",
-    "magie",
-    "kẽm",
-    "vitamin d3"
    ]
   },
   {
@@ -3227,6 +3473,35 @@
    ]
   },
   {
+   "tinhTrang": "mỡ bụng",
+   "ketQua": "tốt hơn",
+   "soNguoi": 2,
+   "mucTinCay": "C",
+   "soSo": 2,
+   "coXetNghiem": 0,
+   "dangDieuTriKhac": 0,
+   "noiKhoiHan": 1,
+   "canThiepHayGap": [
+    "vi chất",
+    "vận động",
+    "thay đổi ăn uống"
+   ]
+  },
+  {
+   "tinhTrang": "mỡ máu cao",
+   "ketQua": "không đổi",
+   "soNguoi": 2,
+   "mucTinCay": "C",
+   "soSo": 2,
+   "coXetNghiem": 1,
+   "dangDieuTriKhac": 0,
+   "noiKhoiHan": 0,
+   "canThiepHayGap": [
+    "đi khám",
+    "tiêm và truyền thuốc bổ não"
+   ]
+  },
+  {
    "tinhTrang": "mỡ máu cao",
    "ketQua": "xấu đi",
    "soNguoi": 2,
@@ -3238,6 +3513,19 @@
    "canThiepHayGap": [
     "kiêng trứng",
     "can thiệp đột quỵ"
+   ]
+  },
+  {
+   "tinhTrang": "mỡ máu cao",
+   "ketQua": "lẫn lộn",
+   "soNguoi": 2,
+   "mucTinCay": "C",
+   "soSo": 2,
+   "coXetNghiem": 0,
+   "dangDieuTriKhac": 2,
+   "noiKhoiHan": 1,
+   "canThiepHayGap": [
+    "vi chất"
    ]
   },
   {
@@ -3635,6 +3923,21 @@
    ]
   },
   {
+   "tinhTrang": "tay chân lạnh",
+   "ketQua": "tốt hơn",
+   "soNguoi": 2,
+   "mucTinCay": "C",
+   "soSo": 2,
+   "coXetNghiem": 0,
+   "dangDieuTriKhac": 0,
+   "noiKhoiHan": 1,
+   "canThiepHayGap": [
+    "vi chất",
+    "gừng tươi",
+    "vi chất"
+   ]
+  },
+  {
    "tinhTrang": "tay cò súng",
    "ketQua": "tốt hơn",
    "soNguoi": 2,
@@ -3684,19 +3987,19 @@
    ]
   },
   {
-   "tinhTrang": "thoái hóa cột sống",
+   "tinhTrang": "thiếu sắt",
    "ketQua": "tốt hơn",
    "soNguoi": 2,
    "mucTinCay": "C",
    "soSo": 2,
-   "coXetNghiem": 0,
+   "coXetNghiem": 2,
    "dangDieuTriKhac": 0,
-   "noiKhoiHan": 0,
+   "noiKhoiHan": 1,
    "canThiepHayGap": [
-    "canxi",
-    "vận động",
-    "kiểm soát cân nặng",
-    "các loại vi chất theo tư vấn"
+    "vi chất",
+    "vitamin d3",
+    "vitamin k2",
+    "sắt"
    ]
   },
   {
@@ -3729,21 +4032,6 @@
    ]
   },
   {
-   "tinhTrang": "thoái hóa khớp",
-   "ketQua": "tốt hơn",
-   "soNguoi": 2,
-   "mucTinCay": "C",
-   "soSo": 2,
-   "coXetNghiem": 1,
-   "dangDieuTriKhac": 0,
-   "noiKhoiHan": 0,
-   "canThiepHayGap": [
-    "theo kiến thức của kênh",
-    "omega-3",
-    "ăn trứng"
-   ]
-  },
-  {
    "tinhTrang": "thoái hóa xương khớp",
    "ketQua": "tốt hơn",
    "soNguoi": 2,
@@ -3755,22 +4043,6 @@
    "canThiepHayGap": [
     "vi chất bổ sung",
     "vi chất theo bác sĩ"
-   ]
-  },
-  {
-   "tinhTrang": "thoát vị đĩa đệm",
-   "ketQua": "không rõ",
-   "soNguoi": 2,
-   "mucTinCay": "C",
-   "soSo": 2,
-   "coXetNghiem": 1,
-   "dangDieuTriKhac": 0,
-   "noiKhoiHan": 0,
-   "canThiepHayGap": [
-    "canxi",
-    "magie",
-    "vitamin d",
-    "vi chất bổ sung"
    ]
   },
   {
@@ -3844,16 +4116,16 @@
    ]
   },
   {
-   "tinhTrang": "trào ngược dạ dày",
+   "tinhTrang": "trào ngược thực quản",
    "ketQua": "không đổi",
    "soNguoi": 2,
    "mucTinCay": "C",
    "soSo": 2,
    "coXetNghiem": 0,
-   "dangDieuTriKhac": 0,
+   "dangDieuTriKhac": 1,
    "noiKhoiHan": 0,
    "canThiepHayGap": [
-    "điều trị nhiều bệnh viện"
+    "tập thở"
    ]
   },
   {
@@ -3887,19 +4159,17 @@
    ]
   },
   {
-   "tinhTrang": "trầm cảm",
-   "ketQua": "lẫn lộn",
+   "tinhTrang": "tê bì chân tay",
+   "ketQua": "không đổi",
    "soNguoi": 2,
    "mucTinCay": "C",
    "soSo": 2,
    "coXetNghiem": 1,
-   "dangDieuTriKhac": 1,
+   "dangDieuTriKhac": 0,
    "noiKhoiHan": 0,
    "canThiepHayGap": [
-    "magie",
-    "canxi",
-    "vitamin d",
-    "phơi nắng"
+    "đi khám",
+    "canxi"
    ]
   },
   {
@@ -3914,20 +4184,6 @@
    "canThiepHayGap": [
     "18 vi chất",
     "7 vi chất"
-   ]
-  },
-  {
-   "tinhTrang": "tê chân",
-   "ketQua": "tốt hơn",
-   "soNguoi": 2,
-   "mucTinCay": "C",
-   "soSo": 1,
-   "coXetNghiem": 0,
-   "dangDieuTriKhac": 0,
-   "noiKhoiHan": 2,
-   "canThiepHayGap": [
-    "khí công",
-    "đông y"
    ]
   },
   {
@@ -3957,6 +4213,23 @@
    "canThiepHayGap": [
     "vi chất theo bs",
     "vi chất"
+   ]
+  },
+  {
+   "tinhTrang": "tê tay chân",
+   "ketQua": "lẫn lộn",
+   "soNguoi": 2,
+   "mucTinCay": "C",
+   "soSo": 2,
+   "coXetNghiem": 0,
+   "dangDieuTriKhac": 0,
+   "noiKhoiHan": 0,
+   "canThiepHayGap": [
+    "magie",
+    "vitamin nhóm b",
+    "thiền",
+    "tập thở",
+    "canxi"
    ]
   },
   {
@@ -4062,6 +4335,17 @@
    ]
   },
   {
+   "tinhTrang": "ung thư gan",
+   "ketQua": "xấu đi",
+   "soNguoi": 2,
+   "mucTinCay": "C",
+   "soSo": 2,
+   "coXetNghiem": 0,
+   "dangDieuTriKhac": 0,
+   "noiKhoiHan": 0,
+   "canThiepHayGap": []
+  },
+  {
    "tinhTrang": "ung thư giáp",
    "ketQua": "tốt hơn",
    "soNguoi": 2,
@@ -4159,23 +4443,6 @@
    "canThiepHayGap": [
     "7 vi chất",
     "vi chất theo kênh"
-   ]
-  },
-  {
-   "tinhTrang": "viêm khớp dạng thấp",
-   "ketQua": "tốt hơn",
-   "soNguoi": 2,
-   "mucTinCay": "C",
-   "soSo": 3,
-   "coXetNghiem": 0,
-   "dangDieuTriKhac": 1,
-   "noiKhoiHan": 1,
-   "canThiepHayGap": [
-    "canxi",
-    "magie",
-    "omega-3",
-    "vi chất",
-    "18 vi chất"
    ]
   },
   {
@@ -4420,6 +4687,20 @@
    ]
   },
   {
+   "tinhTrang": "đau khớp gối",
+   "ketQua": "không đổi",
+   "soNguoi": 2,
+   "mucTinCay": "C",
+   "soSo": 1,
+   "coXetNghiem": 1,
+   "dangDieuTriKhac": 0,
+   "noiKhoiHan": 0,
+   "canThiepHayGap": [
+    "canxi",
+    "tiêm colagen"
+   ]
+  },
+  {
    "tinhTrang": "đau khớp ngón tay",
    "ketQua": "tốt hơn",
    "soNguoi": 2,
@@ -4433,20 +4714,6 @@
     "vitamin d3",
     "magie",
     "7 vi chất"
-   ]
-  },
-  {
-   "tinhTrang": "đau khớp tay",
-   "ketQua": "tốt hơn",
-   "soNguoi": 2,
-   "mucTinCay": "C",
-   "soSo": 2,
-   "coXetNghiem": 0,
-   "dangDieuTriKhac": 0,
-   "noiKhoiHan": 1,
-   "canThiepHayGap": [
-    "canxi",
-    "magie"
    ]
   },
   {
@@ -4557,6 +4824,40 @@
    ]
   },
   {
+   "tinhTrang": "đau mỏi vai gáy",
+   "ketQua": "lẫn lộn",
+   "soNguoi": 2,
+   "mucTinCay": "C",
+   "soSo": 2,
+   "coXetNghiem": 0,
+   "dangDieuTriKhac": 0,
+   "noiKhoiHan": 0,
+   "canThiepHayGap": [
+    "uống vi chất đủ và đúng",
+    "canxi",
+    "magie",
+    "omega-3",
+    "vitamin tổng hợp"
+   ]
+  },
+  {
+   "tinhTrang": "đau mỏi vai gáy",
+   "ketQua": "không đổi",
+   "soNguoi": 2,
+   "mucTinCay": "C",
+   "soSo": 2,
+   "coXetNghiem": 0,
+   "dangDieuTriKhac": 0,
+   "noiKhoiHan": 0,
+   "canThiepHayGap": [
+    "canxi",
+    "magie",
+    "vitamin d3",
+    "vitamin k2",
+    "vận động"
+   ]
+  },
+  {
    "tinhTrang": "đau nhức chân",
    "ketQua": "tốt hơn",
    "soNguoi": 2,
@@ -4633,20 +4934,6 @@
    ]
   },
   {
-   "tinhTrang": "đau thần kinh toạ",
-   "ketQua": "tốt hơn",
-   "soNguoi": 2,
-   "mucTinCay": "C",
-   "soSo": 2,
-   "coXetNghiem": 1,
-   "dangDieuTriKhac": 0,
-   "noiKhoiHan": 0,
-   "canThiepHayGap": [
-    "7 vi chất",
-    "vi chất"
-   ]
-  },
-  {
    "tinhTrang": "đau thần kinh tọa",
    "ketQua": "tốt hơn",
    "soNguoi": 2,
@@ -4694,23 +4981,6 @@
     "vitamin c",
     "vitamin b6",
     "vitamin d"
-   ]
-  },
-  {
-   "tinhTrang": "đau đầu/đau nửa đầu",
-   "ketQua": "lẫn lộn",
-   "soNguoi": 2,
-   "mucTinCay": "C",
-   "soSo": 2,
-   "coXetNghiem": 1,
-   "dangDieuTriKhac": 0,
-   "noiKhoiHan": 0,
-   "canThiepHayGap": [
-    "canxi",
-    "magie",
-    "vitamin d3",
-    "vitamin c",
-    "omega-3"
    ]
   },
   {
@@ -6244,6 +6514,310 @@
    "canThiep": [
     "canxi l-threonate",
     "canxi citrate"
+   ]
+  },
+  {
+   "so": "0002",
+   "ketQua": "xấu đi",
+   "noiDung": "Nhiều bệnh chồng chéo, bốc hoả và dị ứng hóa chất nặng hơn, đã dùng nhiều vi chất nhưng chưa đỡ.",
+   "canThiep": [
+    "vitamin nhóm b",
+    "magie",
+    "zinc",
+    "vitamin c",
+    "quercetin"
+   ]
+  },
+  {
+   "so": "0008",
+   "ketQua": "lẫn lộn",
+   "noiDung": "58 tuổi, bổ sung canxi, magie, B12, D3: khớp đỡ đau, các bệnh khác chưa cải thiện nhiều.",
+   "canThiep": [
+    "canxi",
+    "magie",
+    "vitamin nhóm b",
+    "vitamin d3"
+   ]
+  },
+  {
+   "so": "0022",
+   "ketQua": "xấu đi",
+   "noiDung": "Nhiều bệnh chồng chéo, bốc hoả và dị ứng hóa chất nặng hơn, đã dùng nhiều vi chất nhưng chưa đỡ.",
+   "canThiep": [
+    "vitamin nhóm b",
+    "magie",
+    "zinc",
+    "vitamin c",
+    "quercetin"
+   ]
+  },
+  {
+   "so": "0043",
+   "ketQua": "tốt hơn",
+   "noiDung": "uống magie bị khó ngủ, mất ngủ",
+   "canThiep": [
+    "vi chất (chung)",
+    "magie"
+   ]
+  },
+  {
+   "so": "0079",
+   "ketQua": "xấu đi",
+   "noiDung": "Nhiều bệnh chồng chéo, bốc hoả và dị ứng hóa chất nặng hơn, đã dùng nhiều vi chất nhưng chưa đỡ.",
+   "canThiep": [
+    "vitamin nhóm b",
+    "magie",
+    "zinc",
+    "vitamin c",
+    "quercetin"
+   ]
+  },
+  {
+   "so": "0093",
+   "ketQua": "xấu đi",
+   "noiDung": "tuyến giáp bị teo hoàn toàn sau khi uống i-ốt",
+   "canThiep": [
+    "uống i-ốt"
+   ]
+  },
+  {
+   "so": "0101",
+   "ketQua": "lẫn lộn",
+   "noiDung": "Dùng magie và canxi D3 chưa đúng cách, giảm mất ngủ và chuột rút nhiều, xương khớp và bệnh khác ít cải thiện.",
+   "canThiep": [
+    "magie",
+    "canxi",
+    "vitamin d3"
+   ]
+  },
+  {
+   "so": "0108",
+   "ketQua": "xấu đi",
+   "noiDung": "Nhiều bệnh chồng chéo, bốc hoả và dị ứng hóa chất nặng hơn, đã dùng nhiều vi chất nhưng chưa đỡ.",
+   "canThiep": [
+    "vitamin nhóm b",
+    "magie",
+    "zinc",
+    "vitamin c",
+    "quercetin"
+   ]
+  },
+  {
+   "so": "0112",
+   "ketQua": "xấu đi",
+   "noiDung": "Nhiều bệnh chồng chéo, bốc hoả và dị ứng hóa chất nặng hơn, đã dùng nhiều vi chất nhưng chưa đỡ.",
+   "canThiep": [
+    "vitamin nhóm b",
+    "magie",
+    "zinc",
+    "vitamin c",
+    "quercetin"
+   ]
+  },
+  {
+   "so": "0130",
+   "ketQua": "xấu đi",
+   "noiDung": "56 tuổi, u tử cung tăng từ 1,6 cm lên trên 4 cm, hỏi nên uống thuốc gì để chậm phát triển.",
+   "canThiep": []
+  },
+  {
+   "so": "0135",
+   "ketQua": "xấu đi",
+   "noiDung": "Nhiều bệnh chồng chéo, bốc hoả và dị ứng hóa chất nặng hơn, đã dùng nhiều vi chất nhưng chưa đỡ.",
+   "canThiep": [
+    "vitamin nhóm b",
+    "magie",
+    "zinc",
+    "vitamin c",
+    "quercetin"
+   ]
+  },
+  {
+   "so": "0135",
+   "ketQua": "xấu đi",
+   "noiDung": "Nhiều bệnh chồng chéo, bốc hoả và dị ứng hóa chất nặng hơn, đã dùng nhiều vi chất nhưng chưa đỡ.",
+   "canThiep": [
+    "vitamin nhóm b",
+    "magie",
+    "zinc",
+    "vitamin c",
+    "quercetin"
+   ]
+  },
+  {
+   "so": "0143",
+   "ketQua": "lẫn lộn",
+   "noiDung": "trong đầu như có tiếng ong kêu khó chịu khi dùng magie biglycinate",
+   "canThiep": [
+    "vitamin d3",
+    "canxi",
+    "magie"
+   ]
+  },
+  {
+   "so": "0143",
+   "ketQua": "xấu đi",
+   "noiDung": "ít giao tiếp; người kể cho là do xem nhiều phim AI",
+   "canThiep": [
+    "xem nhiều phim AI (theo người kể)"
+   ]
+  },
+  {
+   "so": "0143",
+   "ketQua": "không rõ",
+   "noiDung": "không dung nạp liều chung, nảy sinh vấn đề tiêu hoá (nội dung bị cắt)",
+   "canThiep": [
+    "vi chất liều tối thiểu, sau đó điều chỉnh liều"
+   ]
+  },
+  {
+   "so": "0143",
+   "ketQua": "lẫn lộn",
+   "noiDung": "Bảy bạn dùng vi chất đều cải thiện tốt; một chị 76 tuổi cải thiện ít hơn.",
+   "canThiep": [
+    "vi chất"
+   ]
+  },
+  {
+   "so": "0143",
+   "ketQua": "xấu đi",
+   "noiDung": "Ngày chất lượng không khí xấu, em và con 6 tuổi viêm mũi, ngứa, khó ngủ tăng.",
+   "canThiep": []
+  },
+  {
+   "so": "0143",
+   "ketQua": "lẫn lộn",
+   "noiDung": "Sau 4 tháng bổ sung: đau vai gáy, đau nửa đầu giảm, ngủ ngon; tê và giãn tĩnh mạch không bớt.",
+   "canThiep": [
+    "canxi",
+    "magie",
+    "omega-3",
+    "vitamin tổng hợp"
+   ]
+  },
+  {
+   "so": "0143",
+   "ketQua": "lẫn lộn",
+   "noiDung": "Uống vi chất: đỡ nhức xương khớp, giãn tĩnh mạch gần khỏi; mỡ máu và mắt chưa cải thiện.",
+   "canThiep": [
+    "vi chất"
+   ]
+  },
+  {
+   "so": "0144",
+   "ketQua": "xấu đi",
+   "noiDung": "Anh trai bị ung thư gan, bệnh nặng, đã qua đời dù được tư vấn.",
+   "canThiep": []
+  },
+  {
+   "so": "0144",
+   "ketQua": "lẫn lộn",
+   "noiDung": "Khỏi nhiều bệnh nhờ vi chất; trào ngược và mỡ máu vẫn phải dùng thuốc.",
+   "canThiep": [
+    "vi chất"
+   ]
+  },
+  {
+   "so": "0144",
+   "ketQua": "xấu đi",
+   "noiDung": "Chồng người kể bị ung thư giai đoạn cuối và đã qua đời; người kể lúc đó chưa có thời gian xem kênh.",
+   "canThiep": []
+  },
+  {
+   "so": "0144",
+   "ketQua": "lẫn lộn",
+   "noiDung": "Bổ sung từ 12/2025: mẹ ghép thận chỉ số trong ngưỡng, đồng nghiệp đỡ, bản thân mất ngủ chưa cải thiện",
+   "canThiep": [
+    "bổ sung vi chất"
+   ]
+  },
+  {
+   "so": "0144",
+   "ketQua": "xấu đi",
+   "noiDung": "thao thức khó vào giấc khi uống magie glycinate buổi tối",
+   "canThiep": [
+    "magie",
+    "vitamin nhóm b"
+   ]
+  },
+  {
+   "so": "0144",
+   "ketQua": "không rõ",
+   "noiDung": "phát ban đỏ ngứa lan khắp cơ thể sau tiêm ngừa",
+   "canThiep": [
+    "đi khám bác sĩ"
+   ]
+  },
+  {
+   "so": "0144",
+   "ketQua": "lẫn lộn",
+   "noiDung": "Kể gia đình khán giả bổ sung đủ vi chất đều khoẻ lên, nhưng một cháu bé mắc bệnh nan y",
+   "canThiep": [
+    "bổ sung đầy đủ vi chất"
+   ]
+  },
+  {
+   "so": "0144",
+   "ketQua": "tốt hơn",
+   "noiDung": "bó cơ, căng cơ khi tổng liều NAC 600 mg mỗi ngày",
+   "canThiep": [
+    "NAC",
+    "selen",
+    "magie",
+    "vitamin nhóm b",
+    "vitamin c",
+    "vitamin e"
+   ]
+  },
+  {
+   "so": "0144",
+   "ketQua": "xấu đi",
+   "noiDung": "khó ngủ khi uống magie glycinate",
+   "canThiep": [
+    "magie"
+   ]
+  },
+  {
+   "so": "0144",
+   "ketQua": "không rõ",
+   "noiDung": "bốc hỏa, đổ mồ hôi, đau khớp, chưa có kinh hơn 5 tháng sau tiêm",
+   "canThiep": [
+    "thuốc đồng vận GnRH",
+    "đông y",
+    "vật lý trị liệu"
+   ]
+  },
+  {
+   "so": "0144",
+   "ketQua": "lẫn lộn",
+   "noiDung": "tiểu nóng buốt khi uống canxi và magie",
+   "canThiep": [
+    "canxi",
+    "magie"
+   ]
+  },
+  {
+   "so": "0144",
+   "ketQua": "xấu đi",
+   "noiDung": "73 tuổi, huyết áp tăng đột ngột 198/103 rồi tụt, khó ngủ; đang uống thuốc, hỏi cách cải thiện",
+   "canThiep": []
+  },
+  {
+   "so": "0144",
+   "ketQua": "xấu đi",
+   "noiDung": "bụng đau râm ran cả ngày sau khi uống canxi",
+   "canThiep": [
+    "canxi",
+    "6 vi chất"
+   ]
+  },
+  {
+   "so": "0144",
+   "ketQua": "lẫn lộn",
+   "noiDung": "mất ngủ khi uống magie có B6 buổi tối",
+   "canThiep": [
+    "magie",
+    "vitamin b6"
    ]
   }
  ]

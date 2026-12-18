@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-14",
+ "capNhat": "2026-12-18",
  "ghiChu": "Tuần phát sóng tính từ 9 giờ sáng thứ Bảy (lúc Bs. Phúc lên sóng) đến trước 9 giờ sáng thứ Bảy tuần sau, giờ Việt Nam. Đếm bình luận có dạng câu hỏi; chủ đề gán tự động bằng từ khoá, một câu hỏi có thể thuộc nhiều chủ đề.",
  "chuDeBen": [
   {
@@ -9598,10 +9598,10 @@
    "batDau": "2026-12-05",
    "ketThuc": "2026-12-12",
    "dangDo": false,
-   "binhLuan": 4930,
-   "cauHoi": 481,
-   "nguoiHoi": 363,
-   "tyLeHoiSoCu": 0.191,
+   "binhLuan": 5005,
+   "cauHoi": 487,
+   "nguoiHoi": 368,
+   "tyLeHoiSoCu": 0.193,
    "noiLen": [
     {
      "chuDe": "dầu mỡ/chất béo",
@@ -9647,13 +9647,13 @@
      "tieuDe": "Số 143: Sống rất lành mạnh, tập luyện chăm chỉ, ăn uống kiêng khem nhưng vẫn mang \"siêu thị bệnh\"",
      "phut": 430.5,
      "binhLuanSoMoi": 3411,
-     "tyLeBinhLuan": 0.692,
+     "tyLeBinhLuan": 0.682,
      "cauHoiSoMoi": 304,
-     "tyLeCauHoi": 0.632,
+     "tyLeCauHoi": 0.624,
      "chuDe": [
       {
        "chuDe": "7 vi chất",
-       "tuanNay": 128,
+       "tuanNay": 129,
        "trenSoMoi": 79,
        "tbTruoc": 107.6
       },
@@ -9673,11 +9673,11 @@
     }
    ],
    "chuDe": {
-    "7 vi chất": 128,
+    "7 vi chất": 129,
     "chế độ ăn/giảm cân": 82,
     "xét nghiệm/khám": 69,
     "magie": 64,
-    "xương khớp": 59,
+    "xương khớp": 60,
     "canxi": 50,
     "thận/tiết niệu": 46,
     "mắt": 40,
@@ -9715,78 +9715,99 @@
    "batDau": "2026-12-12",
    "ketThuc": "2026-12-19",
    "dangDo": true,
-   "binhLuan": 2092,
-   "cauHoi": 127,
-   "nguoiHoi": 111,
-   "tyLeHoiSoCu": 0.173,
-   "noiLen": [],
+   "binhLuan": 3379,
+   "cauHoi": 322,
+   "nguoiHoi": 248,
+   "tyLeHoiSoCu": 0.273,
+   "noiLen": [
+    {
+     "chuDe": "uống nước",
+     "tuanNay": 12,
+     "tbTruoc": 5.0,
+     "gapLan": 2.2
+    },
+    {
+     "chuDe": "tuyến giáp",
+     "tuanNay": 25,
+     "tbTruoc": 12.2,
+     "gapLan": 2.0
+    },
+    {
+     "chuDe": "ung thư",
+     "tuanNay": 23,
+     "tbTruoc": 12.1,
+     "gapLan": 1.8
+    }
+   ],
    "soMoi": [
     {
      "so": "0144",
      "choSong": 404,
      "tieuDe": "Số 144: Quay trái hay quay phải? Thứ quyết định hiệu quả chữa lành",
      "phut": 359.0,
-     "binhLuanSoMoi": 1770,
-     "tyLeBinhLuan": 0.846,
-     "cauHoiSoMoi": 91,
-     "tyLeCauHoi": 0.717,
+     "binhLuanSoMoi": 2256,
+     "tyLeBinhLuan": 0.668,
+     "cauHoiSoMoi": 197,
+     "tyLeCauHoi": 0.612,
      "chuDe": [
       {
        "chuDe": "7 vi chất",
-       "tuanNay": 40,
-       "trenSoMoi": 28,
-       "tbTruoc": 112.8
+       "tuanNay": 95,
+       "trenSoMoi": 70,
+       "tbTruoc": 112.9
+      },
+      {
+       "chuDe": "chế độ ăn/giảm cân",
+       "tuanNay": 65,
+       "trenSoMoi": 38,
+       "tbTruoc": 43.1
       },
       {
        "chuDe": "xét nghiệm/khám",
-       "tuanNay": 20,
-       "trenSoMoi": 12,
+       "tuanNay": 54,
+       "trenSoMoi": 35,
        "tbTruoc": 47.5
-      },
-      {
-       "chuDe": "magie",
-       "tuanNay": 22,
-       "trenSoMoi": 11,
-       "tbTruoc": 57.5
       }
      ]
     }
    ],
    "chuDe": {
-    "7 vi chất": 40,
-    "magie": 22,
-    "xét nghiệm/khám": 20,
-    "canxi": 18,
-    "chế độ ăn/giảm cân": 18,
-    "vitamin B": 16,
-    "tuyến giáp": 14,
-    "thần kinh/não": 13,
-    "vitamin D3/K2": 12,
-    "kẽm/selen": 11,
-    "xương khớp": 9,
-    "NAD+/NMN/NAC": 8,
-    "dạ dày/trào ngược": 8,
-    "giấc ngủ": 8,
-    "vitamin C": 7,
-    "trẻ em": 7,
-    "Đông y/dân gian": 6,
-    "uống nước": 5,
-    "thận/tiết niệu": 5,
-    "sắt/thiếu máu": 4,
-    "vận động/thở": 4,
-    "bà bầu/sinh sản": 4,
-    "người cao tuổi": 4,
-    "chất xơ/tiêu hoá": 3,
-    "omega-3": 3,
-    "gan/mật": 3,
-    "tim mạch/huyết áp": 3,
-    "ung thư": 3,
-    "tiểu đường/đường huyết": 2,
-    "mỡ máu/cholesterol": 2,
-    "mắt": 2,
-    "da/tóc": 1,
+    "7 vi chất": 95,
+    "chế độ ăn/giảm cân": 65,
+    "xét nghiệm/khám": 54,
+    "magie": 52,
+    "canxi": 41,
+    "thần kinh/não": 35,
+    "thận/tiết niệu": 32,
+    "vitamin B": 30,
+    "xương khớp": 29,
+    "vitamin D3/K2": 26,
+    "tuyến giáp": 25,
+    "dạ dày/trào ngược": 23,
+    "ung thư": 23,
+    "trẻ em": 22,
+    "NAD+/NMN/NAC": 21,
+    "kẽm/selen": 20,
+    "tiểu đường/đường huyết": 20,
+    "gan/mật": 20,
+    "giấc ngủ": 18,
+    "chất xơ/tiêu hoá": 16,
+    "Đông y/dân gian": 13,
+    "người cao tuổi": 13,
+    "sắt/thiếu máu": 13,
+    "da/tóc": 13,
+    "bà bầu/sinh sản": 13,
+    "vận động/thở": 13,
+    "vitamin C": 12,
+    "mỡ máu/cholesterol": 12,
+    "uống nước": 12,
+    "mắt": 12,
+    "omega-3": 12,
+    "tim mạch/huyết áp": 10,
+    "dầu mỡ/chất béo": 5,
+    "CoQ10": 4,
     "gút/axit uric": 1,
-    "CoQ10": 1
+    "an toàn thực phẩm": 1
    }
   }
  ]

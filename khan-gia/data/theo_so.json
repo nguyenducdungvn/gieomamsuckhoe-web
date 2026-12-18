@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-14",
+ "capNhat": "2026-12-18",
  "tuanQua": "2026-12-05",
  "moc": [
   "Chờ lên sóng",
@@ -13,17 +13,17 @@
   "binhLuan": {
    "ten": "nhiều bình luận nhất",
    "so": "0045",
-   "giaTri": 11787
+   "giaTri": 11809
   },
   "cauHoi": {
    "ten": "nhiều câu hỏi nhất",
    "so": "0045",
-   "giaTri": 2687
+   "giaTri": 2695
   },
   "nguoi": {
    "ten": "nhiều người bình luận nhất",
    "so": "0045",
-   "giaTri": 8560
+   "giaTri": 8577
   },
   "tuanDau": {
    "ten": "tuần đầu sôi nổi nhất",
@@ -42,10 +42,10 @@
   }
  },
  "trungVi": {
-  "binhLuan": 2578,
+  "binhLuan": 2589,
   "tuanDau": 1596,
   "cauHoi": 266,
-  "tyLeTuanDau": 0.631
+  "tyLeTuanDau": 0.63
  },
  "ghiChu": "Mỗi số tính từ giờ lên sóng (9 giờ sáng ngày đăng). Chỉ có số đếm, không có lời khán giả.",
  "so": [
@@ -56,9 +56,9 @@
    "phut": 55.9,
    "tuanPS": "2024-03-16",
    "dangDo": false,
-   "binhLuan": 1740,
+   "binhLuan": 1753,
    "cauHoi": 159,
-   "nguoi": 1449,
+   "nguoi": 1458,
    "nguoiHoi": 153,
    "thich": 4906,
    "traLoi": 181,
@@ -68,7 +68,7 @@
     15,
     64,
     111,
-    1518
+    1531
    ],
    "hoiTheoMoc": [
     0,
@@ -145,8 +145,8 @@
     ]
    ],
    "hang": {
-    "binhLuan": 107,
-    "cauHoi": 110,
+    "binhLuan": 106,
+    "cauHoi": 111,
     "nguoi": 101,
     "tuanDau": 143,
     "thichCaoNhat": 119,
@@ -161,10 +161,10 @@
    "phut": 36.2,
    "tuanPS": "2024-03-23",
    "dangDo": false,
-   "binhLuan": 3247,
-   "cauHoi": 768,
-   "nguoi": 2575,
-   "nguoiHoi": 688,
+   "binhLuan": 3257,
+   "cauHoi": 769,
+   "nguoi": 2583,
+   "nguoiHoi": 689,
    "thich": 8967,
    "traLoi": 686,
    "theoMoc": [
@@ -173,7 +173,7 @@
     72,
     188,
     245,
-    2703
+    2713
    ],
    "hoiTheoMoc": [
     0,
@@ -181,7 +181,7 @@
     15,
     48,
     80,
-    618
+    619
    ],
    "choSong": 0,
    "tuanDau": 39,
@@ -220,7 +220,7 @@
    "chuDe": [
     [
      "canxi",
-     405
+     406
     ],
     [
      "magie",
@@ -278,10 +278,10 @@
    "phut": 68.2,
    "tuanPS": "2024-03-30",
    "dangDo": false,
-   "binhLuan": 1671,
-   "cauHoi": 219,
-   "nguoi": 1397,
-   "nguoiHoi": 203,
+   "binhLuan": 1685,
+   "cauHoi": 226,
+   "nguoi": 1405,
+   "nguoiHoi": 205,
    "thich": 3826,
    "traLoi": 199,
    "theoMoc": [
@@ -290,7 +290,7 @@
     77,
     203,
     149,
-    1143
+    1157
    ],
    "hoiTheoMoc": [
     0,
@@ -298,7 +298,7 @@
     16,
     23,
     19,
-    149
+    156
    ],
    "choSong": 0,
    "tuanDau": 99,
@@ -320,19 +320,19 @@
    "chuDe": [
     [
      "ung thư",
-     110
+     116
     ],
     [
      "xét nghiệm/khám",
-     17
+     21
     ],
     [
      "chế độ ăn/giảm cân",
-     15
+     19
     ],
     [
      "gan/mật",
-     10
+     13
     ],
     [
      "7 vi chất",
@@ -340,7 +340,7 @@
     ],
     [
      "tuyến giáp",
-     8
+     9
     ]
    ],
    "chuDeTuanDau": [
@@ -363,7 +363,7 @@
    ],
    "hang": {
     "binhLuan": 109,
-    "cauHoi": 91,
+    "cauHoi": 90,
     "nguoi": 104,
     "tuanDau": 136,
     "thichCaoNhat": 117,
@@ -478,9 +478,9 @@
    "phut": 72.3,
    "tuanPS": "2024-04-13",
    "dangDo": false,
-   "binhLuan": 675,
+   "binhLuan": 681,
    "cauHoi": 53,
-   "nguoi": 578,
+   "nguoi": 581,
    "nguoiHoi": 51,
    "thich": 2142,
    "traLoi": 87,
@@ -490,7 +490,7 @@
     40,
     20,
     34,
-    494
+    500
    ],
    "hoiTheoMoc": [
     0,
@@ -502,7 +502,7 @@
    ],
    "choSong": 0,
    "tuanDau": 87,
-   "tyLeTuanDau": 0.129,
+   "tyLeTuanDau": 0.128,
    "tuanNhieuNhat": {
     "tuan": "2024-04-13",
     "binhLuan": 87
@@ -575,10 +575,10 @@
    "phut": 64.2,
    "tuanPS": "2024-04-20",
    "dangDo": false,
-   "binhLuan": 2246,
-   "cauHoi": 312,
-   "nguoi": 1942,
-   "nguoiHoi": 298,
+   "binhLuan": 2248,
+   "cauHoi": 313,
+   "nguoi": 1944,
+   "nguoiHoi": 299,
    "thich": 6241,
    "traLoi": 341,
    "theoMoc": [
@@ -587,7 +587,7 @@
     43,
     57,
     130,
-    1812
+    1814
    ],
    "hoiTheoMoc": [
     0,
@@ -595,7 +595,7 @@
     5,
     7,
     19,
-    252
+    253
    ],
    "choSong": 0,
    "tuanDau": 204,
@@ -664,9 +664,9 @@
     ]
    ],
    "hang": {
-    "binhLuan": 88,
+    "binhLuan": 89,
     "cauHoi": 53,
-    "nguoi": 70,
+    "nguoi": 71,
     "tuanDau": 125,
     "thichCaoNhat": 34,
     "phut": 135
@@ -680,10 +680,10 @@
    "phut": 83.5,
    "tuanPS": "2024-04-27",
    "dangDo": false,
-   "binhLuan": 1592,
-   "cauHoi": 180,
-   "nguoi": 1299,
-   "nguoiHoi": 165,
+   "binhLuan": 1598,
+   "cauHoi": 182,
+   "nguoi": 1304,
+   "nguoiHoi": 167,
    "thich": 4692,
    "traLoi": 382,
    "theoMoc": [
@@ -692,7 +692,7 @@
     17,
     13,
     45,
-    1385
+    1391
    ],
    "hoiTheoMoc": [
     0,
@@ -700,7 +700,7 @@
     3,
     3,
     7,
-    149
+    151
    ],
    "choSong": 0,
    "tuanDau": 132,
@@ -735,11 +735,11 @@
    "chuDe": [
     [
      "chế độ ăn/giảm cân",
-     99
+     100
     ],
     [
      "tiểu đường/đường huyết",
-     92
+     93
     ],
     [
      "xét nghiệm/khám",
@@ -778,7 +778,7 @@
    ],
    "hang": {
     "binhLuan": 112,
-    "cauHoi": 108,
+    "cauHoi": 109,
     "nguoi": 108,
     "tuanDau": 132,
     "thichCaoNhat": 80,
@@ -793,10 +793,10 @@
    "phut": 84.4,
    "tuanPS": "2024-05-04",
    "dangDo": false,
-   "binhLuan": 6034,
-   "cauHoi": 1294,
-   "nguoi": 4453,
-   "nguoiHoi": 1117,
+   "binhLuan": 6040,
+   "cauHoi": 1296,
+   "nguoi": 4457,
+   "nguoiHoi": 1119,
    "thich": 15130,
    "traLoi": 1276,
    "theoMoc": [
@@ -805,7 +805,7 @@
     106,
     64,
     269,
-    5191
+    5197
    ],
    "hoiTheoMoc": [
     0,
@@ -813,7 +813,7 @@
     24,
     17,
     65,
-    1108
+    1110
    ],
    "choSong": 0,
    "tuanDau": 404,
@@ -848,7 +848,7 @@
    "chuDe": [
     [
      "magie",
-     537
+     538
     ],
     [
      "canxi",
@@ -906,9 +906,9 @@
    "phut": 79.7,
    "tuanPS": "2024-05-11",
    "dangDo": false,
-   "binhLuan": 1256,
+   "binhLuan": 1260,
    "cauHoi": 172,
-   "nguoi": 1062,
+   "nguoi": 1066,
    "nguoiHoi": 157,
    "thich": 2877,
    "traLoi": 173,
@@ -918,7 +918,7 @@
     11,
     12,
     55,
-    1027
+    1031
    ],
    "hoiTheoMoc": [
     0,
@@ -991,7 +991,7 @@
    ],
    "hang": {
     "binhLuan": 115,
-    "cauHoi": 109,
+    "cauHoi": 110,
     "nguoi": 114,
     "tuanDau": 130,
     "thichCaoNhat": 104,
@@ -1106,9 +1106,9 @@
    "phut": 91.7,
    "tuanPS": "2024-05-25",
    "dangDo": false,
-   "binhLuan": 616,
+   "binhLuan": 617,
    "cauHoi": 74,
-   "nguoi": 498,
+   "nguoi": 499,
    "nguoiHoi": 66,
    "thich": 1274,
    "traLoi": 103,
@@ -1118,7 +1118,7 @@
     5,
     7,
     18,
-    492
+    493
    ],
    "hoiTheoMoc": [
     0,
@@ -1206,9 +1206,9 @@
    "phut": 72.1,
    "tuanPS": "2024-06-01",
    "dangDo": false,
-   "binhLuan": 634,
+   "binhLuan": 637,
    "cauHoi": 53,
-   "nguoi": 571,
+   "nguoi": 574,
    "nguoiHoi": 51,
    "thich": 1308,
    "traLoi": 53,
@@ -1218,7 +1218,7 @@
     1,
     9,
     17,
-    522
+    525
    ],
    "hoiTheoMoc": [
     0,
@@ -1306,9 +1306,9 @@
    "phut": 76.7,
    "tuanPS": "2024-06-08",
    "dangDo": false,
-   "binhLuan": 614,
+   "binhLuan": 616,
    "cauHoi": 49,
-   "nguoi": 505,
+   "nguoi": 507,
    "nguoiHoi": 41,
    "thich": 1388,
    "traLoi": 76,
@@ -1318,7 +1318,7 @@
     4,
     7,
     40,
-    482
+    484
    ],
    "hoiTheoMoc": [
     0,
@@ -1330,7 +1330,7 @@
    ],
    "choSong": 0,
    "tuanDau": 81,
-   "tyLeTuanDau": 0.132,
+   "tyLeTuanDau": 0.131,
    "tuanNhieuNhat": {
     "tuan": "2024-06-08",
     "binhLuan": 81
@@ -1394,9 +1394,9 @@
    "phut": 93.5,
    "tuanPS": "2024-06-15",
    "dangDo": false,
-   "binhLuan": 2082,
+   "binhLuan": 2087,
    "cauHoi": 434,
-   "nguoi": 1604,
+   "nguoi": 1608,
    "nguoiHoi": 395,
    "thich": 2910,
    "traLoi": 389,
@@ -1406,7 +1406,7 @@
     23,
     24,
     161,
-    1709
+    1714
    ],
    "hoiTheoMoc": [
     0,
@@ -1494,9 +1494,9 @@
    "phut": 52.0,
    "tuanPS": "2024-06-22",
    "dangDo": false,
-   "binhLuan": 935,
+   "binhLuan": 937,
    "cauHoi": 59,
-   "nguoi": 763,
+   "nguoi": 765,
    "nguoiHoi": 59,
    "thich": 3297,
    "traLoi": 145,
@@ -1506,7 +1506,7 @@
     8,
     12,
     60,
-    736
+    738
    ],
    "hoiTheoMoc": [
     0,
@@ -1594,11 +1594,11 @@
    "phut": 56.1,
    "tuanPS": "2024-06-29",
    "dangDo": false,
-   "binhLuan": 4038,
+   "binhLuan": 4044,
    "cauHoi": 806,
-   "nguoi": 3188,
+   "nguoi": 3194,
    "nguoiHoi": 724,
-   "thich": 8278,
+   "thich": 8279,
    "traLoi": 652,
    "theoMoc": [
     1,
@@ -1606,7 +1606,7 @@
     57,
     90,
     356,
-    3315
+    3321
    ],
    "hoiTheoMoc": [
     0,
@@ -1711,11 +1711,11 @@
    "phut": 67.4,
    "tuanPS": "2024-07-06",
    "dangDo": false,
-   "binhLuan": 1865,
-   "cauHoi": 256,
-   "nguoi": 1542,
-   "nguoiHoi": 236,
-   "thich": 4842,
+   "binhLuan": 1872,
+   "cauHoi": 257,
+   "nguoi": 1548,
+   "nguoiHoi": 237,
+   "thich": 4844,
    "traLoi": 266,
    "theoMoc": [
     0,
@@ -1723,7 +1723,7 @@
     18,
     15,
     144,
-    1521
+    1528
    ],
    "hoiTheoMoc": [
     0,
@@ -1731,11 +1731,11 @@
     2,
     2,
     18,
-    200
+    201
    ],
    "choSong": 0,
    "tuanDau": 167,
-   "tyLeTuanDau": 0.09,
+   "tyLeTuanDau": 0.089,
    "tuanNhieuNhat": {
     "tuan": "2024-07-06",
     "binhLuan": 167
@@ -1811,9 +1811,9 @@
    "phut": 68.9,
    "tuanPS": "2024-07-13",
    "dangDo": false,
-   "binhLuan": 1653,
+   "binhLuan": 1658,
    "cauHoi": 200,
-   "nguoi": 1364,
+   "nguoi": 1369,
    "nguoiHoi": 180,
    "thich": 4162,
    "traLoi": 307,
@@ -1823,7 +1823,7 @@
     64,
     55,
     245,
-    1012
+    1017
    ],
    "hoiTheoMoc": [
     1,
@@ -1835,7 +1835,7 @@
    ],
    "choSong": 3,
    "tuanDau": 274,
-   "tyLeTuanDau": 0.166,
+   "tyLeTuanDau": 0.165,
    "tuanNhieuNhat": {
     "tuan": "2024-07-13",
     "binhLuan": 274
@@ -1896,7 +1896,7 @@
    ],
    "hang": {
     "binhLuan": 111,
-    "cauHoi": 103,
+    "cauHoi": 104,
     "nguoi": 105,
     "tuanDau": 123,
     "thichCaoNhat": 121,
@@ -1911,9 +1911,9 @@
    "phut": 66.3,
    "tuanPS": "2024-07-20",
    "dangDo": false,
-   "binhLuan": 302,
+   "binhLuan": 304,
    "cauHoi": 24,
-   "nguoi": 259,
+   "nguoi": 261,
    "nguoiHoi": 22,
    "thich": 469,
    "traLoi": 31,
@@ -1923,7 +1923,7 @@
     4,
     4,
     23,
-    152
+    154
    ],
    "hoiTheoMoc": [
     0,
@@ -1935,7 +1935,7 @@
    ],
    "choSong": 1,
    "tuanDau": 118,
-   "tyLeTuanDau": 0.391,
+   "tyLeTuanDau": 0.388,
    "tuanNhieuNhat": {
     "tuan": "2024-07-20",
     "binhLuan": 118
@@ -2107,9 +2107,9 @@
    "phut": 62.3,
    "tuanPS": "2024-08-03",
    "dangDo": false,
-   "binhLuan": 1212,
+   "binhLuan": 1217,
    "cauHoi": 118,
-   "nguoi": 1022,
+   "nguoi": 1025,
    "nguoiHoi": 99,
    "thich": 2413,
    "traLoi": 169,
@@ -2119,7 +2119,7 @@
     192,
     136,
     167,
-    416
+    421
    ],
    "hoiTheoMoc": [
     0,
@@ -2131,7 +2131,7 @@
    ],
    "choSong": 1,
    "tuanDau": 300,
-   "tyLeTuanDau": 0.248,
+   "tyLeTuanDau": 0.247,
    "tuanNhieuNhat": {
     "tuan": "2024-08-03",
     "binhLuan": 300
@@ -2207,11 +2207,11 @@
    "phut": 83.6,
    "tuanPS": "2024-08-10",
    "dangDo": false,
-   "binhLuan": 3565,
-   "cauHoi": 457,
-   "nguoi": 2964,
-   "nguoiHoi": 421,
-   "thich": 8775,
+   "binhLuan": 3574,
+   "cauHoi": 458,
+   "nguoi": 2972,
+   "nguoiHoi": 422,
+   "thich": 8776,
    "traLoi": 568,
    "theoMoc": [
     2,
@@ -2219,7 +2219,7 @@
     69,
     162,
     383,
-    2414
+    2423
    ],
    "hoiTheoMoc": [
     0,
@@ -2227,7 +2227,7 @@
     14,
     20,
     47,
-    304
+    305
    ],
    "choSong": 2,
    "tuanDau": 535,
@@ -2262,7 +2262,7 @@
     ],
     [
      "dạ dày/trào ngược",
-     30
+     31
     ],
     [
      "uống nước",
@@ -2312,9 +2312,9 @@
    "phut": 63.4,
    "tuanPS": "2024-08-17",
    "dangDo": false,
-   "binhLuan": 740,
+   "binhLuan": 741,
    "cauHoi": 60,
-   "nguoi": 621,
+   "nguoi": 622,
    "nguoiHoi": 57,
    "thich": 1551,
    "traLoi": 80,
@@ -2324,7 +2324,7 @@
     10,
     21,
     91,
-    467
+    468
    ],
    "hoiTheoMoc": [
     0,
@@ -2413,9 +2413,9 @@
    "phut": 82.8,
    "tuanPS": "2024-08-24",
    "dangDo": false,
-   "binhLuan": 659,
+   "binhLuan": 662,
    "cauHoi": 39,
-   "nguoi": 564,
+   "nguoi": 567,
    "nguoiHoi": 31,
    "thich": 1861,
    "traLoi": 49,
@@ -2425,7 +2425,7 @@
     21,
     22,
     83,
-    352
+    355
    ],
    "hoiTheoMoc": [
     0,
@@ -2437,7 +2437,7 @@
    ],
    "choSong": 8,
    "tuanDau": 173,
-   "tyLeTuanDau": 0.263,
+   "tyLeTuanDau": 0.261,
    "tuanNhieuNhat": {
     "tuan": "2024-08-24",
     "binhLuan": 173
@@ -2509,10 +2509,10 @@
    "phut": 94.7,
    "tuanPS": "2024-08-31",
    "dangDo": false,
-   "binhLuan": 2522,
-   "cauHoi": 279,
-   "nguoi": 2073,
-   "nguoiHoi": 253,
+   "binhLuan": 2523,
+   "cauHoi": 280,
+   "nguoi": 2074,
+   "nguoiHoi": 254,
    "thich": 5696,
    "traLoi": 393,
    "theoMoc": [
@@ -2521,7 +2521,7 @@
     278,
     218,
     465,
-    477
+    478
    ],
    "hoiTheoMoc": [
     1,
@@ -2529,7 +2529,7 @@
     24,
     19,
     42,
-    53
+    54
    ],
    "choSong": 6,
    "tuanDau": 1078,
@@ -2593,9 +2593,9 @@
     ]
    ],
    "hang": {
-    "binhLuan": 75,
+    "binhLuan": 76,
     "cauHoi": 66,
-    "nguoi": 59,
+    "nguoi": 60,
     "tuanDau": 89,
     "thichCaoNhat": 109,
     "phut": 99
@@ -2609,9 +2609,9 @@
    "phut": 66.0,
    "tuanPS": "2024-09-07",
    "dangDo": false,
-   "binhLuan": 754,
+   "binhLuan": 758,
    "cauHoi": 62,
-   "nguoi": 644,
+   "nguoi": 647,
    "nguoiHoi": 58,
    "thich": 1445,
    "traLoi": 72,
@@ -2621,7 +2621,7 @@
     10,
     14,
     58,
-    461
+    465
    ],
    "hoiTheoMoc": [
     2,
@@ -2633,7 +2633,7 @@
    ],
    "choSong": 8,
    "tuanDau": 203,
-   "tyLeTuanDau": 0.269,
+   "tyLeTuanDau": 0.268,
    "tuanNhieuNhat": {
     "tuan": "2024-09-07",
     "binhLuan": 203
@@ -2709,9 +2709,9 @@
    "phut": 81.0,
    "tuanPS": "2024-09-14",
    "dangDo": false,
-   "binhLuan": 1098,
+   "binhLuan": 1107,
    "cauHoi": 123,
-   "nguoi": 872,
+   "nguoi": 875,
    "nguoiHoi": 109,
    "thich": 2351,
    "traLoi": 151,
@@ -2721,7 +2721,7 @@
     25,
     36,
     120,
-    584
+    593
    ],
    "hoiTheoMoc": [
     2,
@@ -2733,7 +2733,7 @@
    ],
    "choSong": 4,
    "tuanDau": 329,
-   "tyLeTuanDau": 0.3,
+   "tyLeTuanDau": 0.297,
    "tuanNhieuNhat": {
     "tuan": "2024-09-14",
     "binhLuan": 329
@@ -2809,9 +2809,9 @@
    "phut": 76.2,
    "tuanPS": "2024-09-21",
    "dangDo": false,
-   "binhLuan": 3315,
+   "binhLuan": 3325,
    "cauHoi": 325,
-   "nguoi": 2800,
+   "nguoi": 2809,
    "nguoiHoi": 305,
    "thich": 7293,
    "traLoi": 367,
@@ -2821,7 +2821,7 @@
     129,
     244,
     321,
-    1963
+    1973
    ],
    "hoiTheoMoc": [
     0,
@@ -2833,7 +2833,7 @@
    ],
    "choSong": 8,
    "tuanDau": 650,
-   "tyLeTuanDau": 0.196,
+   "tyLeTuanDau": 0.195,
    "tuanNhieuNhat": {
     "tuan": "2024-09-21",
     "binhLuan": 650
@@ -2893,7 +2893,7 @@
     ]
    ],
    "hang": {
-    "binhLuan": 38,
+    "binhLuan": 37,
     "cauHoi": 44,
     "nguoi": 19,
     "tuanDau": 101,
@@ -2909,9 +2909,9 @@
    "phut": 89.4,
    "tuanPS": "2024-09-28",
    "dangDo": false,
-   "binhLuan": 2443,
+   "binhLuan": 2445,
    "cauHoi": 262,
-   "nguoi": 2046,
+   "nguoi": 2048,
    "nguoiHoi": 246,
    "thich": 5877,
    "traLoi": 345,
@@ -2921,7 +2921,7 @@
     119,
     300,
     224,
-    1242
+    1244
    ],
    "hoiTheoMoc": [
     2,
@@ -3002,9 +3002,9 @@
     ]
    ],
    "hang": {
-    "binhLuan": 79,
+    "binhLuan": 80,
     "cauHoi": 73,
-    "nguoi": 62,
+    "nguoi": 63,
     "tuanDau": 109,
     "thichCaoNhat": 45,
     "phut": 104
@@ -3018,11 +3018,11 @@
    "phut": 102.5,
    "tuanPS": "2024-10-05",
    "dangDo": false,
-   "binhLuan": 3212,
+   "binhLuan": 3226,
    "cauHoi": 381,
-   "nguoi": 2571,
+   "nguoi": 2581,
    "nguoiHoi": 359,
-   "thich": 10739,
+   "thich": 10740,
    "traLoi": 511,
    "theoMoc": [
     8,
@@ -3030,7 +3030,7 @@
     107,
     110,
     368,
-    2061
+    2075
    ],
    "hoiTheoMoc": [
     3,
@@ -3042,7 +3042,7 @@
    ],
    "choSong": 8,
    "tuanDau": 558,
-   "tyLeTuanDau": 0.174,
+   "tyLeTuanDau": 0.173,
    "tuanNhieuNhat": {
     "tuan": "2024-10-05",
     "binhLuan": 558
@@ -3107,7 +3107,7 @@
     ]
    ],
    "hang": {
-    "binhLuan": 48,
+    "binhLuan": 47,
     "cauHoi": 35,
     "nguoi": 32,
     "tuanDau": 106,
@@ -3123,9 +3123,9 @@
    "phut": 130.9,
    "tuanPS": "2024-10-12",
    "dangDo": false,
-   "binhLuan": 2585,
+   "binhLuan": 2589,
    "cauHoi": 436,
-   "nguoi": 1975,
+   "nguoi": 1979,
    "nguoiHoi": 389,
    "thich": 7776,
    "traLoi": 709,
@@ -3135,7 +3135,7 @@
     32,
     54,
     284,
-    1689
+    1693
    ],
    "hoiTheoMoc": [
     6,
@@ -3207,9 +3207,9 @@
     ]
    ],
    "hang": {
-    "binhLuan": 71,
+    "binhLuan": 72,
     "cauHoi": 27,
-    "nguoi": 68,
+    "nguoi": 69,
     "tuanDau": 113,
     "thichCaoNhat": 5,
     "phut": 81
@@ -3223,10 +3223,10 @@
    "phut": 78.6,
    "tuanPS": "2024-10-19",
    "dangDo": false,
-   "binhLuan": 2104,
-   "cauHoi": 198,
-   "nguoi": 1789,
-   "nguoiHoi": 189,
+   "binhLuan": 2113,
+   "cauHoi": 199,
+   "nguoi": 1795,
+   "nguoiHoi": 190,
    "thich": 5186,
    "traLoi": 219,
    "theoMoc": [
@@ -3235,7 +3235,7 @@
     62,
     69,
     250,
-    1166
+    1175
    ],
    "hoiTheoMoc": [
     7,
@@ -3243,11 +3243,11 @@
     9,
     9,
     29,
-    82
+    83
    ],
    "choSong": 35,
    "tuanDau": 522,
-   "tyLeTuanDau": 0.248,
+   "tyLeTuanDau": 0.247,
    "tuanNhieuNhat": {
     "tuan": "2024-10-19",
     "binhLuan": 522
@@ -3265,7 +3265,7 @@
    "chuDe": [
     [
      "chế độ ăn/giảm cân",
-     23
+     24
     ],
     [
      "canxi",
@@ -3277,7 +3277,7 @@
     ],
     [
      "tiểu đường/đường huyết",
-     15
+     16
     ],
     [
      "xương khớp",
@@ -3285,7 +3285,7 @@
     ],
     [
      "xét nghiệm/khám",
-     9
+     10
     ]
    ],
    "chuDeTuanDau": [
@@ -3308,8 +3308,8 @@
    ],
    "hang": {
     "binhLuan": 92,
-    "cauHoi": 104,
-    "nguoi": 83,
+    "cauHoi": 105,
+    "nguoi": 82,
     "tuanDau": 112,
     "thichCaoNhat": 74,
     "phut": 114
@@ -3323,11 +3323,11 @@
    "phut": 100.9,
    "tuanPS": "2024-10-26",
    "dangDo": false,
-   "binhLuan": 2075,
-   "cauHoi": 318,
-   "nguoi": 1676,
-   "nguoiHoi": 296,
-   "thich": 4413,
+   "binhLuan": 2084,
+   "cauHoi": 319,
+   "nguoi": 1684,
+   "nguoiHoi": 297,
+   "thich": 4414,
    "traLoi": 318,
    "theoMoc": [
     33,
@@ -3335,7 +3335,7 @@
     39,
     37,
     149,
-    1396
+    1405
    ],
    "hoiTheoMoc": [
     4,
@@ -3343,11 +3343,11 @@
     7,
     7,
     24,
-    212
+    213
    ],
    "choSong": 33,
    "tuanDau": 421,
-   "tyLeTuanDau": 0.203,
+   "tyLeTuanDau": 0.202,
    "tuanNhieuNhat": {
     "tuan": "2024-10-26",
     "binhLuan": 421
@@ -3423,9 +3423,9 @@
    "phut": 96.2,
    "tuanPS": "2024-11-02",
    "dangDo": false,
-   "binhLuan": 4357,
+   "binhLuan": 4359,
    "cauHoi": 720,
-   "nguoi": 3194,
+   "nguoi": 3196,
    "nguoiHoi": 626,
    "thich": 11782,
    "traLoi": 911,
@@ -3435,7 +3435,7 @@
     80,
     194,
     492,
-    2311
+    2313
    ],
    "hoiTheoMoc": [
     7,
@@ -3523,9 +3523,9 @@
    "phut": 70.8,
    "tuanPS": "2024-11-09",
    "dangDo": false,
-   "binhLuan": 1003,
+   "binhLuan": 1006,
    "cauHoi": 142,
-   "nguoi": 826,
+   "nguoi": 829,
    "nguoiHoi": 135,
    "thich": 1894,
    "traLoi": 134,
@@ -3535,7 +3535,7 @@
     12,
     32,
     65,
-    435
+    438
    ],
    "hoiTheoMoc": [
     7,
@@ -3547,7 +3547,7 @@
    ],
    "choSong": 35,
    "tuanDau": 424,
-   "tyLeTuanDau": 0.423,
+   "tyLeTuanDau": 0.421,
    "tuanNhieuNhat": {
     "tuan": "2024-11-09",
     "binhLuan": 424
@@ -3608,7 +3608,7 @@
    ],
    "hang": {
     "binhLuan": 125,
-    "cauHoi": 114,
+    "cauHoi": 115,
     "nguoi": 123,
     "tuanDau": 117,
     "thichCaoNhat": 118,
@@ -3623,9 +3623,9 @@
    "phut": 132.3,
    "tuanPS": "2024-11-16",
    "dangDo": false,
-   "binhLuan": 2681,
+   "binhLuan": 2684,
    "cauHoi": 314,
-   "nguoi": 2075,
+   "nguoi": 2078,
    "nguoiHoi": 295,
    "thich": 6192,
    "traLoi": 403,
@@ -3635,7 +3635,7 @@
     107,
     93,
     239,
-    1305
+    1308
    ],
    "hoiTheoMoc": [
     10,
@@ -3647,7 +3647,7 @@
    ],
    "choSong": 45,
    "tuanDau": 892,
-   "tyLeTuanDau": 0.333,
+   "tyLeTuanDau": 0.332,
    "tuanNhieuNhat": {
     "tuan": "2024-11-16",
     "binhLuan": 892
@@ -3723,9 +3723,9 @@
    "phut": 101.1,
    "tuanPS": "2024-11-23",
    "dangDo": false,
-   "binhLuan": 2933,
+   "binhLuan": 2935,
    "cauHoi": 455,
-   "nguoi": 2360,
+   "nguoi": 2362,
    "nguoiHoi": 414,
    "thich": 5545,
    "traLoi": 439,
@@ -3735,7 +3735,7 @@
     122,
     106,
     201,
-    1052
+    1054
    ],
    "hoiTheoMoc": [
     12,
@@ -3747,7 +3747,7 @@
    ],
    "choSong": 51,
    "tuanDau": 1401,
-   "tyLeTuanDau": 0.478,
+   "tyLeTuanDau": 0.477,
    "tuanNhieuNhat": {
     "tuan": "2024-11-23",
     "binhLuan": 1401
@@ -3823,9 +3823,9 @@
    "phut": 112.7,
    "tuanPS": "2024-11-23",
    "dangDo": false,
-   "binhLuan": 1997,
+   "binhLuan": 2000,
    "cauHoi": 219,
-   "nguoi": 1578,
+   "nguoi": 1581,
    "nguoiHoi": 208,
    "thich": 4215,
    "traLoi": 242,
@@ -3835,7 +3835,7 @@
     61,
     91,
     112,
-    609
+    612
    ],
    "hoiTheoMoc": [
     1,
@@ -3847,7 +3847,7 @@
    ],
    "choSong": 1,
    "tuanDau": 1123,
-   "tyLeTuanDau": 0.562,
+   "tyLeTuanDau": 0.561,
    "tuanNhieuNhat": {
     "tuan": "2024-11-30",
     "binhLuan": 1000
@@ -3908,8 +3908,8 @@
    ],
    "hang": {
     "binhLuan": 99,
-    "cauHoi": 92,
-    "nguoi": 95,
+    "cauHoi": 93,
+    "nguoi": 94,
     "tuanDau": 88,
     "thichCaoNhat": 107,
     "phut": 88
@@ -3923,9 +3923,9 @@
    "phut": 122.7,
    "tuanPS": "2024-12-07",
    "dangDo": false,
-   "binhLuan": 4921,
+   "binhLuan": 4930,
    "cauHoi": 628,
-   "nguoi": 3956,
+   "nguoi": 3965,
    "nguoiHoi": 576,
    "thich": 10438,
    "traLoi": 702,
@@ -3935,7 +3935,7 @@
     163,
     161,
     393,
-    2597
+    2606
    ],
    "hoiTheoMoc": [
     16,
@@ -3947,7 +3947,7 @@
    ],
    "choSong": 87,
    "tuanDau": 1520,
-   "tyLeTuanDau": 0.309,
+   "tyLeTuanDau": 0.308,
    "tuanNhieuNhat": {
     "tuan": "2024-12-07",
     "binhLuan": 1520
@@ -4032,9 +4032,9 @@
    "phut": 77.9,
    "tuanPS": "2024-12-14",
    "dangDo": false,
-   "binhLuan": 1021,
+   "binhLuan": 1022,
    "cauHoi": 97,
-   "nguoi": 831,
+   "nguoi": 832,
    "nguoiHoi": 94,
    "thich": 2040,
    "traLoi": 116,
@@ -4044,7 +4044,7 @@
     21,
     8,
     43,
-    327
+    328
    ],
    "hoiTheoMoc": [
     8,
@@ -4056,7 +4056,7 @@
    ],
    "choSong": 40,
    "tuanDau": 582,
-   "tyLeTuanDau": 0.57,
+   "tyLeTuanDau": 0.569,
    "tuanNhieuNhat": {
     "tuan": "2024-12-14",
     "binhLuan": 582
@@ -4132,9 +4132,9 @@
    "phut": 85.8,
    "tuanPS": "2024-12-21",
    "dangDo": false,
-   "binhLuan": 2378,
+   "binhLuan": 2381,
    "cauHoi": 222,
-   "nguoi": 1959,
+   "nguoi": 1961,
    "nguoiHoi": 205,
    "thich": 6652,
    "traLoi": 325,
@@ -4144,7 +4144,7 @@
     40,
     52,
     179,
-    1152
+    1155
    ],
    "hoiTheoMoc": [
     3,
@@ -4156,7 +4156,7 @@
    ],
    "choSong": 43,
    "tuanDau": 912,
-   "tyLeTuanDau": 0.384,
+   "tyLeTuanDau": 0.383,
    "tuanNhieuNhat": {
     "tuan": "2024-12-21",
     "binhLuan": 912
@@ -4216,9 +4216,9 @@
     ]
    ],
    "hang": {
-    "binhLuan": 81,
-    "cauHoi": 90,
-    "nguoi": 69,
+    "binhLuan": 82,
+    "cauHoi": 92,
+    "nguoi": 70,
     "tuanDau": 95,
     "thichCaoNhat": 33,
     "phut": 106
@@ -4232,9 +4232,9 @@
    "phut": 92.5,
    "tuanPS": "2024-12-28",
    "dangDo": false,
-   "binhLuan": 1238,
+   "binhLuan": 1239,
    "cauHoi": 138,
-   "nguoi": 972,
+   "nguoi": 973,
    "nguoiHoi": 128,
    "thich": 3019,
    "traLoi": 230,
@@ -4244,7 +4244,7 @@
     38,
     28,
     53,
-    394
+    395
    ],
    "hoiTheoMoc": [
     4,
@@ -4256,7 +4256,7 @@
    ],
    "choSong": 48,
    "tuanDau": 677,
-   "tyLeTuanDau": 0.547,
+   "tyLeTuanDau": 0.546,
    "tuanNhieuNhat": {
     "tuan": "2024-12-28",
     "binhLuan": 677
@@ -4317,7 +4317,7 @@
    ],
    "hang": {
     "binhLuan": 116,
-    "cauHoi": 116,
+    "cauHoi": 117,
     "nguoi": 117,
     "tuanDau": 99,
     "thichCaoNhat": 125,
@@ -4332,10 +4332,10 @@
    "phut": 95.3,
    "tuanPS": "2025-01-04",
    "dangDo": false,
-   "binhLuan": 4289,
-   "cauHoi": 741,
-   "nguoi": 3262,
-   "nguoiHoi": 650,
+   "binhLuan": 4297,
+   "cauHoi": 742,
+   "nguoi": 3268,
+   "nguoiHoi": 651,
    "thich": 10274,
    "traLoi": 688,
    "theoMoc": [
@@ -4344,7 +4344,7 @@
     134,
     112,
     437,
-    1719
+    1727
    ],
    "hoiTheoMoc": [
     5,
@@ -4352,11 +4352,11 @@
     41,
     21,
     91,
-    254
+    255
    ],
    "choSong": 60,
    "tuanDau": 1827,
-   "tyLeTuanDau": 0.426,
+   "tyLeTuanDau": 0.425,
    "tuanNhieuNhat": {
     "tuan": "2025-01-04",
     "binhLuan": 1827
@@ -4435,8 +4435,8 @@
    "hang": {
     "binhLuan": 14,
     "cauHoi": 9,
-    "nguoi": 10,
-    "tuanDau": 57,
+    "nguoi": 11,
+    "tuanDau": 58,
     "thichCaoNhat": 37,
     "phut": 98
    },
@@ -4549,19 +4549,19 @@
    "phut": 109.9,
    "tuanPS": "2025-01-18",
    "dangDo": false,
-   "binhLuan": 11787,
-   "cauHoi": 2687,
-   "nguoi": 8560,
-   "nguoiHoi": 2295,
+   "binhLuan": 11809,
+   "cauHoi": 2695,
+   "nguoi": 8577,
+   "nguoiHoi": 2302,
    "thich": 22362,
-   "traLoi": 2584,
+   "traLoi": 2585,
    "theoMoc": [
     66,
     1779,
     158,
     421,
     1891,
-    7472
+    7494
    ],
    "hoiTheoMoc": [
     21,
@@ -4569,7 +4569,7 @@
     36,
     84,
     464,
-    1671
+    1679
    ],
    "choSong": 66,
    "tuanDau": 1779,
@@ -4608,7 +4608,7 @@
    "chuDe": [
     [
      "canxi",
-     1064
+     1066
     ],
     [
      "magie",
@@ -4620,7 +4620,7 @@
     ],
     [
      "giấc ngủ",
-     155
+     156
     ],
     [
      "7 vi chất",
@@ -4653,7 +4653,7 @@
     "binhLuan": 1,
     "cauHoi": 1,
     "nguoi": 1,
-    "tuanDau": 59,
+    "tuanDau": 60,
     "thichCaoNhat": 1,
     "phut": 90
    },
@@ -4760,9 +4760,9 @@
     ]
    ],
    "hang": {
-    "binhLuan": 85,
-    "cauHoi": 99,
-    "nguoi": 75,
+    "binhLuan": 86,
+    "cauHoi": 100,
+    "nguoi": 76,
     "tuanDau": 98,
     "thichCaoNhat": 75,
     "phut": 127
@@ -4876,9 +4876,9 @@
    "phut": 71.1,
    "tuanPS": "2025-02-08",
    "dangDo": false,
-   "binhLuan": 1006,
+   "binhLuan": 1007,
    "cauHoi": 138,
-   "nguoi": 778,
+   "nguoi": 779,
    "nguoiHoi": 122,
    "thich": 2452,
    "traLoi": 167,
@@ -4888,7 +4888,7 @@
     30,
     13,
     40,
-    387
+    388
    ],
    "hoiTheoMoc": [
     9,
@@ -4961,7 +4961,7 @@
    ],
    "hang": {
     "binhLuan": 124,
-    "cauHoi": 117,
+    "cauHoi": 118,
     "nguoi": 126,
     "tuanDau": 114,
     "thichCaoNhat": 133,
@@ -4976,9 +4976,9 @@
    "phut": 74.1,
    "tuanPS": "2025-02-15",
    "dangDo": false,
-   "binhLuan": 1284,
+   "binhLuan": 1286,
    "cauHoi": 140,
-   "nguoi": 1042,
+   "nguoi": 1044,
    "nguoiHoi": 127,
    "thich": 2762,
    "traLoi": 202,
@@ -4988,7 +4988,7 @@
     12,
     28,
     113,
-    483
+    485
    ],
    "hoiTheoMoc": [
     6,
@@ -5061,7 +5061,7 @@
    ],
    "hang": {
     "binhLuan": 114,
-    "cauHoi": 115,
+    "cauHoi": 116,
     "nguoi": 115,
     "tuanDau": 103,
     "thichCaoNhat": 114,
@@ -5076,9 +5076,9 @@
    "phut": 79.6,
    "tuanPS": "2025-02-22",
    "dangDo": false,
-   "binhLuan": 1041,
+   "binhLuan": 1043,
    "cauHoi": 101,
-   "nguoi": 847,
+   "nguoi": 849,
    "nguoiHoi": 91,
    "thich": 2580,
    "traLoi": 189,
@@ -5088,7 +5088,7 @@
     21,
     21,
     58,
-    253
+    255
    ],
    "hoiTheoMoc": [
     9,
@@ -5100,7 +5100,7 @@
    ],
    "choSong": 76,
    "tuanDau": 612,
-   "tyLeTuanDau": 0.588,
+   "tyLeTuanDau": 0.587,
    "tuanNhieuNhat": {
     "tuan": "2025-02-22",
     "binhLuan": 612
@@ -5176,9 +5176,9 @@
    "phut": 68.2,
    "tuanPS": "2025-03-01",
    "dangDo": false,
-   "binhLuan": 975,
+   "binhLuan": 976,
    "cauHoi": 120,
-   "nguoi": 800,
+   "nguoi": 801,
    "nguoiHoi": 108,
    "thich": 3101,
    "traLoi": 157,
@@ -5188,7 +5188,7 @@
     48,
     43,
     70,
-    222
+    223
    ],
    "hoiTheoMoc": [
     13,
@@ -5200,7 +5200,7 @@
    ],
    "choSong": 59,
    "tuanDau": 533,
-   "tyLeTuanDau": 0.547,
+   "tyLeTuanDau": 0.546,
    "tuanNhieuNhat": {
     "tuan": "2025-03-01",
     "binhLuan": 533
@@ -5361,7 +5361,7 @@
    ],
    "hang": {
     "binhLuan": 119,
-    "cauHoi": 112,
+    "cauHoi": 113,
     "nguoi": 119,
     "tuanDau": 100,
     "thichCaoNhat": 111,
@@ -5661,7 +5661,7 @@
    ],
    "hang": {
     "binhLuan": 131,
-    "cauHoi": 119,
+    "cauHoi": 120,
     "nguoi": 134,
     "tuanDau": 108,
     "thichCaoNhat": 140,
@@ -5676,9 +5676,9 @@
    "phut": 147.8,
    "tuanPS": "2025-04-05",
    "dangDo": false,
-   "binhLuan": 1949,
+   "binhLuan": 1955,
    "cauHoi": 232,
-   "nguoi": 1420,
+   "nguoi": 1425,
    "nguoiHoi": 203,
    "thich": 5174,
    "traLoi": 481,
@@ -5688,7 +5688,7 @@
     68,
     74,
     128,
-    376
+    382
    ],
    "hoiTheoMoc": [
     4,
@@ -5700,7 +5700,7 @@
    ],
    "choSong": 59,
    "tuanDau": 1244,
-   "tyLeTuanDau": 0.638,
+   "tyLeTuanDau": 0.636,
    "tuanNhieuNhat": {
     "tuan": "2025-04-05",
     "binhLuan": 1244
@@ -5781,9 +5781,9 @@
    "phut": 104.8,
    "tuanPS": "2025-04-12",
    "dangDo": false,
-   "binhLuan": 2336,
+   "binhLuan": 2339,
    "cauHoi": 267,
-   "nguoi": 1868,
+   "nguoi": 1871,
    "nguoiHoi": 246,
    "thich": 6048,
    "traLoi": 452,
@@ -5793,7 +5793,7 @@
     78,
     82,
     196,
-    702
+    705
    ],
    "hoiTheoMoc": [
     11,
@@ -5805,7 +5805,7 @@
    ],
    "choSong": 77,
    "tuanDau": 1201,
-   "tyLeTuanDau": 0.514,
+   "tyLeTuanDau": 0.513,
    "tuanNhieuNhat": {
     "tuan": "2025-04-12",
     "binhLuan": 1201
@@ -5865,9 +5865,9 @@
     ]
    ],
    "hang": {
-    "binhLuan": 83,
+    "binhLuan": 84,
     "cauHoi": 70,
-    "nguoi": 78,
+    "nguoi": 79,
     "tuanDau": 86,
     "thichCaoNhat": 30,
     "phut": 91
@@ -5881,9 +5881,9 @@
    "phut": 72.6,
    "tuanPS": "2025-04-19",
    "dangDo": false,
-   "binhLuan": 881,
+   "binhLuan": 885,
    "cauHoi": 125,
-   "nguoi": 693,
+   "nguoi": 696,
    "nguoiHoi": 117,
    "thich": 1737,
    "traLoi": 153,
@@ -5893,7 +5893,7 @@
     15,
     24,
     51,
-    258
+    262
    ],
    "hoiTheoMoc": [
     7,
@@ -5905,7 +5905,7 @@
    ],
    "choSong": 42,
    "tuanDau": 491,
-   "tyLeTuanDau": 0.557,
+   "tyLeTuanDau": 0.555,
    "tuanNhieuNhat": {
     "tuan": "2025-04-19",
     "binhLuan": 491
@@ -5981,10 +5981,10 @@
    "phut": 152.6,
    "tuanPS": "2025-04-26",
    "dangDo": false,
-   "binhLuan": 3902,
-   "cauHoi": 1000,
-   "nguoi": 2765,
-   "nguoiHoi": 844,
+   "binhLuan": 3906,
+   "cauHoi": 1002,
+   "nguoi": 2769,
+   "nguoiHoi": 846,
    "thich": 9517,
    "traLoi": 1160,
    "theoMoc": [
@@ -5993,7 +5993,7 @@
     190,
     225,
     365,
-    1424
+    1428
    ],
    "hoiTheoMoc": [
     34,
@@ -6001,7 +6001,7 @@
     54,
     85,
     100,
-    331
+    333
    ],
    "choSong": 102,
    "tuanDau": 1596,
@@ -6040,11 +6040,11 @@
    "chuDe": [
     [
      "canxi",
-     391
+     392
     ],
     [
      "magie",
-     311
+     313
     ],
     [
      "xương khớp",
@@ -6082,7 +6082,7 @@
     ]
    ],
    "hang": {
-    "binhLuan": 19,
+    "binhLuan": 21,
     "cauHoi": 4,
     "nguoi": 20,
     "tuanDau": 72,
@@ -6098,11 +6098,11 @@
    "phut": 122.6,
    "tuanPS": "2025-05-03",
    "dangDo": false,
-   "binhLuan": 2554,
+   "binhLuan": 2559,
    "cauHoi": 309,
-   "nguoi": 2031,
+   "nguoi": 2034,
    "nguoiHoi": 280,
-   "thich": 6571,
+   "thich": 6572,
    "traLoi": 328,
    "theoMoc": [
     69,
@@ -6110,7 +6110,7 @@
     90,
     98,
     210,
-    735
+    740
    ],
    "hoiTheoMoc": [
     7,
@@ -6122,7 +6122,7 @@
    ],
    "choSong": 69,
    "tuanDau": 1352,
-   "tyLeTuanDau": 0.529,
+   "tyLeTuanDau": 0.528,
    "tuanNhieuNhat": {
     "tuan": "2025-05-03",
     "binhLuan": 1352
@@ -6182,7 +6182,7 @@
     ]
    ],
    "hang": {
-    "binhLuan": 73,
+    "binhLuan": 74,
     "cauHoi": 54,
     "nguoi": 64,
     "tuanDau": 80,
@@ -6282,8 +6282,8 @@
     ]
    ],
    "hang": {
-    "binhLuan": 69,
-    "cauHoi": 42,
+    "binhLuan": 70,
+    "cauHoi": 43,
     "nguoi": 58,
     "tuanDau": 81,
     "thichCaoNhat": 102,
@@ -6298,9 +6298,9 @@
    "phut": 156.4,
    "tuanPS": "2025-05-17",
    "dangDo": false,
-   "binhLuan": 2050,
+   "binhLuan": 2054,
    "cauHoi": 217,
-   "nguoi": 1573,
+   "nguoi": 1577,
    "nguoiHoi": 193,
    "thich": 5919,
    "traLoi": 336,
@@ -6310,7 +6310,7 @@
     128,
     85,
     54,
-    319
+    323
    ],
    "hoiTheoMoc": [
     14,
@@ -6322,7 +6322,7 @@
    ],
    "choSong": 106,
    "tuanDau": 1358,
-   "tyLeTuanDau": 0.662,
+   "tyLeTuanDau": 0.661,
    "tuanNhieuNhat": {
     "tuan": "2025-05-17",
     "binhLuan": 1358
@@ -6382,8 +6382,8 @@
     ]
    ],
    "hang": {
-    "binhLuan": 97,
-    "cauHoi": 93,
+    "binhLuan": 96,
+    "cauHoi": 95,
     "nguoi": 96,
     "tuanDau": 79,
     "thichCaoNhat": 112,
@@ -6498,9 +6498,9 @@
    "phut": 127.6,
    "tuanPS": "2025-05-31",
    "dangDo": false,
-   "binhLuan": 1659,
+   "binhLuan": 1664,
    "cauHoi": 206,
-   "nguoi": 1280,
+   "nguoi": 1285,
    "nguoiHoi": 185,
    "thich": 4164,
    "traLoi": 374,
@@ -6510,7 +6510,7 @@
     69,
     36,
     103,
-    391
+    396
    ],
    "hoiTheoMoc": [
     15,
@@ -6522,7 +6522,7 @@
    ],
    "choSong": 82,
    "tuanDau": 978,
-   "tyLeTuanDau": 0.59,
+   "tyLeTuanDau": 0.588,
    "tuanNhieuNhat": {
     "tuan": "2025-05-31",
     "binhLuan": 978
@@ -6583,7 +6583,7 @@
    ],
    "hang": {
     "binhLuan": 110,
-    "cauHoi": 100,
+    "cauHoi": 102,
     "nguoi": 110,
     "tuanDau": 92,
     "thichCaoNhat": 79,
@@ -6598,9 +6598,9 @@
    "phut": 132.1,
    "tuanPS": "2025-06-07",
    "dangDo": false,
-   "binhLuan": 1733,
+   "binhLuan": 1736,
    "cauHoi": 215,
-   "nguoi": 1256,
+   "nguoi": 1259,
    "nguoiHoi": 186,
    "thich": 4335,
    "traLoi": 307,
@@ -6610,7 +6610,7 @@
     58,
     60,
     98,
-    427
+    430
    ],
    "hoiTheoMoc": [
     9,
@@ -6622,7 +6622,7 @@
    ],
    "choSong": 55,
    "tuanDau": 1035,
-   "tyLeTuanDau": 0.597,
+   "tyLeTuanDau": 0.596,
    "tuanNhieuNhat": {
     "tuan": "2025-06-07",
     "binhLuan": 1035
@@ -6683,7 +6683,7 @@
    ],
    "hang": {
     "binhLuan": 108,
-    "cauHoi": 95,
+    "cauHoi": 96,
     "nguoi": 112,
     "tuanDau": 91,
     "thichCaoNhat": 70,
@@ -6783,7 +6783,7 @@
    ],
    "hang": {
     "binhLuan": 132,
-    "cauHoi": 120,
+    "cauHoi": 121,
     "nguoi": 135,
     "tuanDau": 107,
     "thichCaoNhat": 132,
@@ -6798,9 +6798,9 @@
    "phut": 139.4,
    "tuanPS": "2025-06-21",
    "dangDo": false,
-   "binhLuan": 1746,
+   "binhLuan": 1747,
    "cauHoi": 152,
-   "nguoi": 1335,
+   "nguoi": 1336,
    "nguoiHoi": 138,
    "thich": 3037,
    "traLoi": 246,
@@ -6810,7 +6810,7 @@
     70,
     36,
     95,
-    427
+    428
    ],
    "hoiTheoMoc": [
     7,
@@ -6882,8 +6882,8 @@
     ]
    ],
    "hang": {
-    "binhLuan": 106,
-    "cauHoi": 113,
+    "binhLuan": 107,
+    "cauHoi": 114,
     "nguoi": 107,
     "tuanDau": 90,
     "thichCaoNhat": 120,
@@ -6898,9 +6898,9 @@
    "phut": 149.7,
    "tuanPS": "2025-06-28",
    "dangDo": false,
-   "binhLuan": 2004,
+   "binhLuan": 2005,
    "cauHoi": 252,
-   "nguoi": 1484,
+   "nguoi": 1485,
    "nguoiHoi": 229,
    "thich": 3503,
    "traLoi": 380,
@@ -6910,7 +6910,7 @@
     61,
     74,
     131,
-    539
+    540
    ],
    "hoiTheoMoc": [
     7,
@@ -7083,7 +7083,7 @@
    ],
    "hang": {
     "binhLuan": 113,
-    "cauHoi": 111,
+    "cauHoi": 112,
     "nguoi": 113,
     "tuanDau": 93,
     "thichCaoNhat": 60,
@@ -7098,11 +7098,11 @@
    "phut": 170.3,
    "tuanPS": "2025-07-12",
    "dangDo": false,
-   "binhLuan": 5390,
-   "cauHoi": 985,
-   "nguoi": 3746,
-   "nguoiHoi": 868,
-   "thich": 15359,
+   "binhLuan": 5401,
+   "cauHoi": 986,
+   "nguoi": 3754,
+   "nguoiHoi": 869,
+   "thich": 15361,
    "traLoi": 1233,
    "theoMoc": [
     104,
@@ -7110,7 +7110,7 @@
     211,
     221,
     569,
-    1889
+    1900
    ],
    "hoiTheoMoc": [
     21,
@@ -7118,11 +7118,11 @@
     50,
     42,
     143,
-    286
+    287
    ],
    "choSong": 104,
    "tuanDau": 2396,
-   "tyLeTuanDau": 0.445,
+   "tyLeTuanDau": 0.444,
    "tuanNhieuNhat": {
     "tuan": "2025-07-12",
     "binhLuan": 2396
@@ -7145,7 +7145,7 @@
    "chuDe": [
     [
      "omega-3",
-     203
+     204
     ],
     [
      "canxi",
@@ -7203,9 +7203,9 @@
    "phut": 128.2,
    "tuanPS": "2025-07-19",
    "dangDo": false,
-   "binhLuan": 2815,
+   "binhLuan": 2817,
    "cauHoi": 504,
-   "nguoi": 2073,
+   "nguoi": 2075,
    "nguoiHoi": 448,
    "thich": 6325,
    "traLoi": 438,
@@ -7215,7 +7215,7 @@
     85,
     101,
     202,
-    464
+    466
    ],
    "hoiTheoMoc": [
     17,
@@ -7298,8 +7298,8 @@
    "hang": {
     "binhLuan": 61,
     "cauHoi": 21,
-    "nguoi": 60,
-    "tuanDau": 55,
+    "nguoi": 59,
+    "tuanDau": 56,
     "thichCaoNhat": 77,
     "phut": 82
    },
@@ -7312,9 +7312,9 @@
    "phut": 138.1,
    "tuanPS": "2025-07-26",
    "dangDo": false,
-   "binhLuan": 2422,
+   "binhLuan": 2425,
    "cauHoi": 432,
-   "nguoi": 1791,
+   "nguoi": 1793,
    "nguoiHoi": 383,
    "thich": 5176,
    "traLoi": 362,
@@ -7324,7 +7324,7 @@
     81,
     60,
     86,
-    379
+    382
    ],
    "hoiTheoMoc": [
     27,
@@ -7336,7 +7336,7 @@
    ],
    "choSong": 135,
    "tuanDau": 1681,
-   "tyLeTuanDau": 0.694,
+   "tyLeTuanDau": 0.693,
    "tuanNhieuNhat": {
     "tuan": "2025-07-26",
     "binhLuan": 1681
@@ -7396,9 +7396,9 @@
     ]
    ],
    "hang": {
-    "binhLuan": 80,
+    "binhLuan": 81,
     "cauHoi": 29,
-    "nguoi": 81,
+    "nguoi": 83,
     "tuanDau": 68,
     "thichCaoNhat": 69,
     "phut": 76
@@ -7412,10 +7412,10 @@
    "phut": 152.0,
    "tuanPS": "2025-08-02",
    "dangDo": false,
-   "binhLuan": 2696,
-   "cauHoi": 444,
-   "nguoi": 1876,
-   "nguoiHoi": 395,
+   "binhLuan": 2698,
+   "cauHoi": 445,
+   "nguoi": 1877,
+   "nguoiHoi": 396,
    "thich": 6355,
    "traLoi": 393,
    "theoMoc": [
@@ -7424,7 +7424,7 @@
     89,
     66,
     95,
-    413
+    415
    ],
    "hoiTheoMoc": [
     32,
@@ -7432,11 +7432,11 @@
     16,
     15,
     11,
-    54
+    55
    ],
    "choSong": 135,
    "tuanDau": 1898,
-   "tyLeTuanDau": 0.704,
+   "tyLeTuanDau": 0.703,
    "tuanNhieuNhat": {
     "tuan": "2025-08-02",
     "binhLuan": 1898
@@ -7498,8 +7498,8 @@
    "hang": {
     "binhLuan": 64,
     "cauHoi": 26,
-    "nguoi": 77,
-    "tuanDau": 50,
+    "nguoi": 78,
+    "tuanDau": 51,
     "thichCaoNhat": 95,
     "phut": 69
    },
@@ -7512,9 +7512,9 @@
    "phut": 101.6,
    "tuanPS": "2025-08-09",
    "dangDo": false,
-   "binhLuan": 2089,
+   "binhLuan": 2091,
    "cauHoi": 315,
-   "nguoi": 1488,
+   "nguoi": 1490,
    "nguoiHoi": 280,
    "thich": 5490,
    "traLoi": 397,
@@ -7524,7 +7524,7 @@
     34,
     21,
     61,
-    236
+    238
    ],
    "hoiTheoMoc": [
     22,
@@ -7536,7 +7536,7 @@
    ],
    "choSong": 129,
    "tuanDau": 1608,
-   "tyLeTuanDau": 0.77,
+   "tyLeTuanDau": 0.769,
    "tuanNhieuNhat": {
     "tuan": "2025-08-09",
     "binhLuan": 1608
@@ -7612,10 +7612,10 @@
    "phut": 136.1,
    "tuanPS": "2025-08-16",
    "dangDo": false,
-   "binhLuan": 4417,
-   "cauHoi": 734,
-   "nguoi": 3199,
-   "nguoiHoi": 656,
+   "binhLuan": 4422,
+   "cauHoi": 735,
+   "nguoi": 3204,
+   "nguoiHoi": 657,
    "thich": 11546,
    "traLoi": 801,
    "theoMoc": [
@@ -7624,7 +7624,7 @@
     157,
     137,
     447,
-    1172
+    1177
    ],
    "hoiTheoMoc": [
     51,
@@ -7632,7 +7632,7 @@
     37,
     31,
     93,
-    165
+    166
    ],
    "choSong": 197,
    "tuanDau": 2307,
@@ -7712,9 +7712,9 @@
    "phut": 160.9,
    "tuanPS": "2025-08-23",
    "dangDo": false,
-   "binhLuan": 2287,
+   "binhLuan": 2290,
    "cauHoi": 339,
-   "nguoi": 1653,
+   "nguoi": 1655,
    "nguoiHoi": 301,
    "thich": 5949,
    "traLoi": 321,
@@ -7724,7 +7724,7 @@
     45,
     32,
     89,
-    326
+    329
    ],
    "hoiTheoMoc": [
     21,
@@ -7736,7 +7736,7 @@
    ],
    "choSong": 117,
    "tuanDau": 1678,
-   "tyLeTuanDau": 0.734,
+   "tyLeTuanDau": 0.733,
    "tuanNhieuNhat": {
     "tuan": "2025-08-23",
     "binhLuan": 1678
@@ -7796,9 +7796,9 @@
     ]
    ],
    "hang": {
-    "binhLuan": 87,
+    "binhLuan": 88,
     "cauHoi": 39,
-    "nguoi": 92,
+    "nguoi": 91,
     "tuanDau": 69,
     "thichCaoNhat": 71,
     "phut": 64
@@ -7912,9 +7912,9 @@
    "phut": 176.3,
    "tuanPS": "2025-09-06",
    "dangDo": false,
-   "binhLuan": 3237,
+   "binhLuan": 3238,
    "cauHoi": 634,
-   "nguoi": 2261,
+   "nguoi": 2262,
    "nguoiHoi": 561,
    "thich": 8733,
    "traLoi": 646,
@@ -7924,7 +7924,7 @@
     81,
     112,
     288,
-    643
+    644
    ],
    "hoiTheoMoc": [
     27,
@@ -8013,10 +8013,10 @@
     ]
    ],
    "hang": {
-    "binhLuan": 44,
+    "binhLuan": 46,
     "cauHoi": 13,
     "nguoi": 49,
-    "tuanDau": 47,
+    "tuanDau": 48,
     "thichCaoNhat": 38,
     "phut": 58
    },
@@ -8029,10 +8029,10 @@
    "phut": 197.8,
    "tuanPS": "2025-09-13",
    "dangDo": false,
-   "binhLuan": 3293,
-   "cauHoi": 602,
-   "nguoi": 2302,
-   "nguoiHoi": 530,
+   "binhLuan": 3298,
+   "cauHoi": 603,
+   "nguoi": 2305,
+   "nguoiHoi": 531,
    "thich": 10364,
    "traLoi": 811,
    "theoMoc": [
@@ -8041,7 +8041,7 @@
     86,
     68,
     278,
-    717
+    722
    ],
    "hoiTheoMoc": [
     47,
@@ -8049,11 +8049,11 @@
     18,
     17,
     53,
-    105
+    106
    ],
    "choSong": 201,
    "tuanDau": 1943,
-   "tyLeTuanDau": 0.59,
+   "tyLeTuanDau": 0.589,
    "tuanNhieuNhat": {
     "tuan": "2025-09-13",
     "binhLuan": 1943
@@ -8071,7 +8071,7 @@
    "chuDe": [
     [
      "magie",
-     147
+     148
     ],
     [
      "canxi",
@@ -8113,10 +8113,10 @@
     ]
    ],
    "hang": {
-    "binhLuan": 40,
+    "binhLuan": 41,
     "cauHoi": 15,
-    "nguoi": 47,
-    "tuanDau": 48,
+    "nguoi": 48,
+    "tuanDau": 49,
     "thichCaoNhat": 8,
     "phut": 46
    },
@@ -8129,10 +8129,10 @@
    "phut": 149.1,
    "tuanPS": "2025-09-20",
    "dangDo": false,
-   "binhLuan": 2051,
-   "cauHoi": 293,
-   "nguoi": 1539,
-   "nguoiHoi": 267,
+   "binhLuan": 2052,
+   "cauHoi": 294,
+   "nguoi": 1540,
+   "nguoiHoi": 268,
    "thich": 4811,
    "traLoi": 371,
    "theoMoc": [
@@ -8141,7 +8141,7 @@
     47,
     26,
     81,
-    295
+    296
    ],
    "hoiTheoMoc": [
     32,
@@ -8149,7 +8149,7 @@
     8,
     7,
     12,
-    24
+    25
    ],
    "choSong": 176,
    "tuanDau": 1426,
@@ -8171,7 +8171,7 @@
    "chuDe": [
     [
      "tuyến giáp",
-     78
+     79
     ],
     [
      "canxi",
@@ -8213,7 +8213,7 @@
     ]
    ],
    "hang": {
-    "binhLuan": 96,
+    "binhLuan": 97,
     "cauHoi": 57,
     "nguoi": 98,
     "tuanDau": 75,
@@ -8229,9 +8229,9 @@
    "phut": 114.7,
    "tuanPS": "2025-09-27",
    "dangDo": false,
-   "binhLuan": 2174,
+   "binhLuan": 2175,
    "cauHoi": 317,
-   "nguoi": 1654,
+   "nguoi": 1655,
    "nguoiHoi": 276,
    "thich": 6187,
    "traLoi": 272,
@@ -8241,7 +8241,7 @@
     36,
     28,
     134,
-    401
+    402
    ],
    "hoiTheoMoc": [
     26,
@@ -8253,7 +8253,7 @@
    ],
    "choSong": 158,
    "tuanDau": 1417,
-   "tyLeTuanDau": 0.652,
+   "tyLeTuanDau": 0.651,
    "tuanNhieuNhat": {
     "tuan": "2025-09-27",
     "binhLuan": 1417
@@ -8313,9 +8313,9 @@
     ]
    ],
    "hang": {
-    "binhLuan": 90,
-    "cauHoi": 48,
-    "nguoi": 91,
+    "binhLuan": 91,
+    "cauHoi": 49,
+    "nguoi": 92,
     "tuanDau": 76,
     "thichCaoNhat": 93,
     "phut": 87
@@ -8329,9 +8329,9 @@
    "phut": 183.8,
    "tuanPS": "2025-10-04",
    "dangDo": false,
-   "binhLuan": 1816,
+   "binhLuan": 1819,
    "cauHoi": 254,
-   "nguoi": 1275,
+   "nguoi": 1277,
    "nguoiHoi": 226,
    "thich": 5604,
    "traLoi": 353,
@@ -8341,7 +8341,7 @@
     35,
     33,
     67,
-    229
+    232
    ],
    "hoiTheoMoc": [
     19,
@@ -8353,7 +8353,7 @@
    ],
    "choSong": 149,
    "tuanDau": 1303,
-   "tyLeTuanDau": 0.718,
+   "tyLeTuanDau": 0.716,
    "tuanNhieuNhat": {
     "tuan": "2025-10-04",
     "binhLuan": 1303
@@ -8429,10 +8429,10 @@
    "phut": 141.5,
    "tuanPS": "2025-10-11",
    "dangDo": false,
-   "binhLuan": 2478,
-   "cauHoi": 429,
-   "nguoi": 1729,
-   "nguoiHoi": 350,
+   "binhLuan": 2484,
+   "cauHoi": 430,
+   "nguoi": 1733,
+   "nguoiHoi": 351,
    "thich": 7380,
    "traLoi": 509,
    "theoMoc": [
@@ -8441,7 +8441,7 @@
     62,
     70,
     115,
-    373
+    379
    ],
    "hoiTheoMoc": [
     23,
@@ -8449,11 +8449,11 @@
     15,
     22,
     15,
-    39
+    40
    ],
    "choSong": 160,
    "tuanDau": 1698,
-   "tyLeTuanDau": 0.685,
+   "tyLeTuanDau": 0.684,
    "tuanNhieuNhat": {
     "tuan": "2025-10-11",
     "binhLuan": 1698
@@ -8487,7 +8487,7 @@
     ],
     [
      "kẽm/selen",
-     53
+     54
     ],
     [
      "xét nghiệm/khám",
@@ -8513,9 +8513,9 @@
     ]
    ],
    "hang": {
-    "binhLuan": 77,
-    "cauHoi": 30,
-    "nguoi": 85,
+    "binhLuan": 78,
+    "cauHoi": 31,
+    "nguoi": 86,
     "tuanDau": 66,
     "thichCaoNhat": 50,
     "phut": 74
@@ -8529,10 +8529,10 @@
    "phut": 178.4,
    "tuanPS": "2025-10-18",
    "dangDo": false,
-   "binhLuan": 3457,
-   "cauHoi": 521,
-   "nguoi": 2542,
-   "nguoiHoi": 461,
+   "binhLuan": 3461,
+   "cauHoi": 522,
+   "nguoi": 2546,
+   "nguoiHoi": 462,
    "thich": 11316,
    "traLoi": 645,
    "theoMoc": [
@@ -8541,7 +8541,7 @@
     128,
     136,
     316,
-    888
+    892
    ],
    "hoiTheoMoc": [
     29,
@@ -8549,11 +8549,11 @@
     28,
     32,
     47,
-    119
+    120
    ],
    "choSong": 231,
    "tuanDau": 1758,
-   "tyLeTuanDau": 0.509,
+   "tyLeTuanDau": 0.508,
    "tuanNhieuNhat": {
     "tuan": "2025-10-18",
     "binhLuan": 1758
@@ -8571,7 +8571,7 @@
    "chuDe": [
     [
      "kẽm/selen",
-     187
+     188
     ],
     [
      "7 vi chất",
@@ -8714,7 +8714,7 @@
    ],
    "hang": {
     "binhLuan": 105,
-    "cauHoi": 89,
+    "cauHoi": 91,
     "nguoi": 109,
     "tuanDau": 77,
     "thichCaoNhat": 35,
@@ -8729,9 +8729,9 @@
    "phut": 182.4,
    "tuanPS": "2025-11-01",
    "dangDo": false,
-   "binhLuan": 2630,
+   "binhLuan": 2633,
    "cauHoi": 339,
-   "nguoi": 1866,
+   "nguoi": 1868,
    "nguoiHoi": 299,
    "thich": 7461,
    "traLoi": 496,
@@ -8741,7 +8741,7 @@
     71,
     76,
     108,
-    474
+    477
    ],
    "hoiTheoMoc": [
     17,
@@ -8753,7 +8753,7 @@
    ],
    "choSong": 200,
    "tuanDau": 1701,
-   "tyLeTuanDau": 0.647,
+   "tyLeTuanDau": 0.646,
    "tuanNhieuNhat": {
     "tuan": "2025-11-01",
     "binhLuan": 1701
@@ -8813,9 +8813,9 @@
     ]
    ],
    "hang": {
-    "binhLuan": 68,
+    "binhLuan": 69,
     "cauHoi": 40,
-    "nguoi": 79,
+    "nguoi": 80,
     "tuanDau": 65,
     "thichCaoNhat": 51,
     "phut": 56
@@ -8829,10 +8829,10 @@
    "phut": 260.7,
    "tuanPS": "2025-11-08",
    "dangDo": false,
-   "binhLuan": 5468,
-   "cauHoi": 748,
-   "nguoi": 3838,
-   "nguoiHoi": 650,
+   "binhLuan": 5477,
+   "cauHoi": 749,
+   "nguoi": 3844,
+   "nguoiHoi": 651,
    "thich": 9743,
    "traLoi": 982,
    "theoMoc": [
@@ -8841,7 +8841,7 @@
     259,
     201,
     423,
-    1233
+    1242
    ],
    "hoiTheoMoc": [
     39,
@@ -8849,11 +8849,11 @@
     35,
     34,
     68,
-    171
+    172
    ],
    "choSong": 224,
    "tuanDau": 3128,
-   "tyLeTuanDau": 0.572,
+   "tyLeTuanDau": 0.571,
    "tuanNhieuNhat": {
     "tuan": "2025-11-08",
     "binhLuan": 3128
@@ -8876,7 +8876,7 @@
    "chuDe": [
     [
      "magie",
-     316
+     317
     ],
     [
      "7 vi chất",
@@ -8934,9 +8934,9 @@
    "phut": 220.3,
    "tuanPS": "2025-11-15",
    "dangDo": false,
-   "binhLuan": 3558,
+   "binhLuan": 3567,
    "cauHoi": 584,
-   "nguoi": 2600,
+   "nguoi": 2608,
    "nguoiHoi": 523,
    "thich": 9381,
    "traLoi": 582,
@@ -8946,7 +8946,7 @@
     153,
     137,
     193,
-    833
+    842
    ],
    "hoiTheoMoc": [
     42,
@@ -8958,7 +8958,7 @@
    ],
    "choSong": 283,
    "tuanDau": 1959,
-   "tyLeTuanDau": 0.551,
+   "tyLeTuanDau": 0.549,
    "tuanNhieuNhat": {
     "tuan": "2025-11-15",
     "binhLuan": 1959
@@ -9025,8 +9025,8 @@
    "hang": {
     "binhLuan": 29,
     "cauHoi": 16,
-    "nguoi": 30,
-    "tuanDau": 44,
+    "nguoi": 29,
+    "tuanDau": 45,
     "thichCaoNhat": 7,
     "phut": 28
    },
@@ -9039,19 +9039,19 @@
    "phut": 208.2,
    "tuanPS": "2025-11-22",
    "dangDo": false,
-   "binhLuan": 5165,
-   "cauHoi": 571,
-   "nguoi": 3647,
-   "nguoiHoi": 503,
+   "binhLuan": 5183,
+   "cauHoi": 577,
+   "nguoi": 3660,
+   "nguoiHoi": 509,
    "thich": 8002,
-   "traLoi": 828,
+   "traLoi": 831,
    "theoMoc": [
     241,
     2726,
     182,
     181,
     345,
-    1490
+    1508
    ],
    "hoiTheoMoc": [
     32,
@@ -9059,11 +9059,11 @@
     22,
     27,
     46,
-    238
+    244
    ],
    "choSong": 241,
    "tuanDau": 2726,
-   "tyLeTuanDau": 0.528,
+   "tyLeTuanDau": 0.526,
    "tuanNhieuNhat": {
     "tuan": "2025-11-22",
     "binhLuan": 2726
@@ -9098,7 +9098,7 @@
    "chuDe": [
     [
      "dạ dày/trào ngược",
-     226
+     230
     ],
     [
      "7 vi chất",
@@ -9106,11 +9106,11 @@
     ],
     [
      "canxi",
-     99
+     100
     ],
     [
      "magie",
-     70
+     71
     ],
     [
      "xét nghiệm/khám",
@@ -9156,10 +9156,10 @@
    "phut": 187.3,
    "tuanPS": "2025-11-29",
    "dangDo": false,
-   "binhLuan": 3561,
-   "cauHoi": 531,
-   "nguoi": 2565,
-   "nguoiHoi": 465,
+   "binhLuan": 3568,
+   "cauHoi": 532,
+   "nguoi": 2570,
+   "nguoiHoi": 466,
    "thich": 7977,
    "traLoi": 616,
    "theoMoc": [
@@ -9168,7 +9168,7 @@
     100,
     74,
     173,
-    959
+    966
    ],
    "hoiTheoMoc": [
     43,
@@ -9176,11 +9176,11 @@
     22,
     17,
     33,
-    167
+    168
    ],
    "choSong": 251,
    "tuanDau": 2004,
-   "tyLeTuanDau": 0.563,
+   "tyLeTuanDau": 0.562,
    "tuanNhieuNhat": {
     "tuan": "2025-11-29",
     "binhLuan": 2004
@@ -9260,7 +9260,7 @@
     "binhLuan": 28,
     "cauHoi": 18,
     "nguoi": 33,
-    "tuanDau": 43,
+    "tuanDau": 44,
     "thichCaoNhat": 27,
     "phut": 53
    },
@@ -9273,9 +9273,9 @@
    "phut": 212.8,
    "tuanPS": "2025-12-06",
    "dangDo": false,
-   "binhLuan": 3895,
+   "binhLuan": 3908,
    "cauHoi": 485,
-   "nguoi": 2708,
+   "nguoi": 2718,
    "nguoiHoi": 431,
    "thich": 10225,
    "traLoi": 875,
@@ -9285,7 +9285,7 @@
     119,
     119,
     206,
-    853
+    866
    ],
    "hoiTheoMoc": [
     47,
@@ -9297,7 +9297,7 @@
    ],
    "choSong": 342,
    "tuanDau": 2256,
-   "tyLeTuanDau": 0.579,
+   "tyLeTuanDau": 0.577,
    "tuanNhieuNhat": {
     "tuan": "2025-12-06",
     "binhLuan": 2256
@@ -9362,7 +9362,7 @@
     ]
    ],
    "hang": {
-    "binhLuan": 21,
+    "binhLuan": 20,
     "cauHoi": 22,
     "nguoi": 24,
     "tuanDau": 35,
@@ -9378,9 +9378,9 @@
    "phut": 256.1,
    "tuanPS": "2025-12-13",
    "dangDo": false,
-   "binhLuan": 3449,
+   "binhLuan": 3457,
    "cauHoi": 405,
-   "nguoi": 2601,
+   "nguoi": 2608,
    "nguoiHoi": 376,
    "thich": 8394,
    "traLoi": 394,
@@ -9390,7 +9390,7 @@
     75,
     93,
     199,
-    700
+    708
    ],
    "hoiTheoMoc": [
     21,
@@ -9402,7 +9402,7 @@
    ],
    "choSong": 203,
    "tuanDau": 2179,
-   "tyLeTuanDau": 0.632,
+   "tyLeTuanDau": 0.63,
    "tuanNhieuNhat": {
     "tuan": "2025-12-13",
     "binhLuan": 2179
@@ -9473,8 +9473,8 @@
    "hang": {
     "binhLuan": 32,
     "cauHoi": 33,
-    "nguoi": 29,
-    "tuanDau": 37,
+    "nguoi": 30,
+    "tuanDau": 38,
     "thichCaoNhat": 9,
     "phut": 20
    },
@@ -9487,11 +9487,11 @@
    "phut": 210.8,
    "tuanPS": "2025-12-20",
    "dangDo": false,
-   "binhLuan": 6440,
-   "cauHoi": 1337,
-   "nguoi": 4613,
-   "nguoiHoi": 1160,
-   "thich": 15178,
+   "binhLuan": 6466,
+   "cauHoi": 1345,
+   "nguoi": 4633,
+   "nguoiHoi": 1168,
+   "thich": 15180,
    "traLoi": 1275,
    "theoMoc": [
     373,
@@ -9499,7 +9499,7 @@
     243,
     257,
     712,
-    2436
+    2462
    ],
    "hoiTheoMoc": [
     63,
@@ -9507,11 +9507,11 @@
     56,
     49,
     175,
-    625
+    633
    ],
    "choSong": 373,
    "tuanDau": 2419,
-   "tyLeTuanDau": 0.376,
+   "tyLeTuanDau": 0.374,
    "tuanNhieuNhat": {
     "tuan": "2025-12-20",
     "binhLuan": 2419
@@ -9546,23 +9546,23 @@
    "chuDe": [
     [
      "magie",
-     360
+     363
     ],
     [
      "7 vi chất",
-     300
+     301
     ],
     [
      "canxi",
-     223
+     225
     ],
     [
      "vitamin D3/K2",
-     127
+     128
     ],
     [
      "xét nghiệm/khám",
-     108
+     110
     ],
     [
      "dạ dày/trào ngược",
@@ -9604,9 +9604,9 @@
    "phut": 244.5,
    "tuanPS": "2025-12-27",
    "dangDo": false,
-   "binhLuan": 4150,
+   "binhLuan": 4152,
    "cauHoi": 317,
-   "nguoi": 2832,
+   "nguoi": 2834,
    "nguoiHoi": 282,
    "thich": 5989,
    "traLoi": 527,
@@ -9616,7 +9616,7 @@
     98,
     54,
     57,
-    209
+    211
    ],
    "hoiTheoMoc": [
     40,
@@ -9628,7 +9628,7 @@
    ],
    "choSong": 301,
    "tuanDau": 3431,
-   "tyLeTuanDau": 0.827,
+   "tyLeTuanDau": 0.826,
    "tuanNhieuNhat": {
     "tuan": "2025-12-27",
     "binhLuan": 3431
@@ -9689,7 +9689,7 @@
    ],
    "hang": {
     "binhLuan": 16,
-    "cauHoi": 49,
+    "cauHoi": 50,
     "nguoi": 18,
     "tuanDau": 2,
     "thichCaoNhat": 40,
@@ -9704,9 +9704,9 @@
    "phut": 257.5,
    "tuanPS": "2026-01-03",
    "dangDo": false,
-   "binhLuan": 2826,
+   "binhLuan": 2828,
    "cauHoi": 234,
-   "nguoi": 1919,
+   "nguoi": 1921,
    "nguoiHoi": 208,
    "thich": 6431,
    "traLoi": 509,
@@ -9716,7 +9716,7 @@
     72,
     49,
     66,
-    245
+    247
    ],
    "hoiTheoMoc": [
     22,
@@ -9788,10 +9788,10 @@
     ]
    ],
    "hang": {
-    "binhLuan": 59,
-    "cauHoi": 85,
-    "nguoi": 72,
-    "tuanDau": 41,
+    "binhLuan": 60,
+    "cauHoi": 86,
+    "nguoi": 73,
+    "tuanDau": 42,
     "thichCaoNhat": 85,
     "phut": 19
    },
@@ -9804,9 +9804,9 @@
    "phut": 201.5,
    "tuanPS": "2026-01-10",
    "dangDo": false,
-   "binhLuan": 2376,
+   "binhLuan": 2377,
    "cauHoi": 203,
-   "nguoi": 1677,
+   "nguoi": 1678,
    "nguoiHoi": 180,
    "thich": 4389,
    "traLoi": 459,
@@ -9816,7 +9816,7 @@
     84,
     31,
     66,
-    227
+    228
    ],
    "hoiTheoMoc": [
     39,
@@ -9888,9 +9888,9 @@
     ]
    ],
    "hang": {
-    "binhLuan": 82,
-    "cauHoi": 101,
-    "nguoi": 88,
+    "binhLuan": 83,
+    "cauHoi": 103,
+    "nguoi": 90,
     "tuanDau": 64,
     "thichCaoNhat": 113,
     "phut": 41
@@ -9904,11 +9904,11 @@
    "phut": 222.5,
    "tuanPS": "2026-01-17",
    "dangDo": false,
-   "binhLuan": 3434,
+   "binhLuan": 3440,
    "cauHoi": 266,
-   "nguoi": 2318,
+   "nguoi": 2323,
    "nguoiHoi": 239,
-   "thich": 7222,
+   "thich": 7223,
    "traLoi": 538,
    "theoMoc": [
     245,
@@ -9916,7 +9916,7 @@
     98,
     46,
     106,
-    326
+    332
    ],
    "hoiTheoMoc": [
     30,
@@ -9928,7 +9928,7 @@
    ],
    "choSong": 245,
    "tuanDau": 2613,
-   "tyLeTuanDau": 0.761,
+   "tyLeTuanDau": 0.76,
    "tuanNhieuNhat": {
     "tuan": "2026-01-17",
     "binhLuan": 2613
@@ -10004,9 +10004,9 @@
    "phut": 230.0,
    "tuanPS": "2026-01-24",
    "dangDo": false,
-   "binhLuan": 3901,
+   "binhLuan": 3904,
    "cauHoi": 428,
-   "nguoi": 2736,
+   "nguoi": 2737,
    "nguoiHoi": 381,
    "thich": 8270,
    "traLoi": 678,
@@ -10016,7 +10016,7 @@
     81,
     67,
     336,
-    833
+    836
    ],
    "hoiTheoMoc": [
     17,
@@ -10088,8 +10088,8 @@
     ]
    ],
    "hang": {
-    "binhLuan": 20,
-    "cauHoi": 31,
+    "binhLuan": 22,
+    "cauHoi": 32,
     "nguoi": 22,
     "tuanDau": 31,
     "thichCaoNhat": 44,
@@ -10104,9 +10104,9 @@
    "phut": 173.4,
    "tuanPS": "2026-01-31",
    "dangDo": false,
-   "binhLuan": 2578,
+   "binhLuan": 2580,
    "cauHoi": 291,
-   "nguoi": 1918,
+   "nguoi": 1920,
    "nguoiHoi": 254,
    "thich": 6698,
    "traLoi": 367,
@@ -10116,7 +10116,7 @@
     34,
     39,
     136,
-    357
+    359
    ],
    "hoiTheoMoc": [
     31,
@@ -10188,10 +10188,10 @@
     ]
    ],
    "hang": {
-    "binhLuan": 72,
+    "binhLuan": 73,
     "cauHoi": 58,
-    "nguoi": 73,
-    "tuanDau": 60,
+    "nguoi": 74,
+    "tuanDau": 61,
     "thichCaoNhat": 97,
     "phut": 60
    },
@@ -10204,9 +10204,9 @@
    "phut": 214.3,
    "tuanPS": "2026-02-07",
    "dangDo": false,
-   "binhLuan": 2842,
+   "binhLuan": 2843,
    "cauHoi": 277,
-   "nguoi": 2000,
+   "nguoi": 2001,
    "nguoiHoi": 236,
    "thich": 6667,
    "traLoi": 466,
@@ -10216,7 +10216,7 @@
     49,
     74,
     172,
-    419
+    420
    ],
    "hoiTheoMoc": [
     39,
@@ -10291,7 +10291,7 @@
     "binhLuan": 58,
     "cauHoi": 68,
     "nguoi": 66,
-    "tuanDau": 56,
+    "tuanDau": 57,
     "thichCaoNhat": 42,
     "phut": 31
    },
@@ -10304,9 +10304,9 @@
    "phut": 199.5,
    "tuanPS": "2026-02-14",
    "dangDo": false,
-   "binhLuan": 1908,
+   "binhLuan": 1909,
    "cauHoi": 134,
-   "nguoi": 1420,
+   "nguoi": 1421,
    "nguoiHoi": 126,
    "thich": 4554,
    "traLoi": 221,
@@ -10316,7 +10316,7 @@
     105,
     67,
     79,
-    242
+    243
    ],
    "hoiTheoMoc": [
     20,
@@ -10328,7 +10328,7 @@
    ],
    "choSong": 212,
    "tuanDau": 1203,
-   "tyLeTuanDau": 0.631,
+   "tyLeTuanDau": 0.63,
    "tuanNhieuNhat": {
     "tuan": "2026-02-14",
     "binhLuan": 1203
@@ -10389,7 +10389,7 @@
    ],
    "hang": {
     "binhLuan": 102,
-    "cauHoi": 118,
+    "cauHoi": 119,
     "nguoi": 103,
     "tuanDau": 85,
     "thichCaoNhat": 64,
@@ -10404,9 +10404,9 @@
    "phut": 191.3,
    "tuanPS": "2026-02-21",
    "dangDo": false,
-   "binhLuan": 3339,
+   "binhLuan": 3343,
    "cauHoi": 284,
-   "nguoi": 2519,
+   "nguoi": 2522,
    "nguoiHoi": 260,
    "thich": 4986,
    "traLoi": 255,
@@ -10416,7 +10416,7 @@
     117,
     63,
     159,
-    366
+    370
    ],
    "hoiTheoMoc": [
     19,
@@ -10428,7 +10428,7 @@
    ],
    "choSong": 241,
    "tuanDau": 2393,
-   "tyLeTuanDau": 0.717,
+   "tyLeTuanDau": 0.716,
    "tuanNhieuNhat": {
     "tuan": "2026-02-21",
     "binhLuan": 2393
@@ -10504,9 +10504,9 @@
    "phut": 202.1,
    "tuanPS": "2026-02-28",
    "dangDo": false,
-   "binhLuan": 2482,
+   "binhLuan": 2488,
    "cauHoi": 196,
-   "nguoi": 1863,
+   "nguoi": 1867,
    "nguoiHoi": 181,
    "thich": 3243,
    "traLoi": 257,
@@ -10516,7 +10516,7 @@
     39,
     37,
     121,
-    194
+    200
    ],
    "hoiTheoMoc": [
     36,
@@ -10528,7 +10528,7 @@
    ],
    "choSong": 372,
    "tuanDau": 1719,
-   "tyLeTuanDau": 0.693,
+   "tyLeTuanDau": 0.691,
    "tuanNhieuNhat": {
     "tuan": "2026-02-28",
     "binhLuan": 1719
@@ -10588,9 +10588,9 @@
     ]
    ],
    "hang": {
-    "binhLuan": 76,
-    "cauHoi": 105,
-    "nguoi": 80,
+    "binhLuan": 77,
+    "cauHoi": 106,
+    "nguoi": 81,
     "tuanDau": 63,
     "thichCaoNhat": 115,
     "phut": 40
@@ -10604,10 +10604,10 @@
    "phut": 196.8,
    "tuanPS": "2026-03-07",
    "dangDo": false,
-   "binhLuan": 2926,
-   "cauHoi": 233,
-   "nguoi": 2125,
-   "nguoiHoi": 209,
+   "binhLuan": 2933,
+   "cauHoi": 235,
+   "nguoi": 2128,
+   "nguoiHoi": 211,
    "thich": 6225,
    "traLoi": 404,
    "theoMoc": [
@@ -10616,7 +10616,7 @@
     96,
     68,
     140,
-    199
+    206
    ],
    "hoiTheoMoc": [
     23,
@@ -10624,11 +10624,11 @@
     14,
     7,
     14,
-    16
+    18
    ],
    "choSong": 266,
    "tuanDau": 2157,
-   "tyLeTuanDau": 0.737,
+   "tyLeTuanDau": 0.735,
    "tuanNhieuNhat": {
     "tuan": "2026-03-07",
     "binhLuan": 2157
@@ -10654,15 +10654,15 @@
     ],
     [
      "chế độ ăn/giảm cân",
-     29
+     30
     ],
     [
      "trẻ em",
-     24
+     25
     ],
     [
      "xương khớp",
-     21
+     22
     ],
     [
      "canxi",
@@ -10688,10 +10688,10 @@
     ]
    ],
    "hang": {
-    "binhLuan": 53,
-    "cauHoi": 87,
+    "binhLuan": 52,
+    "cauHoi": 85,
     "nguoi": 53,
-    "tuanDau": 38,
+    "tuanDau": 39,
     "thichCaoNhat": 46,
     "phut": 47
    },
@@ -10704,9 +10704,9 @@
    "phut": 196.5,
    "tuanPS": "2026-03-14",
    "dangDo": false,
-   "binhLuan": 2674,
+   "binhLuan": 2681,
    "cauHoi": 335,
-   "nguoi": 1883,
+   "nguoi": 1886,
    "nguoiHoi": 299,
    "thich": 6913,
    "traLoi": 566,
@@ -10716,7 +10716,7 @@
     80,
     49,
     175,
-    225
+    232
    ],
    "hoiTheoMoc": [
     37,
@@ -10728,7 +10728,7 @@
    ],
    "choSong": 252,
    "tuanDau": 1893,
-   "tyLeTuanDau": 0.708,
+   "tyLeTuanDau": 0.706,
    "tuanNhieuNhat": {
     "tuan": "2026-03-14",
     "binhLuan": 1893
@@ -10789,9 +10789,9 @@
    ],
    "hang": {
     "binhLuan": 66,
-    "cauHoi": 41,
-    "nguoi": 76,
-    "tuanDau": 52,
+    "cauHoi": 42,
+    "nguoi": 77,
+    "tuanDau": 53,
     "thichCaoNhat": 32,
     "phut": 48
    },
@@ -10804,9 +10804,9 @@
    "phut": 205.5,
    "tuanPS": "2026-03-21",
    "dangDo": false,
-   "binhLuan": 2447,
+   "binhLuan": 2449,
    "cauHoi": 234,
-   "nguoi": 1727,
+   "nguoi": 1729,
    "nguoiHoi": 212,
    "thich": 4723,
    "traLoi": 427,
@@ -10816,7 +10816,7 @@
     54,
     34,
     67,
-    127
+    129
    ],
    "hoiTheoMoc": [
     27,
@@ -10828,7 +10828,7 @@
    ],
    "choSong": 267,
    "tuanDau": 1898,
-   "tyLeTuanDau": 0.776,
+   "tyLeTuanDau": 0.775,
    "tuanNhieuNhat": {
     "tuan": "2026-03-21",
     "binhLuan": 1898
@@ -10888,10 +10888,10 @@
     ]
    ],
    "hang": {
-    "binhLuan": 78,
-    "cauHoi": 86,
-    "nguoi": 86,
-    "tuanDau": 51,
+    "binhLuan": 79,
+    "cauHoi": 87,
+    "nguoi": 87,
+    "tuanDau": 52,
     "thichCaoNhat": 58,
     "phut": 37
    },
@@ -10904,9 +10904,9 @@
    "phut": 159.5,
    "tuanPS": "2026-03-28",
    "dangDo": false,
-   "binhLuan": 2732,
+   "binhLuan": 2736,
    "cauHoi": 267,
-   "nguoi": 2005,
+   "nguoi": 2009,
    "nguoiHoi": 244,
    "thich": 6354,
    "traLoi": 441,
@@ -10916,7 +10916,7 @@
     71,
     71,
     214,
-    223
+    227
    ],
    "hoiTheoMoc": [
     34,
@@ -10928,7 +10928,7 @@
    ],
    "choSong": 264,
    "tuanDau": 1889,
-   "tyLeTuanDau": 0.691,
+   "tyLeTuanDau": 0.69,
    "tuanNhieuNhat": {
     "tuan": "2026-03-28",
     "binhLuan": 1889
@@ -10996,7 +10996,7 @@
     "binhLuan": 62,
     "cauHoi": 71,
     "nguoi": 65,
-    "tuanDau": 54,
+    "tuanDau": 55,
     "thichCaoNhat": 56,
     "phut": 65
    },
@@ -11098,9 +11098,9 @@
     ]
    ],
    "hang": {
-    "binhLuan": 89,
+    "binhLuan": 90,
     "cauHoi": 81,
-    "nguoi": 94,
+    "nguoi": 95,
     "tuanDau": 67,
     "thichCaoNhat": 88,
     "phut": 59
@@ -11114,9 +11114,9 @@
    "phut": 201.1,
    "tuanPS": "2026-04-11",
    "dangDo": false,
-   "binhLuan": 3423,
+   "binhLuan": 3426,
    "cauHoi": 318,
-   "nguoi": 2389,
+   "nguoi": 2391,
    "nguoiHoi": 293,
    "thich": 6348,
    "traLoi": 503,
@@ -11126,7 +11126,7 @@
     103,
     92,
     299,
-    433
+    436
    ],
    "hoiTheoMoc": [
     17,
@@ -11138,7 +11138,7 @@
    ],
    "choSong": 286,
    "tuanDau": 2210,
-   "tyLeTuanDau": 0.646,
+   "tyLeTuanDau": 0.645,
    "tuanNhieuNhat": {
     "tuan": "2026-04-11",
     "binhLuan": 2210
@@ -11204,9 +11204,9 @@
    ],
    "hang": {
     "binhLuan": 34,
-    "cauHoi": 47,
+    "cauHoi": 48,
     "nguoi": 41,
-    "tuanDau": 36,
+    "tuanDau": 37,
     "thichCaoNhat": 61,
     "phut": 42
    },
@@ -11219,9 +11219,9 @@
    "phut": 220.2,
    "tuanPS": "2026-04-18",
    "dangDo": false,
-   "binhLuan": 2901,
+   "binhLuan": 2908,
    "cauHoi": 367,
-   "nguoi": 2091,
+   "nguoi": 2098,
    "nguoiHoi": 327,
    "thich": 6021,
    "traLoi": 493,
@@ -11231,7 +11231,7 @@
     73,
     106,
     295,
-    290
+    297
    ],
    "hoiTheoMoc": [
     25,
@@ -11243,7 +11243,7 @@
    ],
    "choSong": 245,
    "tuanDau": 1892,
-   "tyLeTuanDau": 0.652,
+   "tyLeTuanDau": 0.651,
    "tuanNhieuNhat": {
     "tuan": "2026-04-18",
     "binhLuan": 1892
@@ -11316,10 +11316,10 @@
     ]
    ],
    "hang": {
-    "binhLuan": 55,
+    "binhLuan": 56,
     "cauHoi": 37,
     "nguoi": 56,
-    "tuanDau": 53,
+    "tuanDau": 54,
     "thichCaoNhat": 52,
     "phut": 29
    },
@@ -11332,9 +11332,9 @@
    "phut": 203.6,
    "tuanPS": "2026-04-25",
    "dangDo": false,
-   "binhLuan": 2334,
+   "binhLuan": 2337,
    "cauHoi": 212,
-   "nguoi": 1738,
+   "nguoi": 1741,
    "nguoiHoi": 191,
    "thich": 4940,
    "traLoi": 336,
@@ -11344,7 +11344,7 @@
     64,
     49,
     122,
-    145
+    148
    ],
    "hoiTheoMoc": [
     26,
@@ -11356,7 +11356,7 @@
    ],
    "choSong": 292,
    "tuanDau": 1662,
-   "tyLeTuanDau": 0.712,
+   "tyLeTuanDau": 0.711,
    "tuanNhieuNhat": {
     "tuan": "2026-04-25",
     "binhLuan": 1662
@@ -11416,9 +11416,9 @@
     ]
    ],
    "hang": {
-    "binhLuan": 84,
-    "cauHoi": 97,
-    "nguoi": 84,
+    "binhLuan": 85,
+    "cauHoi": 98,
+    "nguoi": 85,
     "tuanDau": 70,
     "thichCaoNhat": 72,
     "phut": 38
@@ -11432,9 +11432,9 @@
    "phut": 211.2,
    "tuanPS": "2026-05-02",
    "dangDo": false,
-   "binhLuan": 3247,
+   "binhLuan": 3255,
    "cauHoi": 380,
-   "nguoi": 2449,
+   "nguoi": 2457,
    "nguoiHoi": 352,
    "thich": 5757,
    "traLoi": 441,
@@ -11444,7 +11444,7 @@
     94,
     66,
     208,
-    203
+    211
    ],
    "hoiTheoMoc": [
     23,
@@ -11456,7 +11456,7 @@
    ],
    "choSong": 248,
    "tuanDau": 2428,
-   "tyLeTuanDau": 0.748,
+   "tyLeTuanDau": 0.746,
    "tuanNhieuNhat": {
     "tuan": "2026-05-02",
     "binhLuan": 2428
@@ -11532,9 +11532,9 @@
    "phut": 191.0,
    "tuanPS": "2026-05-09",
    "dangDo": false,
-   "binhLuan": 2710,
+   "binhLuan": 2716,
    "cauHoi": 281,
-   "nguoi": 1923,
+   "nguoi": 1928,
    "nguoiHoi": 260,
    "thich": 5180,
    "traLoi": 343,
@@ -11544,7 +11544,7 @@
     76,
     72,
     136,
-    160
+    166
    ],
    "hoiTheoMoc": [
     35,
@@ -11556,7 +11556,7 @@
    ],
    "choSong": 310,
    "tuanDau": 1956,
-   "tyLeTuanDau": 0.722,
+   "tyLeTuanDau": 0.72,
    "tuanNhieuNhat": {
     "tuan": "2026-05-09",
     "binhLuan": 1956
@@ -11618,8 +11618,8 @@
    "hang": {
     "binhLuan": 63,
     "cauHoi": 65,
-    "nguoi": 71,
-    "tuanDau": 45,
+    "nguoi": 72,
+    "tuanDau": 46,
     "thichCaoNhat": 73,
     "phut": 51
    },
@@ -11730,9 +11730,9 @@
    ],
    "hang": {
     "binhLuan": 54,
-    "cauHoi": 59,
+    "cauHoi": 60,
     "nguoi": 61,
-    "tuanDau": 39,
+    "tuanDau": 40,
     "thichCaoNhat": 96,
     "phut": 55
    },
@@ -11745,9 +11745,9 @@
    "phut": 142.6,
    "tuanPS": "2026-05-23",
    "dangDo": false,
-   "binhLuan": 2542,
+   "binhLuan": 2544,
    "cauHoi": 279,
-   "nguoi": 1791,
+   "nguoi": 1793,
    "nguoiHoi": 233,
    "thich": 5898,
    "traLoi": 471,
@@ -11757,7 +11757,7 @@
     77,
     42,
     82,
-    132
+    134
    ],
    "hoiTheoMoc": [
     35,
@@ -11829,10 +11829,10 @@
     ]
    ],
    "hang": {
-    "binhLuan": 74,
+    "binhLuan": 75,
     "cauHoi": 67,
-    "nguoi": 82,
-    "tuanDau": 49,
+    "nguoi": 84,
+    "tuanDau": 50,
     "thichCaoNhat": 86,
     "phut": 73
    },
@@ -11845,10 +11845,10 @@
    "phut": 171.3,
    "tuanPS": "2026-05-30",
    "dangDo": false,
-   "binhLuan": 4511,
-   "cauHoi": 469,
-   "nguoi": 3273,
-   "nguoiHoi": 404,
+   "binhLuan": 4516,
+   "cauHoi": 470,
+   "nguoi": 3278,
+   "nguoiHoi": 405,
    "thich": 7522,
    "traLoi": 616,
    "theoMoc": [
@@ -11857,7 +11857,7 @@
     141,
     98,
     306,
-    423
+    428
    ],
    "hoiTheoMoc": [
     49,
@@ -11865,11 +11865,11 @@
     20,
     15,
     24,
-    42
+    43
    ],
    "choSong": 318,
    "tuanDau": 3225,
-   "tyLeTuanDau": 0.715,
+   "tyLeTuanDau": 0.714,
    "tuanNhieuNhat": {
     "tuan": "2026-05-30",
     "binhLuan": 3225
@@ -11887,7 +11887,7 @@
    "chuDe": [
     [
      "7 vi chất",
-     133
+     134
     ],
     [
      "xét nghiệm/khám",
@@ -11899,7 +11899,7 @@
     ],
     [
      "chế độ ăn/giảm cân",
-     40
+     41
     ],
     [
      "vitamin B",
@@ -11945,9 +11945,9 @@
    "phut": 170.1,
    "tuanPS": "2026-06-06",
    "dangDo": false,
-   "binhLuan": 3997,
+   "binhLuan": 3998,
    "cauHoi": 396,
-   "nguoi": 2753,
+   "nguoi": 2754,
    "nguoiHoi": 342,
    "thich": 7719,
    "traLoi": 564,
@@ -11957,7 +11957,7 @@
     156,
     121,
     240,
-    143
+    144
    ],
    "hoiTheoMoc": [
     39,
@@ -12045,10 +12045,10 @@
    "phut": 202.7,
    "tuanPS": "2026-06-13",
    "dangDo": false,
-   "binhLuan": 4863,
-   "cauHoi": 663,
-   "nguoi": 3425,
-   "nguoiHoi": 559,
+   "binhLuan": 4888,
+   "cauHoi": 665,
+   "nguoi": 3449,
+   "nguoiHoi": 561,
    "thich": 9572,
    "traLoi": 992,
    "theoMoc": [
@@ -12057,7 +12057,7 @@
     264,
     221,
     397,
-    300
+    325
    ],
    "hoiTheoMoc": [
     64,
@@ -12065,11 +12065,11 @@
     54,
     35,
     68,
-    42
+    44
    ],
    "choSong": 410,
    "tuanDau": 3271,
-   "tyLeTuanDau": 0.673,
+   "tyLeTuanDau": 0.669,
    "tuanNhieuNhat": {
     "tuan": "2026-06-13",
     "binhLuan": 3271
@@ -12080,7 +12080,7 @@
    },
    "thichCaoNhat": 778,
    "tuanQua": {
-    "binhLuan": 1,
+    "binhLuan": 17,
     "cauHoi": 1,
     "chuDe": [
      [
@@ -12096,11 +12096,11 @@
    "chuDe": [
     [
      "magie",
-     208
+     210
     ],
     [
      "7 vi chất",
-     208
+     209
     ],
     [
      "canxi",
@@ -12108,7 +12108,7 @@
     ],
     [
      "xương khớp",
-     64
+     65
     ],
     [
      "giấc ngủ",
@@ -12154,9 +12154,9 @@
    "phut": 212.0,
    "tuanPS": "2026-06-20",
    "dangDo": false,
-   "binhLuan": 3040,
+   "binhLuan": 3041,
    "cauHoi": 269,
-   "nguoi": 2131,
+   "nguoi": 2132,
    "nguoiHoi": 241,
    "thich": 6900,
    "traLoi": 541,
@@ -12166,7 +12166,7 @@
     60,
     45,
     76,
-    65
+    66
    ],
    "hoiTheoMoc": [
     28,
@@ -12254,9 +12254,9 @@
    "phut": 189.4,
    "tuanPS": "2026-06-27",
    "dangDo": false,
-   "binhLuan": 3217,
+   "binhLuan": 3219,
    "cauHoi": 284,
-   "nguoi": 2327,
+   "nguoi": 2329,
    "nguoiHoi": 243,
    "thich": 5769,
    "traLoi": 467,
@@ -12266,7 +12266,7 @@
     114,
     40,
     118,
-    103
+    105
    ],
    "hoiTheoMoc": [
     44,
@@ -12338,7 +12338,7 @@
     ]
    ],
    "hang": {
-    "binhLuan": 47,
+    "binhLuan": 48,
     "cauHoi": 64,
     "nguoi": 45,
     "tuanDau": 24,
@@ -12354,9 +12354,9 @@
    "phut": 201.1,
    "tuanPS": "2026-07-04",
    "dangDo": false,
-   "binhLuan": 2889,
+   "binhLuan": 2890,
    "cauHoi": 285,
-   "nguoi": 2107,
+   "nguoi": 2108,
    "nguoiHoi": 230,
    "thich": 4913,
    "traLoi": 452,
@@ -12366,7 +12366,7 @@
     86,
     63,
     149,
-    108
+    109
    ],
    "hoiTheoMoc": [
     29,
@@ -12378,7 +12378,7 @@
    ],
    "choSong": 343,
    "tuanDau": 2140,
-   "tyLeTuanDau": 0.741,
+   "tyLeTuanDau": 0.74,
    "tuanNhieuNhat": {
     "tuan": "2026-07-04",
     "binhLuan": 2140
@@ -12441,7 +12441,7 @@
     "binhLuan": 57,
     "cauHoi": 62,
     "nguoi": 55,
-    "tuanDau": 40,
+    "tuanDau": 41,
     "thichCaoNhat": 53,
     "phut": 43
    },
@@ -12454,19 +12454,19 @@
    "phut": 199.3,
    "tuanPS": "2026-07-11",
    "dangDo": false,
-   "binhLuan": 4595,
-   "cauHoi": 511,
-   "nguoi": 3218,
-   "nguoiHoi": 424,
-   "thich": 9918,
-   "traLoi": 770,
+   "binhLuan": 4620,
+   "cauHoi": 514,
+   "nguoi": 3234,
+   "nguoiHoi": 426,
+   "thich": 9919,
+   "traLoi": 773,
    "theoMoc": [
     414,
     3072,
     208,
     105,
     402,
-    394
+    419
    ],
    "hoiTheoMoc": [
     68,
@@ -12474,11 +12474,11 @@
     38,
     20,
     50,
-    31
+    34
    ],
    "choSong": 414,
    "tuanDau": 3072,
-   "tyLeTuanDau": 0.669,
+   "tyLeTuanDau": 0.665,
    "tuanNhieuNhat": {
     "tuan": "2026-07-11",
     "binhLuan": 3072
@@ -12505,11 +12505,11 @@
     ],
     [
      "magie",
-     119
+     121
     ],
     [
      "canxi",
-     91
+     93
     ],
     [
      "vitamin B",
@@ -12643,10 +12643,10 @@
     ]
    ],
    "hang": {
-    "binhLuan": 86,
-    "cauHoi": 98,
-    "nguoi": 87,
-    "tuanDau": 58,
+    "binhLuan": 87,
+    "cauHoi": 99,
+    "nguoi": 88,
+    "tuanDau": 59,
     "thichCaoNhat": 106,
     "phut": 25
    },
@@ -12659,10 +12659,10 @@
    "phut": 218.2,
    "tuanPS": "2026-07-25",
    "dangDo": false,
-   "binhLuan": 3316,
-   "cauHoi": 295,
-   "nguoi": 2391,
-   "nguoiHoi": 259,
+   "binhLuan": 3320,
+   "cauHoi": 296,
+   "nguoi": 2395,
+   "nguoiHoi": 260,
    "thich": 6435,
    "traLoi": 507,
    "theoMoc": [
@@ -12671,7 +12671,7 @@
     128,
     78,
     100,
-    59
+    63
    ],
    "hoiTheoMoc": [
     33,
@@ -12679,11 +12679,11 @@
     13,
     6,
     11,
-    5
+    6
    ],
    "choSong": 412,
    "tuanDau": 2539,
-   "tyLeTuanDau": 0.766,
+   "tyLeTuanDau": 0.765,
    "tuanNhieuNhat": {
     "tuan": "2026-07-25",
     "binhLuan": 2539
@@ -12743,7 +12743,7 @@
     ]
    ],
    "hang": {
-    "binhLuan": 37,
+    "binhLuan": 38,
     "cauHoi": 56,
     "nguoi": 40,
     "tuanDau": 20,
@@ -12759,9 +12759,9 @@
    "phut": 223.4,
    "tuanPS": "2026-08-01",
    "dangDo": false,
-   "binhLuan": 2591,
+   "binhLuan": 2592,
    "cauHoi": 249,
-   "nguoi": 1905,
+   "nguoi": 1906,
    "nguoiHoi": 220,
    "thich": 5961,
    "traLoi": 395,
@@ -12771,7 +12771,7 @@
     108,
     57,
     79,
-    32
+    33
    ],
    "hoiTheoMoc": [
     42,
@@ -12783,7 +12783,7 @@
    ],
    "choSong": 365,
    "tuanDau": 1950,
-   "tyLeTuanDau": 0.753,
+   "tyLeTuanDau": 0.752,
    "tuanNhieuNhat": {
     "tuan": "2026-08-01",
     "binhLuan": 1950
@@ -12843,10 +12843,10 @@
     ]
    ],
    "hang": {
-    "binhLuan": 70,
+    "binhLuan": 71,
     "cauHoi": 79,
-    "nguoi": 74,
-    "tuanDau": 46,
+    "nguoi": 75,
+    "tuanDau": 47,
     "thichCaoNhat": 81,
     "phut": 26
    },
@@ -12859,9 +12859,9 @@
    "phut": 255.9,
    "tuanPS": "2026-08-08",
    "dangDo": false,
-   "binhLuan": 2666,
+   "binhLuan": 2669,
    "cauHoi": 188,
-   "nguoi": 1984,
+   "nguoi": 1985,
    "nguoiHoi": 172,
    "thich": 5989,
    "traLoi": 355,
@@ -12871,7 +12871,7 @@
     72,
     65,
     92,
-    28
+    31
    ],
    "hoiTheoMoc": [
     33,
@@ -12883,7 +12883,7 @@
    ],
    "choSong": 317,
    "tuanDau": 2092,
-   "tyLeTuanDau": 0.785,
+   "tyLeTuanDau": 0.784,
    "tuanNhieuNhat": {
     "tuan": "2026-08-08",
     "binhLuan": 2092
@@ -12944,9 +12944,9 @@
    ],
    "hang": {
     "binhLuan": 67,
-    "cauHoi": 106,
-    "nguoi": 67,
-    "tuanDau": 42,
+    "cauHoi": 107,
+    "nguoi": 68,
+    "tuanDau": 43,
     "thichCaoNhat": 67,
     "phut": 21
    },
@@ -12959,10 +12959,10 @@
    "phut": 234.8,
    "tuanPS": "2026-08-15",
    "dangDo": false,
-   "binhLuan": 3303,
-   "cauHoi": 317,
-   "nguoi": 2384,
-   "nguoiHoi": 273,
+   "binhLuan": 3308,
+   "cauHoi": 319,
+   "nguoi": 2389,
+   "nguoiHoi": 275,
    "thich": 6432,
    "traLoi": 518,
    "theoMoc": [
@@ -12971,7 +12971,7 @@
     127,
     88,
     182,
-    60
+    65
    ],
    "hoiTheoMoc": [
     36,
@@ -12979,11 +12979,11 @@
     21,
     19,
     23,
-    3
+    5
    ],
    "choSong": 383,
    "tuanDau": 2463,
-   "tyLeTuanDau": 0.746,
+   "tyLeTuanDau": 0.745,
    "tuanNhieuNhat": {
     "tuan": "2026-08-15",
     "binhLuan": 2463
@@ -13001,7 +13001,7 @@
    "chuDe": [
     [
      "7 vi chất",
-     111
+     112
     ],
     [
      "magie",
@@ -13009,7 +13009,7 @@
     ],
     [
      "xét nghiệm/khám",
-     50
+     51
     ],
     [
      "canxi",
@@ -13043,8 +13043,8 @@
     ]
    ],
    "hang": {
-    "binhLuan": 39,
-    "cauHoi": 50,
+    "binhLuan": 40,
+    "cauHoi": 47,
     "nguoi": 42,
     "tuanDau": 22,
     "thichCaoNhat": 36,
@@ -13059,10 +13059,10 @@
    "phut": 278.1,
    "tuanPS": "2026-08-22",
    "dangDo": false,
-   "binhLuan": 3501,
-   "cauHoi": 319,
-   "nguoi": 2438,
-   "nguoiHoi": 272,
+   "binhLuan": 3526,
+   "cauHoi": 322,
+   "nguoi": 2450,
+   "nguoiHoi": 275,
    "thich": 8059,
    "traLoi": 620,
    "theoMoc": [
@@ -13071,7 +13071,7 @@
     151,
     125,
     179,
-    9
+    34
    ],
    "hoiTheoMoc": [
     24,
@@ -13079,11 +13079,11 @@
     25,
     11,
     13,
-    2
+    5
    ],
    "choSong": 342,
    "tuanDau": 2695,
-   "tyLeTuanDau": 0.77,
+   "tyLeTuanDau": 0.764,
    "tuanNhieuNhat": {
     "tuan": "2026-08-22",
     "binhLuan": 2695
@@ -13094,8 +13094,8 @@
    },
    "thichCaoNhat": 875,
    "tuanQua": {
-    "binhLuan": 0,
-    "cauHoi": 0,
+    "binhLuan": 15,
+    "cauHoi": 1,
     "chuDe": []
    },
    "chuDe": [
@@ -13112,12 +13112,12 @@
      42
     ],
     [
-     "da/tóc",
+     "vitamin B",
      35
     ],
     [
-     "vitamin B",
-     34
+     "da/tóc",
+     35
     ],
     [
      "canxi",
@@ -13159,9 +13159,9 @@
    "phut": 275.5,
    "tuanPS": "2026-08-29",
    "dangDo": false,
-   "binhLuan": 2928,
+   "binhLuan": 2933,
    "cauHoi": 187,
-   "nguoi": 2109,
+   "nguoi": 2112,
    "nguoiHoi": 163,
    "thich": 7660,
    "traLoi": 429,
@@ -13171,7 +13171,7 @@
     101,
     49,
     52,
-    14
+    19
    ],
    "hoiTheoMoc": [
     18,
@@ -13183,7 +13183,7 @@
    ],
    "choSong": 382,
    "tuanDau": 2330,
-   "tyLeTuanDau": 0.796,
+   "tyLeTuanDau": 0.794,
    "tuanNhieuNhat": {
     "tuan": "2026-08-29",
     "binhLuan": 2330
@@ -13243,8 +13243,8 @@
     ]
    ],
    "hang": {
-    "binhLuan": 52,
-    "cauHoi": 107,
+    "binhLuan": 53,
+    "cauHoi": 108,
     "nguoi": 54,
     "tuanDau": 32,
     "thichCaoNhat": 12,
@@ -13259,10 +13259,10 @@
    "phut": 267.8,
    "tuanPS": "2026-09-05",
    "dangDo": false,
-   "binhLuan": 3224,
-   "cauHoi": 304,
-   "nguoi": 2295,
-   "nguoiHoi": 268,
+   "binhLuan": 3253,
+   "cauHoi": 306,
+   "nguoi": 2307,
+   "nguoiHoi": 270,
    "thich": 6943,
    "traLoi": 507,
    "theoMoc": [
@@ -13271,7 +13271,7 @@
     103,
     80,
     140,
-    1
+    30
    ],
    "hoiTheoMoc": [
     33,
@@ -13279,11 +13279,11 @@
     17,
     11,
     10,
-    0
+    2
    ],
    "choSong": 441,
    "tuanDau": 2459,
-   "tyLeTuanDau": 0.763,
+   "tyLeTuanDau": 0.756,
    "tuanNhieuNhat": {
     "tuan": "2026-09-05",
     "binhLuan": 2459
@@ -13294,8 +13294,8 @@
    },
    "thichCaoNhat": 478,
    "tuanQua": {
-    "binhLuan": 1,
-    "cauHoi": 0,
+    "binhLuan": 22,
+    "cauHoi": 1,
     "chuDe": []
    },
    "chuDe": [
@@ -13343,9 +13343,9 @@
     ]
    ],
    "hang": {
-    "binhLuan": 46,
+    "binhLuan": 44,
     "cauHoi": 55,
-    "nguoi": 48,
+    "nguoi": 47,
     "tuanDau": 23,
     "thichCaoNhat": 59,
     "phut": 17
@@ -13359,9 +13359,9 @@
    "phut": 335.5,
    "tuanPS": "2026-09-12",
    "dangDo": false,
-   "binhLuan": 4269,
+   "binhLuan": 4276,
    "cauHoi": 347,
-   "nguoi": 2914,
+   "nguoi": 2919,
    "nguoiHoi": 290,
    "thich": 10088,
    "traLoi": 492,
@@ -13371,7 +13371,7 @@
     156,
     110,
     130,
-    1
+    8
    ],
    "hoiTheoMoc": [
     41,
@@ -13383,7 +13383,7 @@
    ],
    "choSong": 476,
    "tuanDau": 3396,
-   "tyLeTuanDau": 0.796,
+   "tyLeTuanDau": 0.794,
    "tuanNhieuNhat": {
     "tuan": "2026-09-12",
     "binhLuan": 3396
@@ -13459,10 +13459,10 @@
    "phut": 328.5,
    "tuanPS": "2026-09-19",
    "dangDo": false,
-   "binhLuan": 3063,
-   "cauHoi": 242,
-   "nguoi": 2246,
-   "nguoiHoi": 201,
+   "binhLuan": 3069,
+   "cauHoi": 243,
+   "nguoi": 2252,
+   "nguoiHoi": 202,
    "thich": 8253,
    "traLoi": 289,
    "theoMoc": [
@@ -13470,7 +13470,7 @@
     2451,
     121,
     29,
-    48,
+    54,
     0
    ],
    "hoiTheoMoc": [
@@ -13478,12 +13478,12 @@
     187,
     9,
     6,
-    3,
+    4,
     0
    ],
    "choSong": 414,
    "tuanDau": 2451,
-   "tyLeTuanDau": 0.8,
+   "tyLeTuanDau": 0.799,
    "tuanNhieuNhat": {
     "tuan": "2026-09-19",
     "binhLuan": 2451
@@ -13494,26 +13494,26 @@
    },
    "thichCaoNhat": 840,
    "tuanQua": {
-    "binhLuan": 1,
+    "binhLuan": 4,
     "cauHoi": 0,
     "chuDe": []
    },
    "chuDe": [
     [
      "7 vi chất",
-     89
+     90
     ],
     [
      "xét nghiệm/khám",
-     46
+     47
     ],
     [
      "ung thư",
-     41
+     42
     ],
     [
      "xương khớp",
-     39
+     40
     ],
     [
      "chế độ ăn/giảm cân",
@@ -13559,9 +13559,9 @@
    "phut": 308.5,
    "tuanPS": "2026-09-26",
    "dangDo": false,
-   "binhLuan": 3676,
+   "binhLuan": 3682,
    "cauHoi": 259,
-   "nguoi": 2624,
+   "nguoi": 2627,
    "nguoiHoi": 205,
    "thich": 7251,
    "traLoi": 320,
@@ -13570,7 +13570,7 @@
     2985,
     105,
     58,
-    96,
+    102,
     0
    ],
    "hoiTheoMoc": [
@@ -13583,7 +13583,7 @@
    ],
    "choSong": 432,
    "tuanDau": 2985,
-   "tyLeTuanDau": 0.812,
+   "tyLeTuanDau": 0.811,
    "tuanNhieuNhat": {
     "tuan": "2026-09-26",
     "binhLuan": 2985
@@ -13645,7 +13645,7 @@
    "hang": {
     "binhLuan": 25,
     "cauHoi": 74,
-    "nguoi": 26,
+    "nguoi": 27,
     "tuanDau": 11,
     "thichCaoNhat": 84,
     "phut": 14
@@ -13659,10 +13659,10 @@
    "phut": 349.1,
    "tuanPS": "2026-10-03",
    "dangDo": false,
-   "binhLuan": 3634,
-   "cauHoi": 290,
-   "nguoi": 2615,
-   "nguoiHoi": 247,
+   "binhLuan": 3644,
+   "cauHoi": 291,
+   "nguoi": 2618,
+   "nguoiHoi": 248,
    "thich": 6377,
    "traLoi": 330,
    "theoMoc": [
@@ -13670,7 +13670,7 @@
     2893,
     141,
     73,
-    81,
+    91,
     0
    ],
    "hoiTheoMoc": [
@@ -13678,12 +13678,12 @@
     227,
     12,
     6,
-    15,
+    16,
     0
    ],
    "choSong": 446,
    "tuanDau": 2893,
-   "tyLeTuanDau": 0.796,
+   "tyLeTuanDau": 0.794,
    "tuanNhieuNhat": {
     "tuan": "2026-10-03",
     "binhLuan": 2893
@@ -13701,7 +13701,7 @@
    "chuDe": [
     [
      "7 vi chất",
-     97
+     98
     ],
     [
      "magie",
@@ -13744,8 +13744,8 @@
    ],
    "hang": {
     "binhLuan": 26,
-    "cauHoi": 60,
-    "nguoi": 27,
+    "cauHoi": 59,
+    "nguoi": 28,
     "tuanDau": 14,
     "thichCaoNhat": 48,
     "phut": 7
@@ -13759,9 +13759,9 @@
    "phut": 323.6,
    "tuanPS": "2026-10-10",
    "dangDo": false,
-   "binhLuan": 3734,
+   "binhLuan": 3737,
    "cauHoi": 250,
-   "nguoi": 2643,
+   "nguoi": 2646,
    "nguoiHoi": 212,
    "thich": 6887,
    "traLoi": 355,
@@ -13770,7 +13770,7 @@
     3008,
     113,
     63,
-    78,
+    81,
     0
    ],
    "hoiTheoMoc": [
@@ -13783,7 +13783,7 @@
    ],
    "choSong": 472,
    "tuanDau": 3008,
-   "tyLeTuanDau": 0.806,
+   "tyLeTuanDau": 0.805,
    "tuanNhieuNhat": {
     "tuan": "2026-10-10",
     "binhLuan": 3008
@@ -13850,7 +13850,7 @@
    "hang": {
     "binhLuan": 24,
     "cauHoi": 78,
-    "nguoi": 25,
+    "nguoi": 26,
     "tuanDau": 10,
     "thichCaoNhat": 21,
     "phut": 11
@@ -13864,18 +13864,18 @@
    "phut": 337.6,
    "tuanPS": "2026-10-17",
    "dangDo": false,
-   "binhLuan": 3281,
-   "cauHoi": 238,
-   "nguoi": 2489,
-   "nguoiHoi": 226,
-   "thich": 6842,
+   "binhLuan": 3315,
+   "cauHoi": 243,
+   "nguoi": 2515,
+   "nguoiHoi": 231,
+   "thich": 6846,
    "traLoi": 314,
    "theoMoc": [
     444,
     2575,
     118,
     86,
-    58,
+    92,
     0
    ],
    "hoiTheoMoc": [
@@ -13883,12 +13883,12 @@
     188,
     12,
     7,
-    9,
+    14,
     0
    ],
    "choSong": 444,
    "tuanDau": 2575,
-   "tyLeTuanDau": 0.785,
+   "tyLeTuanDau": 0.777,
    "tuanNhieuNhat": {
     "tuan": "2026-10-17",
     "binhLuan": 2575
@@ -13899,25 +13899,34 @@
    },
    "thichCaoNhat": 346,
    "tuanQua": {
-    "binhLuan": 3,
-    "cauHoi": 1,
-    "chuDe": []
+    "binhLuan": 23,
+    "cauHoi": 5,
+    "chuDe": [
+     [
+      "xương khớp",
+      1
+     ],
+     [
+      "7 vi chất",
+      1
+     ]
+    ]
    },
    "chuDe": [
     [
      "7 vi chất",
-     62
+     63
     ],
     [
      "chế độ ăn/giảm cân",
      32
     ],
     [
-     "xét nghiệm/khám",
-     23
+     "xương khớp",
+     24
     ],
     [
-     "xương khớp",
+     "xét nghiệm/khám",
      23
     ],
     [
@@ -13948,9 +13957,9 @@
     ]
    ],
    "hang": {
-    "binhLuan": 41,
-    "cauHoi": 84,
-    "nguoi": 37,
+    "binhLuan": 39,
+    "cauHoi": 83,
+    "nguoi": 36,
     "tuanDau": 18,
     "thichCaoNhat": 87,
     "phut": 8
@@ -13964,9 +13973,9 @@
    "phut": 316.4,
    "tuanPS": "2026-10-24",
    "dangDo": false,
-   "binhLuan": 3741,
+   "binhLuan": 3753,
    "cauHoi": 290,
-   "nguoi": 2718,
+   "nguoi": 2724,
    "nguoiHoi": 248,
    "thich": 7167,
    "traLoi": 300,
@@ -13975,7 +13984,7 @@
     2982,
     127,
     78,
-    75,
+    87,
     0
    ],
    "hoiTheoMoc": [
@@ -13988,7 +13997,7 @@
    ],
    "choSong": 479,
    "tuanDau": 2982,
-   "tyLeTuanDau": 0.797,
+   "tyLeTuanDau": 0.795,
    "tuanNhieuNhat": {
     "tuan": "2026-10-24",
     "binhLuan": 2982
@@ -14069,9 +14078,9 @@
    "phut": 316.5,
    "tuanPS": "2026-10-31",
    "dangDo": false,
-   "binhLuan": 3362,
-   "cauHoi": 203,
-   "nguoi": 2499,
+   "binhLuan": 3368,
+   "cauHoi": 207,
+   "nguoi": 2500,
    "nguoiHoi": 147,
    "thich": 4523,
    "traLoi": 230,
@@ -14080,7 +14089,7 @@
     3062,
     74,
     30,
-    60,
+    66,
     0
    ],
    "hoiTheoMoc": [
@@ -14088,12 +14097,12 @@
     163,
     6,
     4,
-    27,
+    31,
     0
    ],
    "choSong": 136,
    "tuanDau": 3062,
-   "tyLeTuanDau": 0.911,
+   "tyLeTuanDau": 0.909,
    "tuanNhieuNhat": {
     "tuan": "2026-10-31",
     "binhLuan": 3062
@@ -14128,27 +14137,27 @@
    "chuDe": [
     [
      "7 vi chất",
-     52
+     54
     ],
     [
      "chế độ ăn/giảm cân",
-     29
+     33
     ],
     [
      "xét nghiệm/khám",
-     28
-    ],
-    [
-     "xương khớp",
-     24
+     29
     ],
     [
      "NAD+/NMN/NAC",
-     22
+     26
+    ],
+    [
+     "xương khớp",
+     25
     ],
     [
      "vitamin B",
-     22
+     23
     ]
    ],
    "chuDeTuanDau": [
@@ -14171,8 +14180,8 @@
    ],
    "hang": {
     "binhLuan": 35,
-    "cauHoi": 102,
-    "nguoi": 36,
+    "cauHoi": 101,
+    "nguoi": 37,
     "tuanDau": 9,
     "thichCaoNhat": 101,
     "phut": 12
@@ -14186,18 +14195,18 @@
    "phut": 374.5,
    "tuanPS": "2026-11-07",
    "dangDo": false,
-   "binhLuan": 3235,
+   "binhLuan": 3239,
    "cauHoi": 240,
    "nguoi": 2355,
    "nguoiHoi": 206,
-   "thich": 7950,
+   "thich": 7954,
    "traLoi": 366,
    "theoMoc": [
     543,
     2545,
     92,
     43,
-    12,
+    16,
     0
    ],
    "hoiTheoMoc": [
@@ -14210,7 +14219,7 @@
    ],
    "choSong": 543,
    "tuanDau": 2545,
-   "tyLeTuanDau": 0.787,
+   "tyLeTuanDau": 0.786,
    "tuanNhieuNhat": {
     "tuan": "2026-11-07",
     "binhLuan": 2545
@@ -14271,7 +14280,7 @@
    ],
    "hang": {
     "binhLuan": 45,
-    "cauHoi": 83,
+    "cauHoi": 84,
     "nguoi": 44,
     "tuanDau": 19,
     "thichCaoNhat": 47,
@@ -14286,10 +14295,10 @@
    "phut": 379.2,
    "tuanPS": "2026-11-14",
    "dangDo": false,
-   "binhLuan": 2822,
-   "cauHoi": 217,
-   "nguoi": 2043,
-   "nguoiHoi": 181,
+   "binhLuan": 2834,
+   "cauHoi": 219,
+   "nguoi": 2050,
+   "nguoiHoi": 183,
    "thich": 6027,
    "traLoi": 237,
    "theoMoc": [
@@ -14297,7 +14306,7 @@
     2300,
     59,
     66,
-    4,
+    16,
     0
    ],
    "hoiTheoMoc": [
@@ -14305,12 +14314,12 @@
     175,
     7,
     4,
-    1,
+    3,
     0
    ],
    "choSong": 393,
    "tuanDau": 2300,
-   "tyLeTuanDau": 0.815,
+   "tyLeTuanDau": 0.812,
    "tuanNhieuNhat": {
     "tuan": "2026-11-14",
     "binhLuan": 2300
@@ -14341,7 +14350,7 @@
    "chuDe": [
     [
      "7 vi chất",
-     80
+     81
     ],
     [
      "xét nghiệm/khám",
@@ -14349,15 +14358,15 @@
     ],
     [
      "NAD+/NMN/NAC",
-     34
+     35
+    ],
+    [
+     "chế độ ăn/giảm cân",
+     31
     ],
     [
      "magie",
      31
-    ],
-    [
-     "chế độ ăn/giảm cân",
-     30
     ],
     [
      "canxi",
@@ -14383,9 +14392,9 @@
     ]
    ],
    "hang": {
-    "binhLuan": 60,
+    "binhLuan": 59,
     "cauHoi": 94,
-    "nguoi": 63,
+    "nguoi": 62,
     "tuanDau": 34,
     "thichCaoNhat": 78,
     "phut": 3
@@ -14399,17 +14408,17 @@
    "phut": 440.2,
    "tuanPS": "2026-11-21",
    "dangDo": false,
-   "binhLuan": 4538,
-   "cauHoi": 425,
-   "nguoi": 3239,
-   "nguoiHoi": 349,
-   "thich": 9882,
+   "binhLuan": 4600,
+   "cauHoi": 431,
+   "nguoi": 3273,
+   "nguoiHoi": 355,
+   "thich": 9885,
    "traLoi": 363,
    "theoMoc": [
     447,
     3671,
     271,
-    149,
+    211,
     0,
     0
    ],
@@ -14417,13 +14426,13 @@
     39,
     325,
     44,
-    17,
+    23,
     0,
     0
    ],
    "choSong": 447,
    "tuanDau": 3671,
-   "tyLeTuanDau": 0.809,
+   "tyLeTuanDau": 0.798,
    "tuanNhieuNhat": {
     "tuan": "2026-11-21",
     "binhLuan": 3671
@@ -14458,15 +14467,15 @@
    "chuDe": [
     [
      "7 vi chất",
-     196
+     198
     ],
     [
      "magie",
-     100
+     101
     ],
     [
      "xét nghiệm/khám",
-     71
+     72
     ],
     [
      "canxi",
@@ -14474,7 +14483,7 @@
     ],
     [
      "chế độ ăn/giảm cân",
-     62
+     63
     ],
     [
      "xương khớp",
@@ -14501,8 +14510,8 @@
    ],
    "hang": {
     "binhLuan": 10,
-    "cauHoi": 32,
-    "nguoi": 11,
+    "cauHoi": 30,
+    "nguoi": 10,
     "tuanDau": 1,
     "thichCaoNhat": 63,
     "phut": 1
@@ -14519,17 +14528,17 @@
    "phut": 350.3,
    "tuanPS": "2026-11-28",
    "dangDo": false,
-   "binhLuan": 2897,
-   "cauHoi": 213,
-   "nguoi": 2133,
-   "nguoiHoi": 162,
-   "thich": 4925,
+   "binhLuan": 2910,
+   "cauHoi": 214,
+   "nguoi": 2144,
+   "nguoiHoi": 163,
+   "thich": 4927,
    "traLoi": 187,
    "theoMoc": [
     388,
     2413,
     79,
-    17,
+    30,
     0,
     0
    ],
@@ -14537,13 +14546,13 @@
     22,
     186,
     5,
-    0,
+    1,
     0,
     0
    ],
    "choSong": 388,
    "tuanDau": 2413,
-   "tyLeTuanDau": 0.833,
+   "tyLeTuanDau": 0.829,
    "tuanNhieuNhat": {
     "tuan": "2026-11-28",
     "binhLuan": 2413
@@ -14589,11 +14598,11 @@
      41
     ],
     [
-     "magie",
-     36
+     "chất xơ/tiêu hoá",
+     37
     ],
     [
-     "chất xơ/tiêu hoá",
+     "magie",
      36
     ],
     [
@@ -14620,8 +14629,8 @@
     ]
    ],
    "hang": {
-    "binhLuan": 56,
-    "cauHoi": 96,
+    "binhLuan": 55,
+    "cauHoi": 97,
     "nguoi": 51,
     "tuanDau": 28,
     "thichCaoNhat": 89,
@@ -14636,16 +14645,16 @@
    "phut": 430.5,
    "tuanPS": "2026-12-05",
    "dangDo": false,
-   "binhLuan": 3876,
-   "cauHoi": 329,
-   "nguoi": 2610,
-   "nguoiHoi": 256,
-   "thich": 5569,
-   "traLoi": 298,
+   "binhLuan": 3953,
+   "cauHoi": 336,
+   "nguoi": 2664,
+   "nguoiHoi": 262,
+   "thich": 5571,
+   "traLoi": 299,
    "theoMoc": [
     385,
     3411,
-    80,
+    157,
     0,
     0,
     0
@@ -14653,14 +14662,14 @@
    "hoiTheoMoc": [
     20,
     304,
-    5,
+    12,
     0,
     0,
     0
    ],
    "choSong": 385,
    "tuanDau": 3411,
-   "tyLeTuanDau": 0.88,
+   "tyLeTuanDau": 0.863,
    "tuanNhieuNhat": {
     "tuan": "2026-12-05",
     "binhLuan": 3411
@@ -14695,7 +14704,7 @@
    "chuDe": [
     [
      "7 vi chất",
-     89
+     90
     ],
     [
      "chế độ ăn/giảm cân",
@@ -14707,14 +14716,14 @@
     ],
     [
      "magie",
-     37
-    ],
-    [
-     "xương khớp",
-     34
+     38
     ],
     [
      "thận/tiết niệu",
+     36
+    ],
+    [
+     "xương khớp",
      34
     ]
    ],
@@ -14737,9 +14746,9 @@
     ]
    ],
    "hang": {
-    "binhLuan": 22,
-    "cauHoi": 43,
-    "nguoi": 28,
+    "binhLuan": 19,
+    "cauHoi": 41,
+    "nguoi": 25,
     "tuanDau": 3,
     "thichCaoNhat": 82,
     "phut": 2
@@ -14753,15 +14762,15 @@
    "phut": 359.0,
    "tuanPS": "2026-12-12",
    "dangDo": true,
-   "binhLuan": 2174,
-   "cauHoi": 126,
-   "nguoi": 1668,
-   "nguoiHoi": 118,
-   "thich": 3875,
-   "traLoi": 92,
+   "binhLuan": 2660,
+   "cauHoi": 232,
+   "nguoi": 1986,
+   "nguoiHoi": 183,
+   "thich": 4375,
+   "traLoi": 139,
    "theoMoc": [
     404,
-    1770,
+    2256,
     0,
     0,
     0,
@@ -14769,18 +14778,18 @@
    ],
    "hoiTheoMoc": [
     35,
-    91,
+    197,
     0,
     0,
     0,
     0
    ],
    "choSong": 404,
-   "tuanDau": 1770,
-   "tyLeTuanDau": 0.814,
+   "tuanDau": 2256,
+   "tyLeTuanDau": 0.848,
    "tuanNhieuNhat": {
     "tuan": "2026-12-12",
-    "binhLuan": 1770
+    "binhLuan": 2256
    },
    "ngayNhieuNhat": {
     "ngay": "2026-12-12",
@@ -14812,52 +14821,52 @@
    "chuDe": [
     [
      "7 vi chất",
-     44
+     86
     ],
     [
      "xét nghiệm/khám",
-     19
+     42
+    ],
+    [
+     "chế độ ăn/giảm cân",
+     42
     ],
     [
      "magie",
-     16
+     30
     ],
     [
-     "vitamin B",
-     13
+     "thần kinh/não",
+     30
     ],
     [
-     "xương khớp",
-     12
-    ],
-    [
-     "giấc ngủ",
-     11
+     "thận/tiết niệu",
+     28
     ]
    ],
    "chuDeTuanDau": [
     [
      "7 vi chất",
-     28
+     70
+    ],
+    [
+     "chế độ ăn/giảm cân",
+     38
     ],
     [
      "xét nghiệm/khám",
-     12
+     35
     ],
     [
      "magie",
-     11
-    ],
-    [
-     "vitamin B",
-     9
+     25
     ]
    ],
    "hang": {
-    "binhLuan": 91,
-    "cauHoi": 121,
-    "nguoi": 90,
-    "tuanDau": 61,
+    "binhLuan": 68,
+    "cauHoi": 89,
+    "nguoi": 67,
+    "tuanDau": 36,
     "thichCaoNhat": 122,
     "phut": 5
    },

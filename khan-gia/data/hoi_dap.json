@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-14",
+ "capNhat": "2026-12-18",
  "ghiChu": "Câu hỏi gom từ bình luận YouTube (đã viết lại thành câu chung, ẩn danh). Trả lời tóm từ đoạn bác sĩ nói, kèm link đúng phút; không phải lời khuyên y tế cá nhân.",
  "faq": [
   {
@@ -17,6 +17,50 @@
    ],
    "nhom": "Khám và liên hệ",
    "traLoi": "Bác sĩ Phúc khẳng định kênh không khám chữa bệnh từ xa, vì phải thăm khám trực tiếp mới biết đúng tổn thương.",
+   "nguon": [
+    {
+     "ma": "0053-CD02",
+     "tieuDe": "Trăm nghe không bằng một thấy: vì sao không khám chữa bệnh từ xa",
+     "moc": "1:22:39 – 1:25:24",
+     "link": "https://www.youtube.com/watch?v=2scrCIXK64s&t=4959s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Bác sĩ có phòng khám tư không, làm sao để được khám?",
+   "soNguoiHoi": 2,
+   "soSo": [
+    "0018",
+    "0070"
+   ],
+   "thich": 7,
+   "chuDe": [
+    "khám bệnh"
+   ],
+   "nhom": "Khám và liên hệ",
+   "traLoi": "Bác sĩ khẳng định không khám chữa bệnh từ xa vì phải trực tiếp thăm khám mới biết đúng tổn thương; chương trình không quảng cáo, không bán thuốc, không nhận quà.",
+   "nguon": [
+    {
+     "ma": "0053-CD02",
+     "tieuDe": "Trăm nghe không bằng một thấy: vì sao không khám chữa bệnh từ xa",
+     "moc": "1:22:39 – 1:25:24",
+     "link": "https://www.youtube.com/watch?v=2scrCIXK64s&t=4959s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Có đặt lịch khám trực tiếp với bác sĩ Phúc được không?",
+   "soNguoiHoi": 2,
+   "soSo": [
+    "0128",
+    "0143"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "khám bệnh"
+   ],
+   "nhom": "Khám và liên hệ",
+   "traLoi": "Bác sĩ Phúc nói không khám chữa bệnh từ xa, vì phải thăm khám trực tiếp mới biết đúng tổn thương.",
    "nguon": [
     {
      "ma": "0053-CD02",
@@ -2425,27 +2469,6 @@
    ]
   },
   {
-   "cauHoi": "Bác sĩ có phòng khám tư không, làm sao để được khám?",
-   "soNguoiHoi": 1,
-   "soSo": [
-    "0018"
-   ],
-   "thich": 7,
-   "chuDe": [
-    "khám bệnh"
-   ],
-   "nhom": "Khám và liên hệ",
-   "traLoi": "Bác sĩ khẳng định không khám chữa bệnh từ xa vì phải trực tiếp thăm khám mới biết đúng tổn thương; chương trình không quảng cáo, không bán thuốc, không nhận quà.",
-   "nguon": [
-    {
-     "ma": "0053-CD02",
-     "tieuDe": "Trăm nghe không bằng một thấy: vì sao không khám chữa bệnh từ xa",
-     "moc": "1:22:39 – 1:25:24",
-     "link": "https://www.youtube.com/watch?v=2scrCIXK64s&t=4959s"
-    }
-   ]
-  },
-  {
    "cauHoi": "Người bị sỏi thận ăn được trứng không?",
    "soNguoiHoi": 1,
    "soSo": [
@@ -2904,6 +2927,33 @@
      "tieuDe": "Bộ 18 vi chất trong 7 nhóm",
      "moc": "1:41:38 – 1:46:45",
      "link": "https://www.youtube.com/watch?v=hkP4Heyobuc&t=6098s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Gửi hồ sơ sức khỏe để đưa lên chương trình bằng cách nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 6,
+   "chuDe": [
+    "hồ sơ sức khỏe"
+   ],
+   "nhom": "Khám và liên hệ",
+   "traLoi": "Bác sĩ hướng dẫn chuẩn bị hồ sơ sức khoẻ đầy đủ để gửi chương trình, gồm thông tin cá nhân, chỉ số cơ thể, xét nghiệm cơ bản và vi chất, chẩn đoán hình ảnh và diễn biến sức khoẻ.",
+   "nguon": [
+    {
+     "ma": "0128-XN02",
+     "tieuDe": "GỬI HỒ SƠ SỨC KHOẺ THẾ NÀO CHO ĐỦ?",
+     "moc": "3:07:00 – 3:11:30",
+     "link": "https://www.youtube.com/watch?v=FWayrdg-jdk&t=11220s"
+    },
+    {
+     "ma": "0124-XN02",
+     "tieuDe": "Gửi gì cho chuyên mục \"Sức khoẻ của bạn\"",
+     "moc": "1:58:16–2:22:07",
+     "link": "https://www.youtube.com/watch?v=v_xHmAzrym4&t=7096s"
     }
    ]
   },
@@ -3616,6 +3666,34 @@
    ]
   },
   {
+   "cauHoi": "Người không béo, gan không nhiễm mỡ mà mỡ máu vẫn cao là vì sao?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 3,
+   "chuDe": [
+    "mỡ máu",
+    "gan nhiễm mỡ"
+   ],
+   "nhom": "Mỡ máu",
+   "traLoi": "Bác sĩ cho rằng căng thẳng và cortisol là thủ phạm hàng đầu làm rối loạn mỡ máu dù ăn chay, kiêng mỡ. Ông cũng giải thích cơ thể tự tổng hợp phần lớn cholesterol, khoảng 80%.",
+   "nguon": [
+    {
+     "ma": "0141-NT01",
+     "tieuDe": "Căng thẳng, cortisol và mỡ trung tâm: vì sao ăn chay, kiêng mỡ mà mỡ máu vẫn cao",
+     "moc": "5:05:24–5:07:46",
+     "link": "https://www.youtube.com/watch?v=vHRAykrRjhk&t=18324s"
+    },
+    {
+     "ma": "0031-MA01",
+     "tieuDe": "Ăn chay mà mỡ máu vẫn cao",
+     "moc": "47:15 – 49:26",
+     "link": "https://www.youtube.com/watch?v=_yXSHvmkFHU&t=2835s"
+    }
+   ]
+  },
+  {
    "cauHoi": "Có thể gặp bác sĩ trực tiếp để khám bệnh không?",
    "soNguoiHoi": 1,
    "soSo": [
@@ -4064,6 +4142,73 @@
    ]
   },
   {
+   "cauHoi": "Trước khi bổ sung canxi, magie có cần đi xét nghiệm không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0143"
+   ],
+   "thich": 2,
+   "chuDe": [
+    "canxi",
+    "magie",
+    "xét nghiệm"
+   ],
+   "nhom": "Xét nghiệm",
+   "traLoi": "Bác sĩ nói xét nghiệm canxi, magie máu không dùng để đánh giá khẩu phần; việc thiếu canxi nên dựa vào chế độ ăn và triệu chứng.",
+   "nguon": [
+    {
+     "ma": "0068-HD01",
+     "tieuDe": "Xét nghiệm nào để biết thiếu canxi?",
+     "moc": "06:00 – 20:40",
+     "link": "https://www.youtube.com/watch?v=Y-j4gNUqj_s&t=360s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Không tìm được pyridoxamine thì mua vitamin B6 loại nào thay thế?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 2,
+   "chuDe": [
+    "vitamin b6",
+    "thải độc"
+   ],
+   "nhom": "Vitamin nhóm B",
+   "traLoi": "Bác sĩ Phúc giải thích vì sao khó mua pyridoxamine và khuyên dùng dạng P5P.",
+   "nguon": [
+    {
+     "ma": "0134-HD01",
+     "tieuDe": "Vì sao khó mua pyridoxamine – dạng nào của vitamin B6",
+     "moc": "1:51:03 – 2:36:05",
+     "link": "https://www.youtube.com/watch?v=IG-tQtIk_HY&t=6663s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Uống magie glycinate buổi tối sao lại khó ngủ?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 2,
+   "chuDe": [
+    "magie",
+    "mất ngủ"
+   ],
+   "nhom": "Giấc ngủ",
+   "traLoi": "Bác sĩ Phúc giải thích các nguyên nhân khác của mất ngủ, dù khán giả đã uống canxi, magie.",
+   "nguon": [
+    {
+     "ma": "0059-HD03",
+     "tieuDe": "Đã uống canxi magie, vì sao vẫn mất ngủ?",
+     "moc": "2:07:05 – 2:30:28",
+     "link": "https://www.youtube.com/watch?v=svkk5YiVcKY&t=7625s"
+    }
+   ]
+  },
+  {
    "cauHoi": "Ngón tay cò súng nên dùng sản phẩm nào?",
    "soNguoiHoi": 1,
    "soSo": [
@@ -4135,6 +4280,305 @@
    ]
   },
   {
+   "cauHoi": "Hàm lượng omega-3 trên nhãn tính theo EPA-DHA hay tổng dầu?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0143"
+   ],
+   "thich": 1,
+   "chuDe": [
+    "omega 3"
+   ],
+   "nhom": "Omega-3",
+   "traLoi": "Bác sĩ vẽ trục lồng nhau: DHA nằm trong EPA, EPA trong tổng omega-3, tổng omega-3 trong tổng dầu cá, rồi tới tổng chất béo. Một nhãn omega-3 cần ghi đủ năm chỉ số này để đọc đúng.",
+   "nguon": [
+    {
+     "ma": "0142-MH02",
+     "tieuDe": "Trục năm tầng của một viên Omega 3",
+     "moc": "2:08:41 – 2:11:56",
+     "link": "https://www.youtube.com/watch?v=CiFISNQaaBI&t=7721s"
+    },
+    {
+     "ma": "0142-TD03",
+     "tieuDe": "Đọc đúng nhãn Omega 3: bạn nhỏ ghi nhầm số liệu",
+     "moc": "2:11:56 – 2:14:33",
+     "link": "https://www.youtube.com/watch?v=CiFISNQaaBI&t=7916s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Trẻ em dùng vitamin D, vi chất: liều có giống người lớn không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 1,
+   "chuDe": [
+    "vitamin d",
+    "vi chất trẻ em"
+   ],
+   "nhom": "Trẻ em – vi chất",
+   "traLoi": "Bác sĩ nói trẻ không phải người lớn thu nhỏ; dùng chung được nếu sản phẩm đơn chất và quản lý được tổng liều, tránh sản phẩm phức hợp gây cộng dồn.",
+   "nguon": [
+    {
+     "ma": "0139-HD05",
+     "tieuDe": "TRẺ EM CÓ DÙNG CHUNG VI CHẤT VỚI NGƯỜI LỚN ĐƯỢC KHÔNG?",
+     "moc": "2:54:59 – 2:59:55",
+     "link": "https://www.youtube.com/watch?v=JBULob_tc4w&t=10499s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Cách gửi hồ sơ sức khỏe cho chương trình",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 1,
+   "chuDe": [
+    "vi chất",
+    "nhiều bệnh mạn tính"
+   ],
+   "nhom": "Khám và liên hệ",
+   "traLoi": "Bác sĩ hướng dẫn danh mục cần gửi gồm thông tin cá nhân, chỉ số cơ thể, xét nghiệm, chẩn đoán hình ảnh và diễn biến sức khỏe; và cách chuẩn bị hồ sơ đầy đủ để gửi chuyên mục.",
+   "nguon": [
+    {
+     "ma": "0128-XN02",
+     "tieuDe": "GỬI HỒ SƠ SỨC KHOẺ THẾ NÀO CHO ĐỦ?",
+     "moc": "3:07:00 – 3:11:30",
+     "link": "https://www.youtube.com/watch?v=FWayrdg-jdk&t=11220s"
+    },
+    {
+     "ma": "0126-YT01",
+     "tieuDe": "Gửi hồ sơ \"Sức khoẻ của bạn\" thế nào cho đủ?",
+     "moc": "3:02:29–3:07:32",
+     "link": "https://www.youtube.com/watch?v=nfNvuW2lQkI&t=10949s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Mua vitamin B đơn chất ở đâu để tránh hàng giả?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 1,
+   "chuDe": [
+    "vitamin b"
+   ],
+   "nhom": "Mua và chọn sản phẩm",
+   "traLoi": "Bác sĩ đưa lời khuyên về chọn nơi mua và bảo quản vitamin, vì vitamin rất dễ biến tính.",
+   "nguon": [
+    {
+     "ma": "0090-TD01",
+     "tieuDe": "Mua vitamin ở đâu? Vitamin rất dễ biến tính",
+     "moc": "1:06:18 – 1:07:18",
+     "link": "https://www.youtube.com/watch?v=iIbIbD0jrEg&t=3978s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Xét nghiệm bình thường có cần bổ sung vi chất không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 1,
+   "chuDe": [
+    "vitamin d",
+    "canxi",
+    "xét nghiệm"
+   ],
+   "nhom": "Xét nghiệm vi chất",
+   "traLoi": "Bác sĩ giải thích kết quả xét nghiệm canxi, kẽm máu bình thường chưa chắc đã đủ để kết luận.",
+   "nguon": [
+    {
+     "ma": "0098-HD01",
+     "tieuDe": "Xét nghiệm kẽm, canxi máu bình thường – có phải là đủ?",
+     "moc": "58:09; 1:40:56 – 1:47:53",
+     "link": "https://www.youtube.com/watch?v=Td3ze_X38Nk&t=6056s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Đồng phân trong vi chất là gì, có ảnh hưởng gì?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 1,
+   "chuDe": [
+    "đồng phân quay trái quay phải",
+    "vi chất"
+   ],
+   "nhom": "Khác",
+   "traLoi": "Bác sĩ giải thích đồng phân D/L của vitamin B5, chỉ dạng D vừa khớp với enzyme; và biotin có tám đồng phân, chỉ D-biotin hoạt động nên nên chọn sản phẩm ghi D-biotin.",
+   "nguon": [
+    {
+     "ma": "0115-LH02",
+     "tieuDe": "ĐỒNG PHÂN QUAY PHẢI – QUAY TRÁI VÀ CHIẾC CHÌA KHOÁ ENZYME",
+     "moc": "1:57:45 – 2:08:56",
+     "link": "https://www.youtube.com/watch?v=1Ft9vsq3QG4&t=7065s"
+    },
+    {
+     "ma": "0128-VC02",
+     "tieuDe": "TÁM ĐỒNG PHÂN BIOTIN VÀ CHUYỆN ĐỌC NHÃN \"D-BIOTIN\"",
+     "moc": "3:55:14 – 3:59:01",
+     "link": "https://www.youtube.com/watch?v=FWayrdg-jdk&t=14114s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Bị sỏi thận nên uống vi chất nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 1,
+   "chuDe": [
+    "sỏi thận"
+   ],
+   "nhom": "Canxi – magie",
+   "traLoi": "Bác sĩ nêu đặc điểm của canxi citrat và lý do dạng này phù hợp với người bị sỏi thận.",
+   "nguon": [
+    {
+     "ma": "0088-VC02",
+     "tieuDe": "Canxi citrat – ưu tiên cho người sỏi thận",
+     "moc": "2:49:16 – 2:51:59",
+     "link": "https://www.youtube.com/watch?v=4dW_jEnXyaI&t=10156s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Omega-3 liều bao nhiêu thì không làm mỡ máu cao?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 1,
+   "chuDe": [
+    "omega 3",
+    "mỡ máu",
+    "thoái hóa khớp"
+   ],
+   "nhom": "Omega-3 – mỡ máu",
+   "traLoi": "Bác sĩ đề xuất 'dò liều' các loại chất béo, trong đó có omega-3, bằng xét nghiệm mỡ máu mỗi 3 tháng.",
+   "nguon": [
+    {
+     "ma": "0127-MA03",
+     "tieuDe": "CHẤT BÉO VÀ PHƯƠNG PHÁP \"DÒ LIỀU\" BẰNG XÉT NGHIỆM MỠ MÁU",
+     "moc": "3:07:41 – 3:10:30",
+     "link": "https://www.youtube.com/watch?v=cI74O0zS5QI&t=11261s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Trào ngược buổi tối, nhiều đàm nên nghe bài nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 1,
+   "chuDe": [
+    "trào ngược dạ dày",
+    "đàm"
+   ],
+   "nhom": "Dạ dày – tiêu hoá",
+   "traLoi": "Bác sĩ phân tích các triệu chứng trào ngược theo vị trí dịch vị trào lên; và trả lời khán giả về viêm họng, trào ngược, hôi miệng.",
+   "nguon": [
+    {
+     "ma": "0089-BT04",
+     "tieuDe": "Trào đến đâu bệnh đến đó: triệu chứng của trào ngược",
+     "moc": "2:07:25–2:22:47",
+     "link": "https://www.youtube.com/watch?v=LPvAfKf3ZLE&t=7645s"
+    },
+    {
+     "ma": "0130-HD02",
+     "tieuDe": "Viêm họng, trào ngược, hút xoang và corticoid",
+     "moc": "1:28:40–1:33:01",
+     "link": "https://www.youtube.com/watch?v=ZBdLvCEav4o&t=5320s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Xoa bóp bụng, lưng xoay theo chiều nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 1,
+   "chuDe": [
+    "xoa bóp",
+    "đau bụng"
+   ],
+   "nhom": "Dưỡng sinh – vận động",
+   "traLoi": "Bác sĩ hướng dẫn xoa bụng theo chiều kim đồng hồ trong bài dưỡng sinh buổi sáng; đoạn này không nói về xoa lưng.",
+   "nguon": [
+    {
+     "ma": "0023-DY04",
+     "tieuDe": "Dưỡng sinh buổi sáng: miệng và bụng",
+     "moc": "56:48 – 58:52",
+     "link": "https://www.youtube.com/watch?v=NSyC-NbYato&t=3408s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Có video nói về chọn vi chất theo đồng phân không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 1,
+   "chuDe": [
+    "đồng phân quay trái quay phải",
+    "vi chất"
+   ],
+   "nhom": "Vi chất – đồng phân",
+   "traLoi": "Bác sĩ nói biotin có tám đồng phân, chỉ D-biotin hoạt động nên nên chỉ mua sản phẩm ghi D-biotin; và giải thích đồng phân D/L của vitamin B5, chỉ dạng D khớp được enzyme.",
+   "nguon": [
+    {
+     "ma": "0128-VC02",
+     "tieuDe": "TÁM ĐỒNG PHÂN BIOTIN VÀ CHUYỆN ĐỌC NHÃN \"D-BIOTIN\"",
+     "moc": "3:55:14 – 3:59:01",
+     "link": "https://www.youtube.com/watch?v=FWayrdg-jdk&t=14114s"
+    },
+    {
+     "ma": "0115-LH02",
+     "tieuDe": "ĐỒNG PHÂN QUAY PHẢI – QUAY TRÁI VÀ CHIẾC CHÌA KHOÁ ENZYME",
+     "moc": "1:57:45 – 2:08:56",
+     "link": "https://www.youtube.com/watch?v=1Ft9vsq3QG4&t=7065s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Kẽm nên uống liều bao nhiêu mỗi ngày?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 1,
+   "chuDe": [
+    "kẽm",
+    "vi chất"
+   ],
+   "nhom": "Kẽm",
+   "traLoi": "Bác sĩ nêu nguyên tắc chọn và tính lượng kẽm, không thiếu cũng không thừa, cân bằng với đồng và sắt; và giải đáp cách bổ sung kẽm cho đủ mà không thừa.",
+   "nguon": [
+    {
+     "ma": "0141-VC06",
+     "tieuDe": "Kẽm – thiếu không được, thừa cũng không được",
+     "moc": "6:58:15–7:01:03",
+     "link": "https://www.youtube.com/watch?v=vHRAykrRjhk&t=25095s"
+    },
+    {
+     "ma": "0084-HD01",
+     "tieuDe": "Hỏi đáp: bổ sung kẽm như thế nào cho đủ mà không thừa?",
+     "moc": "2:38:50 – 2:55:04",
+     "link": "https://www.youtube.com/watch?v=3ei2dG0xlWc&t=9530s"
+    }
+   ]
+  },
+  {
    "cauHoi": "Mệt mỏi, xanh xao, đau nhức kéo dài thì làm gì?",
    "soNguoiHoi": 1,
    "soSo": [
@@ -4177,9 +4621,1232 @@
      "link": "https://www.youtube.com/watch?v=GtqM8ULBGD4&t=3262s"
     }
    ]
+  },
+  {
+   "cauHoi": "Nên uống canxi loại nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0002"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "canxi"
+   ],
+   "nhom": "Canxi – magie",
+   "traLoi": "Bác sĩ nêu nguyên tắc bổ sung canxi: thứ tự ưu tiên, khung giờ uống, hai loại canxi nên có, và lưu ý về dị ứng và canxi cacbonat.",
+   "nguon": [
+    {
+     "ma": "0141-VC04",
+     "tieuDe": "Canxi: thiếu thì “vay” từ xương, chia khung giờ, hai loại nên có – và chuyện canxi cacbonat",
+     "moc": "6:13:41–6:19:15; 6:22:50–6:25:17",
+     "link": "https://www.youtube.com/watch?v=vHRAykrRjhk&t=22421s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Viêm dạ dày, viêm đại tràng có nên uống nước chanh buổi sáng?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0006"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "viêm dạ dày",
+    "viêm đại tràng"
+   ],
+   "nhom": "Dạ dày – tiêu hoá",
+   "traLoi": "Bác sĩ cho biết axit citric trong chanh giúp chống sỏi thận, nhưng chanh có thể kích ứng dạ dày nên cần lắng nghe cơ thể.",
+   "nguon": [
+    {
+     "ma": "0006-MA03",
+     "tieuDe": "Nước chanh và người sỏi thận",
+     "moc": "35:30–36:31",
+     "link": "https://www.youtube.com/watch?v=Z6KdKyVze40&t=2130s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Đau vai gáy, tê tay uống canxi không đỡ thì làm sao?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0016"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "đau vai gáy",
+    "tê tay",
+    "canxi"
+   ],
+   "nhom": "Xương khớp",
+   "traLoi": "Bác sĩ giải thích tê tay chân phụ thuộc nhiều yếu tố như canxi, magie, vitamin D và nhóm B, và sản phẩm bảo quản kém có thể mất tác dụng. Với tê tay còn lại sau khi đã bổ sung vi chất cơ bản, bác sĩ gợi ý thử biotin.",
+   "nguon": [
+    {
+     "ma": "0142-HD01",
+     "tieuDe": "Vì sao đã bổ sung vi chất mà vẫn tê tay chân?",
+     "moc": "1:15:01 – 1:20:53",
+     "link": "https://www.youtube.com/watch?v=CiFISNQaaBI&t=4501s"
+    },
+    {
+     "ma": "0128-VC03",
+     "tieuDe": "KHI NÀO NÊN NGHĨ TỚI BỔ SUNG BIOTIN?",
+     "moc": "4:33:28 – 4:35:42",
+     "link": "https://www.youtube.com/watch?v=FWayrdg-jdk&t=16408s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Uống canxi mà đau khớp gối, tê tay chân không khỏi thì sao?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0016"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "đau khớp gối",
+    "tê bì",
+    "canxi"
+   ],
+   "nhom": "Xương khớp",
+   "traLoi": "Bác sĩ giải thích vì sao đã bổ sung vi chất mà vẫn tê tay chân: nguyên nhân phụ thuộc nhiều yếu tố như canxi, magie, vitamin D và nhóm B, và sản phẩm bảo quản kém có thể mất tác dụng.",
+   "nguon": [
+    {
+     "ma": "0142-HD01",
+     "tieuDe": "Vì sao đã bổ sung vi chất mà vẫn tê tay chân?",
+     "moc": "1:15:01 – 1:20:53",
+     "link": "https://www.youtube.com/watch?v=CiFISNQaaBI&t=4501s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Táo bón kinh niên nên làm gì?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0022"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "táo bón"
+   ],
+   "nhom": "Dạ dày – tiêu hoá",
+   "traLoi": "Bác sĩ trình bày lộ trình gỡ táo bón gồm ăn uống, trục giáp – ruột, vận động, sàn chậu và vi chất. Bác sĩ cũng khuyên uống đủ nước, đồng thời cảnh báo nguy cơ ngộ độc nước khi uống quá nhiều.",
+   "nguon": [
+    {
+     "ma": "0100-BT05",
+     "tieuDe": "Táo bón: hệ quả và lộ trình gỡ rối",
+     "moc": "3:22:55 – 3:28:53",
+     "link": "https://www.youtube.com/watch?v=nvWoxDJRrfQ&t=12175s"
+    },
+    {
+     "ma": "0006-BT04",
+     "tieuDe": "Táo bón và nước – cái kho hút ẩm",
+     "moc": "15:48–19:00",
+     "link": "https://www.youtube.com/watch?v=Z6KdKyVze40&t=948s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Người từng ung thư đại tràng ăn trứng vịt lộn được không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0039"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "ung thư đại tràng",
+    "dinh dưỡng"
+   ],
+   "nhom": "Ung thư",
+   "traLoi": "Bác sĩ trả lời người bệnh ung thư không nên sợ axit sialic trong trứng; trứng là nguồn bồi bổ quan trọng khi cơ thể suy kiệt.",
+   "nguon": [
+    {
+     "ma": "0039-HD02",
+     "tieuDe": "BỆNH NHÂN UNG THƯ CÓ NÊN ĂN TRỨNG?",
+     "moc": "1:06:32 – 1:09:05",
+     "link": "https://www.youtube.com/watch?v=Pzw9s2tit08&t=3992s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Có nhân tuyến giáp nhỏ cần kiêng ăn gì không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0039"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "nhân tuyến giáp"
+   ],
+   "nhom": "Tuyến giáp",
+   "traLoi": "Bác sĩ cho rằng không cần ăn tăng i-ốt hay kiêng khem; nên ăn uống bình thường, cân bằng, đủ vi chất, và tránh rượu, thuốc lá, chất kích thích.",
+   "nguon": [
+    {
+     "ma": "0014-MA01",
+     "tieuDe": "Có nhân, ung thư tuyến giáp: ăn uống, kiêng khem thế nào?",
+     "moc": "1:29:05–1:30:50",
+     "link": "https://www.youtube.com/watch?v=8HXSUShdMIA&t=5345s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Uống magie mà mất ngủ, đổi loại magie có được không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0043"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "magie",
+    "mất ngủ",
+    "đau khớp"
+   ],
+   "nhom": "Giấc ngủ",
+   "traLoi": "Bác sĩ giải thích các nguyên nhân khác của mất ngủ, khi đã bổ sung canxi – magie mà vẫn mất ngủ.",
+   "nguon": [
+    {
+     "ma": "0059-HD03",
+     "tieuDe": "Đã uống canxi magie, vì sao vẫn mất ngủ?",
+     "moc": "2:07:05 – 2:30:28",
+     "link": "https://www.youtube.com/watch?v=svkk5YiVcKY&t=7625s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Canxi, magie, kẽm dùng cùng nhau có được không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0045"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "canxi",
+    "magie",
+    "kẽm"
+   ],
+   "nhom": "Canxi – magie",
+   "traLoi": "Bác sĩ nói canxi, magie cần dùng mỗi ngày, còn kẽm (vi lượng) nghỉ vài hôm không sao. Dùng kẽm quá lâu, quá nhiều có thể làm giảm đồng.",
+   "nguon": [
+    {
+     "ma": "0115-HD01",
+     "tieuDe": "VÌ SAO CANXI, MAGIE CẦN HẰNG NGÀY CÒN KẼM NGHỈ VÀI HÔM KHÔNG SAO?",
+     "moc": "24:26 – 26:16",
+     "link": "https://www.youtube.com/watch?v=1Ft9vsq3QG4&t=1466s"
+    },
+    {
+     "ma": "0068-VC01",
+     "tieuDe": "Canxi – magie, cặp vợ chồng; kẽm và đồng",
+     "moc": "23:32 – 28:41",
+     "link": "https://www.youtube.com/watch?v=Y-j4gNUqj_s&t=1412s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Táo bón lâu ngày không đi ngoài được thì làm sao?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0045"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "táo bón"
+   ],
+   "nhom": "Dạ dày – tiêu hoá",
+   "traLoi": "Bác sĩ khuyên ăn thô thay vì ép nước trái cây, vì chất xơ đã bị loại bỏ từ thế kỷ 20. Bác sĩ cũng nhắc uống đủ nước nhưng cảnh báo uống quá nhiều có thể ngộ độc nước.",
+   "nguon": [
+    {
+     "ma": "0142-MA07",
+     "tieuDe": "Đi ngoài: đi nghỉ phép hay làm thêm giờ?",
+     "moc": "5:24:56 – 5:30:14",
+     "link": "https://www.youtube.com/watch?v=CiFISNQaaBI&t=19496s"
+    },
+    {
+     "ma": "0006-BT04",
+     "tieuDe": "Táo bón và nước – cái kho hút ẩm",
+     "moc": "15:48–19:00",
+     "link": "https://www.youtube.com/watch?v=Z6KdKyVze40&t=948s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Chưa rõ cần gì thì nên dùng loại thuốc nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0045"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "vi chất"
+   ],
+   "nhom": "Thuốc và dùng thuốc",
+   "traLoi": "Bác sĩ cảnh báo việc tự mua thuốc và uống nhiều loại thuốc tây, thuốc nam, thuốc bắc khiến gan quá tải.",
+   "nguon": [
+    {
+     "ma": "0118-TD02",
+     "tieuDe": "LẠM DỤNG THUỐC: \"MỖI NGƯỜI MỘT BỊCH THUỐC\"",
+     "moc": "2:26:45 – 2:29:47",
+     "link": "https://www.youtube.com/watch?v=An4HFu4EwFQ&t=8805s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Canxi và magie uống cùng nhau được không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0045"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "canxi",
+    "magie"
+   ],
+   "nhom": "Canxi – magie",
+   "traLoi": "Bác sĩ nhấn mạnh canxi và magie là cặp đi cùng: canxi co cơ, magie giãn cơ, và magie giúp dọn chỗ để canxi không lắng đọng sai nơi.",
+   "nguon": [
+    {
+     "ma": "0068-VC01",
+     "tieuDe": "Canxi – magie, cặp vợ chồng; kẽm và đồng",
+     "moc": "23:32 – 28:41",
+     "link": "https://www.youtube.com/watch?v=Y-j4gNUqj_s&t=1412s"
+    },
+    {
+     "ma": "0079-VC01",
+     "tieuDe": "Cặp vợ chồng canxi – magie: người khuân vác và chuyện \"vui đâu chầu đấy\"",
+     "moc": "1:36:29 – 1:47:49",
+     "link": "https://www.youtube.com/watch?v=BP4g6DPxMuE&t=5789s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Uống canxi có gây lắng cặn, sỏi không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0045"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "canxi",
+    "sỏi",
+    "trào ngược dạ dày"
+   ],
+   "nhom": "Canxi – magie",
+   "traLoi": "Bác sĩ cho rằng thiếu vi chất (canxi, magie, D3, kẽm) mới là nguyên nhân gây xơ vữa và sỏi, đồng thời nêu nhóm thuốc và vitamin như vitamin D, vitamin C, corticoid có thể gây sỏi.",
+   "nguon": [
+    {
+     "ma": "0127-HD05",
+     "tieuDe": "BỔ SUNG CANXI CÓ GÂY XƠ VỮA VÀ SỎI?",
+     "moc": "1:13:24 – 1:17:30",
+     "link": "https://www.youtube.com/watch?v=cI74O0zS5QI&t=4404s"
+    },
+    {
+     "ma": "0035-VC03",
+     "tieuDe": "THUỐC VÀ VITAMIN CÓ THỂ GÂY SỎI",
+     "moc": "58:21 – 1:00:52",
+     "link": "https://www.youtube.com/watch?v=jjIqQVf7QFk&t=3501s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Omega-3 hàm lượng bao nhiêu là đủ?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0070"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "omega 3"
+   ],
+   "nhom": "Omega-3",
+   "traLoi": "Bác sĩ nhắc khi hỏi về omega-3 cần nêu rõ mỗi loại có bao nhiêu mg EPA + DHA, kèm ảnh nhãn.",
+   "nguon": [
+    {
+     "ma": "0142-HD02",
+     "tieuDe": "Hỏi về Omega 3 thế nào cho đúng? Câu hỏi của bác Việt kiều Canada",
+     "moc": "2:02:57 – 2:07:24",
+     "link": "https://www.youtube.com/watch?v=CiFISNQaaBI&t=7377s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Tỉ lệ AST/ALT bao nhiêu là bình thường?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0073"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "men gan",
+    "AST ALT"
+   ],
+   "nhom": "Xét nghiệm",
+   "traLoi": "Bác sĩ Phúc trình bày về tỉ số AST/ALT và đối chiếu y văn về ngưỡng cùng thuật ngữ liên quan.",
+   "nguon": [
+    {
+     "ma": "0073-XN03",
+     "tieuDe": "Tỉ số AST/ALT và cách gọi \"hội chứng\" trong hội chẩn",
+     "moc": "2:09:59 – 2:14:25",
+     "link": "https://www.youtube.com/watch?v=ven_MpkBPZQ&t=7799s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Ngón tay co cứng ở tuổi 60 là thiếu chất gì?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0079"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "ngón tay co cứng",
+    "thiếu vi chất"
+   ],
+   "nhom": "7 vi chất",
+   "traLoi": "Bác sĩ cho rằng ngón tay cò súng chủ yếu do thiếu vi chất và nên bổ sung sớm để giữ sức lao động. Bác sĩ cũng lý giải chuột rút qua câu chuyện người phụ nữ bị co cứng ngón tay, bàn về thiếu canxi hay thiếu magie.",
+   "nguon": [
+    {
+     "ma": "0128-BT01",
+     "tieuDe": "NGÓN TAY CÒ SÚNG VÀ SỨC LAO ĐỘNG CỦA MƯỜI NGÓN TAY",
+     "moc": "1:23:41 – 1:26:40",
+     "link": "https://www.youtube.com/watch?v=FWayrdg-jdk&t=5021s"
+    },
+    {
+     "ma": "0043-BT02",
+     "tieuDe": "Chuột rút: thiếu canxi hay thiếu magie?",
+     "moc": "1:05:56 – 1:08:44",
+     "link": "https://www.youtube.com/watch?v=cTRZXSrOn80&t=3956s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Làm sao nhận biết canxi cacbonat trên vỏ hộp?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0088"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "canxi carbonat"
+   ],
+   "nhom": "Mua và chọn sản phẩm",
+   "traLoi": "Bác sĩ hướng dẫn nhận biết canxi vô cơ qua nhãn, ví dụ dòng ghi uống sau ăn, và nêu ba dòng canxi cacbonat trên thị trường.",
+   "nguon": [
+    {
+     "ma": "0045-TD02",
+     "tieuDe": "Canxi vô cơ: đọc nhãn \"uống sau ăn\"; canxi từ vỏ hàu",
+     "moc": "47:21–51:45",
+     "link": "https://www.youtube.com/watch?v=azM4n4GTgV8&t=2841s"
+    },
+    {
+     "ma": "0088-VC01",
+     "tieuDe": "Ba dòng canxi cacbonat: \"nặng\", vô định hình và nano",
+     "moc": "1:56:27 – 2:14:19",
+     "link": "https://www.youtube.com/watch?v=4dW_jEnXyaI&t=6987s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Bác sĩ Phúc có bán thuốc không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0089"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "vi chất"
+   ],
+   "nhom": "Khám và liên hệ",
+   "traLoi": "Bác sĩ khẳng định không quảng cáo, không bán thuốc và không nhận quà.",
+   "nguon": [
+    {
+     "ma": "0053-CD02",
+     "tieuDe": "Trăm nghe không bằng một thấy: vì sao không khám chữa bệnh từ xa",
+     "moc": "1:22:39 – 1:25:24",
+     "link": "https://www.youtube.com/watch?v=2scrCIXK64s&t=4959s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Trào ngược ợ chua, ợ nóng có phải dịch vị dạ dày không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0089"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "trào ngược dạ dày",
+    "ợ chua"
+   ],
+   "nhom": "Dạ dày – tiêu hoá",
+   "traLoi": "Bác sĩ cho biết các triệu chứng trào ngược khác nhau tùy vị trí dịch vị trào lên.",
+   "nguon": [
+    {
+     "ma": "0089-BT04",
+     "tieuDe": "Trào đến đâu bệnh đến đó: triệu chứng của trào ngược",
+     "moc": "2:07:25–2:22:47",
+     "link": "https://www.youtube.com/watch?v=LPvAfKf3ZLE&t=7645s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Muốn tăng vitamin D lên 50–70 mcg thì uống thế nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0090"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "vitamin D"
+   ],
+   "nhom": "Vitamin D",
+   "traLoi": "Bác sĩ nói liều cao theo tuần hay tháng không sai nhưng chưa tối ưu, nên dò liều và uống hằng ngày. Nguyên tắc là giữ nồng độ vitamin D ổn định.",
+   "nguon": [
+    {
+     "ma": "0135-HD02",
+     "tieuDe": "Vitamin D 50.000 IU: không sai nhưng chưa tối ưu",
+     "moc": "1:32:23 – 2:52:13",
+     "link": "https://www.youtube.com/watch?v=V-Qfwjo28Zg&t=5543s"
+    },
+    {
+     "ma": "0094-VC03",
+     "tieuDe": "Đừng để vitamin D \"lên voi xuống chó\"",
+     "moc": "3:12:46 – 3:14:24",
+     "link": "https://www.youtube.com/watch?v=OuMy63SomTs&t=11566s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "7 vi chất mà bác sĩ nói gồm những loại nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0093"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "vi chất"
+   ],
+   "nhom": "7 vi chất",
+   "traLoi": "Bác sĩ nhắc lại danh mục 18 vi chất được xếp trong 7 nhóm.",
+   "nguon": [
+    {
+     "ma": "0121-VC01",
+     "tieuDe": "Bộ 18 vi chất trong 7 nhóm",
+     "moc": "1:41:38 – 1:46:45",
+     "link": "https://www.youtube.com/watch?v=hkP4Heyobuc&t=6098s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Magie oxid và magie lactat khác nhau về lượng magie nguyên tố?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0093"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "magie",
+    "magie oxid",
+    "magie lactat"
+   ],
+   "nhom": "Canxi – magie",
+   "traLoi": "Bác sĩ hướng dẫn cách đọc nhãn magie và tính magie nguyên tố từ dạng hợp chất.",
+   "nguon": [
+    {
+     "ma": "0087-TD01",
+     "tieuDe": "Đọc nhãn magie: hợp chất, magie nguyên tố và bốn thông tin bắt buộc",
+     "moc": "2:02:36 – 2:16:30",
+     "link": "https://www.youtube.com/watch?v=x7JId6LrRlg&t=7356s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Uống cả methylcobalamin và adenosylcobalamin có tác dụng không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0110"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "viêm teo dạ dày",
+    "vitamin B12"
+   ],
+   "nhom": "Vitamin nhóm B",
+   "traLoi": "Bác sĩ khuyên người mất ngủ chuyển từ pyridoxine, cyanocobalamin sang P5P, methyl- và adenosylcobalamin.",
+   "nguon": [
+    {
+     "ma": "0114-HD03",
+     "tieuDe": "CHỌN DẠNG B6 VÀ B12 CHO NGƯỜI MẤT NGỦ",
+     "moc": "1:37:52 – 1:41:07",
+     "link": "https://www.youtube.com/watch?v=OGRBwN4Guhc&t=5872s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Ferritin 481,6 cao có phải là thừa sắt không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0110"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "ferritin",
+    "thừa sắt"
+   ],
+   "nhom": "Xét nghiệm",
+   "traLoi": "Bác sĩ hướng dẫn đọc ferritin cùng TSAT, transferrin và TIBC. Một hồ sơ nam giới khoảng 70 tuổi có ferritin cao nhưng TSAT bình thường được dùng làm bài học đọc ferritin.",
+   "nguon": [
+    {
+     "ma": "0132-XN02",
+     "tieuDe": "Ferritin và TSAT – đoàn xe chở sắt",
+     "moc": "3:40:00 – 3:52:00",
+     "link": "https://www.youtube.com/watch?v=lBKtncuS0yY&t=13200s"
+    },
+    {
+     "ma": "0132-HS01",
+     "tieuDe": "Nam giới khoảng 70 tuổi – ferritin cao, TSAT bình thường",
+     "moc": "2:53:44 – 3:02:25",
+     "link": "https://www.youtube.com/watch?v=lBKtncuS0yY&t=10424s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "7 vi chất gồm những loại nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0116"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "vi chất"
+   ],
+   "nhom": "7 vi chất",
+   "traLoi": "Bác sĩ nhắc lại danh mục 18 vi chất được xếp trong 7 nhóm.",
+   "nguon": [
+    {
+     "ma": "0121-VC01",
+     "tieuDe": "Bộ 18 vi chất trong 7 nhóm",
+     "moc": "1:41:38 – 1:46:45",
+     "link": "https://www.youtube.com/watch?v=hkP4Heyobuc&t=6098s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Dùng lò vi sóng thay nồi áp suất có được không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0116"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "dinh dưỡng",
+    "chế biến thực phẩm"
+   ],
+   "nhom": "Mua và chọn sản phẩm",
+   "traLoi": "Bác sĩ giải thích vi sóng làm nước trong thức ăn dao động sinh nhiệt nên chín không đều, và khuyên chỉ dùng lò để hâm. Nấu ở nhiệt độ cao hơn giúp khử lectin nhanh hơn.",
+   "nguon": [
+    {
+     "ma": "0066-LH04",
+     "tieuDe": "Nguyên lý lò vi sóng: vì sao thức ăn nóng không đều",
+     "moc": "56:54 – 59:36",
+     "link": "https://www.youtube.com/watch?v=Rh7AVJf66lc&t=3414s"
+    },
+    {
+     "ma": "0116-TO03",
+     "tieuDe": "Hàm phân huỷ C(t) = C₀·e^(–λt) và nồi áp suất",
+     "moc": "2:37:34–2:40:45",
+     "link": "https://www.youtube.com/watch?v=ZFfQw9Rp_Ps&t=9454s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Rối loạn lo âu, khó ngủ, thở gấp nên tập thở thế nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0121"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "rối loạn lo âu",
+    "mất ngủ",
+    "trào ngược dạ dày"
+   ],
+   "nhom": "Giấc ngủ",
+   "traLoi": "Bác sĩ chia sẻ mẹo thở ra qua kẽ răng để điều tiết hơi thở cho đều.",
+   "nguon": [
+    {
+     "ma": "0121-HD02",
+     "tieuDe": "Thở ra bằng mũi hay bằng miệng?",
+     "moc": "3:12:20 – 3:14:59",
+     "link": "https://www.youtube.com/watch?v=hkP4Heyobuc&t=11540s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Hãng nào sản xuất vi chất đúng chất lượng?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0122"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "vi chất"
+   ],
+   "nhom": "Mua và chọn sản phẩm",
+   "traLoi": "Bác sĩ Phúc chia nhà sản xuất thành ba nhóm (tinh hoa, thương mại, logistics) theo trang trại, phòng thí nghiệm và nhà máy. Ông cũng chỉ cách nhìn nhà máy, vỏ hộp và nghiên cứu để thẩm định nhà sản xuất.",
+   "nguon": [
+    {
+     "ma": "0122-VC02",
+     "tieuDe": "BA NHÓM NHÀ SẢN XUẤT: TINH HOA, THƯƠNG MẠI VÀ \"LOGISTICS\"",
+     "moc": "1:29:31 – 1:41:01",
+     "link": "https://www.youtube.com/watch?v=h02dE-4RZvo&t=5371s"
+    },
+    {
+     "ma": "0139-TD02",
+     "tieuDe": "MỘT DÒNG GHI NHÃN SAI DANH PHÁP – VÀ CÁCH THẨM ĐỊNH NHÀ SẢN XUẤT",
+     "moc": "2:38:27 – 2:42:14",
+     "link": "https://www.youtube.com/watch?v=JBULob_tc4w&t=9507s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Muốn khám với bác sĩ Phúc thì phải làm thế nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0127"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "khám bệnh",
+    "vi chất"
+   ],
+   "nhom": "Khám và liên hệ",
+   "traLoi": "Bác sĩ Phúc khẳng định không khám chữa bệnh từ xa, vì phải thăm khám trực tiếp mới biết đúng tổn thương.",
+   "nguon": [
+    {
+     "ma": "0053-CD02",
+     "tieuDe": "Trăm nghe không bằng một thấy: vì sao không khám chữa bệnh từ xa",
+     "moc": "1:22:39 – 1:25:24",
+     "link": "https://www.youtube.com/watch?v=2scrCIXK64s&t=4959s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Khó tiêu và táo bón nên dùng vi chất thế nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0134"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "táo bón",
+    "khó tiêu"
+   ],
+   "nhom": "Dạ dày – tiêu hoá",
+   "traLoi": "Bác sĩ giải thích magie chống táo bón qua ba cơ chế: co giãn nhịp nhàng, tăng nhu động ruột và kéo nước vào lòng ruột làm mềm phân.",
+   "nguon": [
+    {
+     "ma": "0008-BT03",
+     "tieuDe": "Magie và táo bón",
+     "moc": "39:03–41:47",
+     "link": "https://www.youtube.com/watch?v=tDGan-oGBHM&t=2343s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Đau dạ dày nhiều năm nên bổ sung vi chất nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0134"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "đau dạ dày"
+   ],
+   "nhom": "Dạ dày – tiêu hoá",
+   "traLoi": "Bác sĩ nói người đau dạ dày vẫn cần vitamin C, và một viên vitamin C nhỏ không làm thay đổi đáng kể độ chua của dạ dày.",
+   "nguon": [
+    {
+     "ma": "0036-HD02",
+     "tieuDe": "ĐAU DẠ DÀY CÓ UỐNG ĐƯỢC VITAMIN C?",
+     "moc": "26:05 – 39:40",
+     "link": "https://www.youtube.com/watch?v=5yh9pbISrm8&t=1565s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Đau xương khớp, thoái hóa, tê tay chân nên uống vi chất nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0136"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "thoái hóa đốt sống",
+    "đau xương khớp",
+    "tê tay chân"
+   ],
+   "nhom": "Xương khớp",
+   "traLoi": "Bác sĩ nói tê tay chân phụ thuộc nhiều yếu tố, đặc biệt nhóm vitamin B (B12 methyl, adenosyl), cùng canxi, magie và vitamin D; sản phẩm bảo quản kém có thể mất tác dụng.",
+   "nguon": [
+    {
+     "ma": "0142-HD01",
+     "tieuDe": "Vì sao đã bổ sung vi chất mà vẫn tê tay chân?",
+     "moc": "1:15:01 – 1:20:53",
+     "link": "https://www.youtube.com/watch?v=CiFISNQaaBI&t=4501s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Sụt cân do stress, teo cơ ở tuổi 54 làm sao tăng cơ?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0136"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "teo cơ",
+    "sụt cân",
+    "stress"
+   ],
+   "nhom": "Khác",
+   "traLoi": "Bác sĩ nêu bốn cơ chế của creatine giúp đảo ngược teo cơ: làm pin dự phòng, giữ nước, ức chế myostatin và bảo vệ ti thể.",
+   "nguon": [
+    {
+     "ma": "0136-BT01",
+     "tieuDe": "Đảo ngược teo cơ: bốn cơ chế của creatine",
+     "moc": "4:47:52 – 4:52:19",
+     "link": "https://www.youtube.com/watch?v=B_2DeIxww6s&t=17272s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "7 vi chất là gì?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0141"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "vi chất"
+   ],
+   "nhom": "7 vi chất",
+   "traLoi": "Bác sĩ nhắc lại bảy vi chất nền tảng và gắn trào ngược với thiếu vi chất. Danh mục 18 vi chất được xếp trong 7 nhóm.",
+   "nguon": [
+    {
+     "ma": "0089-VC01",
+     "tieuDe": "Canxi – magie – vitamin D với tế bào thành và cơ thắt; bảy vi chất",
+     "moc": "2:37:42–3:24:25",
+     "link": "https://www.youtube.com/watch?v=LPvAfKf3ZLE&t=9462s"
+    },
+    {
+     "ma": "0121-VC01",
+     "tieuDe": "Bộ 18 vi chất trong 7 nhóm",
+     "moc": "1:41:38 – 1:46:45",
+     "link": "https://www.youtube.com/watch?v=hkP4Heyobuc&t=6098s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Gửi hồ sơ sức khỏe cho bác sĩ nhận xét bằng cách nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0143"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "ung thư",
+    "hồ sơ sức khỏe"
+   ],
+   "nhom": "Khám và liên hệ",
+   "traLoi": "Bác sĩ hướng dẫn gửi đủ thông tin cá nhân, chỉ số cơ thể, xét nghiệm cơ bản và vi chất, chẩn đoán hình ảnh và diễn biến sức khoẻ. Tối thiểu cần có số đo, các xét nghiệm máu, nước tiểu, tuyến giáp, vi chất và tiền sử.",
+   "nguon": [
+    {
+     "ma": "0128-XN02",
+     "tieuDe": "GỬI HỒ SƠ SỨC KHOẺ THẾ NÀO CHO ĐỦ?",
+     "moc": "3:07:00 – 3:11:30",
+     "link": "https://www.youtube.com/watch?v=FWayrdg-jdk&t=11220s"
+    },
+    {
+     "ma": "0127-XN01",
+     "tieuDe": "GỬI HỒ SƠ SỨC KHOẺ: SỐ ĐO VÀ XÉT NGHIỆM TỐI THIỂU – BỘ SẮT \"KHO, Ô TÔ, GHẾ, HÀNH KHÁCH\"",
+     "moc": "2:26:20 – 2:32:20",
+     "link": "https://www.youtube.com/watch?v=cI74O0zS5QI&t=8780s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Muốn được bác sĩ khám trực tiếp thì gặp bằng cách nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0143"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "khám bệnh"
+   ],
+   "nhom": "Khám và liên hệ",
+   "traLoi": "Bác sĩ Phúc nói không khám chữa bệnh từ xa, vì phải thăm khám trực tiếp mới biết đúng tổn thương.",
+   "nguon": [
+    {
+     "ma": "0053-CD02",
+     "tieuDe": "Trăm nghe không bằng một thấy: vì sao không khám chữa bệnh từ xa",
+     "moc": "1:22:39 – 1:25:24",
+     "link": "https://www.youtube.com/watch?v=2scrCIXK64s&t=4959s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Nên uống loại creatine nào và liều thế nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0143"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "creatine"
+   ],
+   "nhom": "Khác",
+   "traLoi": "Bác sĩ ưu tiên creatine monohydrate, nói về liều duy trì và liều nạp nhanh, uống sau tập kèm tinh bột hoặc đạm và uống đủ nước.",
+   "nguon": [
+    {
+     "ma": "0136-VC01",
+     "tieuDe": "Chọn sản phẩm và cách bổ sung creatine",
+     "moc": "5:25:35 – 5:34:24",
+     "link": "https://www.youtube.com/watch?v=B_2DeIxww6s&t=19535s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Bác sĩ có bán thuốc trên Facebook không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0143"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "thực phẩm chức năng"
+   ],
+   "nhom": "Mua và chọn sản phẩm",
+   "traLoi": "Bác sĩ Phúc khẳng định không quảng cáo, không bán thuốc, không nhận quà và không khám chữa bệnh từ xa.",
+   "nguon": [
+    {
+     "ma": "0053-CD02",
+     "tieuDe": "Trăm nghe không bằng một thấy: vì sao không khám chữa bệnh từ xa",
+     "moc": "1:22:39 – 1:25:24",
+     "link": "https://www.youtube.com/watch?v=2scrCIXK64s&t=4959s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Người viêm dạ dày và rối loạn tiêu hoá nên uống vi chất nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0143"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "viêm dạ dày",
+    "rối loạn tiêu hóa",
+    "vi chất"
+   ],
+   "nhom": "Dạ dày – tiêu hoá",
+   "traLoi": "Bác sĩ giải thích người đau dạ dày vẫn cần vitamin C, và một viên vitamin C nhỏ không làm thay đổi đáng kể độ chua của dạ dày.",
+   "nguon": [
+    {
+     "ma": "0036-HD02",
+     "tieuDe": "ĐAU DẠ DÀY CÓ UỐNG ĐƯỢC VITAMIN C?",
+     "moc": "26:05 – 39:40",
+     "link": "https://www.youtube.com/watch?v=5yh9pbISrm8&t=1565s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Nên uống vi chất nào khi tê tay chân, đau vai gáy và chuột rút?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0143"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "tê tay chân",
+    "chuột rút",
+    "viêm xoang"
+   ],
+   "nhom": "Xương khớp",
+   "traLoi": "Bác sĩ nói tê tay chân phụ thuộc nhiều yếu tố, đặc biệt nhóm vitamin B, cùng canxi, magie và vitamin D. Với đau vai gáy, ông cho rằng gốc rễ là thiếu canxi do ăn uống.",
+   "nguon": [
+    {
+     "ma": "0142-HD01",
+     "tieuDe": "Vì sao đã bổ sung vi chất mà vẫn tê tay chân?",
+     "moc": "1:15:01 – 1:20:53",
+     "link": "https://www.youtube.com/watch?v=CiFISNQaaBI&t=4501s"
+    },
+    {
+     "ma": "0002-CD02",
+     "tieuDe": "Chuyện người hàng xóm đau vai",
+     "moc": "09:24–11:58",
+     "link": "https://www.youtube.com/watch?v=WOUKie_9i38&t=564s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Trà bán trên Facebook có phải sản phẩm của bác sĩ không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0143"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "thực phẩm chức năng"
+   ],
+   "nhom": "Mua và chọn sản phẩm",
+   "traLoi": "Bác sĩ Phúc nói kênh không bán sản phẩm và không nhận quảng cáo, nhắc lại điều này khi kể hành trình 100 số phát sóng.",
+   "nguon": [
+    {
+     "ma": "0100-CD01",
+     "tieuDe": "Hành trình 100 số phát sóng – cam kết 10 năm, không bán sản phẩm",
+     "moc": "04:33 – 11:06",
+     "link": "https://www.youtube.com/watch?v=nvWoxDJRrfQ&t=273s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Hashimoto khỏi hẳn nhờ vi chất, không phải uống suốt đời?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "hashimoto",
+    "viêm giáp",
+    "omega 3"
+   ],
+   "nhom": "Tuyến giáp",
+   "traLoi": "Bác sĩ nói có người phải uống vi chất suốt đời, có người không bao giờ phải uống; thời gian bổ sung tuỳ theo bữa ăn của từng người.",
+   "nguon": [
+    {
+     "ma": "0045-VC05",
+     "tieuDe": "Có người uống suốt đời, có người không bao giờ phải uống",
+     "moc": "1:43:08–1:44:13",
+     "link": "https://www.youtube.com/watch?v=azM4n4GTgV8&t=6188s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Vì sao uống magie mà vẫn khó ngủ?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "magie",
+    "mất ngủ"
+   ],
+   "nhom": "Giấc ngủ",
+   "traLoi": "Bác sĩ giải thích các nguyên nhân khác gây mất ngủ ở người đã uống canxi – magie.",
+   "nguon": [
+    {
+     "ma": "0059-HD03",
+     "tieuDe": "Đã uống canxi magie, vì sao vẫn mất ngủ?",
+     "moc": "2:07:05 – 2:30:28",
+     "link": "https://www.youtube.com/watch?v=svkk5YiVcKY&t=7625s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Làm sao chọn sản phẩm vi chất phù hợp giữa nhiều loại?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "vi chất"
+   ],
+   "nhom": "Mua và chọn sản phẩm",
+   "traLoi": "Bác sĩ chia sản phẩm vi chất thành năm thế hệ: vô cơ, hữu cơ – chelate, tự nhiên, liposome và 'vi chất ra lệnh'.",
+   "nguon": [
+    {
+     "ma": "0122-VC01",
+     "tieuDe": "NĂM 1934 VÀ NĂM THẾ HỆ VI CHẤT",
+     "moc": "1:11:43 – 1:29:31",
+     "link": "https://www.youtube.com/watch?v=h02dE-4RZvo&t=4303s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Bác sĩ bán thuốc thảo dược giúp ngủ ngon có đúng không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "mất ngủ",
+    "thuốc giả mạo"
+   ],
+   "nhom": "Mua và chọn sản phẩm",
+   "traLoi": "Bác sĩ khẳng định không quảng cáo, không bán thuốc và không nhận quà.",
+   "nguon": [
+    {
+     "ma": "0053-CD02",
+     "tieuDe": "Trăm nghe không bằng một thấy: vì sao không khám chữa bệnh từ xa",
+     "moc": "1:22:39 – 1:25:24",
+     "link": "https://www.youtube.com/watch?v=2scrCIXK64s&t=4959s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Chỉ số kẽm trong cơ thể bao nhiêu là đủ tốt?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "kẽm",
+    "xét nghiệm"
+   ],
+   "nhom": "Kẽm",
+   "traLoi": "Bác sĩ nói kẽm nằm chủ yếu ở mô, xét nghiệm kẽm trong máu chỉ để tham khảo; đoạn này chưa nêu con số cụ thể.",
+   "nguon": [
+    {
+     "ma": "0085-XN01",
+     "tieuDe": "Xét nghiệm kẽm chỉ để tham khảo",
+     "moc": "59:42–1:02:43",
+     "link": "https://www.youtube.com/watch?v=CzktPTUwsuU&t=3582s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Liều vi chất cho trẻ em là bao nhiêu?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "vi chất trẻ em",
+    "viêm phụ khoa",
+    "viêm vòi trứng"
+   ],
+   "nhom": "Trẻ em – vi chất",
+   "traLoi": "Bác sĩ nói trẻ không phải người lớn thu nhỏ; dùng chung sản phẩm được nếu là đơn chất và quản lý được tổng liều; đoạn này không nêu con số liều cụ thể.",
+   "nguon": [
+    {
+     "ma": "0139-HD05",
+     "tieuDe": "TRẺ EM CÓ DÙNG CHUNG VI CHẤT VỚI NGƯỜI LỚN ĐƯỢC KHÔNG?",
+     "moc": "2:54:59 – 2:59:55",
+     "link": "https://www.youtube.com/watch?v=JBULob_tc4w&t=10499s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Vì sao xét nghiệm B12 cao và có giảm được không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "vitamin b12",
+    "xét nghiệm"
+   ],
+   "nhom": "Xét nghiệm vi chất",
+   "traLoi": "Bác sĩ nêu bảy lý do làm B12 tăng cao trên kết quả xét nghiệm; và trấn an khán giả đang lo về B12 máu cao, giải thích thêm.",
+   "nguon": [
+    {
+     "ma": "0112-XN06",
+     "tieuDe": "Bảy lý do B12 tăng cao trên tờ xét nghiệm",
+     "moc": "2:29:40 – 2:39:08",
+     "link": "https://www.youtube.com/watch?v=MnfFQTo4kYo&t=8980s"
+    },
+    {
+     "ma": "0114-HD01",
+     "tieuDe": "B12 TĂNG KHI XÉT NGHIỆM: CÓ ĐÁNG LO?",
+     "moc": "1:24:56 – 1:31:07",
+     "link": "https://www.youtube.com/watch?v=OGRBwN4Guhc&t=5096s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Bác sĩ có đọc và giải thích hồ sơ sức khỏe của tôi không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "hồ sơ sức khỏe",
+    "vi chất"
+   ],
+   "nhom": "Khám và liên hệ",
+   "traLoi": "Bác sĩ hướng dẫn khán giả chuẩn bị hồ sơ đầy đủ để gửi cho chuyên mục 'Sức khoẻ của bạn'.",
+   "nguon": [
+    {
+     "ma": "0126-YT01",
+     "tieuDe": "Gửi hồ sơ \"Sức khoẻ của bạn\" thế nào cho đủ?",
+     "moc": "3:02:29–3:07:32",
+     "link": "https://www.youtube.com/watch?v=nfNvuW2lQkI&t=10949s"
+    }
+   ]
+  },
+  {
+   "cauHoi": "Nói nhiều không khàn tiếng, bị hạt sơ dây thanh thì xử lý sao?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "khàn tiếng",
+    "hạt sơ dây thanh"
+   ],
+   "nhom": "Khác",
+   "traLoi": "Bác sĩ phân tích hai nhóm nguyên nhân khàn tiếng, mất giọng: nguyên nhân thần kinh và tổn thương dây thanh; đoạn này không nói cách xử lý hạt sơ.",
+   "nguon": [
+    {
+     "ma": "0070-BT01",
+     "tieuDe": "Vì sao mất giọng: nguyên nhân thần kinh và tổn thương dây thanh",
+     "moc": "17:23 – 33:55",
+     "link": "https://www.youtube.com/watch?v=Zs5wzWwmZpY&t=1043s"
+    }
+   ]
   }
  ],
  "chuaCoTraLoi": [
+  {
+   "cauHoi": "Phòng khám của bác sĩ ở đâu?",
+   "soNguoiHoi": 6,
+   "soSo": [
+    "0014",
+    "0017",
+    "0020",
+    "0045",
+    "0064",
+    "0093"
+   ],
+   "thich": 20,
+   "chuDe": [
+    "khám bệnh"
+   ],
+   "nhom": "Khám và liên hệ",
+   "lyDo": "chưa có đoạn nêu địa chỉ phòng khám"
+  },
+  {
+   "cauHoi": "Muốn khám với bác sĩ thì đăng ký thế nào?",
+   "soNguoiHoi": 5,
+   "soSo": [
+    "0003",
+    "0093",
+    "0128"
+   ],
+   "thich": 28,
+   "chuDe": [
+    "khám bệnh"
+   ],
+   "nhom": "Khám và liên hệ",
+   "lyDo": "chưa có đoạn hướng dẫn đăng ký khám"
+  },
   {
    "cauHoi": "Bác sĩ đang làm việc ở bệnh viện nào?",
    "soNguoiHoi": 3,
@@ -4198,32 +5865,50 @@
    "lyDo": "chưa có đoạn nêu nơi bác sĩ đang công tác"
   },
   {
-   "cauHoi": "Muốn khám với bác sĩ thì đăng ký thế nào?",
+   "cauHoi": "Muốn khám với bác sĩ thì đặt lịch ở đâu?",
    "soNguoiHoi": 3,
    "soSo": [
-    "0003"
+    "0045",
+    "0065",
+    "0067"
    ],
-   "thich": 28,
+   "thich": 22,
    "chuDe": [
+    "khám sức khỏe",
     "khám bệnh"
    ],
    "nhom": "Khám và liên hệ",
-   "lyDo": "chưa có đoạn hướng dẫn đăng ký khám"
+   "lyDo": "chưa có đoạn nêu nơi đặt lịch khám; 0053-CD02 chỉ nói kênh không khám từ xa"
   },
   {
-   "cauHoi": "Phòng khám của bác sĩ ở đâu?",
+   "cauHoi": "Đăng ký khám với bác sĩ thế nào?",
    "soNguoiHoi": 3,
    "soSo": [
-    "0014",
-    "0017",
-    "0020"
+    "0003",
+    "0087",
+    "0143"
    ],
-   "thich": 20,
+   "thich": 11,
+   "chuDe": [
+    "khám bệnh",
+    "vi chất"
+   ],
+   "nhom": "Khám và liên hệ",
+   "lyDo": "chưa có đoạn hướng dẫn đăng ký khám; 0055-YT02 chỉ nói mang hồ sơ cũ khi đi khám"
+  },
+  {
+   "cauHoi": "Đăng ký khám trực tiếp với bác sĩ như thế nào?",
+   "soNguoiHoi": 3,
+   "soSo": [
+    "0068",
+    "0143"
+   ],
+   "thich": 8,
    "chuDe": [
     "khám bệnh"
    ],
    "nhom": "Khám và liên hệ",
-   "lyDo": "chưa có đoạn nêu địa chỉ phòng khám"
+   "lyDo": "chưa có đoạn hướng dẫn đăng ký khám; 0053-CD02 chỉ nói kênh không khám từ xa"
   },
   {
    "cauHoi": "Muốn khám trực tiếp với bác sĩ của kênh thì khám ở đâu?",
@@ -4240,18 +5925,19 @@
    "lyDo": "chưa có đoạn nêu nơi khám; 0053-CD02 chỉ nói kênh không khám từ xa"
   },
   {
-   "cauHoi": "Muốn khám với bác sĩ thì đặt lịch ở đâu?",
+   "cauHoi": "Đến bệnh viện thì làm thế nào để được bác sĩ khám?",
    "soNguoiHoi": 2,
    "soSo": [
-    "0065",
-    "0067"
+    "0051",
+    "0144"
    ],
-   "thich": 22,
+   "thich": 10,
    "chuDe": [
-    "khám sức khỏe"
+    "khám bệnh",
+    "sức khỏe chung"
    ],
    "nhom": "Khám và liên hệ",
-   "lyDo": "chưa có đoạn nêu nơi đặt lịch khám; 0053-CD02 chỉ nói kênh không khám từ xa"
+   "lyDo": "chưa có đoạn hướng dẫn quy trình xin khám ở bệnh viện; 0018-YT03 chỉ nói bệnh viện đông, tắc hơn ngoài phố"
   },
   {
    "cauHoi": "Làm sao gặp bác sĩ để khám bệnh?",
@@ -4266,6 +5952,20 @@
    ],
    "nhom": "Khám và liên hệ",
    "lyDo": "chưa có đoạn hướng dẫn cách gặp bác sĩ; 0053-CD02 chỉ nói không khám từ xa"
+  },
+  {
+   "cauHoi": "Mua vi chất ở đâu?",
+   "soNguoiHoi": 2,
+   "soSo": [
+    "0136",
+    "0144"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "vi chất"
+   ],
+   "nhom": "Mua và chọn sản phẩm",
+   "lyDo": "hỏi nơi mua – chưa có đoạn nói nơi mua chung; đoạn 0142-TD02 bàn về tiền và kiến thức khi mua"
   },
   {
    "cauHoi": "Người làm kênh có học vị gì?",
@@ -5859,19 +7559,6 @@
    "lyDo": "chưa có đoạn nói cách xử trí thêm; các đoạn có sẵn chỉ mô tả triệu chứng, nguy cơ và thoát vị hoành"
   },
   {
-   "cauHoi": "Đăng ký khám với bác sĩ thế nào?",
-   "soNguoiHoi": 1,
-   "soSo": [
-    "0003"
-   ],
-   "thich": 11,
-   "chuDe": [
-    "khám bệnh"
-   ],
-   "nhom": "Khám và liên hệ",
-   "lyDo": "chưa có đoạn hướng dẫn đăng ký khám; 0055-YT02 chỉ nói mang hồ sơ cũ khi đi khám"
-  },
-  {
    "cauHoi": "Ở TP.HCM có thể hiến máu ở bệnh viện nào?",
    "soNguoiHoi": 1,
    "soSo": [
@@ -6186,19 +7873,6 @@
    ],
    "nhom": "Canxi – magie",
    "lyDo": "chưa có đoạn nói về tim đập nhanh khi bổ sung canxi, magie; 0059-HD03 chỉ nói về mất ngủ"
-  },
-  {
-   "cauHoi": "Đến bệnh viện thì làm thế nào để được bác sĩ khám?",
-   "soNguoiHoi": 1,
-   "soSo": [
-    "0051"
-   ],
-   "thich": 9,
-   "chuDe": [
-    "khám bệnh"
-   ],
-   "nhom": "Khám và liên hệ",
-   "lyDo": "chưa có đoạn hướng dẫn quy trình xin khám ở bệnh viện; 0018-YT03 chỉ nói bệnh viện đông, tắc hơn ngoài phố"
   },
   {
    "cauHoi": "Uống 7 vi chất cùng thuốc trị bệnh có sao không, cách bao lâu?",
@@ -6584,6 +8258,20 @@
    "lyDo": "chưa có đoạn nói cách xử trí chóng mặt, mệt và rối loạn tiêu hoá kéo dài; đoạn về lá phan tả diệp chỉ nói tác hại khi dùng lâu"
   },
   {
+   "cauHoi": "Beta carotene, vitamin E, folic acid, NAC có làm tăng nguy cơ ung thư không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 7,
+   "chuDe": [
+    "ung thư",
+    "vi chất"
+   ],
+   "nhom": "Khác",
+   "lyDo": "chưa có đoạn nói về nguy cơ ung thư của các chất này; đoạn 0034-MA02 chỉ tính lượng thực phẩm để đủ vitamin E, C, betacaroten"
+  },
+  {
    "cauHoi": "Thủ tục đăng ký khám với bác sĩ thế nào?",
    "soNguoiHoi": 1,
    "soSo": [
@@ -6759,19 +8447,6 @@
    ],
    "nhom": "Khác",
    "lyDo": "chưa có đoạn nói về chất chống ôi thiu hay chất làm dẻo trong bún phở; 0046-MA04 chỉ nói về dầu bị ôi"
-  },
-  {
-   "cauHoi": "Đăng ký khám trực tiếp với bác sĩ như thế nào?",
-   "soNguoiHoi": 1,
-   "soSo": [
-    "0068"
-   ],
-   "thich": 6,
-   "chuDe": [
-    "khám bệnh"
-   ],
-   "nhom": "Khám và liên hệ",
-   "lyDo": "chưa có đoạn hướng dẫn đăng ký khám; 0053-CD02 chỉ nói kênh không khám từ xa"
   },
   {
    "cauHoi": "Người 79 tuổi uống nhiều vi chất cùng lúc có an toàn không?",
@@ -7090,6 +8765,19 @@
    "lyDo": "chưa có đoạn nêu liều hằng ngày an toàn; đoạn 0017-VC05 chỉ phân loại vitamin tan trong nước và tan trong dầu"
   },
   {
+   "cauHoi": "Làm thế nào để tham gia nhóm học về vi chất?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 5,
+   "chuDe": [
+    "vi chất"
+   ],
+   "nhom": "Khám và liên hệ",
+   "lyDo": "hỏi cách tham gia nhóm học – chưa có đoạn nói cách tham gia; các đoạn 'nhóm' nói về phân nhóm vi chất"
+  },
+  {
    "cauHoi": "Thoát vị đĩa đệm nặng không đủ tiền mổ thì nên làm gì?",
    "soNguoiHoi": 1,
    "soSo": [
@@ -7305,6 +8993,19 @@
    ],
    "nhom": "Khám và liên hệ",
    "lyDo": "chưa có đoạn hướng dẫn cách được siêu âm tuyến giáp; các đoạn có sẵn nói về kỹ thuật và vai trò siêu âm"
+  },
+  {
+   "cauHoi": "Vi chất không có ở hiệu thuốc thì mua ở đâu an toàn?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 4,
+   "chuDe": [
+    "vi chất"
+   ],
+   "nhom": "Mua và chọn sản phẩm",
+   "lyDo": "hỏi nơi mua an toàn – chưa có đoạn nói nơi mua; đoạn 0141-HD01 nói về chênh lệch liều magie giữa hiệu thuốc và nhãn"
   },
   {
    "cauHoi": "Người từng ung thư tuyến ức đã điều trị có hiến máu được không?",
@@ -7865,6 +9566,115 @@
    "lyDo": "chưa có đoạn nói về testosterone tăng ở nữ giới; các đoạn về testosterone đều bàn về tuyến tiền liệt ở nam giới"
   },
   {
+   "cauHoi": "Chai chân dưới móng ngón chân tái phát sau phẫu thuật thì làm sao?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0143"
+   ],
+   "thich": 2,
+   "chuDe": [
+    "chai chân",
+    "tái phát"
+   ],
+   "nhom": "Khác",
+   "lyDo": "chưa có đoạn nói về chai chân tái phát sau phẫu thuật"
+  },
+  {
+   "cauHoi": "Đau gót chân bổ sung vi chất có đỡ không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0143"
+   ],
+   "thich": 2,
+   "chuDe": [
+    "đau gót chân",
+    "vi chất"
+   ],
+   "nhom": "Xương khớp",
+   "lyDo": "chưa có đoạn nói về đau gót chân; các đoạn chỉ nêu cải thiện chung chung"
+  },
+  {
+   "cauHoi": "Ở nước ngoài mua vi chất nhóm 1 ở đâu?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 2,
+   "chuDe": [
+    "vi chất"
+   ],
+   "nhom": "Mua và chọn sản phẩm",
+   "lyDo": "hỏi nơi mua vi chất nhóm 1 ở nước ngoài – chưa có đoạn nói nơi mua; đoạn 0134-HD01 nói về dạng B6 khó mua"
+  },
+  {
+   "cauHoi": "Nên bổ sung loại vi chất nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 2,
+   "chuDe": [
+    "vi chất"
+   ],
+   "nhom": "7 vi chất",
+   "lyDo": "chưa có đoạn nêu loại vi chất nên bổ sung chung; các đoạn là lời kể của khán giả"
+  },
+  {
+   "cauHoi": "Làm sao tham gia nhóm học hỏi của kênh?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 2,
+   "chuDe": [
+    "sức khỏe chung"
+   ],
+   "nhom": "Khám và liên hệ",
+   "lyDo": "chưa có đoạn hướng dẫn tham gia nhóm học của kênh"
+  },
+  {
+   "cauHoi": "Đang dùng những loại vi chất nào để cải thiện sức khỏe?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 2,
+   "chuDe": [
+    "vi chất"
+   ],
+   "nhom": "7 vi chất",
+   "lyDo": "chưa có đoạn liệt kê vi chất đang dùng; các đoạn chỉ nói chung về sức khỏe và lời kể"
+  },
+  {
+   "cauHoi": "Mất ngủ, tê tay chân và đau gối nên dùng thuốc gì?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 2,
+   "chuDe": [
+    "mất ngủ",
+    "tê tay chân",
+    "đau khớp gối"
+   ],
+   "nhom": "Giấc ngủ",
+   "lyDo": "chưa có đoạn nêu thuốc hoặc vi chất cho cả ba triệu chứng; đoạn 0142-HD01 chỉ nói về tê tay chân"
+  },
+  {
+   "cauHoi": "Cảm giác nghẹn ở ức và họng cải thiện thế nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 2,
+   "chuDe": [
+    "nghẹn họng",
+    "trào ngược"
+   ],
+   "nhom": "Dạ dày – tiêu hoá",
+   "lyDo": "chưa có đoạn nói về cảm giác nghẹn ở ức và họng; đoạn viêm họng, trào ngược chỉ liên quan gián tiếp"
+  },
+  {
    "cauHoi": "Nút mạch có chữa được u tử cung thay cho mổ không?",
    "soNguoiHoi": 1,
    "soSo": [
@@ -7906,6 +9716,565 @@
    ],
    "nhom": "Xương khớp",
    "lyDo": "chưa có đoạn nói về cốt hóa dây chằng cổ hoặc canxi sau mổ; các đoạn là ca mổ khác"
+  },
+  {
+   "cauHoi": "Huyết áp cao, thiếu máu, trào ngược nên bổ sung vi chất nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0045",
+    "0141"
+   ],
+   "thich": 1,
+   "chuDe": [
+    "huyết áp cao",
+    "thiếu máu",
+    "trào ngược dạ dày"
+   ],
+   "nhom": "Huyết áp",
+   "lyDo": "chưa có đoạn nêu vi chất cho người huyết áp cao kèm thiếu máu và trào ngược"
+  },
+  {
+   "cauHoi": "Đầu gối có dịch và kén khoeo thì điều trị thế nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0075"
+   ],
+   "thich": 1,
+   "chuDe": [
+    "tràn dịch khớp gối",
+    "kén khoeo"
+   ],
+   "nhom": "Xương khớp",
+   "lyDo": "chưa có đoạn nói cách điều trị dịch khớp gối và kén khoeo"
+  },
+  {
+   "cauHoi": "Người 65 tuổi thiếu vitamin D, canxi: liều 7 vi chất thế nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0093"
+   ],
+   "thich": 1,
+   "chuDe": [
+    "vitamin D",
+    "canxi",
+    "táo bón"
+   ],
+   "nhom": "7 vi chất",
+   "lyDo": "chưa có đoạn hướng dẫn liều 7 vi chất cho người 65 tuổi; chỉ có câu chuyện khán giả"
+  },
+  {
+   "cauHoi": "Tự đổi thuốc an thần khi mất ngủ, trầm cảm có sai không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0143"
+   ],
+   "thich": 1,
+   "chuDe": [
+    "mất ngủ",
+    "trầm cảm",
+    "thuốc an thần"
+   ],
+   "nhom": "Giấc ngủ",
+   "lyDo": "hỏi tự đổi thuốc an thần – chưa có đoạn nói về việc tự đổi thuốc; đoạn 0034-KG01 chỉ kể ngủ tốt hơn sau canxi–magie"
+  },
+  {
+   "cauHoi": "Làm sao xin số điện thoại bác sĩ để tư vấn và hẹn khám?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0143"
+   ],
+   "thich": 1,
+   "chuDe": [
+    "khám bệnh",
+    "tư vấn bệnh"
+   ],
+   "nhom": "Khám và liên hệ",
+   "lyDo": "hỏi số điện thoại để hẹn khám – chưa có đoạn nêu số hay cách hẹn; đoạn 0053-KG01 chỉ cảnh báo trang giả mạo"
+  },
+  {
+   "cauHoi": "Đã đạt 60 ng/ml vitamin D thì nên giữ hay giảm liều duy trì?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0143"
+   ],
+   "thich": 1,
+   "chuDe": [
+    "vitamin d",
+    "25(oh)d"
+   ],
+   "nhom": "Vitamin D",
+   "lyDo": "hỏi giữ hay giảm liều khi đạt 60 ng/ml – chưa có đoạn nói rõ; đoạn 0139-HD06 nói về đơn vị và ngưỡng, 0141-XN02 về khoảng tham chiếu"
+  },
+  {
+   "cauHoi": "Bác sĩ khám bệnh trực tiếp ở phòng khám nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0143"
+   ],
+   "thich": 1,
+   "chuDe": [
+    "khám bệnh"
+   ],
+   "nhom": "Khám và liên hệ",
+   "lyDo": "hỏi phòng khám nào – chưa có đoạn nêu phòng khám; đoạn 0053-CD02 chỉ nói không khám từ xa"
+  },
+  {
+   "cauHoi": "Uống magie có cần điều chỉnh liều theo cân nặng không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0143"
+   ],
+   "thich": 1,
+   "chuDe": [
+    "magie",
+    "vi chất"
+   ],
+   "nhom": "Canxi – magie",
+   "lyDo": "chưa có đoạn nói liều magie theo cân nặng; đoạn 0139-VC01 chỉ nói mỗi người tự chọn loại magie theo hoàn cảnh"
+  },
+  {
+   "cauHoi": "Bác sĩ hiện đang công tác ở bệnh viện nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0143"
+   ],
+   "thich": 1,
+   "chuDe": [
+    "giáo dục sức khỏe"
+   ],
+   "nhom": "Khám và liên hệ",
+   "lyDo": "hỏi nơi công tác – chưa có đoạn nêu bệnh viện"
+  },
+  {
+   "cauHoi": "Đặt lịch khám cho người thân với bác sĩ như thế nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0143"
+   ],
+   "thich": 1,
+   "chuDe": [
+    "khám bệnh"
+   ],
+   "nhom": "Khám và liên hệ",
+   "lyDo": "hỏi cách đặt lịch – chưa có đoạn hướng dẫn đặt lịch; đoạn 0087-CD02 chỉ nói chuẩn bị trước buổi khám"
+  },
+  {
+   "cauHoi": "Uống sữa bổ sung canxi lâu dài có ảnh hưởng gan nhiễm mỡ không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0143"
+   ],
+   "thich": 1,
+   "chuDe": [
+    "canxi",
+    "gan nhiễm mỡ"
+   ],
+   "nhom": "Canxi – magie",
+   "lyDo": "hỏi canxi lâu dài và gan nhiễm mỡ – chưa có đoạn nói về mối liên hệ này; đoạn 0141-KG04 chỉ kể một trường hợp cải thiện gan"
+  },
+  {
+   "cauHoi": "Trẻ mắc bệnh Crohn nên được tư vấn ở đâu?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0143"
+   ],
+   "thich": 1,
+   "chuDe": [
+    "bệnh crohn",
+    "tiêu hóa trẻ em"
+   ],
+   "nhom": "Khám và liên hệ",
+   "lyDo": "hỏi nơi tư vấn cho trẻ Crohn – chưa có đoạn nêu nơi tư vấn; đoạn 0137-HD01 chỉ nói không tự dừng thuốc"
+  },
+  {
+   "cauHoi": "Nên bổ sung vi chất nào và loại nào uống chung được?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0143"
+   ],
+   "thich": 1,
+   "chuDe": [
+    "vi chất"
+   ],
+   "nhom": "7 vi chất",
+   "lyDo": "chưa có đoạn liệt kê vi chất nên dùng và cách ghép uống chung; các đoạn là lời kể của khán giả"
+  },
+  {
+   "cauHoi": "Uống vi chất có giúp hồi phục nhanh vết bỏng và cảm cúm không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0143"
+   ],
+   "thich": 1,
+   "chuDe": [
+    "vi chất",
+    "bỏng",
+    "cảm cúm"
+   ],
+   "nhom": "Khác",
+   "lyDo": "chưa có đoạn nói vi chất làm hồi phục nhanh; đoạn 0050-VC01 chỉ nói không nên ngừng magie, canxi khi bị cúm"
+  },
+  {
+   "cauHoi": "Bác sĩ có tư vấn uống vi chất qua Zalo không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0143"
+   ],
+   "thich": 1,
+   "chuDe": [
+    "vi chất"
+   ],
+   "nhom": "Khám và liên hệ",
+   "lyDo": "hỏi tư vấn qua Zalo – chưa có đoạn nói về Zalo; đoạn 0053-KG01 chỉ cảnh báo trang giả mạo tư vấn 24/24"
+  },
+  {
+   "cauHoi": "Viên canxi uống 1 lần mỗi ngày có bẻ đôi uống 2 lần được không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0143"
+   ],
+   "thich": 1,
+   "chuDe": [
+    "canxi",
+    "vi chất"
+   ],
+   "nhom": "Canxi – magie",
+   "lyDo": "hỏi bẻ đôi viên canxi – chưa có đoạn nói về việc bẻ đôi; đoạn 0045-TD01 chỉ nói đắt chưa chắc tốt"
+  },
+  {
+   "cauHoi": "Người mới bắt đầu nên dùng loại vi chất nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0143"
+   ],
+   "thich": 1,
+   "chuDe": [
+    "vi chất"
+   ],
+   "nhom": "7 vi chất",
+   "lyDo": "chưa có đoạn hướng dẫn chọn loại đầu tiên; đoạn 0122-VC01 chỉ phân loại sản phẩm theo thế hệ"
+  },
+  {
+   "cauHoi": "Phụ nữ đang mang thai đăng ký khám với bác sĩ thế nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0143"
+   ],
+   "thich": 1,
+   "chuDe": [
+    "thai kỳ",
+    "khám bệnh"
+   ],
+   "nhom": "Khám và liên hệ",
+   "lyDo": "hỏi đăng ký khám khi mang thai – chưa có đoạn nói về việc này"
+  },
+  {
+   "cauHoi": "Viêm khớp dạng thấp được điều trị thế nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0143"
+   ],
+   "thich": 1,
+   "chuDe": [
+    "viêm khớp dạng thấp"
+   ],
+   "nhom": "Xương khớp",
+   "lyDo": "hỏi cách điều trị viêm khớp dạng thấp – chưa có đoạn nói về điều trị; đoạn 0133-BT02 chỉ mô tả cơ chế viêm khớp"
+  },
+  {
+   "cauHoi": "Bác sĩ Phúc có quảng cáo trà tâm an bát vị không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 1,
+   "chuDe": [
+    "ung thư",
+    "trà thảo dược"
+   ],
+   "nhom": "Mua và chọn sản phẩm",
+   "lyDo": "chưa có đoạn nói về trà tâm an bát vị; các đoạn chỉ bàn chung về quảng cáo thực phẩm chức năng"
+  },
+  {
+   "cauHoi": "Thuốc quảng cáo mang tên bác sĩ Phúc có của kênh không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 1,
+   "chuDe": [
+    "thuốc giả mạo",
+    "gan mật",
+    "mất ngủ"
+   ],
+   "nhom": "Mua và chọn sản phẩm",
+   "lyDo": "chưa có đoạn nói về sản phẩm mang tên bác sĩ Phúc; các đoạn chỉ cảnh báo quảng cáo chung"
+  },
+  {
+   "cauHoi": "Uống vi chất thế nào để kinh nguyệt trở lại?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 1,
+   "chuDe": [
+    "kinh nguyệt",
+    "vi chất"
+   ],
+   "nhom": "Khác",
+   "lyDo": "chưa có đoạn hướng dẫn cách uống vi chất để kinh nguyệt trở lại; đoạn về trễ kinh chỉ nói vitamin D liều cao"
+  },
+  {
+   "cauHoi": "U xơ vú, nhân tuyến giáp: nên khám gì, có mang thai được không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 1,
+   "chuDe": [
+    "u xơ vú",
+    "nhân tuyến giáp",
+    "magie khi mang thai"
+   ],
+   "nhom": "Khám và liên hệ",
+   "lyDo": "chưa có đoạn trả lời về u xơ vú hay mang thai; đoạn khám tuyến giáp chỉ nói tần suất khám"
+  },
+  {
+   "cauHoi": "Đã bổ sung vi chất, có cần uống tiếp thuốc động kinh không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 1,
+   "chuDe": [
+    "động kinh",
+    "vi chất"
+   ],
+   "nhom": "Khác",
+   "lyDo": "chưa có đoạn bác sĩ nói về thuốc động kinh; đoạn 16 tháng bổ sung chỉ là bình luận khán giả về việc tự bỏ thuốc"
+  },
+  {
+   "cauHoi": "Mua canxi chính hãng ở đâu để tránh hàng nhái?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 1,
+   "chuDe": [
+    "canxi"
+   ],
+   "nhom": "Mua và chọn sản phẩm",
+   "lyDo": "chưa có đoạn nói nơi mua canxi chính hãng; các đoạn về đọc nhãn, lưu ý khi mua chỉ liên quan gián tiếp"
+  },
+  {
+   "cauHoi": "Khi mang thai, nhóm vitamin B loại nào an toàn?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 1,
+   "chuDe": [
+    "thai kỳ",
+    "vitamin b"
+   ],
+   "nhom": "Mang thai – vi chất",
+   "lyDo": "chưa có đoạn nói về vitamin nhóm B khi mang thai"
+  },
+  {
+   "cauHoi": "Sau khi cắt túi mật, bổ sung vi chất thế nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 1,
+   "chuDe": [
+    "cắt túi mật",
+    "vi chất"
+   ],
+   "nhom": "Dạ dày – tiêu hoá",
+   "lyDo": "có đoạn về tiêu hoá sau cắt túi mật nhưng chưa nói cách bổ sung vi chất"
+  },
+  {
+   "cauHoi": "Vitamin C dạng bột L-ascorbic acid có nên uống không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 1,
+   "chuDe": [
+    "vitamin c"
+   ],
+   "nhom": "Vitamin C",
+   "lyDo": "chưa có đoạn nói về dạng bột L-ascorbic acid; đoạn đau dạ dày chỉ nói về một viên nhỏ"
+  },
+  {
+   "cauHoi": "Sắt, kẽm, DHA, D3 cho trẻ có quá tải gan thận không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 1,
+   "chuDe": [
+    "vi chất trẻ em",
+    "sắt",
+    "kẽm"
+   ],
+   "nhom": "Trẻ em – vi chất",
+   "lyDo": "chưa có đoạn nói về trẻ em và quá tải gan thận khi dùng các vi chất này; đoạn về sắt và bảo vệ gan chỉ liên quan một phần"
+  },
+  {
+   "cauHoi": "Uống vitamin B hoạt động liều cao hằng ngày có hại gan thận không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 1,
+   "chuDe": [
+    "vitamin b",
+    "gan thận"
+   ],
+   "nhom": "Vitamin nhóm B",
+   "lyDo": "chưa có đoạn nói về tác hại gan, thận của vitamin B liều cao; đoạn vitamin B hoạt động chỉ nói về xót ruột, mau đói"
+  },
+  {
+   "cauHoi": "Ung thư phổi, ho nhẹ kéo dài nên làm gì?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 1,
+   "chuDe": [
+    "ung thư phổi",
+    "ho kéo dài",
+    "vi chất"
+   ],
+   "nhom": "Ung thư",
+   "lyDo": "chưa có đoạn nói về ung thư phổi; đoạn ho kéo dài chỉ nói về trào ngược và thiếu vi chất"
+  },
+  {
+   "cauHoi": "Viêm da cơ địa và mề đay mạn tính nên làm gì?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 1,
+   "chuDe": [
+    "viêm da cơ địa",
+    "mề đay mạn tính"
+   ],
+   "nhom": "Khác",
+   "lyDo": "chưa có đoạn nói về viêm da cơ địa hay mề đay"
+  },
+  {
+   "cauHoi": "Liệu trình thảo mộc này có phải của bác sĩ Phúc không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 1,
+   "chuDe": [
+    "thảo mộc",
+    "thuốc giả mạo"
+   ],
+   "nhom": "Mua và chọn sản phẩm",
+   "lyDo": "chưa có đoạn nói liệu trình thảo mộc nào là của bác sĩ Phúc"
+  },
+  {
+   "cauHoi": "Muốn gặp bác sĩ để tư vấn thì liên hệ ở đâu?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 1,
+   "chuDe": [
+    "sức khỏe chung"
+   ],
+   "nhom": "Khám và liên hệ",
+   "lyDo": "chưa có đoạn hướng dẫn kênh liên hệ tư vấn chính thức; đoạn cảnh báo trang giả mạo không nêu kênh thật"
+  },
+  {
+   "cauHoi": "Ho dai dẳng 8 năm, trào ngược: có nên bổ sung canxi, magie, D?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 1,
+   "chuDe": [
+    "ho dai dẳng",
+    "trào ngược",
+    "canxi"
+   ],
+   "nhom": "Canxi – magie",
+   "lyDo": "chưa có đoạn nói về ho dai dẳng và trào ngược khi bổ sung canxi, magie, D; đoạn xơ vữa, sỏi chỉ liên quan một phần"
+  },
+  {
+   "cauHoi": "Đặt lịch khám cho con bằng cách nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 1,
+   "chuDe": [
+    "sức khỏe chung"
+   ],
+   "nhom": "Khám và liên hệ",
+   "lyDo": "chưa có đoạn hướng dẫn đặt lịch khám; đoạn 0053-CD02 chỉ nói không khám chữa bệnh từ xa"
+  },
+  {
+   "cauHoi": "Bác sĩ Phúc có bán và quảng cáo thuốc không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 1,
+   "chuDe": [
+    "thuốc giả mạo"
+   ],
+   "nhom": "Mua và chọn sản phẩm",
+   "lyDo": "chưa có đoạn nói bác sĩ không bán hay không quảng cáo thuốc; các đoạn chỉ cảnh báo quảng cáo chung"
+  },
+  {
+   "cauHoi": "Con học trước quên sau thì nên bổ sung vi chất gì?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 1,
+   "chuDe": [
+    "trí nhớ",
+    "vi chất trẻ em"
+   ],
+   "nhom": "Trẻ em – vi chất",
+   "lyDo": "các đoạn chỉ là chia sẻ của khán giả; chưa có đoạn bác sĩ nêu vi chất nên dùng cho trí nhớ, học tập"
+  },
+  {
+   "cauHoi": "Hay chảy máu cam, stress thì nên làm gì?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 1,
+   "chuDe": [
+    "chảy máu cam",
+    "mao mạch mũi"
+   ],
+   "nhom": "Khác",
+   "lyDo": "chưa có đoạn nói về chảy máu cam; đoạn GABA – stress – magie chỉ liên quan phần stress"
+  },
+  {
+   "cauHoi": "NAC, selen, magie liều bao nhiêu an toàn cho người 90 tuổi?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 1,
+   "chuDe": [
+    "NAC",
+    "selen",
+    "suy thận"
+   ],
+   "nhom": "Khác",
+   "lyDo": "chưa có đoạn nói liều NAC, selen, magie cho người 90 tuổi; đoạn NAC chỉ nói vai trò thần kinh, mạch máu"
   },
   {
    "cauHoi": "Ớn lạnh, vã mồ hôi, mất ngủ, hồi hộp là thiếu vi chất nào?",
@@ -7990,6 +10359,2459 @@
    ],
    "nhom": "Xương khớp",
    "lyDo": "chưa có đoạn nói về cốt hóa dây chằng dọc trước; 0127-HD05 chỉ bàn chung về canxi và xơ vữa"
+  },
+  {
+   "cauHoi": "Trà thảo dược xương khớp có đáng tin không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0001"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "xương khớp",
+    "trà thảo dược"
+   ],
+   "nhom": "Mua và chọn sản phẩm",
+   "lyDo": "chưa có đoạn nói về trà thảo dược xương khớp"
+  },
+  {
+   "cauHoi": "Thoái hóa đốt sống, thoát vị đĩa đệm chữa thế nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0001"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "thoái hóa đốt sống",
+    "thoát vị đĩa đệm"
+   ],
+   "nhom": "Xương khớp",
+   "lyDo": "chưa có đoạn nói cách điều trị thoái hóa đốt sống, thoát vị đĩa đệm"
+  },
+  {
+   "cauHoi": "Trầm cảm có nên uống vitamin D không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0002"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "trầm cảm",
+    "vitamin D"
+   ],
+   "nhom": "Khác",
+   "lyDo": "chưa có đoạn nói vitamin D với trầm cảm"
+  },
+  {
+   "cauHoi": "Mề đay kéo dài không khỏi thì nên làm gì?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0002"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "mề đay",
+    "ngứa da"
+   ],
+   "nhom": "Khác",
+   "lyDo": "chưa có đoạn nói về mề đay"
+  },
+  {
+   "cauHoi": "Thuốc bổ thận giá 299 nghìn, loại nào là thật?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0002"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "bổ thận",
+    "thảo dược"
+   ],
+   "nhom": "Mua và chọn sản phẩm",
+   "lyDo": "chưa có đoạn nói cách nhận biết sản phẩm thật"
+  },
+  {
+   "cauHoi": "Ung thư giai đoạn cuối ho ra máu có cách giảm ho không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0003"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "ung thư giai đoạn cuối",
+    "ho ra máu"
+   ],
+   "nhom": "Ung thư",
+   "lyDo": "chưa có đoạn nói cách giảm ho ra máu ở ung thư giai đoạn cuối"
+  },
+  {
+   "cauHoi": "Ung thư có nên uống trà bảo an không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0005"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "ung thư",
+    "trà thảo dược"
+   ],
+   "nhom": "Ung thư",
+   "lyDo": "chưa có đoạn nói về trà bảo an"
+  },
+  {
+   "cauHoi": "Trà bát vị đường an có phải của bác sĩ Phúc không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0007"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "tiểu đường",
+    "trà thảo dược"
+   ],
+   "nhom": "Mua và chọn sản phẩm",
+   "lyDo": "chưa có đoạn nói về sản phẩm trà bát vị đường an"
+  },
+  {
+   "cauHoi": "Vừa tiểu đường vừa ung thư có uống sữa cho người tiểu đường được không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0007"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "tiểu đường",
+    "ung thư",
+    "dinh dưỡng"
+   ],
+   "nhom": "Khác",
+   "lyDo": "chưa có đoạn nói về sữa dành cho người tiểu đường"
+  },
+  {
+   "cauHoi": "Muốn gặp bác sĩ khám trực tiếp thì đến đâu?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0008"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "trào ngược dạ dày",
+    "viêm đa khớp",
+    "bướu cổ"
+   ],
+   "nhom": "Khám và liên hệ",
+   "lyDo": "chưa có đoạn nêu nơi khám trực tiếp; 0053-CD02 chỉ nói không khám từ xa"
+  },
+  {
+   "cauHoi": "Canxi magie hãng nào tốt cho đau lưng và khớp gối?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0016"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "canxi magie",
+    "đau lưng",
+    "đau khớp gối"
+   ],
+   "nhom": "Mua và chọn sản phẩm",
+   "lyDo": "chưa có đoạn so sánh hãng; chỉ có vai trò canxi, magie với khớp gối"
+  },
+  {
+   "cauHoi": "Rách sụn khớp gối tái đau sau tiêm nên làm gì?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0016"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "đau khớp gối",
+    "thoái hóa khớp"
+   ],
+   "nhom": "Xương khớp",
+   "lyDo": "chưa có đoạn hướng dẫn xử trí; chỉ có dấu hiệu rách sụn chêm"
+  },
+  {
+   "cauHoi": "Làm sao liên hệ bác sĩ để tư vấn đau cổ vai gáy?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0016"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "đau cổ vai gáy",
+    "đau khớp gối"
+   ],
+   "nhom": "Khám và liên hệ",
+   "lyDo": "chưa có đoạn hướng dẫn liên hệ tư vấn chính thức; 0053-KG01 chỉ cảnh báo trang giả mạo"
+  },
+  {
+   "cauHoi": "Làm thế nào để hỏi bác sĩ về đau xương khớp?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0016"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "đau xương khớp"
+   ],
+   "nhom": "Khám và liên hệ",
+   "lyDo": "chưa có đoạn hướng dẫn cách đặt câu hỏi với bác sĩ"
+  },
+  {
+   "cauHoi": "Thoát vị đĩa đệm kèm rát ổ bánh chè nên làm gì?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0016"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "thoát vị đĩa đệm",
+    "thoái hóa khớp gối"
+   ],
+   "nhom": "Xương khớp",
+   "lyDo": "chưa có đoạn hướng dẫn xử trí; chỉ có đoạn về xương bánh chè"
+  },
+  {
+   "cauHoi": "Đầy chướng, lúc táo bón lúc tiêu chảy là do đâu?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0022"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "dạ dày",
+    "đầy chướng",
+    "rối loạn tiêu hóa"
+   ],
+   "nhom": "Dạ dày – tiêu hoá",
+   "lyDo": "chưa có đoạn giải thích nguyên nhân xen kẽ táo bón và tiêu chảy"
+  },
+  {
+   "cauHoi": "Viêm dạ dày HP uống nước muối, gừng mật ong có được không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0022"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "viêm dạ dày HP",
+    "táo bón",
+    "nước muối"
+   ],
+   "nhom": "Dạ dày – tiêu hoá",
+   "lyDo": "chưa có đoạn về HP; các đoạn nước muối, mật ong không nói về chỉ định này"
+  },
+  {
+   "cauHoi": "Làm sao được tư vấn riêng với bác sĩ qua điện thoại?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0033"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "tư vấn bệnh"
+   ],
+   "nhom": "Khám và liên hệ",
+   "lyDo": "chưa có đoạn hướng dẫn tư vấn qua điện thoại; 0053-KG01 chỉ cảnh báo trang giả mạo"
+  },
+  {
+   "cauHoi": "Đau đầu, cổ vai gáy, tê tay chân kéo dài nên khám gì?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0045"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "đau đầu",
+    "tê bì",
+    "đau cổ vai gáy"
+   ],
+   "nhom": "Xương khớp",
+   "lyDo": "chưa có đoạn nêu chuyên khoa hoặc xét nghiệm cần làm; 0142-HD01 chỉ giải thích nguyên nhân tê tay chân"
+  },
+  {
+   "cauHoi": "Mỡ máu cao kèm thoái hóa cổ, chóng mặt nên tư vấn thế nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0045"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "mỡ máu",
+    "thoái hóa đốt sống cổ",
+    "chóng mặt"
+   ],
+   "nhom": "Tim mạch – mỡ máu",
+   "lyDo": "chưa có đoạn tư vấn cho người mỡ máu cao kèm thoái hóa cổ, chóng mặt; 0031-BT01 chỉ nêu dấu hiệu mỡ máu trên mắt"
+  },
+  {
+   "cauHoi": "Phụ nữ mang thai nên bổ sung vi chất nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0045"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "thai kỳ",
+    "vi chất"
+   ],
+   "nhom": "Mẹ và bé",
+   "lyDo": "chưa có đoạn riêng cho phụ nữ mang thai"
+  },
+  {
+   "cauHoi": "Đau nhói ngực, trào ngược, đau lưng nên khám ở đâu?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0045"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "đau ngực",
+    "trào ngược dạ dày",
+    "đau lưng"
+   ],
+   "nhom": "Khám và liên hệ",
+   "lyDo": "chưa có đoạn hướng dẫn chuyên khoa cần khám; chỉ mô tả triệu chứng trào ngược và vùng đau ngực"
+  },
+  {
+   "cauHoi": "Bị bệnh tuyến giáp có uống magie được không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0045"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "tuyến giáp",
+    "magie"
+   ],
+   "nhom": "Tuyến giáp",
+   "lyDo": "chưa có đoạn nói trực tiếp về magie với bệnh tuyến giáp"
+  },
+  {
+   "cauHoi": "Muốn đi khám bác sĩ Phúc thì liên hệ ở đâu?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0045"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "khám bệnh"
+   ],
+   "nhom": "Khám và liên hệ",
+   "lyDo": "chưa có đoạn nêu nơi liên hệ khám; các đoạn chỉ hướng dẫn chuẩn bị hồ sơ khi đi khám"
+  },
+  {
+   "cauHoi": "Canxi, magie bác sĩ nói là loại nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0045"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "canxi magie",
+    "đau dạ dày",
+    "mất ngủ"
+   ],
+   "nhom": "Canxi – magie",
+   "lyDo": "câu hỏi chưa rõ loại; chưa có đoạn nêu loại canxi, magie cụ thể"
+  },
+  {
+   "cauHoi": "Mua thuốc qua số điện thoại của bác sĩ được không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0045"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "vi chất"
+   ],
+   "nhom": "Khám và liên hệ",
+   "lyDo": "chưa có đoạn về mua thuốc qua điện thoại; 0118-TD02 chỉ cảnh báo tự mua thuốc"
+  },
+  {
+   "cauHoi": "Mua canxi ở đâu đảm bảo chất lượng?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0045"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "canxi"
+   ],
+   "nhom": "Mua và chọn sản phẩm",
+   "lyDo": "chưa có đoạn nêu nơi mua; 0088-TD03 chỉ có lưu ý khi mua canxi"
+  },
+  {
+   "cauHoi": "Kênh bác sĩ Phúc có bán trà không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0045"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "trà thảo dược"
+   ],
+   "nhom": "Mua và chọn sản phẩm",
+   "lyDo": "chưa có đoạn nói kênh có bán sản phẩm hay không; 0009-MA03 chỉ bàn về uống trà hằng ngày"
+  },
+  {
+   "cauHoi": "Trẻ 13 tuổi ngủ nhiều, hay đau đầu, không muốn đi học thì sao?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0045"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "rối loạn giấc ngủ",
+    "đau đầu"
+   ],
+   "nhom": "Giấc ngủ",
+   "lyDo": "chưa có đoạn nói về trẻ 13 tuổi ngủ nhiều và đau đầu; 0023-GN01 chỉ nêu thời lượng ngủ theo tuổi"
+  },
+  {
+   "cauHoi": "Trà trị mất ngủ mua ở đâu an toàn?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0045"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "mất ngủ",
+    "trà thảo dược"
+   ],
+   "nhom": "Mua và chọn sản phẩm",
+   "lyDo": "chưa có đoạn nói về trà trị mất ngủ hay nơi mua an toàn"
+  },
+  {
+   "cauHoi": "Rối loạn lo âu gây chóng mặt, lắc lư nên uống gì?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0045"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "rối loạn lo âu",
+    "chóng mặt"
+   ],
+   "nhom": "Thần kinh – tâm thần",
+   "lyDo": "chưa có đoạn khuyên thuốc hoặc vi chất cho lo âu gây chóng mặt"
+  },
+  {
+   "cauHoi": "Muốn khám và được kê đơn thì đến địa chỉ nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0045"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "khám bệnh"
+   ],
+   "nhom": "Khám và liên hệ",
+   "lyDo": "chưa có đoạn nêu địa chỉ khám; 0041-KG01 chỉ nói chuyện xin đơn thuốc"
+  },
+  {
+   "cauHoi": "Dầu ăn giá rẻ từ đậu nành, đậu phộng có an toàn không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0046"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "dầu ăn",
+    "an toàn thực phẩm"
+   ],
+   "nhom": "Mua và chọn sản phẩm",
+   "lyDo": "chưa có đoạn nói về dầu ăn giá rẻ"
+  },
+  {
+   "cauHoi": "Thoái hóa cổ kèm trào ngược nên bổ sung canxi, magie nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0059"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "thoái hóa đốt sống cổ",
+    "trào ngược dạ dày",
+    "đau đầu"
+   ],
+   "nhom": "Canxi – magie",
+   "lyDo": "chưa có đoạn nêu loại canxi, magie phù hợp cho thoái hóa cổ kèm trào ngược"
+  },
+  {
+   "cauHoi": "Người đã đặt stent tim muốn tư vấn vi chất thì hỏi thế nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0059"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "nhồi máu cơ tim",
+    "bệnh tim mạch"
+   ],
+   "nhom": "Khám và liên hệ",
+   "lyDo": "chưa có đoạn hướng dẫn cách hỏi khi đã đặt stent; 0086-CD01 chỉ nói chuẩn bị khi đi tư vấn"
+  },
+  {
+   "cauHoi": "Huyết áp cao lên xuống thì uống canxi, magie, vitamin được không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0059"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "huyết áp cao",
+    "canxi",
+    "magie"
+   ],
+   "nhom": "Huyết áp",
+   "lyDo": "chưa có đoạn nói về dùng canxi, magie, vitamin cho người huyết áp dao động"
+  },
+  {
+   "cauHoi": "Muốn khám bác sĩ thì khám ở đâu?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0059"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "khám bệnh"
+   ],
+   "nhom": "Khám và liên hệ",
+   "lyDo": "chưa có đoạn nêu nơi khám; 0053-CD02 chỉ nói không khám từ xa"
+  },
+  {
+   "cauHoi": "Canxi, magie, omega-3 mỗi ngày liều bao nhiêu là đủ?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0059"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "canxi",
+    "magie",
+    "omega 3"
+   ],
+   "nhom": "Canxi – magie",
+   "lyDo": "chưa có đoạn nêu liều hằng ngày của canxi, magie, omega-3"
+  },
+  {
+   "cauHoi": "Uống canxi và magie có cần đi khám trước không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0059"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "canxi",
+    "magie"
+   ],
+   "nhom": "Khám và liên hệ",
+   "lyDo": "chưa có đoạn nói có cần khám trước khi uống canxi, magie; các đoạn chỉ hướng dẫn chuẩn bị hồ sơ"
+  },
+  {
+   "cauHoi": "Canxi, magie, vitamin D uống cùng bữa hay tách riêng?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0070"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "canxi",
+    "magie",
+    "vitamin D"
+   ],
+   "nhom": "Canxi – magie",
+   "lyDo": "chưa có đoạn nói về uống cùng bữa hay tách riêng; 0141-VC05 chỉ nói tách riêng nhóm B"
+  },
+  {
+   "cauHoi": "Muốn khám bệnh có phí thì làm sao để gặp bác sĩ?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0070"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "khám bệnh"
+   ],
+   "nhom": "Khám và liên hệ",
+   "lyDo": "chưa có đoạn hướng dẫn cách gặp bác sĩ khi khám có phí"
+  },
+  {
+   "cauHoi": "Magie lactat có B6, uống 40 mg B6 mỗi ngày có thừa không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0070"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "magie lactat",
+    "vitamin B6"
+   ],
+   "nhom": "Vitamin nhóm B",
+   "lyDo": "chưa có đoạn nói về liều 40 mg B6; 0134-HD01 chỉ bàn về dạng B6"
+  },
+  {
+   "cauHoi": "Mua sản phẩm đúng như bác sĩ hướng dẫn ở đâu?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0078"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "vi chất"
+   ],
+   "nhom": "Mua và chọn sản phẩm",
+   "lyDo": "chưa có đoạn nêu nơi mua; 0073-TD02 chỉ nói về chọn omega-3 theo thành phần"
+  },
+  {
+   "cauHoi": "Trẻ thừa năng lượng, giảm chú ý nên dùng DHA và D3 thế nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0078"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "DHA",
+    "vitamin D3",
+    "giảm chú ý"
+   ],
+   "nhom": "Trẻ em",
+   "lyDo": "chưa có đoạn về liều DHA, D3 cho trẻ giảm chú ý"
+  },
+  {
+   "cauHoi": "Bổ sung canxi ít hơn magie có tốt không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0079"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "canxi",
+    "magie"
+   ],
+   "nhom": "Canxi – magie",
+   "lyDo": "chưa có đoạn so sánh tỉ lệ canxi và magie"
+  },
+  {
+   "cauHoi": "Tuyến giáp tự miễn có tự chữa lành được không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0080"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "tuyến giáp",
+    "bệnh tự miễn"
+   ],
+   "nhom": "Tuyến giáp",
+   "lyDo": "chưa có đoạn nói tuyến giáp tự miễn có tự lành không"
+  },
+  {
+   "cauHoi": "Kẽm có làm tăng chiều cao ở trẻ dậy thì không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0083"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "kẽm",
+    "chiều cao"
+   ],
+   "nhom": "Trẻ em",
+   "lyDo": "chưa có đoạn nói về kẽm và chiều cao; 0123-HD02 chỉ nêu các yếu tố quyết định chiều cao"
+  },
+  {
+   "cauHoi": "Có sỏi thận 7mm thì dùng viên kẽm được không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0084"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "kẽm",
+    "sỏi thận",
+    "sinh lý nam"
+   ],
+   "nhom": "Canxi – magie",
+   "lyDo": "chưa có đoạn nói về kẽm với người sỏi thận; 0088-VC02 chỉ nói về canxi citrat"
+  },
+  {
+   "cauHoi": "Nguy cơ tiền tiểu đường type 2 nên uống loại magie nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0087"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "tiền tiểu đường",
+    "magie"
+   ],
+   "nhom": "Tiểu đường",
+   "lyDo": "chưa có đoạn nêu loại magie phù hợp; 0118-BT01 chỉ giải thích vai trò magie trong tiểu đường tuýp 2"
+  },
+  {
+   "cauHoi": "Uống magie 400 mg bị tim đập nhanh thì có nên tiếp tục không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0087"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "magie",
+    "tim đập nhanh",
+    "huyết áp thấp"
+   ],
+   "nhom": "Canxi – magie",
+   "lyDo": "chưa có đoạn nói về tim đập nhanh khi uống magie 400 mg"
+  },
+  {
+   "cauHoi": "Mua chè thảo dược Thanh An Dạ chuẩn ở đâu?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0089"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "trà thảo dược",
+    "mất ngủ"
+   ],
+   "nhom": "Mua và chọn sản phẩm",
+   "lyDo": "chưa có đoạn nêu nơi mua chè thảo dược; 0142-TD02 chỉ bàn về tiền và kiến thức khi mua"
+  },
+  {
+   "cauHoi": "Viêm hang vị mạn và trào ngược uống thuốc không khỏi thì làm gì?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0089"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "viêm hang vị",
+    "trào ngược dạ dày",
+    "viêm thực quản"
+   ],
+   "nhom": "Dạ dày – tiêu hoá",
+   "lyDo": "chưa có đoạn hướng dẫn khi uống thuốc trào ngược không khỏi; các đoạn nói về nguyên nhân khác"
+  },
+  {
+   "cauHoi": "Trào ngược, mất ngủ, huyết áp hơi cao mà không dùng thuốc thì uống gì?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0089"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "trào ngược dạ dày",
+    "mất ngủ",
+    "huyết áp cao"
+   ],
+   "nhom": "Huyết áp",
+   "lyDo": "chưa có đoạn nêu thứ nên uống cho huyết áp; 0134-HS01 là hồ sơ ẩn danh về trào ngược và mất ngủ"
+  },
+  {
+   "cauHoi": "Chướng bụng đầy hơi 10 năm có phải SIBO không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0089"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "SIBO",
+    "chướng bụng",
+    "đầy hơi"
+   ],
+   "nhom": "Dạ dày – tiêu hoá",
+   "lyDo": "chưa có đoạn nói về SIBO"
+  },
+  {
+   "cauHoi": "Trào ngược dạ dày và mất ngủ nên uống loại magie nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0089"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "trào ngược dạ dày",
+    "mất ngủ",
+    "magie"
+   ],
+   "nhom": "Giấc ngủ",
+   "lyDo": "chưa có đoạn nêu loại magie cho trào ngược và mất ngủ; 0059-HD03 chỉ nói các nguyên nhân khác của mất ngủ"
+  },
+  {
+   "cauHoi": "Thiếu axit dạ dày thì bổ sung canxi, magie loại nào, liều bao nhiêu?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0089"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "thiếu HCl",
+    "canxi",
+    "magie"
+   ],
+   "nhom": "Dạ dày – tiêu hoá",
+   "lyDo": "chưa có đoạn khuyên loại và liều; 0088-LH02 chỉ giải thích phản ứng canxi cacbonat với axit"
+  },
+  {
+   "cauHoi": "Trào ngược, viêm loét và HP đang dùng thuốc tây thì nên dùng thế nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0089"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "trào ngược dạ dày",
+    "viêm loét dạ dày",
+    "HP"
+   ],
+   "nhom": "Dạ dày – tiêu hoá",
+   "lyDo": "chưa có đoạn hướng dẫn dùng thuốc tây cho trào ngược, viêm loét và HP"
+  },
+  {
+   "cauHoi": "Trào ngược tái lại sau khi uống thuốc thì làm sao phòng?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0089"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "trào ngược dạ dày"
+   ],
+   "nhom": "Dạ dày – tiêu hoá",
+   "lyDo": "chưa có đoạn hướng dẫn phòng trào ngược tái phát"
+  },
+  {
+   "cauHoi": "Bệnh nền nào không nên tắm nắng, vitamin D và canxi cao thì làm gì?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0090"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "vitamin D",
+    "canxi",
+    "omega 3"
+   ],
+   "nhom": "Vitamin D",
+   "lyDo": "chưa có đoạn nêu bệnh nền không nên tắm nắng hoặc cách xử trí khi vitamin D, canxi cao"
+  },
+  {
+   "cauHoi": "Vitamin D 100.000 IU có uống cùng canxi được không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0090"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "vitamin D",
+    "canxi"
+   ],
+   "nhom": "Vitamin D",
+   "lyDo": "chưa có đoạn nói về uống vitamin D liều 100.000 IU cùng canxi; 0114-HD02 chỉ khuyên dùng liều thấp"
+  },
+  {
+   "cauHoi": "Trẻ lớp 6 nhẹ cân, học không tập trung nên bổ sung vi chất gì?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0093"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "vi chất trẻ em",
+    "giảm chú ý",
+    "nhẹ cân"
+   ],
+   "nhom": "Trẻ em",
+   "lyDo": "chưa có đoạn khuyên vi chất cho trẻ nhẹ cân; chỉ có câu chuyện khán giả"
+  },
+  {
+   "cauHoi": "Huyết áp, tiểu đường, suy thận độ 3 uống magie loại nào an toàn?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0093"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "suy thận mạn",
+    "huyết áp cao",
+    "tiểu đường"
+   ],
+   "nhom": "Huyết áp",
+   "lyDo": "chưa có đoạn nêu loại magie an toàn cho người suy thận"
+  },
+  {
+   "cauHoi": "Canxi lactat có tốt không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0093"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "canxi lactat"
+   ],
+   "nhom": "Canxi – magie",
+   "lyDo": "chưa có đoạn đánh giá canxi lactat; các đoạn nói về magie lactat"
+  },
+  {
+   "cauHoi": "Cường giáp, uống iốt rồi tuyến giáp teo thì dùng magie thế nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0093"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "cường giáp",
+    "tuyến giáp",
+    "magie"
+   ],
+   "nhom": "Tuyến giáp",
+   "lyDo": "chưa có đoạn nói về magie cho người cường giáp sau khi dùng iốt"
+  },
+  {
+   "cauHoi": "Có thể kê đơn bổ sung riêng cho tình trạng thiếu hụt của tôi không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0093"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "vi chất"
+   ],
+   "nhom": "Khám và liên hệ",
+   "lyDo": "chưa có đoạn nói về kê đơn bổ sung cho từng cá nhân"
+  },
+  {
+   "cauHoi": "Chương trình phát sóng thứ 7 lúc mấy giờ?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0093"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "ngoài chủ đề"
+   ],
+   "nhom": "Khác",
+   "lyDo": "chưa có đoạn nêu giờ phát sóng"
+  },
+  {
+   "cauHoi": "Dùng 7 vi chất lâu dài có hại gan, thận không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0093"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "vi chất",
+    "gan",
+    "thận"
+   ],
+   "nhom": "7 vi chất",
+   "lyDo": "chưa có đoạn nói về an toàn lâu dài của vi chất với gan, thận"
+  },
+  {
+   "cauHoi": "Uống canxi và magie bị nóng nhiệt thì phải làm sao?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0093"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "canxi",
+    "magie",
+    "nóng trong người"
+   ],
+   "nhom": "Canxi – magie",
+   "lyDo": "0050-VC01 nói về khi bị cúm, chưa khớp rõ với nóng nhiệt"
+  },
+  {
+   "cauHoi": "Mất kinh 2 năm, sụt cân, tê cứng khớp ở tuổi 53 thì làm sao?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0104"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "mãn kinh",
+    "sụt cân",
+    "tê cứng khớp"
+   ],
+   "nhom": "Khác",
+   "lyDo": "0142-NT01 chỉ định nghĩa mãn kinh, chưa có hướng xử trí"
+  },
+  {
+   "cauHoi": "Trẻ 5–10 tuổi có nên nhịn ăn gián đoạn không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0104"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "nhịn ăn gián đoạn",
+    "trẻ em"
+   ],
+   "nhom": "Trẻ em",
+   "lyDo": "chưa có đoạn về nhịn ăn gián đoạn ở trẻ em; các đoạn nói về người lớn"
+  },
+  {
+   "cauHoi": "Mỗi ngày cần bao nhiêu liều vitamin nhóm B?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0109"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "vitamin nhóm B"
+   ],
+   "nhom": "Vitamin nhóm B",
+   "lyDo": "chưa có đoạn nêu liều vitamin nhóm B mỗi ngày; 0141-TD06 chỉ hướng dẫn đọc nhãn"
+  },
+  {
+   "cauHoi": "Mỗi loại vitamin nhóm B cần bao nhiêu mg một ngày?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0114"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "vitamin nhóm B"
+   ],
+   "nhom": "Vitamin nhóm B",
+   "lyDo": "chưa có đoạn nêu liều mg mỗi loại vitamin nhóm B mỗi ngày"
+  },
+  {
+   "cauHoi": "Uống canxi đơn thuần mấy tháng không đỡ đau khớp gối thì sao?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0118"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "đau khớp gối",
+    "canxi",
+    "magie"
+   ],
+   "nhom": "Xương khớp",
+   "lyDo": "chưa có đoạn nêu cách xử trí khi uống canxi mà đau khớp gối; 0090-CD01 chỉ kể trải nghiệm vitamin D"
+  },
+  {
+   "cauHoi": "Magie citrat mua ở đâu khi hiệu thuốc không có?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0118"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "magie citrat"
+   ],
+   "nhom": "Mua và chọn sản phẩm",
+   "lyDo": "chưa có đoạn nêu nơi mua magie citrat; 0034-CD01 chỉ nói về việc từ chối hoa hồng của hiệu thuốc"
+  },
+  {
+   "cauHoi": "Mất ngủ lâu ngày nên dùng loại magie nào để ngủ được?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0118"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "mất ngủ",
+    "magie"
+   ],
+   "nhom": "Giấc ngủ",
+   "lyDo": "chưa có đoạn nêu loại magie cho người mất ngủ; 0034-KG01 chỉ kể khán giả ngủ tốt hơn sau khi bổ sung"
+  },
+  {
+   "cauHoi": "Mua canxi, magie không chứa titan dioxide, magie oxid ở đâu?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0122"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "canxi",
+    "magie",
+    "titan dioxide"
+   ],
+   "nhom": "Canxi – magie",
+   "lyDo": "hỏi nơi mua – chưa có đoạn nói nơi mua; các đoạn canxi chỉ nói cách đọc nhãn và các loại magie"
+  },
+  {
+   "cauHoi": "Liên hệ với người trong kênh bằng cách nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0122"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "tư vấn bệnh"
+   ],
+   "nhom": "Khám và liên hệ",
+   "lyDo": "hỏi cách liên hệ – chưa có đoạn hướng dẫn cách liên hệ với kênh"
+  },
+  {
+   "cauHoi": "Tràn dịch khớp gối đau thì khám ở đâu?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0124"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "tràn dịch khớp gối"
+   ],
+   "nhom": "Xương khớp",
+   "lyDo": "hỏi nơi khám – chưa có đoạn nói nơi khám; các đoạn chỉ nói nguyên nhân và bài tập"
+  },
+  {
+   "cauHoi": "Trứng luộc và trứng chế biến khác nhau về dinh dưỡng thế nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0128"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "vitamin B7",
+    "dinh dưỡng"
+   ],
+   "nhom": "Dinh dưỡng – thực phẩm",
+   "lyDo": "chỉ có đoạn về trứng kho tàu và thí nghiệm luộc trứng; chưa so sánh dinh dưỡng trứng luộc với trứng chế biến"
+  },
+  {
+   "cauHoi": "U tử cung to dần nên uống thuốc gì để chậm lớn?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0130"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "u xơ tử cung",
+    "tiểu đường tuýp 2",
+    "ung thư tuyến giáp"
+   ],
+   "nhom": "Khác",
+   "lyDo": "chưa có đoạn nói về u tử cung; đoạn NAC nói về buồng trứng đa nang và lạc nội mạc"
+  },
+  {
+   "cauHoi": "Muối nhôm khử mùi nách mua ở đâu?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0131"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "khử mùi",
+    "da liễu"
+   ],
+   "nhom": "Mua và chọn sản phẩm",
+   "lyDo": "hỏi nơi mua – chưa có đoạn nói nơi mua; đoạn về muối nhôm chỉ nói cơ chế bít tuyến mồ hôi"
+  },
+  {
+   "cauHoi": "Uống vi chất liều bao nhiêu để chữa táo bón lâu năm?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0134"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "táo bón"
+   ],
+   "nhom": "Dạ dày – tiêu hoá",
+   "lyDo": "hỏi liều lượng – chưa có đoạn nêu liều; các đoạn táo bón chỉ nói cơ chế và nguyên nhân"
+  },
+  {
+   "cauHoi": "Glutathione dạng S-acetyl hấp thu được bao nhiêu phần trăm?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0135"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "glutathione"
+   ],
+   "nhom": "Khác",
+   "lyDo": "hỏi tỉ lệ hấp thu – chưa có đoạn nêu phần trăm; đoạn về glutathione chỉ nói ba lý do uống kém hấp thu"
+  },
+  {
+   "cauHoi": "Muốn khám bác sĩ thì liên hệ bằng cách nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0136"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "khám bệnh"
+   ],
+   "nhom": "Khám và liên hệ",
+   "lyDo": "hỏi cách liên hệ – chưa có đoạn hướng dẫn liên hệ; đoạn 0053-CD02 chỉ nói không khám từ xa"
+  },
+  {
+   "cauHoi": "Mua thuốc chính hãng ở đâu để tránh hàng giả?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0136"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "thuốc giả",
+    "vi chất"
+   ],
+   "nhom": "Mua và chọn sản phẩm",
+   "lyDo": "hỏi nơi mua thuốc chính hãng – chưa có đoạn nói nơi mua; đoạn 0142-TD04 chỉ nói cách nhận biết trên bao bì"
+  },
+  {
+   "cauHoi": "Mua magie và vi chất theo tư vấn ở đâu?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0137"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "magie",
+    "vi chất"
+   ],
+   "nhom": "Mua và chọn sản phẩm",
+   "lyDo": "hỏi nơi mua theo tư vấn – chưa có đoạn nói nơi mua; các đoạn tư vấn chỉ nói cách chuẩn bị và cảnh báo trang giả"
+  },
+  {
+   "cauHoi": "Magie lactat có B6, uống 8 viên mỗi ngày có quá liều B6 không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0140"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "magie lactat",
+    "vitamin B6"
+   ],
+   "nhom": "Canxi – magie",
+   "lyDo": "hỏi quá liều B6 – chưa có đoạn nói mức B6 tối đa; đoạn 0117-VC01 chỉ nói cách chia viên trong ngày"
+  },
+  {
+   "cauHoi": "Trà dưỡng thận, chữa xương khớp, u bướu có phải bác sĩ tư vấn không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0140"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "trà thảo dược",
+    "u bướu",
+    "xương khớp"
+   ],
+   "nhom": "Khác",
+   "lyDo": "chưa có đoạn nói bác sĩ có tư vấn trà dưỡng thận hay chữa u bướu; đoạn 0053-KG01 chỉ cảnh báo trang giả mạo"
+  },
+  {
+   "cauHoi": "Sản phẩm không ghi nhãn có thể vẫn chứa titan dioxit không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0141"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "titan dioxide",
+    "vi chất"
+   ],
+   "nhom": "Mua và chọn sản phẩm",
+   "lyDo": "chưa có đoạn nói về titan dioxit trong sản phẩm không ghi nhãn; đoạn 0073-TD02 chỉ nói đọc thành phần omega-3"
+  },
+  {
+   "cauHoi": "Magie lactat có tá dược titan dioxit, có loại nào không có không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0141"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "magie lactat",
+    "titan dioxide"
+   ],
+   "nhom": "Mua và chọn sản phẩm",
+   "lyDo": "chưa có đoạn nói có loại magie lactat không chứa titan dioxit; đoạn 0122-VC06 chỉ cảnh báo titan dioxit là tá dược cần tránh"
+  },
+  {
+   "cauHoi": "Người đặt stent dùng magie, canxi, omega-3, vitamin D thế nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0141"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "stent mạch vành",
+    "magie",
+    "omega 3"
+   ],
+   "nhom": "Tim mạch",
+   "lyDo": "chưa có đoạn hướng dẫn bổ sung cho người đặt stent; đoạn 0099-HD02 chỉ nói canxi với thuốc kháng vitamin K"
+  },
+  {
+   "cauHoi": "Magie oxid uống tối đa 2 tuần, bao lâu sau mới dùng lại?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0141"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "magie oxid"
+   ],
+   "nhom": "Canxi – magie",
+   "lyDo": "hỏi thời gian nghỉ giữa các đợt magie oxid – chưa có đoạn nêu; đoạn 0139-VC02 chỉ nói magie oxid tẩy ruột"
+  },
+  {
+   "cauHoi": "Làm sao biết khi nào bác sĩ phát trực tiếp trên YouTube?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0141"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "ngoài chủ đề"
+   ],
+   "nhom": "Khác",
+   "lyDo": "hỏi lịch phát trực tiếp – chưa có đoạn nói về lịch livestream"
+  },
+  {
+   "cauHoi": "Trẻ tự kỷ nên xem số nào về vi chất để bổ sung?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0141"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "tự kỷ",
+    "vi chất trẻ em"
+   ],
+   "nhom": "Khác",
+   "lyDo": "chưa có đoạn hướng dẫn bổ sung vi chất cho trẻ tự kỷ; đoạn 0139-KG02 chỉ là lời kể bình luận"
+  },
+  {
+   "cauHoi": "Uống magie có B6 và thêm B-complex có vượt mức B6 không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0141"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "magie",
+    "vitamin B6",
+    "vitamin B complex"
+   ],
+   "nhom": "Vitamin nhóm B",
+   "lyDo": "hỏi vượt mức B6 khi cộng nhiều nguồn – chưa có đoạn nói mức tối đa của B6"
+  },
+  {
+   "cauHoi": "Nơi không làm xét nghiệm TIBC thì ghi kết quả thế nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0141"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "TIBC",
+    "xét nghiệm sắt"
+   ],
+   "nhom": "Xét nghiệm",
+   "lyDo": "hỏi cách ghi kết quả khi nơi khám không có TIBC – chưa có đoạn nói việc này; đoạn 0141-XN01 chỉ giải thích TIBC"
+  },
+  {
+   "cauHoi": "Luân phiên canxi và magie citrat theo chu kỳ có được không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0141"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "canxi citrat",
+    "magie citrat",
+    "đại tràng"
+   ],
+   "nhom": "Canxi – magie",
+   "lyDo": "chưa có đoạn nói về luân phiên canxi và magie citrat theo chu kỳ"
+  },
+  {
+   "cauHoi": "Trào ngược, viêm dạ dày và viêm gan B nên uống thuốc gì?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0141"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "trào ngược dạ dày",
+    "viêm gan B"
+   ],
+   "nhom": "Dạ dày – tiêu hoá",
+   "lyDo": "hỏi thuốc nên uống – chưa có đoạn nêu thuốc cụ thể; các đoạn về viêm gan B và trào ngược chỉ nói triệu chứng, nguy cơ"
+  },
+  {
+   "cauHoi": "Magie lactat có B6, uống 8 viên mỗi ngày có dư B6 không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0141"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "magie lactat",
+    "vitamin B6"
+   ],
+   "nhom": "Canxi – magie",
+   "lyDo": "hỏi dư B6 khi uống 8 viên mỗi ngày – chưa có đoạn nói mức B6 tối đa; đoạn 0117-VC01 chỉ nói cách chia viên"
+  },
+  {
+   "cauHoi": "Người mới nên bắt đầu học từ video nào của kênh?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0141"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "vi chất"
+   ],
+   "nhom": "Khác",
+   "lyDo": "chưa có đoạn gợi ý video nên xem đầu tiên"
+  },
+  {
+   "cauHoi": "Muốn khám và gặp bác sĩ thì đăng ký thế nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0141"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "khám bệnh"
+   ],
+   "nhom": "Khám và liên hệ",
+   "lyDo": "hỏi cách đăng ký khám – chưa có đoạn nói cách đăng ký; các đoạn chỉ kể chuyện gặp bác sĩ"
+  },
+  {
+   "cauHoi": "Ho khàn, hạt sơ dây thanh, viêm xoang thì bổ sung vi chất thế nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0141"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "hạt sơ dây thanh",
+    "viêm xoang",
+    "ho khàn"
+   ],
+   "nhom": "Dạ dày – tiêu hoá",
+   "lyDo": "hỏi cách bổ sung vi chất cho khàn tiếng và viêm xoang – chưa có đoạn hướng dẫn; các đoạn chỉ nói nguyên nhân"
+  },
+  {
+   "cauHoi": "Đang điều trị Parkinson thì có dùng vi chất và magie được không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0142"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "Parkinson",
+    "magie",
+    "vi chất"
+   ],
+   "nhom": "Khác",
+   "lyDo": "chưa có đoạn nói về vi chất khi điều trị Parkinson; các đoạn còn lại thuộc ung thư, tiền liệt tuyến"
+  },
+  {
+   "cauHoi": "Hoa mắt chóng mặt khi cảm cúm có phải dấu hiệu đột quỵ không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0142"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "thoái hóa đốt sống",
+    "chóng mặt",
+    "đột quỵ"
+   ],
+   "nhom": "Khác",
+   "lyDo": "chưa có đoạn nêu hoa mắt chóng mặt là dấu hiệu đột quỵ; đoạn 0027-BT01 chỉ nói mốc thời gian điều trị đột quỵ"
+  },
+  {
+   "cauHoi": "Sản phẩm vi chất cao cấp của nước ngoài và Việt Nam là gì?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0142"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "vi chất"
+   ],
+   "nhom": "Mua và chọn sản phẩm",
+   "lyDo": "hỏi tên sản phẩm cao cấp – chưa có đoạn nêu tên sản phẩm; đoạn 0141-MH06 chỉ mô tả bảng để vẽ lại"
+  },
+  {
+   "cauHoi": "Chất xơ mã đề nên uống buổi sáng hay trước khi ngủ?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0142"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "chất xơ mã đề",
+    "lợi khuẩn",
+    "tật khúc xạ ở trẻ"
+   ],
+   "nhom": "Dạ dày – tiêu hoá",
+   "lyDo": "hỏi thời điểm uống chất xơ mã đề – chưa có đoạn nói thời điểm; đoạn 0142-TD07 chỉ nói các loại chất xơ tan và không tan"
+  },
+  {
+   "cauHoi": "Vitamin B5 uống mỗi ngày bao nhiêu là an toàn?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0143"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "vitamin b5",
+    "vitamin b6"
+   ],
+   "nhom": "Vitamin nhóm B",
+   "lyDo": "hỏi liều B5 an toàn – chưa có đoạn nêu liều; các đoạn chỉ nói vai trò của B5"
+  },
+  {
+   "cauHoi": "Nên mua loại vi chất nào và hãng nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0143"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "vi chất"
+   ],
+   "nhom": "Mua và chọn sản phẩm",
+   "lyDo": "chưa có đoạn nói nên mua loại nào và hãng nào; đoạn 0122-VC01 chỉ phân loại sản phẩm theo thế hệ"
+  },
+  {
+   "cauHoi": "Mua canxi và magie chính hãng ở đâu?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0143"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "canxi",
+    "magie"
+   ],
+   "nhom": "Canxi – magie",
+   "lyDo": "hỏi nơi mua chính hãng – chưa có đoạn nói nơi mua; các đoạn canxi chỉ nói cách đọc nhãn và lưu ý khi mua"
+  },
+  {
+   "cauHoi": "Ăn bưởi khi uống magie có làm tích nhôm không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0143"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "magie",
+    "nhôm"
+   ],
+   "nhom": "Canxi – magie",
+   "lyDo": "chưa có đoạn nói về ăn bưởi; đoạn 0066-TD05 chỉ nói về vỉ nhôm đựng thuốc"
+  },
+  {
+   "cauHoi": "Xét nghiệm đủ rồi có nên bổ sung thêm 7 vi chất không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0143"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "vi chất"
+   ],
+   "nhom": "7 vi chất",
+   "lyDo": "chưa có đoạn trả lời có nên bổ sung khi xét nghiệm đủ; đoạn 0112-XN10 chỉ liệt kê xét nghiệm"
+  },
+  {
+   "cauHoi": "Phòng khám của bác sĩ ở đâu để đăng ký khám?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0143"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "khám bệnh"
+   ],
+   "nhom": "Khám và liên hệ",
+   "lyDo": "hỏi địa chỉ phòng khám – chưa có đoạn nêu địa chỉ; đoạn 0053-CD02 chỉ nói không khám từ xa"
+  },
+  {
+   "cauHoi": "Đăng ký khám đã lâu mà chưa có lịch thì làm thế nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0143"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "khám bệnh"
+   ],
+   "nhom": "Khám và liên hệ",
+   "lyDo": "chưa có đoạn nói về trường hợp chờ lịch khám lâu"
+  },
+  {
+   "cauHoi": "Magie bisglycinate và magie glycinate khác nhau thế nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0143"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "magie"
+   ],
+   "nhom": "Canxi – magie",
+   "lyDo": "chưa có đoạn so sánh bisglycinate với glycinate"
+  },
+  {
+   "cauHoi": "Chảy máu cam ở trẻ thì thiếu vi chất nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0143"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "chảy máu cam",
+    "vi chất"
+   ],
+   "nhom": "Khác",
+   "lyDo": "chưa có đoạn nói về chảy máu cam ở trẻ; các đoạn về vi chất nói nhịp tim, hiếm muộn"
+  },
+  {
+   "cauHoi": "Uống 7 loại vi chất trong ngày vào giờ nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0143"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "vi chất"
+   ],
+   "nhom": "7 vi chất",
+   "lyDo": "hỏi giờ uống 7 loại vi chất – chưa có đoạn nói về giờ uống; các đoạn chỉ nêu danh mục 7 nhóm"
+  },
+  {
+   "cauHoi": "Người suy thận nên bổ sung vi chất thế nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0143"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "suy thận",
+    "vi chất"
+   ],
+   "nhom": "Khác",
+   "lyDo": "chưa có đoạn hướng dẫn bổ sung vi chất cho người suy thận; đoạn 0030-YT01 chỉ nói khái niệm bệnh thận mạn"
+  },
+  {
+   "cauHoi": "Nên mua canxi, magie và vi chất loại nào tốt?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0143"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "vi chất",
+    "canxi",
+    "magie"
+   ],
+   "nhom": "Mua và chọn sản phẩm",
+   "lyDo": "chưa có đoạn gọi tên loại tốt; đoạn 0093-TD02 chỉ nêu điều cần soi trên nhãn canxi"
+  },
+  {
+   "cauHoi": "Mua creatine chuẩn ở đâu?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0143"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "creatine"
+   ],
+   "nhom": "Khác",
+   "lyDo": "hỏi nơi mua creatine – chưa có đoạn nói nơi mua; đoạn 0136-VC01 chỉ nói ưu tiên creatine monohydrate"
+  },
+  {
+   "cauHoi": "Hở van tim ba lá nên dùng vi chất nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0143"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "hở van tim",
+    "vi chất"
+   ],
+   "nhom": "Tim mạch",
+   "lyDo": "đoạn 0103-VC01 nói về van hai lá, không phải van ba lá; chưa có đoạn về van ba lá"
+  },
+  {
+   "cauHoi": "Siêu âm có u xơ vú và nhân tuyến giáp thì xử trí thế nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0143"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "u xơ vú",
+    "nhân tuyến giáp"
+   ],
+   "nhom": "Khác",
+   "lyDo": "có đoạn về nhân tuyến giáp (0014-XN03, 0014-XN01) nhưng chưa có đoạn nói về u xơ vú"
+  },
+  {
+   "cauHoi": "Đặt lịch khám với bác sĩ qua số điện thoại nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0143"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "khám bệnh"
+   ],
+   "nhom": "Khám và liên hệ",
+   "lyDo": "hỏi số điện thoại đặt lịch – chưa có đoạn nêu số điện thoại"
+  },
+  {
+   "cauHoi": "Đi khám có được bác sĩ cho danh mục thuốc để mua không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0143"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "khám bệnh",
+    "thuốc"
+   ],
+   "nhom": "Khám và liên hệ",
+   "lyDo": "chưa có đoạn nói bác sĩ cho danh mục thuốc để mua; các đoạn về khám chỉ nói chuẩn bị hồ sơ và xét nghiệm"
+  },
+  {
+   "cauHoi": "Khám với bác sĩ có phải đăng ký trước không, đăng ký thế nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0143"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "khám bệnh"
+   ],
+   "nhom": "Khám và liên hệ",
+   "lyDo": "chưa có đoạn nói về đăng ký trước khi khám"
+  },
+  {
+   "cauHoi": "Con 16 tuổi hút thuốc lá thì dùng thuốc gì không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0143"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "hút thuốc lá",
+    "tâm lý tuổi vị thành niên"
+   ],
+   "nhom": "Khác",
+   "lyDo": "chưa có đoạn nêu thuốc hỗ trợ cho trẻ hút thuốc; các đoạn về bỏ thuốc lá không nói thuốc cụ thể"
+  },
+  {
+   "cauHoi": "Đang dùng methotrexate cho viêm khớp có nên bổ sung vi chất không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0143"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "viêm khớp dạng thấp",
+    "methotrexate",
+    "vi chất"
+   ],
+   "nhom": "Xương khớp",
+   "lyDo": "chưa có đoạn nói về methotrexate; đoạn 0142-HD03 chỉ khuyên bổ sung từ từ cho người bệnh mạn tính"
+  },
+  {
+   "cauHoi": "Bác sĩ đã chia sẻ về viên uống GH của Nhật chưa?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0143"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "vi chất"
+   ],
+   "nhom": "Khác",
+   "lyDo": "chưa có đoạn nói về viên uống GH của Nhật; đoạn 0121-VD01 chỉ nói bốn cách tăng GH tự nhiên và tập luyện"
+  },
+  {
+   "cauHoi": "Trang Facebook bán thuốc đông y có phải của bác sĩ không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0143"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "thuốc đông y"
+   ],
+   "nhom": "Mua và chọn sản phẩm",
+   "lyDo": "chưa có đoạn nói về trang quảng cáo thuốc đông y; đoạn 0060-TD05 chỉ liệt kê câu quảng cáo cần cảnh giác"
+  },
+  {
+   "cauHoi": "Người suy thận độ 3 có uống được magie, canxi và vitamin D3 không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0143"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "suy thận",
+    "magie",
+    "canxi"
+   ],
+   "nhom": "Canxi – magie",
+   "lyDo": "chưa có đoạn nói người suy thận độ 3 có uống được vi chất không; đoạn 0030-XN02 chỉ kể ca chẩn đoán suy thận nhầm"
+  },
+  {
+   "cauHoi": "Kê đơn canxi, magie, kẽm từ xa cho người táo bón, sỏi được không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0143"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "táo bón",
+    "sỏi thận",
+    "magie"
+   ],
+   "nhom": "Dạ dày – tiêu hoá",
+   "lyDo": "hỏi kê đơn từ xa – chưa có đoạn nói về kê đơn từ xa; đoạn 0008-BT03 chỉ nói cơ chế magie chống táo bón"
+  },
+  {
+   "cauHoi": "Uống magie, canxi và vitamin D3 thế nào là hợp lý?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0143"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "magie",
+    "canxi",
+    "vitamin d3"
+   ],
+   "nhom": "Canxi – magie",
+   "lyDo": "hỏi cách uống hợp lý – chưa có đoạn nêu liều và cách uống chung; đoạn 0112-VC03 chỉ nói lý do vitamin D không tăng"
+  },
+  {
+   "cauHoi": "Bác sĩ có tư vấn và có thuốc chữa sỏi túi mật không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0143"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "sỏi túi mật"
+   ],
+   "nhom": "Khác",
+   "lyDo": "chưa có đoạn nói bác sĩ có thuốc chữa sỏi túi mật; các đoạn về sỏi nói về mổ và tán sỏi"
+  },
+  {
+   "cauHoi": "Cây leo, cầu thang xoay trái hay phải có quan trọng không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "đồng phân quay trái quay phải"
+   ],
+   "nhom": "Xương khớp",
+   "lyDo": "chưa có đoạn nói về chiều xoay trái hay phải khi leo cây hoặc cầu thang; đoạn cầu thang chỉ nói lực lên gối"
+  },
+  {
+   "cauHoi": "Xoay cổ vai giữa giờ làm nên xoay chiều nào trước?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "xoay cổ",
+    "đau vai gáy"
+   ],
+   "nhom": "Xương khớp",
+   "lyDo": "chưa có đoạn nói chiều xoay cổ vai; bài giải nén văn phòng chỉ liệt kê động tác"
+  },
+  {
+   "cauHoi": "Sau tiêm GnRH chưa có kinh, bốc hỏa, đau khớp: nên làm gì?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "lạc nội mạc tử cung",
+    "gnrh",
+    "thoát vị đĩa đệm"
+   ],
+   "nhom": "Khác",
+   "lyDo": "chưa có đoạn nói về tiêm GnRH hay chưa có kinh kèm bốc hỏa"
+  },
+  {
+   "cauHoi": "Bình luận khán giả có được like nhiều không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "sức khỏe chung"
+   ],
+   "nhom": "Khác",
+   "lyDo": "chưa có đoạn nói về việc được like bình luận; các mã đều là bình luận khán giả"
+  },
+  {
+   "cauHoi": "Bác sĩ Phúc khám trực tiếp ở địa chỉ nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "sức khỏe chung"
+   ],
+   "nhom": "Khám và liên hệ",
+   "lyDo": "chưa có đoạn nêu địa chỉ khám; đoạn 0053-CD02 chỉ nói không khám chữa bệnh từ xa"
+  },
+  {
+   "cauHoi": "Người nhẹ cân tập gym thế nào để không mệt, khó ngủ?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "tập luyện",
+    "magie",
+    "melatonin"
+   ],
+   "nhom": "Vận động – giấc ngủ",
+   "lyDo": "chưa có đoạn hướng dẫn tập gym cho người nhẹ cân; đoạn mất ngủ nói về TG cao, không phải tập luyện"
+  },
+  {
+   "cauHoi": "Có mở lại link chương trình được không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "sức khỏe chung"
+   ],
+   "nhom": "Khác",
+   "lyDo": "chưa có đoạn nói về mở lại link chương trình; các mã chỉ là bình luận hoặc trả lời về độ dài chương trình"
+  },
+  {
+   "cauHoi": "Người 68 tuổi hay ngất, co giật chân tay: cần làm gì?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "ngất",
+    "co giật",
+    "viêm gan b"
+   ],
+   "nhom": "Tim mạch – thần kinh",
+   "lyDo": "đoạn ngất do tim chỉ kể một ca, không hướng dẫn xử trí; đoạn dấu hiệu cần đi viện nói về cơn sốt, không phải ngất ở người lớn tuổi"
+  },
+  {
+   "cauHoi": "Mỡ máu, gan nhiễm mỡ, LDL cao nên uống vi chất nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "mỡ máu",
+    "gan nhiễm mỡ",
+    "ldl"
+   ],
+   "nhom": "Mỡ máu – gan",
+   "lyDo": "chưa có đoạn bác sĩ nêu vi chất nên uống cho mỡ máu, gan nhiễm mỡ; đoạn 0141-KG04 là chia sẻ của khán giả"
+  },
+  {
+   "cauHoi": "Silica complex có dùng thay silic được không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "thoát vị đĩa đệm",
+    "silic",
+    "boron"
+   ],
+   "nhom": "Vi chất – silic",
+   "lyDo": "chưa có đoạn nói về silica complex; đoạn về silic chỉ nói chọn nguồn tự nhiên và vai trò của silic"
+  },
+  {
+   "cauHoi": "Bác sĩ uống loại vi chất nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "vi chất"
+   ],
+   "nhom": "Khác",
+   "lyDo": "chưa có đoạn nói bác sĩ tự uống loại vi chất nào; các đoạn chỉ nêu vi chất chung"
+  },
+  {
+   "cauHoi": "Chị gái đang uống loại vi chất nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "vi chất"
+   ],
+   "nhom": "Khác",
+   "lyDo": "đoạn 0118-HD01 nói về người chị mệt, khó ngủ nhưng không nêu loại vi chất chị đang uống"
+  },
+  {
+   "cauHoi": "Đi tiểu đêm nhiều nên dùng vi chất nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "tiểu đêm",
+    "vi chất"
+   ],
+   "nhom": "Khác",
+   "lyDo": "các đoạn về tiểu đêm nói nguyên nhân từ thận, uống ít nước, không nêu vi chất nên dùng"
+  },
+  {
+   "cauHoi": "Muốn khám trực tiếp với bác sĩ Phúc thì đăng ký ở đâu?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "sức khỏe chung"
+   ],
+   "nhom": "Khám và liên hệ",
+   "lyDo": "chưa có đoạn nêu nơi đăng ký khám trực tiếp; đoạn 0053-CD02 chỉ nói không khám chữa bệnh từ xa"
+  },
+  {
+   "cauHoi": "Thuốc đông y có tan được sỏi thận không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "sỏi thận",
+    "đông y"
+   ],
+   "nhom": "Đông y – thận",
+   "lyDo": "chưa có đoạn nói Đông y tan sỏi thận; đoạn 0030-DY02 chỉ cảnh báo thuốc bổ, rượu ngâm khi bệnh thận; đoạn 0058-DY01 nói về sỏi mật"
+  },
+  {
+   "cauHoi": "Uống canxi, magie mà tiểu nóng buốt thì xử lý thế nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "tiểu nóng buốt",
+    "canxi",
+    "magie"
+   ],
+   "nhom": "Canxi – magie",
+   "lyDo": "chưa có đoạn nói về tiểu nóng buốt khi uống canxi, magie; đoạn nước tiểu chỉ nói về màu và bọt"
+  },
+  {
+   "cauHoi": "Có nên bổ sung CoQ10, NMN, NAC không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "coq10",
+    "nmn",
+    "nac"
+   ],
+   "nhom": "7 vi chất",
+   "lyDo": "các đoạn chỉ giải thích từng chất riêng (CoQ10, NAC, NMN), chưa có khuyến nghị có nên bổ sung hay không"
+  },
+  {
+   "cauHoi": "Huyết áp tăng đột ngột, dao động mạnh và cường giáp: cải thiện thế nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "tăng huyết áp",
+    "cường giáp",
+    "rối loạn mỡ máu"
+   ],
+   "nhom": "Huyết áp",
+   "lyDo": "chưa có đoạn nói cách cải thiện huyết áp dao động mạnh kèm cường giáp; các đoạn chỉ nêu số liệu, lịch sử huyết áp, tử vong đột ngột"
+  },
+  {
+   "cauHoi": "Huyết áp cao và trào ngược thì nên bổ sung vi chất nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "huyết áp cao",
+    "trào ngược dạ dày",
+    "hen suyễn"
+   ],
+   "nhom": "Huyết áp",
+   "lyDo": "chưa có đoạn nói vi chất nên bổ sung cho huyết áp cao và trào ngược; đoạn trào ngược chỉ mô tả triệu chứng"
+  },
+  {
+   "cauHoi": "Chương trình đã có bài nào về bệnh hen suyễn chưa?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "hen suyễn"
+   ],
+   "nhom": "Khác",
+   "lyDo": "không có mã nào nói về hen suyễn; các mã là bình luận hoặc góp ý về độ dài chương trình"
+  },
+  {
+   "cauHoi": "Gửi kết quả xét nghiệm ung thư thực quản cho bác sĩ thế nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "ung thư thực quản",
+    "vi chất"
+   ],
+   "nhom": "Khám và liên hệ",
+   "lyDo": "chưa có đoạn hướng dẫn cách gửi kết quả xét nghiệm; đoạn 0072-XN03 chỉ nói vai trò người đi khám trong kết quả xét nghiệm"
+  },
+  {
+   "cauHoi": "Mẹ có u vú, TIRADS 4 uống vitamin tổng hợp có B12 được không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "u vú",
+    "u tuyến giáp",
+    "đa nang buồng trứng"
+   ],
+   "nhom": "Vitamin tổng hợp",
+   "lyDo": "chưa có đoạn nói về u vú, TIRADS 4 hay vitamin tổng hợp có B12; đoạn vitamin tổng hợp chỉ nói tách riêng nhóm B"
+  },
+  {
+   "cauHoi": "Magie dạng thuốc và thực phẩm bảo vệ sức khỏe khác nhau thế nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "magie"
+   ],
+   "nhom": "Canxi – magie",
+   "lyDo": "chưa có đoạn so sánh magie dạng thuốc và thực phẩm bảo vệ sức khỏe; các mã chỉ nói chung về sức khỏe và chương trình"
+  },
+  {
+   "cauHoi": "Uống magie kèm vitamin B6 lâu dài có gây bệnh thần kinh ngoại biên không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "vitamin b6",
+    "thần kinh ngoại biên",
+    "magie"
+   ],
+   "nhom": "Canxi – magie",
+   "lyDo": "chưa có đoạn nói về nguy cơ bệnh thần kinh ngoại biên khi uống magie kèm B6 lâu dài"
+  },
+  {
+   "cauHoi": "Cho mình tham gia nhóm được không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "sức khỏe chung"
+   ],
+   "nhom": "Khám và liên hệ",
+   "lyDo": "chưa có đoạn nói về cách tham gia nhóm; không mã nào trả lời câu hỏi này"
+  },
+  {
+   "cauHoi": "Cho mình tham gia nhóm học hỏi kiến thức được không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "sức khỏe chung"
+   ],
+   "nhom": "Khác",
+   "lyDo": "chưa có đoạn nói về việc tham gia nhóm học hỏi; các mã chỉ nói về học và chia sẻ kiến thức"
+  },
+  {
+   "cauHoi": "Tiền đình kèm khó ngủ, nôn, hạ kali máu thì chữa thế nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "tiền đình",
+    "khó ngủ",
+    "hạ kali máu"
+   ],
+   "nhom": "Giấc ngủ",
+   "lyDo": "chưa có đoạn nói cách chữa bệnh tiền đình; đoạn kênh ion chỉ nêu cơ chế khi thiếu magie"
+  },
+  {
+   "cauHoi": "Vitamin C có rutin, uống lâu dài có hại không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "vitamin c",
+    "rutin"
+   ],
+   "nhom": "Vitamin C",
+   "lyDo": "chưa có đoạn nói về rutin; đoạn 0061-VC02 chỉ nêu mức vitamin C không nên quá 1.000 mg mỗi ngày"
+  },
+  {
+   "cauHoi": "Uống canxi citrat thấy bụng đau râm ran có sao không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "canxi",
+    "đau bụng"
+   ],
+   "nhom": "Canxi – magie",
+   "lyDo": "chưa có đoạn nói về tác dụng phụ đau bụng râm ran khi uống canxi citrat; đoạn 0071-HD01 chỉ hướng dẫn tính canxi nguyên tố"
+  },
+  {
+   "cauHoi": "Người đang lọc thận nhân tạo có bổ sung vi chất được không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "lọc thận nhân tạo",
+    "suy thận"
+   ],
+   "nhom": "Thận – vi chất",
+   "lyDo": "chưa có đoạn nói về bổ sung vi chất cho người lọc thận nhân tạo; các mã là khán giả kể hoặc chủ đề khác"
+  },
+  {
+   "cauHoi": "Bác sĩ Phúc có bán trà dưỡng gan không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "trà dưỡng gan",
+    "thuốc giả mạo"
+   ],
+   "nhom": "Mua và chọn sản phẩm",
+   "lyDo": "chưa có đoạn nói bác sĩ Phúc có bán trà dưỡng gan; các đoạn về trà chỉ nói trà không thay được nước lọc"
+  },
+  {
+   "cauHoi": "Ký hiệu L, D trong chương trình là cấu hình hay phân cực ánh sáng?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "đồng phân quay trái quay phải"
+   ],
+   "nhom": "Đồng phân",
+   "lyDo": "chưa có đoạn giải thích ký hiệu L, D; đoạn 0115-LH02 nói về D/L của B5 và enzyme nhưng không định nghĩa ký hiệu"
+  },
+  {
+   "cauHoi": "Số phát sóng nào nói vi chất giúp có kinh trở lại và mang thai?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "kinh nguyệt",
+    "hiếm muộn"
+   ],
+   "nhom": "Khác",
+   "lyDo": "chỉ có đoạn khán giả kể từng bị thai trứng rồi có con sau bổ sung; chưa có đoạn bác sĩ nói về kinh trở lại"
+  },
+  {
+   "cauHoi": "Ung thư vú đang dùng thuốc nội tiết có dùng vi chất được không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "ung thư vú",
+    "thuốc nội tiết",
+    "ivf"
+   ],
+   "nhom": "Ung thư",
+   "lyDo": "chưa có đoạn nói về vi chất khi dùng thuốc nội tiết ung thư vú; đoạn 0039-HD02 nói về ăn trứng, đoạn 0099-HD02 về thuốc kháng vitamin K"
+  },
+  {
+   "cauHoi": "Bác sĩ Phúc có bán trà tâm vi khoáng không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "trà",
+    "thuốc giả mạo"
+   ],
+   "nhom": "Mua và chọn sản phẩm",
+   "lyDo": "chưa có đoạn nói bác sĩ Phúc có bán trà tâm vi khoáng; các đoạn về trà chỉ nói không thay nước lọc"
+  },
+  {
+   "cauHoi": "Quảng cáo trà 8 vị có phải của bác sĩ Phúc không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "trà",
+    "thuốc giả mạo"
+   ],
+   "nhom": "Mua và chọn sản phẩm",
+   "lyDo": "chưa có đoạn nói về trà 8 vị; các đoạn chỉ cảnh báo quảng cáo thực phẩm chức năng chung"
+  },
+  {
+   "cauHoi": "Ở đâu mua vitamin E, B1, B6, C đồng phân quay phải?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "đồng phân quay trái quay phải",
+    "vitamin"
+   ],
+   "nhom": "Mua và chọn sản phẩm",
+   "lyDo": "chưa có đoạn nêu nơi mua; đoạn 0133-VC01 chỉ nói vitamin nào cần đúng đồng phân"
+  },
+  {
+   "cauHoi": "Mua vi chất ở đâu để bổ sung sức khỏe?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "vi chất"
+   ],
+   "nhom": "Mua và chọn sản phẩm",
+   "lyDo": "chưa có đoạn nói nơi mua vi chất; các mã chỉ nói về sức khỏe và bổ sung chung"
+  },
+  {
+   "cauHoi": "Con gái 22 tuổi kinh nguyệt bất thường thì nên làm gì?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "kinh nguyệt không đều",
+    "nội tiết"
+   ],
+   "nhom": "Khác",
+   "lyDo": "các đoạn về kinh nguyệt chỉ là kể của khán giả hoặc nói về giữ giọng; chưa có hướng dẫn xử trí"
+  },
+  {
+   "cauHoi": "Kênh phát trực tiếp của bác sĩ Phúc ở đâu?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "sức khỏe chung"
+   ],
+   "nhom": "Khám và liên hệ",
+   "lyDo": "chưa có đoạn nêu kênh phát trực tiếp; các mã không nói về nơi xem trực tiếp"
+  },
+  {
+   "cauHoi": "Đăng ký khám bệnh với bác sĩ Phúc thế nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "sức khỏe chung"
+   ],
+   "nhom": "Khám và liên hệ",
+   "lyDo": "chưa có đoạn hướng dẫn đăng ký khám; đoạn 0053-CD02 chỉ nói không khám chữa bệnh từ xa"
+  },
+  {
+   "cauHoi": "Đặt lịch khám bác sĩ Phúc gọi số điện thoại nào?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "sức khỏe chung"
+   ],
+   "nhom": "Khám và liên hệ",
+   "lyDo": "chưa có đoạn nêu số điện thoại đặt lịch khám"
+  },
+  {
+   "cauHoi": "Vi chất loại 3 có nên mua không?",
+   "soNguoiHoi": 1,
+   "soSo": [
+    "0144"
+   ],
+   "thich": 0,
+   "chuDe": [
+    "vi chất",
+    "uống nước tiểu"
+   ],
+   "nhom": "Mua và chọn sản phẩm",
+   "lyDo": "câu hỏi chưa rõ 'loại 3'; đoạn năm thế hệ vi chất chỉ liệt kê, chưa khuyến nghị mua loại nào"
   }
  ],
  "bacSiDaTraLoi": [
