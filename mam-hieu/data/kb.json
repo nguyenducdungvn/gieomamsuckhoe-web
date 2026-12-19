@@ -1,8 +1,8 @@
 {
  "schema": "bs-phuc-kb/2.0",
- "version": "2.3.0",
- "updated": "2026-12-13",
- "title": "Bộ tri thức Bác sĩ Trần Văn Phúc (số 0001–0144)",
+ "version": "2.4.0",
+ "updated": "2026-12-19",
+ "title": "Bộ tri thức Bác sĩ Trần Văn Phúc (số 0001–0145)",
  "owner": "anh Dũng (chủ kho)",
  "disclaimer": "Tài liệu tổng hợp để học và tra cứu, không thay chẩn đoán hay đơn thuốc. Không ghi liều như chỉ định, không khuyên bỏ hay đổi thuốc. Nhận định đối chiếu y văn là của người biên tập/Claude, không phải lời Bs. Phúc.",
  "labels": {
@@ -41,15 +41,15 @@
   "MH": "Minh hoạ – mô phỏng"
  },
  "stats": {
-  "episodes": 144,
-  "withCard": 144,
+  "episodes": 145,
+  "withCard": 145,
   "corrections": {
-   "A": 107,
-   "B": 161,
-   "C": 121,
-   "D": 16
+   "A": 118,
+   "B": 169,
+   "C": 144,
+   "D": 20
   },
-  "topics": 359
+  "topics": 371
  },
  "episodes": [
   {
@@ -19761,6 +19761,386 @@
      "status": "y_kien_lieu"
     }
    ]
+  },
+  {
+   "id": "0145",
+   "title": "Xét nghiệm B12 tăng cao vẫn thiếu",
+   "subtitle": "XÉT NGHIỆM VITAMIN B12 TĂNG CAO VẪN THIẾU – vì sao chỉ số B12 trong máu cao mà tế bào vẫn có thể thiếu",
+   "airDate": "2026-12-19",
+   "corePoints": [
+    {
+     "text": "Phiếu xét nghiệm ghi \"B12 cao\" thực ra là chỉ số xét nghiệm B12 tăng: máy đo tổng lượng cobalamin đang nằm trên mọi \"xe\" trong huyết thanh, không đo được tế bào có nhận đủ hay không.",
+     "labels": [
+      "yvan"
+     ]
+    },
+    {
+     "text": "Khoảng 70–90% B12 trong máu nằm trên haptocorrin (\"anh vệ sĩ\") – phần này không đưa vào tế bào được. Chỉ khoảng 10–30% nằm trên transcobalamin (\"chiếc ô tô\" chở vào tế bào), gọi là holoTC – B12 hoạt động.",
+     "labels": [
+      "yvan"
+     ]
+    },
+    {
+     "text": "B12 tăng có hai nhóm nguyên nhân: tăng thật (đang bổ sung, tiêm B12; gan tổn thương làm \"vỡ kho\") và tăng giả / tăng do protein vận chuyển (bệnh máu – tuỷ, ung thư, viêm, bệnh tự miễn, bệnh thận).",
+     "labels": [
+      "yvan"
+     ]
+    },
+    {
+     "text": "Có người B12 cao mà tế bào vẫn thiếu. Muốn biết, cần bộ xét nghiệm chức năng: holoTC (xe đầy), homocystein và MMA (rác chuyển hoá ứ lại khi thiếu).",
+     "labels": [
+      "yvan"
+     ]
+    },
+    {
+     "text": "B12 cao không gây ung thư, và ung thư không sản xuất B12. Nhưng B12 cao kéo dài không rõ lý do là một dấu hiệu nên đi khám: các nghiên cứu lớn thấy nó đi kèm bệnh gan, bệnh máu và một số ung thư.",
+     "labels": [
+      "yvan"
+     ]
+    },
+    {
+     "text": "Người bệnh thận mạn thường có B12, MMA, homocystein cao hơn thực tế, và dễ tích luỹ magie, vitamin D. Mọi vi chất cần dò từ liều thấp, có bác sĩ thận theo dõi.",
+     "labels": [
+      "yvan"
+     ]
+    },
+    {
+     "text": "\"Thân khoẻ – tâm an – trí sáng\": muốn trí sáng phải hiểu cơ thể, muốn hiểu phải ghi chép, nhắc lại nhiều lần.",
+     "labels": [
+      "quandiem"
+     ]
+    }
+   ],
+   "actionsToday": [
+    "Lấy phiếu xét nghiệm B12 gần nhất, ghi cạnh đó: lúc ấy có đang uống/tiêm B12 không, có đang viêm, ốm, có bệnh gan, thận, máu không.",
+    "Liệt kê mọi sản phẩm có B12 (viên tổng hợp, viên nhóm B, viên B12 riêng, sữa tăng cường) – mang theo khi đi khám.",
+    "Nếu B12 cao mà bạn không bổ sung, hoặc đã ngừng bổ sung vài tuần mà vẫn cao: đặt lịch khám, đề nghị bác sĩ xem công thức máu, chức năng gan, thận."
+   ],
+   "cardStatus": "bo_sung_2026-12-19",
+   "pillars": [
+    "than",
+    "tri"
+   ],
+   "topics": [
+    "vitamin B12",
+    "xét nghiệm vi chất",
+    "B12 tăng cao",
+    "holoTC",
+    "homocystein",
+    "MMA",
+    "haptocorrin",
+    "transcobalamin",
+    "yếu tố nội tại",
+    "bệnh thận mạn",
+    "ung thư và vi chất",
+    "hoá trị",
+    "ferritin",
+    "magie",
+    "Thân – Tâm – Trí",
+    "âm nhạc"
+   ],
+   "summary": "Số 145 trả lời câu hỏi 'phiếu B12 ghi cao mà vẫn thiếu'. Bs. Phúc dựng B12 thành 'chiếc nhẫn kim cương' bốn mũ (methyl, adenosyl, cyano, hydroxo) và kể hành trình 'vị khách VIP' qua axit dạ dày, siêu vệ sĩ haptocorrin, 'người có visa' yếu tố nội tại và 'chiếc ô tô' transcobalamin. Máy xét nghiệm đo tổng B12 trên mọi xe, không đo tế bào nhận đủ hay không, nên B12 cao có thể là tăng thật (đang bổ sung, gan tổn thương) hoặc tăng do protein vận chuyển (bệnh thận, bệnh máu, ung thư, viêm, tự miễn) – lúc đó tế bào vẫn có thể thiếu. Cách biết: bộ ba holoTC – homocystein – MMA. Giao lưu khán giả: người bệnh thận mạn 3A dùng nhiều vi chất, người ung thư vú di căn có B12 tăng dù đã ngừng bổ sung; hồ sơ một nữ nhân viên y tế hưu trí có B12 1.604 do dùng nhiều sản phẩm. Đối chiếu y văn: B12 cao kéo dài không rõ lý do là dấu hiệu nên đi khám (liên quan, không phải nguyên nhân); mọi sản phẩm bổ sung khi hoá trị phải được bác sĩ ung bướu đồng ý.",
+   "labs": [
+    "b12",
+    "holotc",
+    "homocysteine",
+    "mma",
+    "folate",
+    "ferritin",
+    "egfr",
+    "acr",
+    "ldl",
+    "cbc",
+    "alt"
+   ],
+   "nutrients": [
+    "vitamin B12",
+    "folate",
+    "magie",
+    "vitamin D3",
+    "canxi",
+    "kẽm",
+    "biotin",
+    "vitamin B6",
+    "vitamin A",
+    "vitamin C",
+    "vitamin E",
+    "sắt"
+   ],
+   "redFlags": [
+    "Tê bì tăng dần hai bàn chân, đi loạng choạng nhất là trong tối, da xanh, mệt, hay quên – nghĩ thiếu B12 nặng, đi khám trong vài ngày kể cả khi phiếu B12 'bình thường' hay 'cao'",
+    "B12 cao mà không bổ sung, hoặc ngừng bổ sung vài tuần vẫn cao – khám, xem công thức máu, gan, thận",
+    "Đang hoá trị, xạ trị ung thư: mọi vitamin, chất chống oxy hoá phải hỏi bác sĩ ung bướu trước",
+    "Người bệnh thận mạn: không tự dùng magie, vitamin D, kẽm, vitamin C liều cao; nôn, giật cơ, yếu cơ, mạch chậm cần khám ngay",
+    "Mỡ máu tăng lại sau khi ngừng thuốc – gặp bác sĩ tim mạch đánh giá nguy cơ, không tự quyết"
+   ],
+   "stories": [
+    "Chị T. (ẩn danh, ung thư vú đã di căn xương, đang hoá trị) ngừng hẳn B12 mà chỉ số vẫn tăng từ 1.503 lên 1.848 pg/mL – bác sĩ giải thích là tăng 'anh vệ sĩ' chứ không phải B12 thật.",
+    "Hồ sơ bà H. (ẩn danh, ngoài 65 tuổi, nhân viên y tế hưu trí): nhiều bệnh mạn cải thiện, nhưng B12 1.604 và ferritin 576 sau một thời gian dùng nhiều sản phẩm – bài học bổ sung từ từ, tính tổng mọi nguồn.",
+    "Bác sĩ kể nguồn gốc âm nhạc (chim hót, hợp xướng tự vệ, Kinh Thi 'Quan thư') và ký ức tóc gáo dừa, ông phó cạo thời bao cấp."
+   ],
+   "general": [
+    "Chim phát âm bằng minh quản (syrinx), không phải thanh quản",
+    "Tên nốt nhạc lấy từ thánh ca La-tinh (Guido d'Arezzo)",
+    "B12 được Woodward – Eschenmoser tổng hợp hoàn toàn năm 1972; công nghiệp sản xuất bằng lên men vi khuẩn"
+   ],
+   "evidence": [
+    "Nexo & Hoffmann-Lücke, Am J Clin Nutr 2011 (holoTC, haptocorrin)",
+    "Carmel, Blood Rev 2012 (nguyên nhân B12 cao)",
+    "Arendt và cs., JNCI 2013 (B12 cao và nguy cơ ung thư)",
+    "Ambrosone và cs., J Clin Oncol 2020 – SWOG S0221 (chống oxy hoá, B12 trong hoá trị)",
+    "NIH ODS – Vitamin B12; Magnesium",
+    "KDIGO 2024 – bệnh thận mạn"
+   ],
+   "keyPoints": [
+    "Phiếu xét nghiệm ghi \"B12 cao\" thực ra là chỉ số xét nghiệm B12 tăng: máy đo tổng lượng cobalamin đang nằm trên mọi \"xe\" trong huyết thanh, không đo được tế bào có nhận đủ hay không.",
+    "Khoảng 70–90% B12 trong máu nằm trên haptocorrin (\"anh vệ sĩ\") – phần này không đưa vào tế bào được. Chỉ khoảng 10–30% nằm trên transcobalamin (\"chiếc ô tô\" chở vào tế bào), gọi là holoTC – B12 hoạt động.",
+    "B12 tăng có hai nhóm nguyên nhân: tăng thật (đang bổ sung, tiêm B12; gan tổn thương làm \"vỡ kho\") và tăng giả / tăng do protein vận chuyển (bệnh máu – tuỷ, ung thư, viêm, bệnh tự miễn, bệnh thận).",
+    "Có người B12 cao mà tế bào vẫn thiếu. Muốn biết, cần bộ xét nghiệm chức năng: holoTC (xe đầy), homocystein và MMA (rác chuyển hoá ứ lại khi thiếu).",
+    "B12 cao không gây ung thư, và ung thư không sản xuất B12. Nhưng B12 cao kéo dài không rõ lý do là một dấu hiệu nên đi khám: các nghiên cứu lớn thấy nó đi kèm bệnh gan, bệnh máu và một số ung thư.",
+    "Người bệnh thận mạn thường có B12, MMA, homocystein cao hơn thực tế, và dễ tích luỹ magie, vitamin D. Mọi vi chất cần dò từ liều thấp, có bác sĩ thận theo dõi.",
+    "\"Thân khoẻ – tâm an – trí sáng\": muốn trí sáng phải hiểu cơ thể, muốn hiểu phải ghi chép, nhắc lại nhiều lần."
+   ],
+   "actions": [
+    "Lấy phiếu xét nghiệm B12 gần nhất, ghi cạnh đó: lúc ấy có đang uống/tiêm B12 không, có đang viêm, ốm, có bệnh gan, thận, máu không.",
+    "Liệt kê mọi sản phẩm có B12 (viên tổng hợp, viên nhóm B, viên B12 riêng, sữa tăng cường) – mang theo khi đi khám.",
+    "Nếu B12 cao mà bạn không bổ sung, hoặc đã ngừng bổ sung vài tuần mà vẫn cao: đặt lịch khám, đề nghị bác sĩ xem công thức máu, chức năng gan, thận."
+   ],
+   "phucViews": [
+    "\"Thân khoẻ – tâm an – trí sáng\": muốn trí sáng phải hiểu cơ thể, muốn hiểu phải ghi chép, nhắc lại nhiều lần."
+   ],
+   "corrections": [
+    {
+     "claim": "Dấu hiệu thừa magie: \"yếu cơ … thứ hai là tăng huyết áp [?] … rối loạn nhịp tim\" (3:13:52)",
+     "evidence": "Tăng magie máu gây hạ huyết áp, giảm phản xạ gân xương, yếu cơ, buồn nôn, nhịp chậm, rối loạn dẫn truyền (NIH ODS – Magnesium). (rủi ro cao)",
+     "status": "dinh_chinh"
+    },
+    {
+     "claim": "Thư Đ.K.H.: \"làm sạch ruột bằng 1 lít nước muối pha hơi đậm như bác sĩ hướng dẫn\"; không được phê phán (4:06:22)",
+     "evidence": "Uống nước muối ưu trương lượng lớn có thể gây tăng natri máu, rối loạn điện giải, tăng huyết áp, nguy hiểm cho người cao tuổi, bệnh tim, thận. (rủi ro cao)",
+     "status": "dinh_chinh"
+    },
+    {
+     "claim": "\"TC2 chỉ chở dạng hoạt động (methyl, adenosyl); TC1, TC3 chở cyano, hydroxo; TC3 chạy về gan gỡ mũ\" (nhắc lại 3:26:36 – 3:33:04) (1:09:44)",
+     "evidence": "Transcobalamin và haptocorrin đều gắn mọi dạng cobalamin; haptocorrin mang khoảng 70–90% B12 huyết thanh, còn gắn các chất tương tự B12; holoTC khoảng 10–30% là phần đưa vào tế bào (Nexo & Hoffmann-Lücke, Am J Clin Nutr 2011).",
+     "status": "dinh_chinh"
+    },
+    {
+     "claim": "Cyano-, hydroxocobalamin \"gần như không hoạt động, phải về gan gỡ mũ\" (1:00:34; 1:03:49); \"không chui được vào tế bào\" (5:42:24 – 5:43:07; 5:46:18) (49:18)",
+     "evidence": "Cả hai gắn TC2, vào mọi tế bào qua thụ thể CD320 và được chuyển thành dạng hoạt động trong bào tương (MMACHC); hydroxocobalamin là thuốc chuẩn điều trị thiếu B12, cyanocobalamin là dạng dùng trong đa số nghiên cứu (NIH ODS).",
+     "status": "dinh_chinh"
+    },
+    {
+     "claim": "Khi giải thích chiều ngược: \"holo [?] và MMA tăng lên, còn cái bên ngoài giảm xuống\" (6:01:14)",
+     "evidence": "Thiếu B12 ở mô: MMA và homocystein tăng, holoTC giảm.",
+     "status": "dinh_chinh"
+    },
+    {
+     "claim": "\"RDA là nhu cầu dinh dưỡng tối thiểu để lay lắt sống\" (5:24:40)",
+     "evidence": "RDA đủ cho 97–98% người khoẻ mạnh; mức trung vị là EAR (IOM/NIH ODS).",
+     "status": "dinh_chinh"
+    },
+    {
+     "claim": "Lớp 1 màng lọc là \"tế bào biểu mô mạch máu\"; (2:43:02) \"B12 đi qua được hết [?]\" (2:41:29)",
+     "evidence": "Lớp 1 là nội mô có cửa sổ; B12 trong máu phần lớn gắn protein, không lọc tự do; holoTC lọc rồi tái hấp thu ở ống lượn gần (megalin).",
+     "status": "dinh_chinh"
+    },
+    {
+     "claim": "Tiêu chuẩn CKD: mức lọc \"nhỏ hơn hoặc bằng 60\"; \"tốc độ thải trừ albumin ≥ 30 mg/g\" (3:01:11)",
+     "evidence": "KDIGO 2024: GFR < 60 mL/phút/1,73 m² kéo dài > 3 tháng; ACR ≥ 30 mg/g (hoặc AER ≥ 30 mg/24 giờ).",
+     "status": "dinh_chinh"
+    },
+    {
+     "claim": "Yếu tố nội tại \"tiết ra ở dạ dày và một phần ruột non\" (1:08:49)",
+     "evidence": "IF chỉ do tế bào thành dạ dày tiết; hấp thu phức hợp IF–B12 ở hồi tràng qua thụ thể cubam.",
+     "status": "dinh_chinh"
+    },
+    {
+     "claim": "Adenosylcobalamin \"cắt axit amin, axit béo thành acyl-CoA rồi acetyl-CoA\"; \"máy biến áp magie\" (56:02)",
+     "evidence": "Ở người chỉ là coenzym của methylmalonyl-CoA mutase (methylmalonyl-CoA → succinyl-CoA) trong dị hoá axit béo mạch lẻ, một số axit amin; β-oxy hoá thông thường không cần B12.",
+     "status": "dinh_chinh"
+    },
+    {
+     "claim": "\"Vi khuẩn bắt buộc phải có B12 để tổng hợp ADN\"; (3:42:10) \"chỉ vi khuẩn cổ sản xuất B12; vi khuẩn đường ruột thuộc nhóm khuẩn cổ\" (3:32:22)",
+     "evidence": "Nhiều vi khuẩn dùng ribonucleotid reductase không cần B12; B12 do một số vi khuẩn (bacteria) và vi khuẩn cổ (archaea) tổng hợp; vi khuẩn ruột phần lớn là bacteria. Ý \"người không tự tổng hợp B12\" đúng.",
+     "status": "dinh_chinh"
+    },
+    {
+     "claim": "Hồng cầu to ở khán giả T. \"đang thể hiện là thiếu B12\" (3:54:17)",
+     "evidence": "Hồng cầu to rất hay gặp do thuốc hoá trị ức chế tổng hợp ADN (capecitabin, methotrexat…); cần holoTC, MMA, homocystein, folat để phân biệt.",
+     "status": "mot_phan"
+    },
+    {
+     "claim": "Người nghiện thuốc nặng dùng B12 liều cao tăng ung thư phổi là \"ngoại lệ\"; (4:01:38, 5:34:59) \"thừa B12 đi tiểu ra, không phải sợ\" (4:00:43)",
+     "evidence": "Brasky 2017: tăng nguy cơ ở nam giới dùng B6/B12 liều cao kéo dài, rõ nhất ở người hút thuốc. B12 không có UL, độc tính thấp – đúng; nhưng chỉ số cao kéo dài không do bổ sung vẫn cần tìm nguyên nhân.",
+     "status": "mot_phan"
+    },
+    {
+     "claim": "\"Ung thư gan và ung thư vú là hai loại làm B12 xét nghiệm tăng vút\"; tăng ở chị T. vì \"di căn xương mật độ đậm đặc\" (3:56:52)",
+     "evidence": "Nhóm điển hình: bệnh tăng sinh tuỷ (CML, đa hồng cầu), ung thư gan, di căn gan; ung thư vú có báo cáo tăng haptocorrin nhưng không phải điển hình nhất; giải thích \"mật độ xương\" là suy diễn (Carmel 2012).",
+     "status": "mot_phan"
+    },
+    {
+     "claim": "Ferritin 576 với sắt, TSAT bình thường: \"tuyệt đối không phải thừa sắt\", \"ferritin sẽ tự khắc hạ\" (4:38:36)",
+     "evidence": "Hướng đúng (ferritin tăng do viêm, gan nhiễm mỡ, rượu, chuyển hoá là thường gặp) nhưng \"tuyệt đối\" quá mạnh; cần CRP, men gan, TSAT, xét nghiệm lại; ferritin > 500 kéo dài nên được bác sĩ đánh giá. Hồ sơ trên sóng không thấy số sắt, TIBC được trích.",
+     "status": "mot_phan"
+    },
+    {
+     "claim": "Bạch cầu niệu 70: khuyên \"kiểm tra kỹ lưỡng\"; (2:39:22) mẹ L. bạch cầu niệu, tiểu đêm – không nhắc cấy nước tiểu (4:41:12)",
+     "evidence": "Bạch cầu niệu kèm triệu chứng cần cấy nước tiểu, khám tiết niệu.",
+     "status": "mot_phan"
+    },
+    {
+     "claim": "Khuyên bỏ canxi cacbonat, canxi tảo, magie oxit ở người CKD 3A (kèm \"thảo luận với bác sĩ điều trị\") (3:05:07)",
+     "evidence": "Ở CKD, canxi cacbonat đôi khi được kê làm chất gắn phospho; việc đổi do bác sĩ thận quyết định (KDIGO CKD-MBD 2017).",
+     "status": "mot_phan"
+    },
+    {
+     "claim": "Yếu tố nội tại đưa vào khoảng 1,5–2 µg \"mỗi ngày\"; (5:29:57) ngậm dưới lưỡi tốt hơn (5:27:37)",
+     "evidence": "IF bão hoà theo mỗi bữa (khoảng 1,5–2 µg mỗi lần); ngậm dưới lưỡi tương đương đường uống, không vượt trội.",
+     "status": "mot_phan"
+    },
+    {
+     "claim": "Serotonin \"tiết ra trong ruột tới 70–80%, não 5–10%\"; chuỗi ruột → giao cảm → tim → dopamin (14:40) (20:07)",
+     "evidence": "Khoảng 90–95% serotonin cơ thể ở ruột (tế bào ưa crôm), não khoảng 1–5%; phản ứng stress đi qua trục HPA, giao cảm – thượng thận.",
+     "status": "mot_phan"
+    },
+    {
+     "claim": "Với khán giả T. (ung thư vú di căn xương, đang hoá trị): \"chị vẫn bổ sung đủ A, C, E cũng như vitamin B12, không có gì phải sợ sệt ở đây hết cả\" (4:00:02)",
+     "evidence": "SWOG S0221: dùng chất chống oxy hoá (A, C, E, carotenoid, CoQ10) trước và trong hoá trị liên quan nguy cơ tái phát cao hơn; dùng B12 trong hoá trị liên quan thời gian sống không bệnh và sống toàn bộ kém hơn (Ambrosone, JCO 2020). Nhiều trung tâm ung bướu khuyên tránh chất chống oxy hoá liều bổ sung trong lúc hoá, xạ trị. (rủi ro cao)",
+     "status": "chua_du_bang_chung"
+    },
+    {
+     "claim": "\"B12 sửa chữa ADN, chống oxy hoá nên làm giảm nguy cơ ung thư\"; (3:55:20) \"B12 … tiêu diệt những tế bào ung thư [?]\" (3:51:05)",
+     "evidence": "Không có bằng chứng B12 tiêu diệt tế bào ung thư; B12 huyết thanh cao liên quan tăng nguy cơ được chẩn đoán ung thư (Arendt, JNCI 2013); nam giới dùng B6, B12 liều cao kéo dài tăng nguy cơ ung thư phổi (Brasky, JCO 2017). Cùng đoạn bác sĩ lại nói \"tế bào ung thư đòi hỏi B12 để nhân lên\" (3:53:06) – tự mâu thuẫn. (rủi ro cao)",
+     "status": "chua_du_bang_chung"
+    },
+    {
+     "claim": "Bỏ B12 → tổng hợp ADN sai → \"thúc đẩy ung thư, có những người xuất hiện hai, ba loại ung thư cùng lúc [?]\" (3:53:55)",
+     "evidence": "Quy kết nhân quả không có bằng chứng. Ung thư nguyên phát nhiều ổ (vú hai bên, vú + buồng trứng…) gợi ý đột biến di truyền (BRCA1/2…), cần tư vấn di truyền (hướng dẫn NCCN về đánh giá nguy cơ di truyền). (rủi ro cao)",
+     "status": "chua_du_bang_chung"
+    },
+    {
+     "claim": "Thư bác Đ.K.H.: uống thuốc hạ mỡ máu 20 năm, nay \"không còn phải dùng thuốc\"; xét nghiệm LDL-C 4,1, non-HDL 4,55. Thư nhận xét (4:34:06 – 4:35:25) giải thích bằng mất ngủ, cortisol, sụt cân; không nhắc đánh giá nguy cơ tim mạch (4:06:59)",
+     "evidence": "Quyết định dùng/ngừng statin theo tổng nguy cơ tim mạch 10 năm (ESC/EAS 2019; ACC/AHA 2018); phụ nữ 65 tuổi, LDL > 4 sau ngừng thuốc là lý do tái khám. (rủi ro cao)",
+     "status": "chua_du_bang_chung"
+    },
+    {
+     "claim": "Bình luận 9: con gái tự ngừng toàn bộ thuốc kê đơn của mẹ (kháng sinh tiết niệu, thuốc bàng quang, thuốc dạ dày); mẹ có mức lọc cầu thận 48, bạch cầu niệu, nôn, giật cơ môi. Phần trả lời (2:38:59 – 3:23) không nhắc quay lại bác sĩ về thuốc (1:36:54)",
+     "evidence": "Giật cơ, nôn ở người suy thận đang dùng nhiều magie, canxi, vitamin D có thể là rối loạn điện giải; nhiễm khuẩn tiết niệu ngừng kháng sinh dở dang có nguy cơ tái phát, kháng thuốc. (rủi ro cao)",
+     "status": "chua_du_bang_chung"
+    },
+    {
+     "claim": "Bình luận 8: bố mẹ 80 tuổi \"không còn phải phụ thuộc vào thuốc huyết áp\"; thư Đ.K.H. (4:05:55, 4:07:29, 4:08:23, 4:13:12): bỏ thuốc ngủ, thuốc tiền đình, thuốc thần kinh sau zona; chồng bỏ thuốc huyết áp gần 1 năm. Bác sĩ không bình luận (1:33:12)",
+     "evidence": "Tự ngừng thuốc hạ áp ở người cao tuổi tăng nguy cơ đột quỵ, nhồi máu; ngừng đột ngột một số thuốc ngủ, thuốc thần kinh có thể gây hội chứng cai. (rủi ro cao)",
+     "status": "chua_du_bang_chung"
+    },
+    {
+     "claim": "\"Nếu không làm được [bộ ba xét nghiệm] thì … dựa vào những con số xác suất … hầu hết đại đa số là tăng giả … kể cả tăng đến mấy chục lần\" (6:02:54)",
+     "evidence": "B12 cao không do bổ sung, kéo dài, không rõ nguyên nhân là chỉ dấu cần khám: bệnh gan, thận, bệnh tăng sinh tuỷ, ung thư (Carmel, Blood Rev 2012; Arendt, JNCI 2013) – liên quan, không phải nguyên nhân. (rủi ro cao)",
+     "status": "chua_du_bang_chung"
+    },
+    {
+     "claim": "\"Rất may người Việt Nam ăn rất thiếu magie nên sẽ không bị thừa\" (nói trong phần người bệnh thận) (3:11:47)",
+     "evidence": "Ở CKD giai đoạn muộn giảm thải magie, dễ tăng magie máu khi dùng viên bổ sung; không khái quát theo khẩu phần dân số.",
+     "status": "chua_du_bang_chung"
+    },
+    {
+     "claim": "Người đái tháo đường đau gan bàn chân: can ngăn tiêm phong bế, chụp, mổ gai xương (\"biến cái nọ thành cái kia\"); khuyên chờ 1–2 năm bổ sung vi chất (2:26:59)",
+     "evidence": "Đau, tê bàn chân ở người đái tháo đường cần khám bàn chân, thần kinh định kỳ (ADA Standards of Care); cũng cần kiểm tra B12 nếu dùng metformin.",
+     "status": "chua_du_bang_chung"
+    },
+    {
+     "claim": "\"Bệnh máu thì B12 luôn tăng 10 đến 30 lần\" (5:47:36)",
+     "evidence": "Tăng mạnh điển hình ở CML, tăng sinh tuỷ, tăng bạch cầu ái toan; không phải mọi bệnh máu; không có ngưỡng \"phải 30 lần\".",
+     "status": "chua_du_bang_chung"
+    },
+    {
+     "claim": "IBS, táo bón, \"rò rỉ ruột\" làm tăng xét nghiệm B12 và khoá B12 ở ruột; Crohn là \"viêm ruột non tự miễn\" (5:55:16)",
+     "evidence": "Chưa có bằng chứng IBS, táo bón làm tăng B12 huyết thanh; Crohn hồi tràng gây thiếu B12 do mất vị trí hấp thu; Crohn có thể ở mọi đoạn ống tiêu hoá.",
+     "status": "chua_du_bang_chung"
+    },
+    {
+     "claim": "Mất 4 cm chiều cao giải thích bằng thiếu hoóc-môn tăng trưởng, cortisol cao (4:30:51)",
+     "evidence": "Phụ nữ 65 tuổi (từng cắt tử cung sớm) mất ≥ 4 cm là chỉ định đo mật độ xương, chụp cột sống tìm xẹp đốt sống (USPSTF 2025 về loãng xương).",
+     "status": "chua_du_bang_chung"
+    },
+    {
+     "claim": "Thư nhận xét: vitamin D 60,68 ng/mL \"đã giúp đẩy lùi 90% đau khớp gối 40 năm, chấm dứt tổ đỉa\" (4:31:21)",
+     "evidence": "Thử nghiệm ngẫu nhiên (VITAL; Jin, JAMA 2016) không cho thấy vitamin D giảm đau khớp gối rõ rệt; quy kết nhân quả từ một ca.",
+     "status": "chua_du_bang_chung"
+    },
+    {
+     "claim": "\"Cortisol kích thích gan tổng hợp cholesterol để sửa vỏ myelin sau zona\" (4:35:25)",
+     "evidence": "Cơ chế suy diễn; myelin ở thần kinh dùng cholesterol tổng hợp tại chỗ, cholesterol máu không qua hàng rào máu – não.",
+     "status": "chua_du_bang_chung"
+    },
+    {
+     "claim": "B12, B9 liều cao tạo \"cơn lũ nhóm methyl\" gây mất ngủ (4:36:41)",
+     "evidence": "Chưa có bằng chứng lâm sàng vững; mất ngủ sau zona thường do đau sau zona, trầm cảm, thuốc.",
+     "status": "chua_du_bang_chung"
+    },
+    {
+     "claim": "\"Uống kháng sinh thì phải dùng vi chất để giải độc … thiếu vi chất nên xuất hiện triệu chứng\" (2:55:44)",
+     "evidence": "Không có bằng chứng vi chất \"giải độc\" kháng sinh; tác dụng phụ kháng sinh do thuốc, hệ vi sinh.",
+     "status": "chua_du_bang_chung"
+    },
+    {
+     "claim": "Bảy nhóm vi chất cho mọi người, \"chế độ ăn không đủ được đâu\"; (38:47) \"bệnh phức tạp chữa mãi không khỏi, bổ sung nhóm B 2–3 tháng thay đổi hoàn toàn\" (37:37)",
+     "evidence": "Khuyến nghị dinh dưỡng ưu tiên chế độ ăn đa dạng; bổ sung theo nhu cầu cá nhân (NIH ODS); câu thứ hai mang tính cam kết hiệu quả.",
+     "status": "chua_du_bang_chung"
+    },
+    {
+     "claim": "\"Ít nhất 1/4 – 1/3 người xét nghiệm B12 tăng nhưng có dấu hiệu thiếu\"; (5:40:41) \"10 người khám có 3 người B12 cao\" (3:38:00)",
+     "evidence": "Con số kinh nghiệm cá nhân, không có dữ liệu công bố.",
+     "status": "chua_du_bang_chung"
+    },
+    {
+     "claim": "Co⁺¹ \"siêu chống gốc tự do\", Co⁺³ \"dừng lại\" (58:46)",
+     "evidence": "Cob(II)alamin bắt superoxid có bằng chứng in vitro, chưa phải chức năng sinh lý chính.",
+     "status": "chua_du_bang_chung"
+    },
+    {
+     "claim": "\"Lý thuyết con tôm hùm\": tư thế chiến thắng tăng serotonin ở người (20:07)",
+     "evidence": "Ở tôm hùm có bằng chứng (Kravitz 1988); ở người, \"power posing\" không lặp lại được hiệu ứng hoóc-môn.",
+     "status": "chua_du_bang_chung"
+    },
+    {
+     "claim": "Bạch cầu ái toan \"có vệ sĩ trong bào tương\"; tổ đỉa → tăng B12 (5:48:21)",
+     "evidence": "Haptocorrin chủ yếu trong hạt bạch cầu trung tính; liên quan tổ đỉa là suy diễn.",
+     "status": "chua_du_bang_chung"
+    },
+    {
+     "claim": "Video, PowerPoint \"tác động vào não trước, vỏ não … gây nghiện hình ảnh, trôi kiến thức\" (1:56:18)",
+     "evidence": "Có nghiên cứu ghi tay giúp hiểu khái niệm tốt hơn gõ máy (kết quả không đồng nhất); không có bằng chứng \"gây nghiện\" như mô tả.",
+     "status": "chua_du_bang_chung"
+    },
+    {
+     "claim": "Thư nhận xét (đoạn vòng eo – mỡ nội tạng, bạch cầu niệu): quy cho \"ca phẫu thuật cắt tử cung toàn phần\" làm mất nội tiết, khô mỏng niêm mạc (4:20:59)",
+     "evidence": "Cắt tử cung toàn phần giữ lại buồng trứng không làm mất estrogen ngay; chỉ cắt cả hai buồng trứng mới gây mãn kinh ngoại khoa. Hồ sơ không nói rõ có cắt buồng trứng không (ghi chú nhóm trích đoạn).",
+     "status": "chua_du_bang_chung"
+    },
+    {
+     "claim": "[Vi chất ở người bệnh thận mạn] bộ 13 sản phẩm người nhà tự dùng cho mẹ có mức lọc cầu thận 48; bác sĩ góp ý magie, canxi, vitamin D, không nói về kẽm, biotin, B6, vitamin C (1:37:21)",
+     "evidence": "kẽm, B6 vượt mức trần kéo dài có hại; biotin liều cao làm sai xét nghiệm miễn dịch (FDA); vitamin C liều cao tăng oxalat niệu; ở bệnh thận mạn mọi vi chất do bác sĩ thận rà và theo dõi (KDIGO 2024). (rủi ro cao)",
+     "status": "y_kien_lieu"
+    },
+    {
+     "claim": "[Magie, vitamin D ở CKD 3A] gợi ý số viên magie dò từ thấp rồi tăng dần, mức vitamin D bước đầu (3:12:58–3:17:48), có kèm \"thảo luận với bác sĩ điều trị\" → Ghi chú: hướng dò từ thấp đúng; con số là kinh nghiệm cá nhân, cần bác sĩ thận chỉ định, theo dõi magie, canxi, phospho, PTH (KDIGO CKD-MBD 2017). (rủi ro cao)",
+     "evidence": "",
+     "status": "y_kien_lieu"
+    },
+    {
+     "claim": "[Bộ B nhóm và magie liều cao trong thư nhận xét] (4:12:47–4:36:41) → Ghi chú: B6 dạng P5P vượt mức trần EFSA 2023 – nguy cơ bệnh thần kinh ngoại biên khi dùng lâu; magie viên vượt UL NIH ODS – tiêu chảy, nguy hiểm hơn khi thận yếu; không nhắc lại liều trên sóng. (rủi ro cao)",
+     "evidence": "",
+     "status": "y_kien_lieu"
+    },
+    {
+     "claim": "[ODA B12] mức B12 \"tối ưu\" theo ODA, tăng dần kết hợp ngậm dưới lưỡi (5:25:04) → Ghi chú: ODA không phải chuẩn của cơ quan dinh dưỡng nào; RDA người lớn 2,4 µg; B12 độc tính thấp, không có UL (NIH ODS). Ghép với 0112, 0144.",
+     "evidence": "",
+     "status": "y_kien_lieu"
+    }
+   ]
   }
  ],
  "corrections": [
@@ -20725,6 +21105,105 @@
    "groupKey": "dinh_chinh",
    "claim": "[Beethoven] Beethoven \"chọn người thầy là Bach\" (1:51:14)",
    "evidence": "Bach mất 1750, Beethoven sinh 1770; thầy là Neefe, Haydn, Albrechtsberger, Salieri.",
+   "risk": null
+  },
+  {
+   "episode": "0145",
+   "episodeTitle": "Xét nghiệm B12 tăng cao vẫn thiếu",
+   "group": "A",
+   "groupKey": "dinh_chinh",
+   "claim": "Dấu hiệu thừa magie: \"yếu cơ … thứ hai là tăng huyết áp [?] … rối loạn nhịp tim\" (3:13:52)",
+   "evidence": "Tăng magie máu gây hạ huyết áp, giảm phản xạ gân xương, yếu cơ, buồn nôn, nhịp chậm, rối loạn dẫn truyền (NIH ODS – Magnesium). (rủi ro cao)",
+   "risk": "cao"
+  },
+  {
+   "episode": "0145",
+   "episodeTitle": "Xét nghiệm B12 tăng cao vẫn thiếu",
+   "group": "A",
+   "groupKey": "dinh_chinh",
+   "claim": "Thư Đ.K.H.: \"làm sạch ruột bằng 1 lít nước muối pha hơi đậm như bác sĩ hướng dẫn\"; không được phê phán (4:06:22)",
+   "evidence": "Uống nước muối ưu trương lượng lớn có thể gây tăng natri máu, rối loạn điện giải, tăng huyết áp, nguy hiểm cho người cao tuổi, bệnh tim, thận. (rủi ro cao)",
+   "risk": "cao"
+  },
+  {
+   "episode": "0145",
+   "episodeTitle": "Xét nghiệm B12 tăng cao vẫn thiếu",
+   "group": "A",
+   "groupKey": "dinh_chinh",
+   "claim": "\"TC2 chỉ chở dạng hoạt động (methyl, adenosyl); TC1, TC3 chở cyano, hydroxo; TC3 chạy về gan gỡ mũ\" (nhắc lại 3:26:36 – 3:33:04) (1:09:44)",
+   "evidence": "Transcobalamin và haptocorrin đều gắn mọi dạng cobalamin; haptocorrin mang khoảng 70–90% B12 huyết thanh, còn gắn các chất tương tự B12; holoTC khoảng 10–30% là phần đưa vào tế bào (Nexo & Hoffmann-Lücke, Am J Clin Nutr 2011).",
+   "risk": null
+  },
+  {
+   "episode": "0145",
+   "episodeTitle": "Xét nghiệm B12 tăng cao vẫn thiếu",
+   "group": "A",
+   "groupKey": "dinh_chinh",
+   "claim": "Cyano-, hydroxocobalamin \"gần như không hoạt động, phải về gan gỡ mũ\" (1:00:34; 1:03:49); \"không chui được vào tế bào\" (5:42:24 – 5:43:07; 5:46:18) (49:18)",
+   "evidence": "Cả hai gắn TC2, vào mọi tế bào qua thụ thể CD320 và được chuyển thành dạng hoạt động trong bào tương (MMACHC); hydroxocobalamin là thuốc chuẩn điều trị thiếu B12, cyanocobalamin là dạng dùng trong đa số nghiên cứu (NIH ODS).",
+   "risk": null
+  },
+  {
+   "episode": "0145",
+   "episodeTitle": "Xét nghiệm B12 tăng cao vẫn thiếu",
+   "group": "A",
+   "groupKey": "dinh_chinh",
+   "claim": "Khi giải thích chiều ngược: \"holo [?] và MMA tăng lên, còn cái bên ngoài giảm xuống\" (6:01:14)",
+   "evidence": "Thiếu B12 ở mô: MMA và homocystein tăng, holoTC giảm.",
+   "risk": null
+  },
+  {
+   "episode": "0145",
+   "episodeTitle": "Xét nghiệm B12 tăng cao vẫn thiếu",
+   "group": "A",
+   "groupKey": "dinh_chinh",
+   "claim": "\"RDA là nhu cầu dinh dưỡng tối thiểu để lay lắt sống\" (5:24:40)",
+   "evidence": "RDA đủ cho 97–98% người khoẻ mạnh; mức trung vị là EAR (IOM/NIH ODS).",
+   "risk": null
+  },
+  {
+   "episode": "0145",
+   "episodeTitle": "Xét nghiệm B12 tăng cao vẫn thiếu",
+   "group": "A",
+   "groupKey": "dinh_chinh",
+   "claim": "Lớp 1 màng lọc là \"tế bào biểu mô mạch máu\"; (2:43:02) \"B12 đi qua được hết [?]\" (2:41:29)",
+   "evidence": "Lớp 1 là nội mô có cửa sổ; B12 trong máu phần lớn gắn protein, không lọc tự do; holoTC lọc rồi tái hấp thu ở ống lượn gần (megalin).",
+   "risk": null
+  },
+  {
+   "episode": "0145",
+   "episodeTitle": "Xét nghiệm B12 tăng cao vẫn thiếu",
+   "group": "A",
+   "groupKey": "dinh_chinh",
+   "claim": "Tiêu chuẩn CKD: mức lọc \"nhỏ hơn hoặc bằng 60\"; \"tốc độ thải trừ albumin ≥ 30 mg/g\" (3:01:11)",
+   "evidence": "KDIGO 2024: GFR < 60 mL/phút/1,73 m² kéo dài > 3 tháng; ACR ≥ 30 mg/g (hoặc AER ≥ 30 mg/24 giờ).",
+   "risk": null
+  },
+  {
+   "episode": "0145",
+   "episodeTitle": "Xét nghiệm B12 tăng cao vẫn thiếu",
+   "group": "A",
+   "groupKey": "dinh_chinh",
+   "claim": "Yếu tố nội tại \"tiết ra ở dạ dày và một phần ruột non\" (1:08:49)",
+   "evidence": "IF chỉ do tế bào thành dạ dày tiết; hấp thu phức hợp IF–B12 ở hồi tràng qua thụ thể cubam.",
+   "risk": null
+  },
+  {
+   "episode": "0145",
+   "episodeTitle": "Xét nghiệm B12 tăng cao vẫn thiếu",
+   "group": "A",
+   "groupKey": "dinh_chinh",
+   "claim": "Adenosylcobalamin \"cắt axit amin, axit béo thành acyl-CoA rồi acetyl-CoA\"; \"máy biến áp magie\" (56:02)",
+   "evidence": "Ở người chỉ là coenzym của methylmalonyl-CoA mutase (methylmalonyl-CoA → succinyl-CoA) trong dị hoá axit béo mạch lẻ, một số axit amin; β-oxy hoá thông thường không cần B12.",
+   "risk": null
+  },
+  {
+   "episode": "0145",
+   "episodeTitle": "Xét nghiệm B12 tăng cao vẫn thiếu",
+   "group": "A",
+   "groupKey": "dinh_chinh",
+   "claim": "\"Vi khuẩn bắt buộc phải có B12 để tổng hợp ADN\"; (3:42:10) \"chỉ vi khuẩn cổ sản xuất B12; vi khuẩn đường ruột thuộc nhóm khuẩn cổ\" (3:32:22)",
+   "evidence": "Nhiều vi khuẩn dùng ribonucleotid reductase không cần B12; B12 do một số vi khuẩn (bacteria) và vi khuẩn cổ (archaea) tổng hợp; vi khuẩn ruột phần lớn là bacteria. Ý \"người không tự tổng hợp B12\" đúng.",
    "risk": null
   },
   {
@@ -22177,6 +22656,78 @@
    "risk": null
   },
   {
+   "episode": "0145",
+   "episodeTitle": "Xét nghiệm B12 tăng cao vẫn thiếu",
+   "group": "B",
+   "groupKey": "dung_mot_phan",
+   "claim": "Hồng cầu to ở khán giả T. \"đang thể hiện là thiếu B12\" (3:54:17)",
+   "evidence": "Hồng cầu to rất hay gặp do thuốc hoá trị ức chế tổng hợp ADN (capecitabin, methotrexat…); cần holoTC, MMA, homocystein, folat để phân biệt.",
+   "risk": null
+  },
+  {
+   "episode": "0145",
+   "episodeTitle": "Xét nghiệm B12 tăng cao vẫn thiếu",
+   "group": "B",
+   "groupKey": "dung_mot_phan",
+   "claim": "Người nghiện thuốc nặng dùng B12 liều cao tăng ung thư phổi là \"ngoại lệ\"; (4:01:38, 5:34:59) \"thừa B12 đi tiểu ra, không phải sợ\" (4:00:43)",
+   "evidence": "Brasky 2017: tăng nguy cơ ở nam giới dùng B6/B12 liều cao kéo dài, rõ nhất ở người hút thuốc. B12 không có UL, độc tính thấp – đúng; nhưng chỉ số cao kéo dài không do bổ sung vẫn cần tìm nguyên nhân.",
+   "risk": null
+  },
+  {
+   "episode": "0145",
+   "episodeTitle": "Xét nghiệm B12 tăng cao vẫn thiếu",
+   "group": "B",
+   "groupKey": "dung_mot_phan",
+   "claim": "\"Ung thư gan và ung thư vú là hai loại làm B12 xét nghiệm tăng vút\"; tăng ở chị T. vì \"di căn xương mật độ đậm đặc\" (3:56:52)",
+   "evidence": "Nhóm điển hình: bệnh tăng sinh tuỷ (CML, đa hồng cầu), ung thư gan, di căn gan; ung thư vú có báo cáo tăng haptocorrin nhưng không phải điển hình nhất; giải thích \"mật độ xương\" là suy diễn (Carmel 2012).",
+   "risk": null
+  },
+  {
+   "episode": "0145",
+   "episodeTitle": "Xét nghiệm B12 tăng cao vẫn thiếu",
+   "group": "B",
+   "groupKey": "dung_mot_phan",
+   "claim": "Ferritin 576 với sắt, TSAT bình thường: \"tuyệt đối không phải thừa sắt\", \"ferritin sẽ tự khắc hạ\" (4:38:36)",
+   "evidence": "Hướng đúng (ferritin tăng do viêm, gan nhiễm mỡ, rượu, chuyển hoá là thường gặp) nhưng \"tuyệt đối\" quá mạnh; cần CRP, men gan, TSAT, xét nghiệm lại; ferritin > 500 kéo dài nên được bác sĩ đánh giá. Hồ sơ trên sóng không thấy số sắt, TIBC được trích.",
+   "risk": null
+  },
+  {
+   "episode": "0145",
+   "episodeTitle": "Xét nghiệm B12 tăng cao vẫn thiếu",
+   "group": "B",
+   "groupKey": "dung_mot_phan",
+   "claim": "Bạch cầu niệu 70: khuyên \"kiểm tra kỹ lưỡng\"; (2:39:22) mẹ L. bạch cầu niệu, tiểu đêm – không nhắc cấy nước tiểu (4:41:12)",
+   "evidence": "Bạch cầu niệu kèm triệu chứng cần cấy nước tiểu, khám tiết niệu.",
+   "risk": null
+  },
+  {
+   "episode": "0145",
+   "episodeTitle": "Xét nghiệm B12 tăng cao vẫn thiếu",
+   "group": "B",
+   "groupKey": "dung_mot_phan",
+   "claim": "Khuyên bỏ canxi cacbonat, canxi tảo, magie oxit ở người CKD 3A (kèm \"thảo luận với bác sĩ điều trị\") (3:05:07)",
+   "evidence": "Ở CKD, canxi cacbonat đôi khi được kê làm chất gắn phospho; việc đổi do bác sĩ thận quyết định (KDIGO CKD-MBD 2017).",
+   "risk": null
+  },
+  {
+   "episode": "0145",
+   "episodeTitle": "Xét nghiệm B12 tăng cao vẫn thiếu",
+   "group": "B",
+   "groupKey": "dung_mot_phan",
+   "claim": "Yếu tố nội tại đưa vào khoảng 1,5–2 µg \"mỗi ngày\"; (5:29:57) ngậm dưới lưỡi tốt hơn (5:27:37)",
+   "evidence": "IF bão hoà theo mỗi bữa (khoảng 1,5–2 µg mỗi lần); ngậm dưới lưỡi tương đương đường uống, không vượt trội.",
+   "risk": null
+  },
+  {
+   "episode": "0145",
+   "episodeTitle": "Xét nghiệm B12 tăng cao vẫn thiếu",
+   "group": "B",
+   "groupKey": "dung_mot_phan",
+   "claim": "Serotonin \"tiết ra trong ruột tới 70–80%, não 5–10%\"; chuỗi ruột → giao cảm → tim → dopamin (14:40) (20:07)",
+   "evidence": "Khoảng 90–95% serotonin cơ thể ở ruột (tế bào ưa crôm), não khoảng 1–5%; phản ứng stress đi qua trục HPA, giao cảm – thượng thận.",
+   "risk": null
+  },
+  {
    "episode": "0002",
    "episodeTitle": "Thiếu canxi và cách bổ sung đúng",
    "group": "C",
@@ -23266,6 +23817,213 @@
    "risk": null
   },
   {
+   "episode": "0145",
+   "episodeTitle": "Xét nghiệm B12 tăng cao vẫn thiếu",
+   "group": "C",
+   "groupKey": "chua_du_bang_chung",
+   "claim": "Với khán giả T. (ung thư vú di căn xương, đang hoá trị): \"chị vẫn bổ sung đủ A, C, E cũng như vitamin B12, không có gì phải sợ sệt ở đây hết cả\" (4:00:02)",
+   "evidence": "SWOG S0221: dùng chất chống oxy hoá (A, C, E, carotenoid, CoQ10) trước và trong hoá trị liên quan nguy cơ tái phát cao hơn; dùng B12 trong hoá trị liên quan thời gian sống không bệnh và sống toàn bộ kém hơn (Ambrosone, JCO 2020). Nhiều trung tâm ung bướu khuyên tránh chất chống oxy hoá liều bổ sung trong lúc hoá, xạ trị. (rủi ro cao)",
+   "risk": "cao"
+  },
+  {
+   "episode": "0145",
+   "episodeTitle": "Xét nghiệm B12 tăng cao vẫn thiếu",
+   "group": "C",
+   "groupKey": "chua_du_bang_chung",
+   "claim": "\"B12 sửa chữa ADN, chống oxy hoá nên làm giảm nguy cơ ung thư\"; (3:55:20) \"B12 … tiêu diệt những tế bào ung thư [?]\" (3:51:05)",
+   "evidence": "Không có bằng chứng B12 tiêu diệt tế bào ung thư; B12 huyết thanh cao liên quan tăng nguy cơ được chẩn đoán ung thư (Arendt, JNCI 2013); nam giới dùng B6, B12 liều cao kéo dài tăng nguy cơ ung thư phổi (Brasky, JCO 2017). Cùng đoạn bác sĩ lại nói \"tế bào ung thư đòi hỏi B12 để nhân lên\" (3:53:06) – tự mâu thuẫn. (rủi ro cao)",
+   "risk": "cao"
+  },
+  {
+   "episode": "0145",
+   "episodeTitle": "Xét nghiệm B12 tăng cao vẫn thiếu",
+   "group": "C",
+   "groupKey": "chua_du_bang_chung",
+   "claim": "Bỏ B12 → tổng hợp ADN sai → \"thúc đẩy ung thư, có những người xuất hiện hai, ba loại ung thư cùng lúc [?]\" (3:53:55)",
+   "evidence": "Quy kết nhân quả không có bằng chứng. Ung thư nguyên phát nhiều ổ (vú hai bên, vú + buồng trứng…) gợi ý đột biến di truyền (BRCA1/2…), cần tư vấn di truyền (hướng dẫn NCCN về đánh giá nguy cơ di truyền). (rủi ro cao)",
+   "risk": "cao"
+  },
+  {
+   "episode": "0145",
+   "episodeTitle": "Xét nghiệm B12 tăng cao vẫn thiếu",
+   "group": "C",
+   "groupKey": "chua_du_bang_chung",
+   "claim": "Thư bác Đ.K.H.: uống thuốc hạ mỡ máu 20 năm, nay \"không còn phải dùng thuốc\"; xét nghiệm LDL-C 4,1, non-HDL 4,55. Thư nhận xét (4:34:06 – 4:35:25) giải thích bằng mất ngủ, cortisol, sụt cân; không nhắc đánh giá nguy cơ tim mạch (4:06:59)",
+   "evidence": "Quyết định dùng/ngừng statin theo tổng nguy cơ tim mạch 10 năm (ESC/EAS 2019; ACC/AHA 2018); phụ nữ 65 tuổi, LDL > 4 sau ngừng thuốc là lý do tái khám. (rủi ro cao)",
+   "risk": "cao"
+  },
+  {
+   "episode": "0145",
+   "episodeTitle": "Xét nghiệm B12 tăng cao vẫn thiếu",
+   "group": "C",
+   "groupKey": "chua_du_bang_chung",
+   "claim": "Bình luận 9: con gái tự ngừng toàn bộ thuốc kê đơn của mẹ (kháng sinh tiết niệu, thuốc bàng quang, thuốc dạ dày); mẹ có mức lọc cầu thận 48, bạch cầu niệu, nôn, giật cơ môi. Phần trả lời (2:38:59 – 3:23) không nhắc quay lại bác sĩ về thuốc (1:36:54)",
+   "evidence": "Giật cơ, nôn ở người suy thận đang dùng nhiều magie, canxi, vitamin D có thể là rối loạn điện giải; nhiễm khuẩn tiết niệu ngừng kháng sinh dở dang có nguy cơ tái phát, kháng thuốc. (rủi ro cao)",
+   "risk": "cao"
+  },
+  {
+   "episode": "0145",
+   "episodeTitle": "Xét nghiệm B12 tăng cao vẫn thiếu",
+   "group": "C",
+   "groupKey": "chua_du_bang_chung",
+   "claim": "Bình luận 8: bố mẹ 80 tuổi \"không còn phải phụ thuộc vào thuốc huyết áp\"; thư Đ.K.H. (4:05:55, 4:07:29, 4:08:23, 4:13:12): bỏ thuốc ngủ, thuốc tiền đình, thuốc thần kinh sau zona; chồng bỏ thuốc huyết áp gần 1 năm. Bác sĩ không bình luận (1:33:12)",
+   "evidence": "Tự ngừng thuốc hạ áp ở người cao tuổi tăng nguy cơ đột quỵ, nhồi máu; ngừng đột ngột một số thuốc ngủ, thuốc thần kinh có thể gây hội chứng cai. (rủi ro cao)",
+   "risk": "cao"
+  },
+  {
+   "episode": "0145",
+   "episodeTitle": "Xét nghiệm B12 tăng cao vẫn thiếu",
+   "group": "C",
+   "groupKey": "chua_du_bang_chung",
+   "claim": "\"Nếu không làm được [bộ ba xét nghiệm] thì … dựa vào những con số xác suất … hầu hết đại đa số là tăng giả … kể cả tăng đến mấy chục lần\" (6:02:54)",
+   "evidence": "B12 cao không do bổ sung, kéo dài, không rõ nguyên nhân là chỉ dấu cần khám: bệnh gan, thận, bệnh tăng sinh tuỷ, ung thư (Carmel, Blood Rev 2012; Arendt, JNCI 2013) – liên quan, không phải nguyên nhân. (rủi ro cao)",
+   "risk": "cao"
+  },
+  {
+   "episode": "0145",
+   "episodeTitle": "Xét nghiệm B12 tăng cao vẫn thiếu",
+   "group": "C",
+   "groupKey": "chua_du_bang_chung",
+   "claim": "\"Rất may người Việt Nam ăn rất thiếu magie nên sẽ không bị thừa\" (nói trong phần người bệnh thận) (3:11:47)",
+   "evidence": "Ở CKD giai đoạn muộn giảm thải magie, dễ tăng magie máu khi dùng viên bổ sung; không khái quát theo khẩu phần dân số.",
+   "risk": null
+  },
+  {
+   "episode": "0145",
+   "episodeTitle": "Xét nghiệm B12 tăng cao vẫn thiếu",
+   "group": "C",
+   "groupKey": "chua_du_bang_chung",
+   "claim": "Người đái tháo đường đau gan bàn chân: can ngăn tiêm phong bế, chụp, mổ gai xương (\"biến cái nọ thành cái kia\"); khuyên chờ 1–2 năm bổ sung vi chất (2:26:59)",
+   "evidence": "Đau, tê bàn chân ở người đái tháo đường cần khám bàn chân, thần kinh định kỳ (ADA Standards of Care); cũng cần kiểm tra B12 nếu dùng metformin.",
+   "risk": null
+  },
+  {
+   "episode": "0145",
+   "episodeTitle": "Xét nghiệm B12 tăng cao vẫn thiếu",
+   "group": "C",
+   "groupKey": "chua_du_bang_chung",
+   "claim": "\"Bệnh máu thì B12 luôn tăng 10 đến 30 lần\" (5:47:36)",
+   "evidence": "Tăng mạnh điển hình ở CML, tăng sinh tuỷ, tăng bạch cầu ái toan; không phải mọi bệnh máu; không có ngưỡng \"phải 30 lần\".",
+   "risk": null
+  },
+  {
+   "episode": "0145",
+   "episodeTitle": "Xét nghiệm B12 tăng cao vẫn thiếu",
+   "group": "C",
+   "groupKey": "chua_du_bang_chung",
+   "claim": "IBS, táo bón, \"rò rỉ ruột\" làm tăng xét nghiệm B12 và khoá B12 ở ruột; Crohn là \"viêm ruột non tự miễn\" (5:55:16)",
+   "evidence": "Chưa có bằng chứng IBS, táo bón làm tăng B12 huyết thanh; Crohn hồi tràng gây thiếu B12 do mất vị trí hấp thu; Crohn có thể ở mọi đoạn ống tiêu hoá.",
+   "risk": null
+  },
+  {
+   "episode": "0145",
+   "episodeTitle": "Xét nghiệm B12 tăng cao vẫn thiếu",
+   "group": "C",
+   "groupKey": "chua_du_bang_chung",
+   "claim": "Mất 4 cm chiều cao giải thích bằng thiếu hoóc-môn tăng trưởng, cortisol cao (4:30:51)",
+   "evidence": "Phụ nữ 65 tuổi (từng cắt tử cung sớm) mất ≥ 4 cm là chỉ định đo mật độ xương, chụp cột sống tìm xẹp đốt sống (USPSTF 2025 về loãng xương).",
+   "risk": null
+  },
+  {
+   "episode": "0145",
+   "episodeTitle": "Xét nghiệm B12 tăng cao vẫn thiếu",
+   "group": "C",
+   "groupKey": "chua_du_bang_chung",
+   "claim": "Thư nhận xét: vitamin D 60,68 ng/mL \"đã giúp đẩy lùi 90% đau khớp gối 40 năm, chấm dứt tổ đỉa\" (4:31:21)",
+   "evidence": "Thử nghiệm ngẫu nhiên (VITAL; Jin, JAMA 2016) không cho thấy vitamin D giảm đau khớp gối rõ rệt; quy kết nhân quả từ một ca.",
+   "risk": null
+  },
+  {
+   "episode": "0145",
+   "episodeTitle": "Xét nghiệm B12 tăng cao vẫn thiếu",
+   "group": "C",
+   "groupKey": "chua_du_bang_chung",
+   "claim": "\"Cortisol kích thích gan tổng hợp cholesterol để sửa vỏ myelin sau zona\" (4:35:25)",
+   "evidence": "Cơ chế suy diễn; myelin ở thần kinh dùng cholesterol tổng hợp tại chỗ, cholesterol máu không qua hàng rào máu – não.",
+   "risk": null
+  },
+  {
+   "episode": "0145",
+   "episodeTitle": "Xét nghiệm B12 tăng cao vẫn thiếu",
+   "group": "C",
+   "groupKey": "chua_du_bang_chung",
+   "claim": "B12, B9 liều cao tạo \"cơn lũ nhóm methyl\" gây mất ngủ (4:36:41)",
+   "evidence": "Chưa có bằng chứng lâm sàng vững; mất ngủ sau zona thường do đau sau zona, trầm cảm, thuốc.",
+   "risk": null
+  },
+  {
+   "episode": "0145",
+   "episodeTitle": "Xét nghiệm B12 tăng cao vẫn thiếu",
+   "group": "C",
+   "groupKey": "chua_du_bang_chung",
+   "claim": "\"Uống kháng sinh thì phải dùng vi chất để giải độc … thiếu vi chất nên xuất hiện triệu chứng\" (2:55:44)",
+   "evidence": "Không có bằng chứng vi chất \"giải độc\" kháng sinh; tác dụng phụ kháng sinh do thuốc, hệ vi sinh.",
+   "risk": null
+  },
+  {
+   "episode": "0145",
+   "episodeTitle": "Xét nghiệm B12 tăng cao vẫn thiếu",
+   "group": "C",
+   "groupKey": "chua_du_bang_chung",
+   "claim": "Bảy nhóm vi chất cho mọi người, \"chế độ ăn không đủ được đâu\"; (38:47) \"bệnh phức tạp chữa mãi không khỏi, bổ sung nhóm B 2–3 tháng thay đổi hoàn toàn\" (37:37)",
+   "evidence": "Khuyến nghị dinh dưỡng ưu tiên chế độ ăn đa dạng; bổ sung theo nhu cầu cá nhân (NIH ODS); câu thứ hai mang tính cam kết hiệu quả.",
+   "risk": null
+  },
+  {
+   "episode": "0145",
+   "episodeTitle": "Xét nghiệm B12 tăng cao vẫn thiếu",
+   "group": "C",
+   "groupKey": "chua_du_bang_chung",
+   "claim": "\"Ít nhất 1/4 – 1/3 người xét nghiệm B12 tăng nhưng có dấu hiệu thiếu\"; (5:40:41) \"10 người khám có 3 người B12 cao\" (3:38:00)",
+   "evidence": "Con số kinh nghiệm cá nhân, không có dữ liệu công bố.",
+   "risk": null
+  },
+  {
+   "episode": "0145",
+   "episodeTitle": "Xét nghiệm B12 tăng cao vẫn thiếu",
+   "group": "C",
+   "groupKey": "chua_du_bang_chung",
+   "claim": "Co⁺¹ \"siêu chống gốc tự do\", Co⁺³ \"dừng lại\" (58:46)",
+   "evidence": "Cob(II)alamin bắt superoxid có bằng chứng in vitro, chưa phải chức năng sinh lý chính.",
+   "risk": null
+  },
+  {
+   "episode": "0145",
+   "episodeTitle": "Xét nghiệm B12 tăng cao vẫn thiếu",
+   "group": "C",
+   "groupKey": "chua_du_bang_chung",
+   "claim": "\"Lý thuyết con tôm hùm\": tư thế chiến thắng tăng serotonin ở người (20:07)",
+   "evidence": "Ở tôm hùm có bằng chứng (Kravitz 1988); ở người, \"power posing\" không lặp lại được hiệu ứng hoóc-môn.",
+   "risk": null
+  },
+  {
+   "episode": "0145",
+   "episodeTitle": "Xét nghiệm B12 tăng cao vẫn thiếu",
+   "group": "C",
+   "groupKey": "chua_du_bang_chung",
+   "claim": "Bạch cầu ái toan \"có vệ sĩ trong bào tương\"; tổ đỉa → tăng B12 (5:48:21)",
+   "evidence": "Haptocorrin chủ yếu trong hạt bạch cầu trung tính; liên quan tổ đỉa là suy diễn.",
+   "risk": null
+  },
+  {
+   "episode": "0145",
+   "episodeTitle": "Xét nghiệm B12 tăng cao vẫn thiếu",
+   "group": "C",
+   "groupKey": "chua_du_bang_chung",
+   "claim": "Video, PowerPoint \"tác động vào não trước, vỏ não … gây nghiện hình ảnh, trôi kiến thức\" (1:56:18)",
+   "evidence": "Có nghiên cứu ghi tay giúp hiểu khái niệm tốt hơn gõ máy (kết quả không đồng nhất); không có bằng chứng \"gây nghiện\" như mô tả.",
+   "risk": null
+  },
+  {
+   "episode": "0145",
+   "episodeTitle": "Xét nghiệm B12 tăng cao vẫn thiếu",
+   "group": "C",
+   "groupKey": "chua_du_bang_chung",
+   "claim": "Thư nhận xét (đoạn vòng eo – mỡ nội tạng, bạch cầu niệu): quy cho \"ca phẫu thuật cắt tử cung toàn phần\" làm mất nội tiết, khô mỏng niêm mạc (4:20:59)",
+   "evidence": "Cắt tử cung toàn phần giữ lại buồng trứng không làm mất estrogen ngay; chỉ cắt cả hai buồng trứng mới gây mãn kinh ngoại khoa. Hồ sơ không nói rõ có cắt buồng trứng không (ghi chú nhóm trích đoạn).",
+   "risk": null
+  },
+  {
    "episode": "0043",
    "episodeTitle": "Vợ magie, chồng canxi: cặp đôi vi chất",
    "group": "D",
@@ -23408,9 +24166,48 @@
    "claim": "Ý kiến lâm sàng: [Giảm B12] B12 > 2.000 pg/mL: giảm bổ sung rồi xét nghiệm lại (3:46:10)",
    "evidence": "phù hợp; B12 ít độc, giảm khi không cần là hợp lý.",
    "risk": null
+  },
+  {
+   "episode": "0145",
+   "episodeTitle": "Xét nghiệm B12 tăng cao vẫn thiếu",
+   "group": "D",
+   "groupKey": "y_kien_lieu",
+   "claim": "[Vi chất ở người bệnh thận mạn] bộ 13 sản phẩm người nhà tự dùng cho mẹ có mức lọc cầu thận 48; bác sĩ góp ý magie, canxi, vitamin D, không nói về kẽm, biotin, B6, vitamin C (1:37:21)",
+   "evidence": "kẽm, B6 vượt mức trần kéo dài có hại; biotin liều cao làm sai xét nghiệm miễn dịch (FDA); vitamin C liều cao tăng oxalat niệu; ở bệnh thận mạn mọi vi chất do bác sĩ thận rà và theo dõi (KDIGO 2024). (rủi ro cao)",
+   "risk": "cao"
+  },
+  {
+   "episode": "0145",
+   "episodeTitle": "Xét nghiệm B12 tăng cao vẫn thiếu",
+   "group": "D",
+   "groupKey": "y_kien_lieu",
+   "claim": "[Magie, vitamin D ở CKD 3A] gợi ý số viên magie dò từ thấp rồi tăng dần, mức vitamin D bước đầu (3:12:58–3:17:48), có kèm \"thảo luận với bác sĩ điều trị\" → Ghi chú: hướng dò từ thấp đúng; con số là kinh nghiệm cá nhân, cần bác sĩ thận chỉ định, theo dõi magie, canxi, phospho, PTH (KDIGO CKD-MBD 2017). (rủi ro cao)",
+   "evidence": "",
+   "risk": null
+  },
+  {
+   "episode": "0145",
+   "episodeTitle": "Xét nghiệm B12 tăng cao vẫn thiếu",
+   "group": "D",
+   "groupKey": "y_kien_lieu",
+   "claim": "[Bộ B nhóm và magie liều cao trong thư nhận xét] (4:12:47–4:36:41) → Ghi chú: B6 dạng P5P vượt mức trần EFSA 2023 – nguy cơ bệnh thần kinh ngoại biên khi dùng lâu; magie viên vượt UL NIH ODS – tiêu chảy, nguy hiểm hơn khi thận yếu; không nhắc lại liều trên sóng. (rủi ro cao)",
+   "evidence": "",
+   "risk": null
+  },
+  {
+   "episode": "0145",
+   "episodeTitle": "Xét nghiệm B12 tăng cao vẫn thiếu",
+   "group": "D",
+   "groupKey": "y_kien_lieu",
+   "claim": "[ODA B12] mức B12 \"tối ưu\" theo ODA, tăng dần kết hợp ngậm dưới lưỡi (5:25:04) → Ghi chú: ODA không phải chuẩn của cơ quan dinh dưỡng nào; RDA người lớn 2,4 µg; B12 độc tính thấp, không có UL (NIH ODS). Ghép với 0112, 0144.",
+   "evidence": "",
+   "risk": null
   }
  ],
  "topicIndex": {
+  "B12 tăng cao": [
+   "0145"
+  ],
   "BPPV": [
    "0144"
   ],
@@ -23419,6 +24216,9 @@
   ],
   "LPS": [
    "0143"
+  ],
+  "MMA": [
+   "0145"
   ],
   "NAC": [
    "0140"
@@ -23447,6 +24247,9 @@
   ],
   "Sự kiện Đại oxy hoá": [
    "0143"
+  ],
+  "Thân – Tâm – Trí": [
+   "0145"
   ],
   "alzheimer": [
    "0015"
@@ -23539,6 +24342,9 @@
   ],
   "bệnh thận": [
    "0042"
+  ],
+  "bệnh thận mạn": [
+   "0145"
   ],
   "bệnh truyền nhiễm": [
    "0020"
@@ -23772,6 +24578,9 @@
   "estrogen": [
    "0125"
   ],
+  "ferritin": [
+   "0145"
+  ],
   "folate": [
    "0144"
   ],
@@ -23850,11 +24659,18 @@
    "0140",
    "0143"
   ],
+  "haptocorrin": [
+   "0145"
+  ],
   "hiến máu": [
    "0004"
   ],
+  "holoTC": [
+   "0145"
+  ],
   "homocystein": [
-   "0140"
+   "0140",
+   "0145"
   ],
   "hormone": [
    "0080"
@@ -23865,6 +24681,9 @@
   "hoá chất": [
    "0038",
    "0106"
+  ],
+  "hoá trị": [
+   "0145"
   ],
   "huyết học": [
    "0004",
@@ -24025,7 +24844,8 @@
    "0087",
    "0093",
    "0139",
-   "0141"
+   "0141",
+   "0145"
   ],
   "men gan": [
    "0073",
@@ -24468,6 +25288,9 @@
   "trang sức trẻ em": [
    "0051"
   ],
+  "transcobalamin": [
+   "0145"
+  ],
   "truyền nhiễm": [
    "0129"
   ],
@@ -24574,6 +25397,9 @@
    "0029",
    "0132"
   ],
+  "ung thư và vi chất": [
+   "0145"
+  ],
   "uống nước": [
    "0006",
    "0009",
@@ -24638,7 +25464,8 @@
    "0017"
   ],
   "vitamin B12": [
-   "0144"
+   "0144",
+   "0145"
   ],
   "vitamin B3": [
    "0138"
@@ -24729,6 +25556,9 @@
    "0128",
    "0132"
   ],
+  "xét nghiệm vi chất": [
+   "0145"
+  ],
   "xương": [
    "0045"
   ],
@@ -24745,6 +25575,9 @@
   "yoga": [
    "0120"
   ],
+  "yếu tố nội tại": [
+   "0145"
+  ],
   "ánh sáng": [
    "0023"
   ],
@@ -24752,7 +25585,8 @@
    "0114"
   ],
   "âm nhạc": [
-   "0047"
+   "0047",
+   "0145"
   ],
   "âm nhạc trị liệu": [
    "0041"
