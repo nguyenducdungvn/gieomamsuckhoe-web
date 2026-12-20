@@ -36,6 +36,8 @@ def tinh():
     m = json.loads(doc('mam-hieu/data/matrix.json'))
     moi = max(v)
     eqs = re.search(r'const EQS = \[(.*?)\n\];', app, re.S)
+    # phương trình bổ sung ở tệp riêng mam-hieu/phuong_trinh*.js (EQS.push)
+    them_pt = sum(len(re.findall(r"^    \{ id: '", doc('mam-hieu/' + f), re.M)) for f in sorted(os.listdir(os.path.join(GOC, 'mam-hieu'))) if re.match(r'^phuong_trinh.*\.js$', f))
     try:
         hd = json.loads(doc('khan-gia/data/hoi_dap.json'))
         hoi_dap = len(hd.get('faq', []))
@@ -48,7 +50,7 @@ def tinh():
         'trich': len(c),
         'chuyen_muc': len({x['g'] for x in c}),
         'mo_phong': len(re.findall(r'\bSIMS\.push\(\{', sims)),
-        'phuong_trinh': len(re.findall(r"\{\s*id:\s*'", eqs.group(1))) if eqs else 0,
+        'phuong_trinh': (len(re.findall(r"\{\s*id:\s*'", eqs.group(1))) if eqs else 0) + them_pt,
         'yeu_to': m.get('f', 0) if isinstance(m.get('f'), int) else len(m.get('f', [])),
         'hoi_dap': hoi_dap,
     }

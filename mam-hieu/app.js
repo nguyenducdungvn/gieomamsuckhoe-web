@@ -232,12 +232,12 @@ const buildSchedule = p => {
 const AN_CAFE = true;
 if (AN_CAFE) document.documentElement.classList.add('an-cafe');
 const TABS = [['hom-nay', 'Hôm nay'], ['tu', 'Tủ vi chất'], ['soi-nhan', 'Soi nhãn lọ'], ['mua-gi', 'Mua gì trước'], ['xet-nghiem', 'Xét nghiệm'], ['hieu-dung', 'Đọc xét nghiệm & hiểu lầm'], ['ho-so', 'Hồ sơ sức khoẻ'], ['thu-vien', 'Thư viện'], ['mo-phong', 'Phòng mô phỏng'], ['chan-dung', 'Chân dung Bs. Phúc'], ['giao-duc', 'Giáo dục'], ['phuong-trinh', 'Phương trình'], ['ban-do', 'Bản đồ bệnh'], ['tra-cuu', 'Tra cứu & nghe lại'], ['lich', 'Lịch & thói quen'], ['ket-noi', 'Kết nối & cài đặt'], ['huong-dan', 'Hướng dẫn sử dụng'], ['gioi-thieu', AN_CAFE ? 'Giới thiệu' : 'Giới thiệu & mời cà phê']];
-let tab = (location.hash || '').slice(1); if (tab.startsWith('tra-cuu/tim=')) { try { window.__qDeep = decodeURIComponent(tab.slice(12)); } catch (e) {} tab = 'tra-cuu'; } if (/^tra-cuu\/so-\d+$/.test(tab)) { window.__soDeep = tab.slice(11).padStart(4, '0'); tab = 'tra-cuu'; } if (tab.startsWith('mo-phong/')) { window.__simDeep = decodeURIComponent(tab.slice(9)); tab = 'mo-phong'; } if (!TABS.find(t => t[0] === tab)) tab = 'hom-nay';
+let tab = (location.hash || '').slice(1); if (tab.startsWith('tra-cuu/tim=')) { try { window.__qDeep = decodeURIComponent(tab.slice(12)); } catch (e) {} tab = 'tra-cuu'; } if (/^tra-cuu\/so-\d+$/.test(tab)) { window.__soDeep = tab.slice(11).padStart(4, '0'); tab = 'tra-cuu'; } if (tab.startsWith('mo-phong/')) { window.__simDeep = decodeURIComponent(tab.slice(9)); tab = 'mo-phong'; } if (tab.startsWith('phuong-trinh/')) { window.__eqDeep = tab.slice(13); tab = 'phuong-trinh'; } if (!TABS.find(t => t[0] === tab)) tab = 'hom-nay';
 const renderTabs = () => { $('#tabs').innerHTML = TABS.map(([k, n]) => `<button role="tab" data-t="${k}" aria-selected="${k === tab}">${n}</button>`).join(''); };
 const renderPeople = () => { $('#who').textContent = ME().name + (relatives().length ? ' · nhắc ' + relatives().length + ' người thân' : ''); };
 const go = t => { tab = t; try { history.replaceState(null, '', '#' + t); } catch (e) {} renderTabs(); render(); window.scrollTo(0, 0); };
 document.addEventListener('click', e => { const b = e.target.closest('[data-t]'); if (b) go(b.dataset.t); const h = e.target.closest('[data-hdx]'); if (h) { hdView.mode = h.dataset.hdx === 'pyc' ? 'pyc' : 'xn'; go('hieu-dung'); } });
-window.addEventListener('hashchange', () => { const t = location.hash.slice(1); if (t.startsWith('tra-cuu/tim=')) { try { window.__qDeep = decodeURIComponent(t.slice(12)); } catch (e) {} traView.mode = 'tu'; if (tab === 'tra-cuu') render(); else go('tra-cuu'); return; } if (t.startsWith('mo-phong/')) { openSim(decodeURIComponent(t.slice(9))); return; } if (/^tra-cuu\/so-\d+$/.test(t)) { traView.mode = 'so'; traView.ep = t.slice(11).padStart(4, '0'); if (tab === 'tra-cuu') render(); else go('tra-cuu'); return; } if (TABS.find(x => x[0] === t) && t !== tab) go(t); });
+window.addEventListener('hashchange', () => { const t = location.hash.slice(1); if (t.startsWith('tra-cuu/tim=')) { try { window.__qDeep = decodeURIComponent(t.slice(12)); } catch (e) {} traView.mode = 'tu'; if (tab === 'tra-cuu') render(); else go('tra-cuu'); return; } if (t.startsWith('mo-phong/')) { openSim(decodeURIComponent(t.slice(9))); return; } if (t.startsWith('phuong-trinh/')) { window.__eqDeep = t.slice(13); if (tab === 'phuong-trinh') render(); else go('phuong-trinh'); return; } if (/^tra-cuu\/so-\d+$/.test(t)) { traView.mode = 'so'; traView.ep = t.slice(11).padStart(4, '0'); if (tab === 'tra-cuu') render(); else go('tra-cuu'); return; } if (TABS.find(x => x[0] === t) && t !== tab) go(t); });
 
 let sample = null, downloads = null;
 let simCleanup = null;
@@ -2552,8 +2552,10 @@ const EQS = [
   { id: 'kelly', g: 'Đời sống', n: 'Công thức Kelly: đầu tư không bị lừa', f: 'f* = p − (1 − p) / b', src: ['0128-TO02'], use: 'Tỉ lệ vốn nên đặt khi biết xác suất thắng p và tỉ lệ ăn b; kỳ vọng âm thì không nên chơi. Bác sĩ dùng để cảnh báo các lời mời đầu tư “lãi chắc”.', note: 'Đường cong là tốc độ tăng vốn dài hạn theo tỉ lệ đặt; vượt quá f* thì tăng chậm lại rồi âm.', ps: [['p', 'Xác suất thắng p', .3, .8, .01, .55], ['b', 'Tỉ lệ ăn b', .5, 3, .1, 1]],
     draw: p => { const fs = p.p - (1 - p.p) / p.b, g = f => p.p * Math.log(1 + p.b * f) + (1 - p.p) * Math.log(1 - f); return { svg: plotSVG({ x0: 0, x1: .95, y0: -.3, y1: .3, xl: 'tỉ lệ vốn đặt mỗi lần', yl: 'tăng trưởng dài hạn', curves: [{ f: g }], marks: fs > 0 ? [{ x: fs, t: 'f*' }] : [] }), read: fs > 0 ? `Tỉ lệ tối ưu f* = <b>${fnum(fs * 100, 0)}%</b> vốn mỗi lần.` : 'Kỳ vọng âm hoặc bằng 0: <b>không nên tham gia</b>, đặt càng nhiều càng thua.' }; } }
 ];
+(window.HK_EQS_THEM || []).forEach(f => { try { EQS.push(...f({ plotSVG, fnum, esc })); } catch (e) { console.warn('Phương trình bổ sung lỗi', e); } });
 let eqView = { id: 'mm', p: {} };
 const vEquations = v => {
+  if (window.__eqDeep) { if (EQS.find(x => x.id === window.__eqDeep)) eqView.id = window.__eqDeep; window.__eqDeep = null; }
   const e = EQS.find(x => x.id === eqView.id) || EQS[0], P = eqView.p[e.id] || (eqView.p[e.id] = Object.fromEntries(e.ps.map(q => [q[0], q[5]])));
   const groups = [...new Set(EQS.map(x => x.g))];
   v.innerHTML = `<h1>Phương trình bác sĩ nhắc tới</h1>
@@ -2566,7 +2568,7 @@ const vEquations = v => {
   let seedBump = 0;
   const redraw = () => { const r = e.draw(P, seedBump); $('#eqplot', v).innerHTML = r.svg; $('#eqread', v).innerHTML = r.read; };
   v.querySelectorAll('[data-ep]').forEach(i => i.oninput = () => { P[i.dataset.ep] = +i.value; $('#eqo-' + i.dataset.ep, v).textContent = fnum(+i.value, 3); redraw(); });
-  v.querySelectorAll('[data-eq]').forEach(b => b.onclick = () => { eqView.id = b.dataset.eq; vEquations(v); if (innerWidth < 760) $('.eqcard', v)?.scrollIntoView({ block: 'start' }); });
+  v.querySelectorAll('[data-eq]').forEach(b => b.onclick = () => { eqView.id = b.dataset.eq; try { history.replaceState(null, '', '#phuong-trinh/' + eqView.id); } catch (e) {} vEquations(v); if (innerWidth < 760) $('.eqcard', v)?.scrollIntoView({ block: 'start' }); });
   const re = $('#eqre', v); if (re) re.onclick = () => { P.mu = P.mu + 1e-9 * Math.random(); EQS.find(x => x.id === 'ou')._s = (EQS.find(x => x.id === 'ou')._s || 7) + 13; redraw(); };
   redraw(); fillSrc(v);
 };
