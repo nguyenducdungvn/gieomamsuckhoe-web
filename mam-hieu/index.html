@@ -293,12 +293,8 @@ h1 .simtag{font-size:14px}
 .uctx{font-size:15px;line-height:1.6;margin:6px 0}
 .uctx mark{background:var(--y2);color:var(--ink);border-radius:4px;padding:0 3px;font-weight:700}
 .ucitem input[type=text],.ucitem input:not([type]){width:100%}
-.coffee{border-color:var(--o)}
-.an-cafe .cfline,.an-cafe #moi-ca-phe{display:none!important}
-.an-cafe-only{display:none}.an-cafe .an-cafe-only{display:block}
 .mhshare{text-align:center;margin:10px 0 0;font-size:14px;color:var(--mute,#5b6b66)}
 .mhdem{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 18px;margin:14px 0 4px;font-size:14px;color:var(--mute,#5b6b66)}.mhdem b{color:var(--ink,#123);font-variant-numeric:tabular-nums;margin-left:4px}.mhdem small{flex-basis:100%;text-align:center;font-size:12px}.mhdem .live{display:inline-block;width:8px;height:8px;border-radius:50%;background:#0F8A5F;margin-right:6px;animation:mhlive 1.6s infinite}@keyframes mhlive{50%{opacity:.3}}@media (prefers-reduced-motion:reduce){.mhdem .live{animation:none}}
-.coffeebox{display:grid;gap:4px;background:var(--o2);border-radius:10px;padding:10px 12px;margin:8px 0;font-variant-numeric:tabular-nums}
 .verd{display:inline-block;border-radius:999px;padding:1px 9px;font-size:13px;font-weight:700;white-space:nowrap}
 .v-r{background:var(--r2);color:var(--r)}.v-o{background:var(--o2);color:var(--o)}.v-g{background:var(--g2);color:var(--g)}.v-m{background:var(--chip);color:var(--mute)}
 label.rv{display:flex;gap:8px;align-items:flex-start;margin:4px 0;padding:6px 8px;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
@@ -398,15 +394,6 @@ a.chip{text-decoration:none}
 .slip.rep .rtab{border-collapse:collapse;width:100%;font-size:12px;margin:4px 0 8px}.slip.rep .rtab th,.slip.rep .rtab td{border:1px solid #dfe7e2;padding:3px 6px;text-align:left;vertical-align:top}.slip.rep .rtab th{background:#eef6f1}
 .slip.rep .lines{border-bottom:1px solid #cfd8d3;margin:10px 0}
 #exprev{overflow-x:auto}
-.cfline{display:flex;gap:8px;align-items:flex-start;background:var(--o2);border-radius:10px;padding:8px 12px;color:var(--ink)}.cfline svg{flex:none;color:var(--o);margin-top:2px}
-.cfstep{margin:12px 0 6px;font-weight:600}.cfstep b{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--g);color:#fff;font-size:13px;margin-right:6px}
-.cfamt .chip.on{background:var(--g);color:#fff;border-color:var(--g)}.cfown{display:inline-flex;align-items:center;gap:6px;font-size:14px}.cfown input{width:120px;padding:6px 8px}
-.cfbanks{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(132px,100%),1fr));gap:8px}
-.cfbank{display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto;column-gap:8px;align-items:center;text-align:left;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--ink);text-decoration:none;font:inherit;cursor:pointer;min-height:52px}
-.cfbank:hover,.cfbank:focus-visible{border-color:var(--bc);box-shadow:0 0 0 2px color-mix(in srgb,var(--bc) 25%,transparent)}
-.cfdot{grid-row:1/3;width:32px;height:32px;border-radius:8px;background:var(--bc);color:#fff;display:grid;place-items:center;font-size:12px;font-weight:700}
-.cfbank b{font-size:14px;line-height:1.2}.cfbank small{color:var(--mute);font-size:12px}
-.cfmore{margin-top:10px}.cfmore summary{cursor:pointer;font-weight:600}
 /* vòng 9 */
 .srcs{display:flex;flex-wrap:wrap;gap:6px 10px;margin-top:6px;font-size:.85rem}
 .turnmap{width:100%;height:auto;max-height:260px;display:block}.tmwrap{overflow-x:auto;-webkit-overflow-scrolling:touch}@media(max-width:600px){.turnmap{width:640px;max-width:none;max-height:none}}
@@ -484,8 +471,7 @@ a.chip{text-decoration:none}
 <nav class="tabs" aria-label="Chức năng"><div class="wrap" id="tabs" role="tablist"></div></nav>
 <main class="wrap" id="view"><p class="loading">Đang mở bộ tri thức…</p></main>
 <button id="totop" type="button" aria-label="Về đầu trang" title="Về đầu trang"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 5l-7 7M12 5l7 7M12 5v14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-<footer class="wrap"><div class="mhdem" id="mhdem" aria-label="Bộ đếm lượt truy cập"></div><p class="mhshare an-cafe-only">Nếu bạn thấy hữu ích, hãy chia sẻ cho bạn bè và người thân cùng xem · <a href="#gioi-thieu" data-t="gioi-thieu">Chia sẻ</a></p><p class="disc" id="disc">Mầm Hiểu là ứng dụng do người theo dõi kênh tự biên soạn, tổng hợp từ kiến thức đã phát sóng trên kênh YouTube “Bác sĩ Trần Văn Phúc Official”. Ứng dụng không phải sản phẩm của bác sĩ hay của kênh, không thay việc khám, chẩn đoán hay đơn thuốc. Nhận định đối chiếu y văn là của người biên tập, không phải lời bác sĩ. <a href="#gioi-thieu" data-t="gioi-thieu">Lưu ý và miễn trừ trách nhiệm</a>.</p><p class="disc cfline"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 10h2a2.5 2.5 0 0 1 0 5h-2M8 3c-1 1.5 1 2.5 0 4M12 3c-1 1.5 1 2.5 0 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Thấy Mầm Hiểu có ích cho bạn và gia đình? <a href="#moi-ca-phe" data-t="gioi-thieu" data-scroll="moi-ca-phe">Mời người làm ứng dụng một ly cà phê</a>, chọn mức, bấm ngân hàng là chuyển được ngay. Mỗi ly giúp duy trì máy chủ AI và cập nhật số mới hằng tuần.</span></p><p class="disc copy">Viên thuốc tốt nhất cho sức khoẻ là hiểu biết · © 2026 Nguyễn Đức Dũng · <a href="mailto:nddzungx@gmail.com">nddzungx@gmail.com</a> · <a href="https://gieomamsuckhoe.com" target="_blank" rel="noopener">Gieo Mầm Sức Khỏe</a> · <a href="../khan-gia/">Khán giả hỏi – Bác sĩ đáp</a></p></footer>
-<script src="vendor/qrcode.js"></script>
+<footer class="wrap"><div class="mhdem" id="mhdem" aria-label="Bộ đếm lượt truy cập"></div><p class="mhshare">Nếu bạn thấy hữu ích, hãy chia sẻ cho một người bạn quan tâm · <a href="#gioi-thieu" data-t="gioi-thieu">Chia sẻ</a></p><p class="disc" id="disc">Mầm Hiểu là ứng dụng do người theo dõi kênh tự biên soạn, tổng hợp từ kiến thức đã phát sóng trên kênh YouTube “Bác sĩ Trần Văn Phúc Official”. Ứng dụng không phải sản phẩm của bác sĩ hay của kênh, không thay việc khám, chẩn đoán hay đơn thuốc. Nhận định đối chiếu y văn là của người biên tập, không phải lời bác sĩ. <a href="#gioi-thieu" data-t="gioi-thieu">Lưu ý và miễn trừ trách nhiệm</a>.</p><p class="disc copy">Viên thuốc tốt nhất cho sức khoẻ là hiểu biết · © 2026 Nguyễn Đức Dũng · <a href="mailto:nddzungx@gmail.com">nddzungx@gmail.com</a> · <a href="https://gieomamsuckhoe.com" target="_blank" rel="noopener">Gieo Mầm Sức Khỏe</a> · <a href="../khan-gia/">Khán giả hỏi – Bác sĩ đáp</a></p></footer>
 <script src="vendor/marked.min.js"></script>
 <script src="vendor/purify.min.js"></script>
 <script src="vendor/pdf.min.js"></script>

@@ -228,10 +228,7 @@ const buildSchedule = p => {
 };
 
 /* ---------- Khung tab ---------- */
-/* TẠM ẨN MỜI CÀ PHÊ (11/12/2026, theo lời anh Dũng). BẬT LẠI: đổi AN_CAFE thành false. */
-const AN_CAFE = true;
-if (AN_CAFE) document.documentElement.classList.add('an-cafe');
-const TABS = [['hom-nay', 'Hôm nay'], ['tu', 'Tủ vi chất'], ['soi-nhan', 'Soi nhãn lọ'], ['mua-gi', 'Mua gì trước'], ['xet-nghiem', 'Xét nghiệm'], ['hieu-dung', 'Đọc xét nghiệm & hiểu lầm'], ['ho-so', 'Hồ sơ sức khoẻ'], ['thu-vien', 'Thư viện'], ['mo-phong', 'Phòng mô phỏng'], ['chan-dung', 'Chân dung Bs. Phúc'], ['giao-duc', 'Giáo dục'], ['phuong-trinh', 'Phương trình'], ['ban-do', 'Bản đồ bệnh'], ['tra-cuu', 'Tra cứu & nghe lại'], ['lich', 'Lịch & thói quen'], ['ket-noi', 'Kết nối & cài đặt'], ['huong-dan', 'Hướng dẫn sử dụng'], ['gioi-thieu', AN_CAFE ? 'Giới thiệu' : 'Giới thiệu & mời cà phê']];
+const TABS = [['hom-nay', 'Hôm nay'], ['tu', 'Tủ vi chất'], ['soi-nhan', 'Soi nhãn lọ'], ['mua-gi', 'Mua gì trước'], ['xet-nghiem', 'Xét nghiệm'], ['hieu-dung', 'Đọc xét nghiệm & hiểu lầm'], ['ho-so', 'Hồ sơ sức khoẻ'], ['thu-vien', 'Thư viện'], ['mo-phong', 'Phòng mô phỏng'], ['chan-dung', 'Chân dung Bs. Phúc'], ['giao-duc', 'Giáo dục'], ['phuong-trinh', 'Phương trình'], ['ban-do', 'Bản đồ bệnh'], ['tra-cuu', 'Tra cứu & nghe lại'], ['lich', 'Lịch & thói quen'], ['ket-noi', 'Kết nối & cài đặt'], ['huong-dan', 'Hướng dẫn sử dụng'], ['gioi-thieu', 'Giới thiệu']];
 let tab = (location.hash || '').slice(1); if (tab.startsWith('tra-cuu/tim=')) { try { window.__qDeep = decodeURIComponent(tab.slice(12)); } catch (e) {} tab = 'tra-cuu'; } if (/^tra-cuu\/so-\d+$/.test(tab)) { window.__soDeep = tab.slice(11).padStart(4, '0'); tab = 'tra-cuu'; } if (tab.startsWith('mo-phong/')) { window.__simDeep = decodeURIComponent(tab.slice(9)); tab = 'mo-phong'; } if (tab.startsWith('phuong-trinh/')) { window.__eqDeep = tab.slice(13); tab = 'phuong-trinh'; } if (!TABS.find(t => t[0] === tab)) tab = 'hom-nay';
 const renderTabs = () => { $('#tabs').innerHTML = TABS.map(([k, n]) => `<button role="tab" data-t="${k}" aria-selected="${k === tab}">${n}</button>`).join(''); };
 const renderPeople = () => { $('#who').textContent = ME().name + (relatives().length ? ' · nhắc ' + relatives().length + ' người thân' : ''); };
@@ -1836,7 +1833,6 @@ const scheduleNotifs = (sc, L, key, st) => {
 };
 
 /* ---------- Giới thiệu, hướng dẫn, mời cà phê ---------- */
-const COFFEE = { bank: 'SHB (Ngân hàng TMCP Sài Gòn – Hà Nội)', acct: '0983041223', name: 'NGUYEN DUC DUNG', paypal: 'ndd.phateco@gmail.com', qr: 'img/qr-shb.jpg', note: 'Moi ca phe Mam Hieu' };
 const GUIDE = [
   ['Bắt đầu trong 3 phút', ['Vào Kết nối & cài đặt, sửa dòng đầu thành tên, năm sinh, giới, cân nặng của bạn.', 'Vào Soi nhãn lọ, chụp nhãn từng lọ đang có; lọ đạt tiêu chí thì thêm vào tủ.', 'Vào Tủ vi chất, tích những lọ đang uống. Chọn Cách 1 (tự đặt số viên) hoặc Cách 2 (nhập lượng cần, ứng dụng tính số viên).', 'Mở Hôm nay: bấm “Đã uống” mỗi lần uống. Tải lịch .ics ở tab Lịch để điện thoại tự nhắc.']],
   ['Hôm nay', ['Mỗi lần uống hiện giờ, số viên, lọ và lượng từng chất.', 'Quên uống: ứng dụng hiện “Uống bù” hoặc “Bỏ lần này” kèm lời khuyên; uống muộn thì các lần khoáng chất sau tự dời để giữ khoảng cách.', 'Mục Nhắc người thân để nhắc bố mẹ; người thân nên cài ứng dụng riêng.']],
@@ -1846,7 +1842,7 @@ const GUIDE = [
   ['Dữ liệu và quyền riêng tư', ['Dữ liệu của bạn nằm trên máy và trên Google Sheet, Drive của chính bạn; chủ ứng dụng không xem được.', 'Khi dùng AI, ảnh hồ sơ được gửi tới dịch vụ AI để đọc; dùng key riêng nếu muốn tự quản lý.', 'Xoá dữ liệu: tab Kết nối & cài đặt → Xoá dữ liệu.']]
 ];
 const vAbout = v => {
-  v.innerHTML = `<h1>${AN_CAFE ? 'Giới thiệu' : 'Giới thiệu & mời cà phê'}</h1>${quoteHTML(true)}
+  v.innerHTML = `<h1>Giới thiệu</h1>${quoteHTML(true)}
   <div class="grid2">
    <div>
     <div class="card"><h3>Mầm Hiểu là gì</h3>
@@ -1854,16 +1850,16 @@ const vAbout = v => {
      <p>Mầm Hiểu là một ứng dụng của <a href="https://gieomamsuckhoe.com" target="_blank" rel="noopener">Gieo Mầm Sức Khỏe</a>, theo tinh thần “Gieo – Chăm – Lớn”: mỗi ngày hiểu thêm một chút về cơ thể mình, từ tế bào đến sức khoẻ toàn diện (Thân khỏe · Tâm an · Trí sáng).</p>
      <p class="note">Ứng dụng tổng hợp từ ${KB.episodes.length} số phát sóng công khai, có đối chiếu y văn và sổ đính chính. Ứng dụng không phải sản phẩm chính thức của Bs. Phúc hay chương trình, không thay khám bệnh, không chẩn đoán, không kê liều.</p>
      <p class="note">${window.MH_PUBLIC ? 'Bản rút gọn' : 'Bản đầy đủ'} · bộ tri thức ${esc(KB.version)} · cập nhật ${esc(KB.updated)} · <b>đủ ${KB.stats?.withCard ?? KB.episodes.length}/${KB.episodes.length} số</b> (0001–${esc(KB.episodes[KB.episodes.length - 1].id)}), số mới được bổ sung hằng tuần.</p><p class="note">Người làm ứng dụng: ${OWNER.name} · <a href="mailto:${OWNER.email}">${OWNER.email}</a></p></div>${legalHTML()}
-    ${AN_CAFE ? shareCardHTML() : coffeeCardHTML()}
+    ${shareCardHTML()}
    </div>
    <div class="card"><div class="row" style="justify-content:space-between"><h3 style="margin:0">Hướng dẫn nhanh</h3><button class="btn sm" data-t="huong-dan">Xem hướng dẫn đầy đủ</button></div>${GUIDE.map(([h, items], i) => `<details ${i === 0 ? 'open' : ''}><summary>${esc(h)}</summary><ol class="simy">${items.map(t => `<li>${esc(t)}</li>`).join('')}</ol></details>`).join('')}</div>
   </div>`;
   v.querySelectorAll('[data-cp]').forEach(b => b.onclick = async () => { try { await navigator.clipboard.writeText(b.dataset.cp); b.textContent = 'Đã chép'; } catch (e) { b.textContent = b.dataset.cp; } });
-  if (!AN_CAFE) bindCoffee(v); else bindShare(v);
+  bindShare(v);
 };
-/* ================= CHIA SẺ (thay mời cà phê khi AN_CAFE) + BỘ ĐẾM (bản 17) ================= */
+/* ================= CHIA SẺ + BỘ ĐẾM (bản 17; 22/12/2026 bỏ hẳn mời cà phê) ================= */
 const SHARE_URL = 'https://gieomamsuckhoe.com/mam-hieu/';
-const SHARE_TXT = 'Nếu bạn thấy Mầm Hiểu hữu ích, hãy chia sẻ cho bạn bè và người thân cùng xem.';
+const SHARE_TXT = 'Nếu bạn thấy Mầm Hiểu hữu ích, hãy chia sẻ cho một người bạn quan tâm.';
 const shareCardHTML = () => `<div class="card share" id="chia-se" style="margin-top:14px"><h3>Chia sẻ Mầm Hiểu</h3>
   <p>${SHARE_TXT} Ứng dụng miễn phí, không quảng cáo.</p>
   <div class="row">${navigator.share ? '<button class="btn sm" data-sh="native">Chia sẻ qua Zalo, Messenger…</button>' : ''}<a class="btn ghost sm" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(SHARE_URL)}">Facebook</a><a class="btn ghost sm" target="_blank" rel="noopener" href="https://sp.zalo.me/share_inline?url=${encodeURIComponent(SHARE_URL)}">Zalo</a><button class="btn ghost sm" data-sh="copy">Chép đường link</button></div>
@@ -1875,9 +1871,9 @@ const bindShare = v => {
     try { await navigator.clipboard.writeText(SHARE_URL); st.textContent = 'Đã chép: ' + SHARE_URL; } catch (e) { st.textContent = SHARE_URL; }
   });
 };
-/* Bỏ phần mời người biên soạn một ly nước trong phụ lục Cẩm nang khi đang tạm ẩn mời cà phê */
-const cnNoCafe = md => !AN_CAFE || !md ? md : md
-  .replace(/^- \*\*Nếu muốn động viên người biên soạn\*\*[^\n]*\n/m, '- **Nếu thấy hữu ích, hãy chia sẻ** cho bạn bè và người thân cùng xem.\n')
+/* Lọc phần mời người biên soạn một ly nước nếu phụ lục Cẩm nang mới còn khuôn cũ */
+const cnNoCafe = md => !md ? md : md
+  .replace(/^- \*\*Nếu muốn động viên người biên soạn\*\*[^\n]*\n/m, '- **Nếu thấy hữu ích, hãy chia sẻ** cẩm nang này cho một người bạn quan tâm.\n')
   .replace(/^\[\[MA_QR\]\]\s*\n/m, '')
   .replace(/^> \*\*☕ MỜI NGƯỜI BIÊN SOẠN[^\n]*\n(?:>[^\n]*\n)*/m, '');
 /* Bộ đếm: bản công khai đếm ở Worker dùng chung của các trang (site "mamhieu"); bản đầy đủ trên mạng đếm riêng;
@@ -2323,68 +2319,6 @@ const vExport = (box, p) => {
   $('#exv', box).onclick = () => { const pv = $('#exprev', box); pv.innerHTML = pv.innerHTML ? '' : reportHTML(p); };
 };
 
-/* ================= VÒNG 8: MỜI CÀ PHÊ CHỌN NGÂN HÀNG ================= */
-const VQ_BIN = '970443';
-const vqTLV = (id, v) => id + String(v.length).padStart(2, '0') + v;
-const vqCRC = s => { let c = 0xFFFF; for (let i = 0; i < s.length; i++) { c ^= s.charCodeAt(i) << 8; for (let j = 0; j < 8; j++) c = c & 0x8000 ? ((c << 1) ^ 0x1021) & 0xFFFF : (c << 1) & 0xFFFF; } return c.toString(16).toUpperCase().padStart(4, '0'); };
-const vqPayload = (amount, note) => {
-  let s = vqTLV('00', '01') + vqTLV('01', amount ? '12' : '11')
-    + vqTLV('38', vqTLV('00', 'A000000727') + vqTLV('01', vqTLV('00', VQ_BIN) + vqTLV('01', COFFEE.acct)) + vqTLV('02', 'QRIBFTTA'))
-    + vqTLV('53', '704') + (amount ? vqTLV('54', String(amount)) : '') + vqTLV('58', 'VN') + (note ? vqTLV('62', vqTLV('08', note)) : '') + '6304';
-  return s + vqCRC(s);
-};
-const vqImage = (amount, note) => { if (!window.qrcode) return null; const q = window.qrcode(0, 'M'); q.addData(vqPayload(amount, note)); q.make(); const n = q.getModuleCount(), sc = 8, pad = 4 * sc, c = document.createElement('canvas'); c.width = c.height = n * sc + pad * 2; const x = c.getContext('2d'); x.fillStyle = '#fff'; x.fillRect(0, 0, c.width, c.height); x.fillStyle = '#000'; for (let r = 0; r < n; r++) for (let k = 0; k < n; k++) if (q.isDark(r, k)) x.fillRect(pad + k * sc, pad + r * sc, sc, sc); return c; };
-/* Ứng dụng ngân hàng mở qua liên kết VietQR (dl.vietqr.io). fill = tự điền sẵn tài khoản, số tiền, nội dung. */
-const CF_BANKS = [
-  ['bidv', 'BIDV', 1, '#00726b'], ['icb', 'VietinBank', 1, '#005a9e'], ['mb', 'MB Bank', 1, '#1b3f94'], ['acb', 'ACB', 1, '#1a4b9b'], ['ocb', 'OCB', 1, '#2f8f3a'],
-  ['vcb', 'Vietcombank', 0, '#0d6b3a'], ['tcb', 'Techcombank', 0, '#d0202a'], ['tpb', 'TPBank', 0, '#6b2c91']
-];
-const cfNote = () => COFFEE.note;
-const cfLink = (app, am) => 'https://dl.vietqr.io/pay?app=' + app + '&ba=' + COFFEE.acct + '@shb' + (am ? '&am=' + am : '') + '&tn=' + encodeURIComponent(cfNote()) + '&bn=' + encodeURIComponent(COFFEE.name) + '&url=' + encodeURIComponent(OWNER.site);
-const cfMobile = () => /Android|iPhone|iPad|iPod/i.test(navigator.userAgent || '') || (navigator.maxTouchPoints > 1 && /Mac/.test(navigator.platform || ''));
-const coffeeCardHTML = () => `<div class="card coffee" id="moi-ca-phe" style="margin-top:14px"><h3>Mời người làm ứng dụng một ly cà phê</h3>
-  <p class="note">Ứng dụng miễn phí. Nếu thấy hữu ích, bạn có thể mời một ly cà phê để duy trì máy chủ AI và cập nhật số mới hằng tuần. Chỉ ba bước: chọn mức, chọn ngân hàng, xác nhận trong ứng dụng ngân hàng của bạn.</p>
-  <p class="cfstep"><b>1</b> Chọn mức mời</p>
-  <div class="row cfamt"><button class="chip" data-cf="25000">25.000 đ · cà phê đen</button><button class="chip" data-cf="45000">45.000 đ · bạc xỉu</button><button class="chip" data-cf="99000">99.000 đ · cà phê cả tuần</button>
-   <label class="cfown">Mức khác <input id="cfin" type="text" inputmode="numeric" placeholder="vd 50.000" aria-label="Tự nhập số tiền mời (đồng)"> đ</label></div>
-  <div class="qrwrap"><img id="cfqr" src="${esc(COFFEE.qr)}" alt="Mã VietQR SHB, chủ tài khoản ${esc(COFFEE.name)}, số ${esc(COFFEE.acct)}" width="220" height="251"><p class="note" id="cfqrcap" style="margin:6px 0 0;text-align:center;max-width:320px">Mã gốc, chưa kèm số tiền. Chọn mức để có mã kèm sẵn số tiền.</p></div>
-  <p class="cfstep"><b>2</b> Bấm ngân hàng bạn dùng để chuyển khoản luôn</p>
-  <div class="cfbanks">${CF_BANKS.map(([id, n, fill, col]) => `<a class="cfbank" data-bank="${id}" href="${esc(cfLink(id, 0))}" target="_blank" rel="noopener" style="--bc:${col}"><span class="cfdot">${esc(n.slice(0, 2).toUpperCase())}</span><b>${esc(n)}</b><small>${fill ? 'điền sẵn' : 'mở ứng dụng'}</small></a>`).join('')}
-   <button class="cfbank" type="button" id="cfsave" style="--bc:#7a6a55"><span class="cfdot">QR</span><b>Ngân hàng khác, MoMo, ZaloPay</b><small>lưu mã QR rồi quét</small></button></div>
-  <p class="note" id="cfst">${cfMobile() ? 'Mở trên điện thoại có cài ứng dụng ngân hàng.' : 'Đang xem trên máy tính: nút ngân hàng chỉ mở được ứng dụng trên điện thoại. Trên máy tính, bạn mở app ngân hàng trên điện thoại và quét mã QR ở trên.'}</p>
-  <details class="cfmore"><summary>Thông tin chuyển khoản thủ công và PayPal</summary>
-   <div class="coffeebox"><svg viewBox="0 0 64 64" width="56" height="56" aria-hidden="true"><path d="M12 22h34v14a14 14 0 0 1-14 14h-6a14 14 0 0 1-14-14z" fill="var(--o2)" stroke="var(--o)" stroke-width="3"/><path d="M46 26h4a6 6 0 0 1 0 12h-4" fill="none" stroke="var(--o)" stroke-width="3"/><path d="M22 8c-2 4 2 6 0 10M30 8c-2 4 2 6 0 10M38 8c-2 4 2 6 0 10" fill="none" stroke="var(--mute)" stroke-width="2.5" stroke-linecap="round"/></svg>
-    <div><p style="margin:2px 0">Ngân hàng: <b>${esc(COFFEE.bank)}</b></p><p style="margin:2px 0">Số tài khoản: <b>${esc(COFFEE.acct)}</b> <button class="chip sm" data-cp="${esc(COFFEE.acct)}">Chép</button></p><p style="margin:2px 0">Chủ tài khoản: <b>${esc(COFFEE.name)}</b></p><p style="margin:2px 0">Nội dung: <b>${esc(COFFEE.note)}</b> <button class="chip sm" data-cp="${esc(COFFEE.note)}">Chép</button></p><p style="margin:2px 0">PayPal: <b>${esc(COFFEE.paypal)}</b> <button class="chip sm" data-cp="${esc(COFFEE.paypal)}">Chép</button> <a class="chip sm" href="https://www.paypal.com/myaccount/transfer/homepage" target="_blank" rel="noopener">Mở PayPal</a></p></div></div></details>
-  <p class="note" style="margin-top:8px">Nút ngân hàng dùng liên kết công khai của VietQR. Ứng dụng có nhãn “điền sẵn” tự điền số tài khoản, số tiền và nội dung; các ứng dụng còn lại chỉ mở app, khi đó số tài khoản đã được chép sẵn để bạn dán. Mầm Hiểu không xử lý hay lưu thông tin thanh toán của bạn.</p></div>`;
-const bindCoffee = v => {
-  let am = 0;
-  const st = $('#cfst', v), img = $('#cfqr', v), cap = $('#cfqrcap', v), inp = $('#cfin', v);
-  const vnd = n => n.toLocaleString('vi-VN') + ' đ';
-  const refresh = () => {
-    v.querySelectorAll('[data-cf]').forEach(b => b.classList.toggle('on', +b.dataset.cf === am));
-    v.querySelectorAll('a[data-bank]').forEach(a => a.href = cfLink(a.dataset.bank, am));
-    const c = am ? vqImage(am, cfNote()) : null;
-    if (c) { img.src = c.toDataURL('image/png'); img.width = img.height = 220; img.alt = 'Mã VietQR kèm số tiền ' + vnd(am) + ' gửi ' + COFFEE.name; cap.textContent = 'Mã đã kèm ' + vnd(am) + ' và nội dung “' + cfNote() + '”. Trên điện thoại, nhấn giữ ảnh để lưu.'; }
-    else { img.src = COFFEE.qr; img.width = 220; img.height = 251; cap.textContent = 'Mã gốc, chưa kèm số tiền. Chọn mức để có mã kèm sẵn số tiền.'; }
-    if (am) st.textContent = 'Mức mời: ' + vnd(am) + '. Giờ bấm ngân hàng bạn dùng, hoặc quét mã QR.';
-  };
-  v.querySelectorAll('[data-cf]').forEach(b => b.onclick = () => { am = +b.dataset.cf; inp.value = ''; refresh(); });
-  inp.oninput = () => { const n = parseInt(inp.value.replace(/\D/g, ''), 10) || 0; if (n) inp.value = n.toLocaleString('vi-VN'); am = n >= 1000 && n <= 500000000 ? n : 0; refresh(); if (n && !am) st.textContent = 'Nhập từ 1.000 đ trở lên.'; };
-  v.querySelectorAll('a[data-bank]').forEach(a => a.addEventListener('click', () => {
-    const b = CF_BANKS.find(x => x[0] === a.dataset.bank);
-    try { navigator.clipboard.writeText(COFFEE.acct); } catch (e) {}
-    st.textContent = b[2] ? 'Đang mở ' + b[1] + ' với số tiền ' + (am ? vnd(am) : '(bạn tự nhập)') + ' và nội dung đã điền sẵn. Kiểm tra tên người nhận ' + COFFEE.name + ' rồi xác nhận.' : 'Đang mở ' + b[1] + '. Đã chép số tài khoản ' + COFFEE.acct + ' (SHB, ' + COFFEE.name + '); chọn chuyển khoản, dán số tài khoản' + (am ? ', nhập ' + vnd(am) : '') + ', nội dung “' + cfNote() + '”.';
-  }));
-  $('#cfsave', v).onclick = async () => {
-    const c = vqImage(am, cfNote());
-    if (!c) { st.textContent = 'Nhấn giữ ảnh mã QR để lưu, rồi mở ứng dụng và chọn quét ảnh từ thư viện.'; return; }
-    const blob = await new Promise(r => c.toBlob(r, 'image/png'));
-    st.textContent = 'Lưu ảnh xong, mở MoMo, ZaloPay hoặc app ngân hàng, chọn Quét QR rồi chọn ảnh từ thư viện.';
-    const s2 = document.createElement('span'); st.after(s2); s2.className = 'note';
-    await saveFile('moi-ca-phe-mam-hieu' + (am ? '-' + am : '') + '.png', blob, s2);
-  };
-  if (location.hash === '#moi-ca-phe') setTimeout(() => $('#moi-ca-phe', v)?.scrollIntoView({ block: 'start' }), 80);
-};
 document.addEventListener('click', e => { const a = e.target.closest('[data-scroll]'); if (!a) return; e.preventDefault(); if (tab !== 'gioi-thieu' && a.dataset.t !== 'gioi-thieu') go('gioi-thieu'); setTimeout(() => document.getElementById(a.dataset.scroll)?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 90); });
 
 /* ================= VÒNG 9: CHÂN DUNG BS. PHÚC, PHƯƠNG TRÌNH, BẢN ĐỒ BỆNH ================= */
