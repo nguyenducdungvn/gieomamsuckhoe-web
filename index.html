@@ -23,7 +23,7 @@
 <style>
 /* VOICE: ấm, chậm – một người bạn mở cửa mời vào nhà.
    IDEA: căn phòng buổi sáng; mỗi đồ vật là một góc, bấm vào thì góc đó toả ra thành cả căn phòng.
-   PICTURE: căn phòng SVG: cửa sổ (trời đổi theo giờ), ba chậu Thân–Tâm–Trí, kính hiển vi, tủ sơ cứu, ảnh gia đình, tivi, sổ tra cứu nghe lại (đỏ), ly cà phê, cửa sang bếp.
+   PICTURE: căn phòng SVG: cửa sổ (trời đổi theo giờ), ba chậu Thân–Tâm–Trí, kính hiển vi, tủ sơ cứu, ảnh gia đình, tivi, sổ tra cứu nghe lại (đỏ), hộp quà rủ bạn, cửa sang bếp.
    COLOUR and TYPE: xanh mầm chủ đạo, tim cam nhấn, ba màu trụ; Be Vietnam Pro (tiêu đề 800, thân 400) – phông làm cho tiếng Việt, dấu dựng sẵn không ghép.
    LAYOUT: dải ba nhà, tiêu đề + tờ lịch, căn phòng đầy dải, rồi danh sách góc, tuần này, bộ đếm, chân trang. */
 :root{color-scheme:light dark;
@@ -136,7 +136,7 @@ if(window.AN_KENH_YOUTUBE)document.documentElement.classList.add('an-kenh');
 <style>.an-kenh [data-kenh=nut],.an-kenh [data-kenh=phong],.an-kenh [data-kenh=tivi] .lb,.an-kenh [data-kenh=tivi] .hl{display:none!important}.an-kenh [data-kenh=tivi]{cursor:default;pointer-events:none}</style>
 <script>
 window.NHA_CONFIG={site:'gieomam',mienTru:'Gieo Mầm Sức Khỏe là trang cá nhân của Nguyễn Đức Dũng, không phải trang của BS. Trần Văn Phúc và không do bác sĩ duyệt. Các đoạn dẫn lời bác sĩ chỉ là chỉ mục kèm liên kết tới video gốc. Nội dung để tham khảo, không thay thế khám, chẩn đoán và điều trị; không tự dùng thuốc hay vi chất theo trang – hãy hỏi bác sĩ, dược sĩ.',mienTruPhong:true,counterUrl:'https://hlv-dem.nddzungx.workers.dev',
-cafe:{tieuDe:'Mời Dũng một ly cà phê',loi:'Trang và các ứng dụng miễn phí, không quảng cáo. Thấy hữu ích thì mời Dũng một ly nhé.',ten:'NGUYEN DUC DUNG',nganHang:'SHB',maNH:'SHB',soTk:'0983041223',noiDung:'Moi Dung ca phe',paypal:'ndd.phateco@gmail.com'}};
+moi:{tieuDe:'Gửi căn phòng này cho một người bạn nhé?',loi:'Trang và các ứng dụng miễn phí, không quảng cáo. Thấy hữu ích thì chia sẻ cho một người bạn quan tâm.',url:'https://gieomamsuckhoe.com/',ten:'Gieo Mầm Sức Khỏe'}};
 </script>
 <script src="js/daily.js" defer></script>
 <script src="nha-chung/nha-chung.js" defer></script>
@@ -222,10 +222,10 @@ cafe:{tieuDe:'Mời Dũng một ly cà phê',loi:'Trang và các ứng dụng mi
 <a href="#tra-cuu" aria-label="Tra cứu nghe lại – nghe đúng phút các buổi phát sóng của BS. Trần Văn Phúc"><g class="obj" transform="translate(830 380)">
 <rect class="hl" x="-14" y="-24" width="128" height="62" rx="12" fill="#C62828" opacity=".2"/><rect x="0" y="-10" width="100" height="26" rx="4" fill="#C62828" transform="rotate(-4 50 3)"/><rect x="4" y="-14" width="92" height="6" fill="#fff" transform="rotate(-4 50 -11)"/><path d="M44 -4 l14 8 l-14 8z" fill="#fff" transform="rotate(-4 50 3)"/>
 <g class="lb" transform="translate(50 54)"><rect x="-72" y="-16" width="144" height="26" rx="13" fill="#C62828"/><text text-anchor="middle" y="2" fill="#fff">Tra cứu nghe lại</text></g></g></a>
-<!-- ly cà phê -->
-<g class="obj" tabindex="0" role="button" aria-label="Ly cà phê – mời Dũng một ly" data-mo="cafe" transform="translate(990 400)">
-<ellipse class="hl" cx="20" cy="-30" rx="50" ry="50" fill="#a8743f" opacity=".2"/><path d="M0 -44 h40 l-5 42 h-30z" fill="#fff" stroke="#a8743f" stroke-width="3"/><path d="M40 -36 q16 2 12 16 q-3 8 -14 8" fill="none" stroke="#a8743f" stroke-width="4"/><path d="M14 -56 q-6 -8 0 -16 M26 -56 q-6 -8 0 -16" stroke="#a8743f" stroke-width="3" fill="none" opacity=".6"/>
-<g class="lb" transform="translate(20 34)"><rect x="-40" y="-16" width="80" height="26" rx="13"/><text text-anchor="middle" y="2">Cà phê</text></g></g>
+<!-- hộp quà: rủ bạn -->
+<g class="obj" tabindex="0" role="button" aria-label="Hộp quà – chia sẻ trang cho một người bạn quan tâm" data-mo="chia-se" transform="translate(990 400)">
+<ellipse class="hl" cx="20" cy="-22" rx="50" ry="50" fill="#a8743f" opacity=".2"/><g transform="translate(0 -44)"><path d="M4 16 h32 v26 h-32z M0 6 h40 v11 h-40z" fill="#E8A04C"/><path d="M17 6 h6 v36 h-6z" fill="#B5462E"/><path d="M20 6 q-16 -2 -11 -9 q7 -5 11 9 q4 -14 11 -9 q5 7 -11 9z" fill="none" stroke="#B5462E" stroke-width="3"/></g>
+<g class="lb" transform="translate(20 34)"><rect x="-40" y="-16" width="80" height="26" rx="13"/><text text-anchor="middle" y="2">Rủ bạn</text></g></g>
 <!-- cửa sang bếp -->
 <!-- Mầm Hiểu: bảng ghim nổi bật giữa sàn, dẫn tới /mam-hieu/ -->
 <a href="mam-hieu/" aria-label="Mầm Hiểu – ứng dụng tra cứu và hiểu sức khoẻ từ tế bào (mở ứng dụng)"><g class="obj mh-obj" transform="translate(440 506)">
@@ -240,7 +240,7 @@ cafe:{tieuDe:'Mời Dũng một ly cà phê',loi:'Trang và các ứng dụng mi
 <a href="https://bepcoky.com" aria-label="Cửa sang Bếp Cô Kỹ"><g class="obj" transform="translate(1110 250)"><rect x="0" y="0" width="80" height="220" rx="6" fill="#B5462E"/><circle cx="64" cy="118" r="5" fill="#F2A93B"/><g class="lb" transform="translate(40 -20)"><rect x="-44" y="-16" width="88" height="26" rx="13"/><text text-anchor="middle" y="2">Sang bếp</text></g></g></a>
 </svg>
 <div class="go" aria-label="Đi tới các góc">
-<a class="mh" href="mam-hieu/"><img src="mam-hieu/logo.svg" alt="">Mầm Hiểu</a><a class="tc" href="#tra-cuu">▶ Tra cứu nghe lại</a><a class="cn" href="cam-nang/"><span class="d" style="--c:#c98a2b"></span>📘 Cẩm nang theo số</a><a href="#cam-nang-vi-chat"><span class="d" style="--c:#e08a00"></span>Cẩm nang vi chất</a><a href="#ghim-mam-hieu"><span class="d"></span>Bài ghim: Mầm Hiểu là gì</a><a href="khan-gia/"><span class="d"></span>Khán giả hỏi – Bác sĩ đáp</a><button data-mo="than" style="--c:var(--than)"><span class="d"></span>Thân khoẻ</button><button data-mo="tam" style="--c:var(--tam)"><span class="d"></span>Tâm an</button><button data-mo="tri" style="--c:var(--tri)"><span class="d"></span>Trí sáng</button><button data-mo="te-bao"><span class="d"></span>Tế bào</button><button data-mo="an-toan" style="--c:#c0392b"><span class="d"></span>An toàn</button><button data-mo="gia-dinh" style="--c:var(--tam)"><span class="d"></span>Gia đình</button><a href="#bai-moi"><span class="d" style="--c:#12302A"></span>Kệ bài viết</a><button data-mo="kenh" data-kenh="nut" style="--c:#e62117"><span class="d"></span>Kênh YouTube</button><button data-mo="cafe" style="--c:#a8743f"><span class="d"></span>Mời cà phê</button>
+<a class="mh" href="mam-hieu/"><img src="mam-hieu/logo.svg" alt="">Mầm Hiểu</a><a class="tc" href="#tra-cuu">▶ Tra cứu nghe lại</a><a class="cn" href="cam-nang/"><span class="d" style="--c:#c98a2b"></span>📘 Cẩm nang theo số</a><a href="#cam-nang-vi-chat"><span class="d" style="--c:#e08a00"></span>Cẩm nang vi chất</a><a href="#ghim-mam-hieu"><span class="d"></span>Bài ghim: Mầm Hiểu là gì</a><a href="khan-gia/"><span class="d"></span>Khán giả hỏi – Bác sĩ đáp</a><button data-mo="than" style="--c:var(--than)"><span class="d"></span>Thân khoẻ</button><button data-mo="tam" style="--c:var(--tam)"><span class="d"></span>Tâm an</button><button data-mo="tri" style="--c:var(--tri)"><span class="d"></span>Trí sáng</button><button data-mo="te-bao"><span class="d"></span>Tế bào</button><button data-mo="an-toan" style="--c:#c0392b"><span class="d"></span>An toàn</button><button data-mo="gia-dinh" style="--c:var(--tam)"><span class="d"></span>Gia đình</button><a href="#bai-moi"><span class="d" style="--c:#12302A"></span>Kệ bài viết</a><button data-mo="kenh" data-kenh="nut" style="--c:#e62117"><span class="d"></span>Kênh YouTube</button><button data-mo="chia-se" style="--c:#a8743f"><span class="d"></span>Rủ bạn</button>
 </div>
 </div></section>
 
@@ -383,9 +383,9 @@ cafe:{tieuDe:'Mời Dũng một ly cà phê',loi:'Trang và các ứng dụng mi
 <p class="s mute" style="margin-top:12px">Âm lịch tính theo thuật toán Hồ Ngọc Đức (giờ Việt Nam). Ngày nghỉ lễ theo Bộ luật Lao động, gồm Ngày Văn hóa Việt Nam 24/11; kỳ nghỉ của công chức theo thông báo Bộ Nội vụ.</p>
 </section>
 
-<section class="nha-phong" id="cafe" aria-labelledby="h-c">
-<p class="kick">Ly cà phê</p><h2 id="h-c">Cảm ơn bạn đã ghé phòng</h2>
-<div data-nha="cafe"></div>
+<section class="nha-phong" id="chia-se" aria-labelledby="h-c">
+<p class="kick">Rủ bạn</p><h2 id="h-c">Cảm ơn bạn đã ghé phòng</h2>
+<div data-nha="moi"></div>
 </section>
 
 <section class="band" style="padding-top:0"><div class="wrap"><div data-nha="dem"></div></div></section>

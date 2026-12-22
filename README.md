@@ -14,14 +14,14 @@ Trang tĩnh, không cần build. Trang chủ là một **căn phòng**: bấm đ
 | Sổ tay | Chỉ mục BS. Trần Văn Phúc | `#so-tay` |
 | Tivi | Kênh YouTube @gieomamsuckhoe – **tạm ẩn** (05/12/2026), bật lại: `window.AN_KENH_YOUTUBE=false` trong index.html | `#kenh` |
 | Bảng ghim Mầm Hiểu (giữa sàn) | Mở ứng dụng Mầm Hiểu; bài ghim ngay dưới phòng | `mam-hieu/`, `#ghim-mam-hieu` |
-| Tờ lịch / Ly cà phê | Ngày, âm lịch, nghỉ lễ, thời tiết / Mời cà phê | `#lich`, `#cafe` |
+| Tờ lịch / Hộp quà | Ngày, âm lịch, nghỉ lễ, thời tiết / Mời chia sẻ cho một người bạn | `#lich`, `#chia-se` |
 
 ## Thư mục
 - `index.html` – trang chủ căn phòng.
 - `mam-hieu/` – ứng dụng **Mầm Hiểu** (gieomamsuckhoe.com/mam-hieu/): trang tĩnh, không cần build. Dữ liệu ở `data/` và `lib/`; đây là **bản rút gọn** (không có Thư viện, bản chép lời, phần chạy tư vấn ở Hồ sơ); tính năng AI qua claude.ai chỉ chạy khi mở trong claude.ai, trên trang này người dùng dùng key riêng.
 - `khan-gia/` – **Khán giả hỏi – Bác sĩ đáp**: câu hỏi thường gặp (gom từ bình luận YouTube, đã ẩn danh) kèm đoạn bác sĩ trả lời đúng phút, danh mục đoạn bác sĩ trả lời khán giả, bảng *Tác động thực tế* (mức tin cậy A/B/C theo số người kể). Dữ liệu `khan-gia/data/*.json` sinh từ `D:\Bs Phuc\1a. Clip comments\_cong-khai` (script `thu_vien.py`, `tac_dong.py`, `hoi_dap.py`); chỉ chép bản `_cong-khai`, không chép dữ liệu nội bộ.
 - `bai-viet/` – 10 bài (9 bài chuyển từ hlvsuckhoe.com (giữ nguyên tên tệp nên lượt xem, lượt thích cũ được cộng dồn; thêm bài ghim Mầm Hiểu).
-- `nha-chung/` – **bộ khung dùng chung** cho ba nhà: dải ba nhà, tờ lịch (âm lịch, nghỉ lễ gần nhất, thời tiết nơi người xem), bộ đếm, thả tim + chia sẻ, mời cà phê VietQR + PayPal, phòng toả ra, nút lên đầu trang. Sửa ở đây, chép sang hai nhà kia.
+- `nha-chung/` – **bộ khung dùng chung** cho ba nhà: dải ba nhà, tờ lịch (âm lịch, nghỉ lễ gần nhất, thời tiết nơi người xem), bộ đếm, thả tim + chia sẻ, lời mời chia sẻ cho một người bạn, phòng toả ra, nút lên đầu trang. Sửa ở đây, chép sang hai nhà kia.
 - `js/daily.js` – kho nội dung đổi mỗi ngày (tế bào, động tác, thiền, gia đình, câu đố, sách, sao băng).
 - `js/guide.js`, `js/guides/`, `js/vendor/three` – khung bài tương tác.
 - `js/config.js` – địa chỉ bộ đếm cho thanh Lượt xem · Thích · Chia sẻ của bài viết.

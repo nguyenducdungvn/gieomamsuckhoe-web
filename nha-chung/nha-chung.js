@@ -14,18 +14,13 @@
      <div data-nha="dem"></div>    bộ đếm Hôm nay · Cộng dồn · Đang xem
      <div data-nha="tim" data-slug="ten-bai" data-title="Tên bài"></div>
                                     nút thả tim + chia sẻ cho một bài
-     <div data-nha="cafe"></div>   mời cà phê: VietQR theo mức + PayPal
+     <div data-nha="moi"></div>    lời mời chia sẻ trang cho một người bạn quan tâm
      [data-mo="id-phong"]           bấm vào thì phòng có id đó "toả ra"
    Nút "lên đầu trang" tự thêm, không cần đặt.
    ===================================================================== */
 (function () {
   'use strict';
   var C = window.NHA_CONFIG || {};
-  /* TẠM ẨN MỜI CÀ PHÊ (11/12/2026, theo lời anh Dũng). BẬT LẠI: đổi true thành false ở dòng AN_CAFE dưới
-     (hoặc đặt NHA_CONFIG.anCafe = false cho riêng một trang). Khi ẩn: khối [data-nha="cafe"], phòng #cafe,
-     đồ vật [data-mo="cafe"] và liên kết tới #cafe đều không hiện (xem .an-cafe trong nha-chung.css). */
-  var AN_CAFE = C.anCafe !== undefined ? !!C.anCafe : true;
-  if (AN_CAFE) document.documentElement.classList.add('an-cafe');
   /* Bản dự phòng: nguyenducdungvn.github.io/<nhà>/ – không đếm thêm, liên kết giữa các nhà đi trong bản dự phòng */
   var DU_PHONG = /(^|\.)nguyenducdungvn\.github\.io$/.test(location.hostname);
   var GOC = { gieomam: 'https://gieomamsuckhoe.com', bepcoky: 'https://bepcoky.com', hlv: 'https://hlvsuckhoe.com' };
@@ -217,27 +212,20 @@
   }
   document.addEventListener('click', function (e) { if (!e.target.closest('.nha-tim')) $$('.nha-menu').forEach(function (m) { m.hidden = true; }); });
 
-  /* ---------- 3. Mời cà phê: VietQR theo mức + PayPal ---------- */
-  function veCafe(el) {
-    var k = C.cafe || {}; var muc = k.muc || [20000, 50000, 100000];
-    el.classList.add('nha-cafe');
-    el.innerHTML = '<div class="nha-cafe-l"><h3>' + esc(k.tieuDe || 'Mời một ly cà phê') + '</h3><p>' + esc(k.loi || 'Trang miễn phí, không quảng cáo. Thấy hữu ích thì mời một ly nhé.') + '</p>' +
-      '<div class="nha-muc" role="group" aria-label="Chọn mức">' + muc.map(function (m, i) { return '<button type="button" aria-pressed="' + (i === 1) + '" data-v="' + m + '">' + fmt(m) + 'đ</button>'; }).join('') + '<button type="button" aria-pressed="false" data-v="0">Tuỳ tâm</button></div>' +
-      '<p class="nha-tk"><b>' + esc(k.ten || '') + '</b><br>' + esc(k.nganHang || '') + ' · <b>' + esc(k.soTk || '') + '</b></p>' +
-      '<div class="nha-nut"><button type="button" data-copy="' + esc(k.soTk || '') + '">Chép số tài khoản</button>' +
-      (k.paypal ? '<a class="nha-pp" target="_blank" rel="noopener" href="https://www.paypal.com/paypalme/' + esc(k.paypalMe || '') + '"' + (k.paypalMe ? '' : ' hidden') + '>PayPal</a><button type="button" data-copy="' + esc(k.paypal) + '">Chép email PayPal</button>' : '') + '</div>' +
-      (k.paypal ? '<p class="nha-nho">Ở nước ngoài: PayPal → Gửi tiền → <b>' + esc(k.paypal) + '</b></p>' : '') + '<span class="nha-toast" role="status"></span></div>' +
-      '<div class="nha-qr"><img alt="Mã VietQR" width="220" height="220"><span class="nha-qr-du" hidden>Mở ứng dụng ngân hàng, chuyển tới số tài khoản bên cạnh.</span></div>';
-    var img = $('img', el), du = $('.nha-qr-du', el), toast = $('.nha-toast', el);
-    function qr(v) {
-      if (!k.maNH || !k.soTk) { img.hidden = true; du.hidden = false; return; }
-      img.hidden = false; du.hidden = true;
-      img.src = 'https://img.vietqr.io/image/' + encodeURIComponent(k.maNH + '-' + k.soTk) + '-compact2.png?accountName=' + encodeURIComponent(k.ten || '') + '&addInfo=' + encodeURIComponent(k.noiDung || 'Moi ca phe') + (v > 0 ? '&amount=' + v : '');
-    }
-    img.addEventListener('error', function () { img.hidden = true; du.hidden = false; });
-    $$('.nha-muc button', el).forEach(function (b) { b.addEventListener('click', function () { $$('.nha-muc button', el).forEach(function (x) { x.setAttribute('aria-pressed', x === b); }); qr(+b.dataset.v); }); });
-    $$('[data-copy]', el).forEach(function (b) { b.addEventListener('click', function () { var t = b.getAttribute('data-copy'); (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(function () { toast.textContent = 'Đã chép: ' + t; }, function () { toast.textContent = t; }); setTimeout(function () { toast.textContent = ''; }, 2500); }); });
-    qr(muc[1]);
+  /* ---------- 3. Mời chia sẻ cho một người bạn quan tâm (22/12/2026: thay lời mời cà phê, theo lời anh Dũng) ---------- */
+  function veMoi(el) {
+    var k = C.moi || {}, url = k.url || (location.origin + location.pathname), title = k.ten || document.title;
+    el.classList.add('nha-moi');
+    el.innerHTML = '<h3>' + esc(k.tieuDe || 'Gửi trang này cho một người bạn nhé?') + '</h3><p>' + esc(k.loi || 'Trang miễn phí, không quảng cáo. Thấy hữu ích thì chia sẻ cho một người bạn quan tâm.') + '</p>' +
+      '<div class="nha-nut"><button type="button" class="nha-chinh" data-a="gui">Chia sẻ ngay</button>' +
+      '<a target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(url) + '">Facebook</a>' +
+      '<a target="_blank" rel="noopener" href="https://sp.zalo.me/share_inline?url=' + encodeURIComponent(url) + '">Zalo</a>' +
+      '<button type="button" data-a="chep">Chép liên kết</button></div><span class="nha-toast" role="status"></span>';
+    var toast = $('.nha-toast', el);
+    function say(t) { toast.textContent = t; setTimeout(function () { toast.textContent = ''; }, 2500); }
+    function chep() { (navigator.clipboard ? navigator.clipboard.writeText(url) : Promise.reject()).then(function () { say('Đã chép liên kết, dán vào tin nhắn để gửi nhé'); }, function () { say(url); }); }
+    $('[data-a="chep"]', el).addEventListener('click', chep);
+    $('[data-a="gui"]', el).addEventListener('click', function () { if (navigator.share) navigator.share({ title: title, url: url }).catch(function () {}); else chep(); });
   }
 
   /* ---------- 4. Phòng "toả ra" từ chỗ bấm ---------- */
@@ -266,7 +254,7 @@
     if (e.key === 'Escape' && mo) dongPhong();
     var t = e.target.closest && e.target.closest('[data-mo]'); if (t && (e.key === 'Enter' || e.key === ' ') && t.tagName !== 'BUTTON' && t.tagName !== 'A') { e.preventDefault(); moPhong(t.getAttribute('data-mo'), t); }
   });
-  function theoHash() { var h = location.hash.slice(1); if (h && document.getElementById(h) && document.getElementById(h).classList.contains('nha-phong')) moPhong(h, null); }
+  function theoHash() { var h = location.hash.slice(1); if (h === 'cafe') h = 'chia-se'; /* địa chỉ cũ */ if (h && document.getElementById(h) && document.getElementById(h).classList.contains('nha-phong')) moPhong(h, null); }
   window.addEventListener('hashchange', theoHash);
 
   /* ---------- 5. Nút lên đầu trang ---------- */
@@ -306,7 +294,7 @@
     $$('[data-nha="chuoi"]').forEach(veChuoi); $$('[data-nha="ngay"]').forEach(veNgay); $$('[data-nha="dem"]').forEach(veDem);
     $$('[data-nha="thoi-tiet"]').forEach(function (el) { el.classList.add('nha-tt', 'nha-rieng'); veThoiTiet(el); });
     $$('[data-nha="le"]').forEach(function (el) { var h = nextHoliday(vnNow()); if (!h) return; el.classList.add('nha-le', 'nha-rieng'); el.innerHTML = '<span class="nha-nhan">Nghỉ lễ gần nhất</span><b>' + esc(h.ten) + '</b> · ' + ('0' + h.d[0]).slice(-2) + '/' + ('0' + h.d[1]).slice(-2) + '<span class="nha-con">' + (h.con === 0 ? 'Hôm nay' : 'còn ' + h.con + ' ngày') + '</span>' + (h.dot ? '<small>Công chức nghỉ ' + h.dot.tu.slice(8) + '/' + h.dot.tu.slice(5, 7) + ' – ' + h.dot.den.slice(8) + '/' + h.dot.den.slice(5, 7) + '</small>' : ''); });
-    $$('[data-nha="tim"]').forEach(veTim); if (!AN_CAFE) $$('[data-nha="cafe"]').forEach(veCafe);
+    $$('[data-nha="tim"]').forEach(veTim); $$('[data-nha="moi"]').forEach(veMoi);
     $$('[data-nha="mien-tru"]').forEach(veMienTru);
     if (C.mienTru && C.mienTruPhong) $$('.nha-phong').forEach(function (p) { if (!p.querySelector('.nha-mien-tru')) { var m = document.createElement('p'); m.className = 'nha-mien-tru'; m.textContent = C.mienTru; p.appendChild(m); } });
     $$('.nha-phong').forEach(function (p) { p.hidden = true; p.setAttribute('role', 'dialog'); p.setAttribute('aria-modal', 'true'); });
@@ -320,7 +308,6 @@
 window.NHA_CONFIG = {
   site: 'gieomam',                                   // tên trang trong bộ đếm
   counterUrl: 'https://hlv-dem.nddzungx.workers.dev', // Worker dùng chung
-  cafe: { tieuDe: 'Mời Dũng một ly cà phê', ten: 'NGUYEN DUC DUNG', nganHang: 'SHB', maNH: 'SHB',
-          soTk: '0983041223', noiDung: 'Moi Dung ca phe', paypal: 'ndd.phateco@gmail.com', paypalMe: '' }
+  moi: { tieuDe: 'Gửi trang này cho một người bạn nhé?', loi: 'Thấy hữu ích thì chia sẻ cho một người bạn quan tâm.' }
 };
 */

@@ -92,16 +92,15 @@ footer{border-top:1px solid var(--line);padding:22px 0 40px;font-size:14px;color
 <script>
 (() => {
 'use strict';
-/* TẠM ẨN MỜI CÀ PHÊ (14/12/2026, theo lời anh Dũng). BẬT LẠI: đổi AN_CAFE thành false. */
-const AN_CAFE = true;
+/* 22/12/2026, theo lời anh Dũng: bỏ hẳn lời mời cà phê, thay bằng lời mời chia sẻ. Dữ liệu đã sửa; hàm noCafe giữ để lọc cẩm nang mới còn khuôn cũ. */
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').replace(/đ/g, 'd');
 const fmtD = d => d ? d.split('-').reverse().join('/') : '';
 const view = $('#view');
 let IX = [], q = '';
-const noCafe = md => !AN_CAFE ? md : md
-  .replace(/^- \*\*Nếu muốn động viên người biên soạn\*\*[^\n]*\n/m, '- **Nếu thấy hữu ích, hãy chia sẻ** cho bạn bè và người thân cùng xem.\n')
+const noCafe = md => md
+  .replace(/^- \*\*Nếu muốn động viên người biên soạn\*\*[^\n]*\n/m, '- **Nếu thấy hữu ích, hãy chia sẻ** cẩm nang này cho một người bạn quan tâm.\n')
   .replace(/^\[\[MA_QR\]\]\s*\n/m, '')
   .replace(/^> \*\*☕ MỜI NGƯỜI BIÊN SOẠN[^\n]*\n(?:>[^\n]*\n)*/m, '');
 const list = () => {
