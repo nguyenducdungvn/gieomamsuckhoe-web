@@ -90,7 +90,37 @@ td.num{text-align:right;font-variant-numeric:tabular-nums}
 .bad h3{font-size:1.05rem;color:var(--warn);margin-bottom:6px}
 .bad ul{margin:0;padding-left:20px}
 .wait li{margin:0 0 6px}
-.scroll{overflow-x:auto}
+/* Bảng Tác động thực tế: hàng tiêu đề đứng yên khi cuộn (không bọc overflow, vì overflow làm sticky mất tác dụng) */
+#p-td{--dinh:60px}
+#td-bang{border-collapse:separate;border-spacing:0;overflow:visible;margin:0 0 16px}
+#td-bang thead{position:sticky;top:var(--dinh);z-index:5;background:var(--paper)}
+#td-bang thead th{border-bottom:2px solid var(--line)}
+#td-bang thead th:first-child{border-top-left-radius:13px}
+#td-bang thead th:last-child{border-top-right-radius:13px}
+#td-bang tbody tr:last-child td{border-bottom:0}
+@media (min-width:1000px){
+  .tabs{position:sticky;top:60px;z-index:8;background:var(--paper);flex-wrap:nowrap;gap:0;justify-content:space-between;height:48px}
+  .tabs button{font-size:.82rem;padding:8px 5px;white-space:nowrap}
+  .tabs .n{font-size:.72rem;padding:1px 6px;margin-left:2px}
+  #p-td{--dinh:108px}
+  #so-ct{scroll-margin-top:120px}
+}
+/* Điện thoại: 5 cột vừa màn hình, cột "Thường đã áp dụng" xuống dòng dưới */
+@media (max-width:640px){
+  #td-bang,#td-bang thead,#td-bang tbody{display:block}
+  #td-bang tr{display:grid;grid-template-columns:minmax(0,1fr) 4.3em 3.6em 2.9em 3.9em;align-items:center}
+  #td-bang thead tr{background:var(--wash);border-bottom:2px solid var(--line);border-radius:13px 13px 0 0}
+  #td-bang tbody tr{border-bottom:1px solid var(--line);padding:4px 0}
+  #td-bang tbody tr:last-child{border-bottom:0}
+  #td-bang thead th,#td-bang tbody td{border:0;padding:6px 5px}
+  #td-bang th{font-size:.74rem;line-height:1.35;background:none}
+  #td-bang thead th:first-child,#td-bang tbody td:first-child{padding-left:12px}
+  #td-bang td:first-child{font-weight:600}
+  #td-bang th:last-child{display:none}
+  #td-bang tbody td:nth-child(5){padding-right:12px}
+  #td-bang tbody td:last-child{grid-column:1/-1;padding:0 12px 6px;font-size:.84rem;color:var(--muted)}
+  #td-bang td:last-child:not(:empty)::before{content:"Thường đã áp dụng: "}
+}
 footer{border-top:1px solid var(--line);margin-top:40px;padding:26px 0 40px;font-size:.86rem;color:var(--muted);text-align:center}
 @media (max-width:560px){.nav .mh{display:none}.brand{font-size:.95rem}.tabs button{padding:8px 8px;font-size:.9rem}}
 .kl h2{font-size:1.3rem;margin:26px 0 6px}
@@ -177,7 +207,7 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:26px 0 40px;font
         <li>Đây là lời tự kể, chưa kiểm chứng: người thấy tốt hay viết hơn người không thấy gì, không có nhóm so sánh, có thể có hiệu ứng giả dược hoặc bệnh tự thuyên giảm. Hãy xem là <b>tín hiệu</b> để tìm hiểu thêm, không phải bằng chứng điều trị. Đang dùng thuốc, đang mang thai, có bệnh nền: hỏi bác sĩ điều trị trước khi thay đổi.</li>
       </ul>
     </div>
-    <div class="scroll"><table><thead><tr><th>Tình trạng</th><th>Thay đổi</th><th>Số người kể</th><th>Mức</th><th>Có nêu xét nghiệm</th><th>Thường đã áp dụng</th></tr></thead><tbody id="td-rows"></tbody></table></div>
+    <table id="td-bang"><thead><tr><th>Tình trạng</th><th>Thay đổi</th><th>Số người kể</th><th>Mức</th><th>Có nêu xét nghiệm</th><th>Thường đã áp dụng</th></tr></thead><tbody id="td-rows"></tbody></table>
     <div class="bad" id="td-bad"><h3>Xấu đi hoặc tác dụng không mong muốn</h3><p style="margin:0 0 6px;font-size:.9rem">Giữ đủ, không lọc bỏ. Đây là diễn biến người xem kể lại, không phải đánh giá một loại thuốc.</p><ul id="td-bad-l"></ul></div>
   </section>
   <section id="p-cho" role="tabpanel" hidden>
@@ -478,7 +508,12 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:26px 0 40px;font
     fetch('data/theo_tuan.json').then(function(r){return r.json()}).then(function(d){TT=d;drawTT()}).catch(function(){$('tt-stats').textContent='Không tải được dữ liệu theo tuần.'});
   }
   var rsz;window.addEventListener('resize',function(){clearTimeout(rsz);rsz=setTimeout(function(){if(KL&&tab==='kl')drawKL();if(TT&&tab==='tt')drawTT();if(SO&&tab==='so')drawSO()},200)});
-  document.querySelectorAll('.tabs button').forEach(function(b){b.addEventListener('click',function(){show(b.dataset.tab)})});
+  document.querySelectorAll('.tabs button').forEach(function(b){b.addEventListener('click',function(){
+    show(b.dataset.tab);
+    // Hàng tab đang ghim khi cuộn sâu: đưa về đầu nội dung tab vừa chọn
+    var tb=document.querySelector('.tabs');
+    if(getComputedStyle(tb).position==='sticky'){var y=tb.parentNode.querySelector('.hero').getBoundingClientRect().bottom+scrollY-38;if(scrollY>y)scrollTo(0,y)}
+  })});
   $('q').addEventListener('input', filter);
 
   Promise.all([fetch('data/hoi_dap.json').then(function(r){return r.json()}), fetch('data/tac_dong.json').then(function(r){return r.json()})]).then(function(d){
