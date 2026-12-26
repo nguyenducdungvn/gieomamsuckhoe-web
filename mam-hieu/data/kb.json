@@ -1,8 +1,8 @@
 {
  "schema": "bs-phuc-kb/2.0",
- "version": "2.4.0",
- "updated": "2026-12-19",
- "title": "Bộ tri thức Bác sĩ Trần Văn Phúc (số 0001–0145)",
+ "version": "2.6.0",
+ "updated": "2026-12-26",
+ "title": "Bộ tri thức Bác sĩ Trần Văn Phúc (số 0001–0146)",
  "owner": "anh Dũng (chủ kho)",
  "disclaimer": "Tài liệu tổng hợp để học và tra cứu, không thay chẩn đoán hay đơn thuốc. Không ghi liều như chỉ định, không khuyên bỏ hay đổi thuốc. Nhận định đối chiếu y văn là của người biên tập/Claude, không phải lời Bs. Phúc.",
  "labels": {
@@ -41,15 +41,15 @@
   "MH": "Minh hoạ – mô phỏng"
  },
  "stats": {
-  "episodes": 145,
-  "withCard": 145,
+  "episodes": 146,
+  "withCard": 146,
   "corrections": {
-   "A": 118,
-   "B": 169,
-   "C": 144,
-   "D": 20
+   "A": 126,
+   "B": 185,
+   "C": 161,
+   "D": 23
   },
-  "topics": 371
+  "topics": 382
  },
  "episodes": [
   {
@@ -20141,6 +20141,374 @@
      "status": "y_kien_lieu"
     }
    ]
+  },
+  {
+   "id": "0146",
+   "title": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "subtitle": "NGHIỆN PHIM AI – vì sao viên kẹo màn hình giữ chân ta, và cách lấy lại bữa cơm",
+   "airDate": "2026-12-26",
+   "corePoints": [
+    {
+     "text": "Đứa trẻ ngồi im há miệng trước màn hình không phải đang ngoan. Em đang bị giữ lại bởi phản xạ định hướng: có ánh sáng, âm thanh, màu lạ là não buộc phải nhìn.",
+     "labels": [
+      "yvan"
+     ]
+    },
+    {
+     "text": "Phim truyền thống giống bữa cơm, có độ trễ, có khoảng lặng để nghĩ. Phim AI giống viên kẹo đường hoá học: cắn vào là bùng nổ, ăn xong trống rỗng, lại phải ăn tiếp.",
+     "labels": [
+      "quandiem"
+     ]
+    },
+    {
+     "text": "Dopamin không phải \"hormone hạnh phúc\". Nó là chất của động lực săn thưởng: thúc ta đi tìm, chứ không làm ta thoả lòng.",
+     "labels": [
+      "yvan"
+     ]
+    },
+    {
+     "text": "Năm chiếc móc giữ người xem: dopamin rẻ tiền, sảng văn, trí tò mò, sự dang dở, phần thưởng bất ngờ. Biết tên chiếc móc thì dễ gỡ hơn.",
+     "labels": [
+      "quandiem"
+     ]
+    },
+    {
+     "text": "Trẻ em và người trẻ có chân ga mạnh mà chân phanh chưa lắp xong: vỏ não trước hoàn thiện muộn, sau tuổi 20. Đây là lứa tuổi cần người lớn giữ giúp.",
+     "labels": [
+      "yvan"
+     ]
+    },
+    {
+     "text": "Lối ra có thật: xem ít và xem như người đạo diễn chứ không như người nhập vai; thay bằng việc dùng tay, đọc chậm, viết, gặp người thật; giữ màn hình ra khỏi giường ngủ và bàn ăn.",
+     "labels": [
+      "quandiem"
+     ]
+    },
+    {
+     "text": "Một bộ não khoẻ cần một thân thể khoẻ: ăn thật, ngủ đủ, vận động, đủ vi chất để tế bào có sức chống chịu.",
+     "labels": [
+      "quandiem"
+     ]
+    }
+   ],
+   "actionsToday": [
+    "Mở mục \"Thời gian sử dụng\" trên điện thoại, ghi lại số giờ xem phim ngắn của 7 ngày qua. Không phán xét, chỉ ghi.",
+    "Chọn hai nơi không màn hình: bàn ăn và giường ngủ. Sạc điện thoại ở ngoài phòng ngủ từ tối nay.",
+    "Chọn một việc làm bằng tay cho đúng khung giờ hay lướt nhất: chép một trang sách, gọt hoa quả, tưới cây, chơi cờ với con."
+   ],
+   "cardStatus": "bo_sung_2026-12-26",
+   "pillars": [
+    "tri",
+    "tam",
+    "than"
+   ],
+   "topics": [
+    "nghiện màn hình",
+    "phim AI",
+    "phim ngắn",
+    "dopamin",
+    "hệ thưởng",
+    "vỏ não trước trán",
+    "trí tuệ nhân tạo",
+    "neuron nhân tạo",
+    "trẻ em và màn hình",
+    "giấc ngủ",
+    "chu kỳ kinh nguyệt",
+    "ferritin",
+    "hiến máu",
+    "động kinh",
+    "rối loạn ăn uống",
+    "Thân – Tâm – Trí"
+   ],
+   "summary": "Số 146 bàn về việc xem phim AI, phim ngắn không dứt ra được, điều Bs. Phúc gọi bằng hình ảnh 'ma tuý số'. Phim truyền thống như bữa cơm có chờ đợi, có nhai; phim AI như viên kẹo đường hoá học, ngọt bùng lên rồi trống rỗng. Dopamin là chất của động lực săn thưởng chứ không phải hormone hạnh phúc; năm chiếc móc (dopamin rẻ tiền, sảng văn, tò mò, dang dở, phần thưởng bất ngờ) giữ chân người xem. Trẻ em và người trẻ dễ bị cuốn hơn vì vỏ não trước trán hoàn thiện muộn. Bác sĩ kể lịch sử AI bằng chuyện ngôi làng, giải thích neuron nhân tạo bằng bể nước nhiều ống để người nghe hiểu mà không sợ, dùng mà không lệ thuộc. Lối ra: xem như người đạo diễn, thay bằng việc làm tay, đọc chậm, viết, gặp người thật, ăn đủ, ngủ đủ, đủ vi chất. Giao lưu: chu kỳ kinh 42 ngày, hiến máu và kho sắt, cuồng ăn, động kinh. Đối chiếu y văn: xem nhiều phim ngắn đi kèm chú ý và tự kiểm soát kém hơn (tương quan); chưa có bằng chứng màn hình gây tự kỷ hay động kinh; thuốc động kinh không được tự ngừng.",
+   "labs": [
+    "ferritin",
+    "cbc",
+    "tsh",
+    "prolactin",
+    "fsh",
+    "ldl",
+    "uric_acid",
+    "vitamin_d"
+   ],
+   "nutrients": [
+    "sắt",
+    "omega-3",
+    "magie",
+    "vitamin D3",
+    "vitamin B6"
+   ],
+   "redFlags": [
+    "Người thân nói không muốn sống nữa hoặc tự làm đau mình – ở cạnh, đưa đi cấp cứu, gọi 115",
+    "Ăn mất kiểm soát lặp lại kèm hồi hộp, yếu cơ, choáng ngất – khám ngay, cần chuyên khoa tâm thần và kiểm tra điện giải, tim",
+    "Cơn co giật quá 5 phút hoặc cơn nối cơn – gọi 115; không tự ngừng thuốc động kinh",
+    "Mất kinh từ 3 tháng, hoặc kinh thưa kéo dài – thử thai, khám phụ khoa, nội tiết",
+    "Tim nhanh, hụt nhịp kèm ngất hoặc đau ngực – khám tim mạch trước khi tập nặng"
+   ],
+   "stories": [
+    "Chuyện ngôi làng: ba cụ bô lão gả con, hai anh em sinh đôi lên núi học đạo, ngủ đông rồi tỉnh dậy – cách bác sĩ kể lịch sử trí tuệ nhân tạo.",
+    "Walter Pitts tự học trong thư viện, nghe lỏm giảng đường qua cửa sổ, rồi cùng McCulloch viết bài về neuron nhân tạo năm 1943.",
+    "Đứa trẻ ngồi im há miệng cho đút cơm trước màn hình: người lớn tưởng ngoan, thật ra đang bị giữ lại."
+   ],
+   "general": [
+    "Norbert Wiener mất năm 1964; Pitts và McCulloch mất năm 1969",
+    "Thí nghiệm mắt ếch (1959) dùng điện cực ghi tín hiệu, không cấy chip",
+    "Bình phương của 0,9 là 0,81; L = ½(y – ŷ)² có đạo hàm theo ŷ là ŷ – y"
+   ],
+   "evidence": [
+    "Schultz và cs., Science 1997 (dopamin và dự đoán phần thưởng)",
+    "Koepp và cs., Nature 1998 (dopamin khi chơi game)",
+    "Nguyen và cs., Psychol Bull 2025 (phim ngắn, nhận thức, sức khoẻ tâm thần)",
+    "Pieh và cs., BMC Med 2025 (giảm thời gian dùng điện thoại)",
+    "Madigan và cs., JAMA Pediatr 2019",
+    "Ophir và cs., JAMA Netw Open 2023 (màn hình và tự kỷ)",
+    "Chang và cs., PNAS 2015 (sách điện tử và giấc ngủ)",
+    "Kiss và cs., JAMA 2015 – HEIRS (hiến máu, sắt)",
+    "Faught và cs., Neurology 2008",
+    "NICE NG69; AAFP 2019; WHO – Epilepsy"
+   ],
+   "keyPoints": [
+    "Đứa trẻ ngồi im há miệng trước màn hình không phải đang ngoan. Em đang bị giữ lại bởi phản xạ định hướng: có ánh sáng, âm thanh, màu lạ là não buộc phải nhìn.",
+    "Phim truyền thống giống bữa cơm, có độ trễ, có khoảng lặng để nghĩ. Phim AI giống viên kẹo đường hoá học: cắn vào là bùng nổ, ăn xong trống rỗng, lại phải ăn tiếp.",
+    "Dopamin không phải \"hormone hạnh phúc\". Nó là chất của động lực săn thưởng: thúc ta đi tìm, chứ không làm ta thoả lòng.",
+    "Năm chiếc móc giữ người xem: dopamin rẻ tiền, sảng văn, trí tò mò, sự dang dở, phần thưởng bất ngờ. Biết tên chiếc móc thì dễ gỡ hơn.",
+    "Trẻ em và người trẻ có chân ga mạnh mà chân phanh chưa lắp xong: vỏ não trước hoàn thiện muộn, sau tuổi 20. Đây là lứa tuổi cần người lớn giữ giúp.",
+    "Lối ra có thật: xem ít và xem như người đạo diễn chứ không như người nhập vai; thay bằng việc dùng tay, đọc chậm, viết, gặp người thật; giữ màn hình ra khỏi giường ngủ và bàn ăn.",
+    "Một bộ não khoẻ cần một thân thể khoẻ: ăn thật, ngủ đủ, vận động, đủ vi chất để tế bào có sức chống chịu."
+   ],
+   "actions": [
+    "Mở mục \"Thời gian sử dụng\" trên điện thoại, ghi lại số giờ xem phim ngắn của 7 ngày qua. Không phán xét, chỉ ghi.",
+    "Chọn hai nơi không màn hình: bàn ăn và giường ngủ. Sạc điện thoại ở ngoài phòng ngủ từ tối nay.",
+    "Chọn một việc làm bằng tay cho đúng khung giờ hay lướt nhất: chép một trang sách, gọt hoa quả, tưới cây, chơi cờ với con."
+   ],
+   "phucViews": [
+    "Phim truyền thống giống bữa cơm, có độ trễ, có khoảng lặng để nghĩ. Phim AI giống viên kẹo đường hoá học: cắn vào là bùng nổ, ăn xong trống rỗng, lại phải ăn tiếp.",
+    "Năm chiếc móc giữ người xem: dopamin rẻ tiền, sảng văn, trí tò mò, sự dang dở, phần thưởng bất ngờ. Biết tên chiếc móc thì dễ gỡ hơn.",
+    "Lối ra có thật: xem ít và xem như người đạo diễn chứ không như người nhập vai; thay bằng việc dùng tay, đọc chậm, viết, gặp người thật; giữ màn hình ra khỏi giường ngủ và bàn ăn.",
+    "Một bộ não khoẻ cần một thân thể khoẻ: ăn thật, ngủ đủ, vận động, đủ vi chất để tế bào có sức chống chịu."
+   ],
+   "corrections": [
+    {
+     "claim": "Phần động kinh ở trẻ: nói thuốc một mình không giúp hết bệnh, kỳ vọng nhiều vào vi chất",
+     "evidence": "WHO: tới 70% người bệnh có thể hết cơn khi dùng thuốc đúng; có thể cân nhắc ngừng thuốc sau 2 năm không cơn. Không tuân thủ thuốc liên quan nguy cơ tử vong cao gấp 3,32 lần (Faught, Neurology 2008, RANSOM, 33.658 người). Chưa có bằng chứng vi chất làm hết động kinh nói chung. (rủi ro cao)",
+     "status": "dinh_chinh"
+    },
+    {
+     "claim": "Tự kỷ, tăng động, động kinh: xếp trí tuệ nhân tạo là một trong những nguyên nhân (2:53:25)",
+     "evidence": "Phân tích gộp 46 nghiên cứu, 562.131 người: mối liên hệ màn hình – tự kỷ chưa đủ chứng cứ, mất ý nghĩa sau hiệu chỉnh sai lệch công bố (Ophir, JAMA Netw Open 2023). Trẻ tự kỷ có thể tìm đến màn hình nhiều hơn (chiều ngược). (rủi ro cao)",
+     "status": "dinh_chinh"
+    },
+    {
+     "claim": "Cảnh kích thích trong phim làm tim nhanh rồi về sau hở van tim; cortisol làm suy tuyến thượng thận (6:36:35)",
+     "evidence": "Hở van là tổn thương cấu trúc, không do xem phim. \"Suy (mệt) thượng thận\" do căng thẳng không phải chẩn đoán được công nhận; suy thượng thận thật có nguyên nhân tự miễn, tuyến yên, ngừng corticoid. (rủi ro cao)",
+     "status": "dinh_chinh"
+    },
+    {
+     "claim": "\"Progesterone nó tăng lên tới đỉnh cao, tức là quản gia bắt đầu dọn sạch… niêm mạc tử cung nó bong ra\"; 3:04:21 hoàng thể là \"đào thải\" (3:09:10)",
+     "evidence": "Ngược: progesteron giữ niêm mạc; kinh ra khi progesteron TỤT.",
+     "status": "dinh_chinh"
+    },
+    {
+     "claim": "Dopamin não thiếu rồi ruột thiếu máu rồi không tiết serotonin rồi não buồn, đói (3:42:34)",
+     "evidence": "Serotonin ruột 90–95% là đúng, nhưng không qua hàng rào máu não; não tự tổng hợp. Chuỗi là suy diễn.",
+     "status": "dinh_chinh"
+    },
+    {
+     "claim": "Thiếu dopamin thì \"dần dần chúng ta sẽ bị Alzheimer\" (mạch 3:39:43 – 3:41:08) (3:41:08)",
+     "evidence": "Alzheimer gắn với amyloid, tau; thiếu dopamin là cơ chế của Parkinson và một phần suy giảm điều hành.",
+     "status": "dinh_chinh"
+    },
+    {
+     "claim": "\"Khi chúng ta nằm trong bụng mẹ… vào cỡ độ 300.000 quả trứng\"; 3:05:05 mỗi tháng lấy 10 hạt, 120 hạt/năm (3:00:43)",
+     "evidence": "Đỉnh 6–7 triệu ở thai khoảng 20 tuần; 1–2 triệu lúc sinh; 300.000–400.000 lúc dậy thì. Mỗi tháng hàng trăm nang thoái hoá, kể cả khi không có kinh.",
+     "status": "dinh_chinh"
+    },
+    {
+     "claim": "Màng tế bào: \"đầu kỵ nước hướng ra ngoài, đầu ưa nước chui vào trong\"; dopamin cần xâm nhập tế bào (3:29:11) (3:25:02)",
+     "evidence": "Ngược: đầu ưa nước ở hai mặt, đuôi kỵ nước ở giữa. Dopamin gắn thụ thể ở mặt ngoài.",
+     "status": "dinh_chinh"
+    },
+    {
+     "claim": "Phần cuồng ăn có liệt kê hành vi bù trừ, chưa kèm cảnh báo về tim và điện giải",
+     "evidence": "Hành vi bù trừ có thể gây hạ kali, loạn nhịp; cần đánh giá dịch, điện giải và trị liệu chuyên khoa (NICE NG69). (rủi ro cao)",
+     "status": "mot_phan"
+    },
+    {
+     "claim": "Cuồng ăn: có khuyên khám tâm lý – tâm thần (đúng), nhưng phần dài sau đó là bớt màn hình, vi chất, xem kênh; \"bạn đừng quá lo lắng\" (3:53:25)",
+     "evidence": "NICE NG69: trẻ vị thành niên ưu tiên liệu pháp gia đình; người lớn: tự trợ giúp có hướng dẫn rồi CBT-ED; thuốc không dùng đơn độc; chuyển chuyên khoa ngay. (rủi ro cao)",
+     "status": "mot_phan"
+    },
+    {
+     "claim": "Hồ sơ một người trẻ có nhịp nhanh, ngoại tâm thu, hở van nhẹ: quy cho lo âu và màn hình, chưa khuyên khám tim",
+     "evidence": "Cần loại trừ thiếu sắt, cường giáp, thiếu ngủ, caffein, rối loạn nhịp; sa van kèm ngoại tâm thu nên được bác sĩ tim mạch theo dõi, có thể Holter. (rủi ro cao)",
+     "status": "mot_phan"
+    },
+    {
+     "claim": "Nguyên nhân kinh 42 ngày: vi chất, tâm lý/AI, bệnh lý (suy giáp, tuyến yên, prolactin). Không nhắc thai, buồng trứng đa nang, thiếu năng lượng do kiêng khem (3:10:25)",
+     "evidence": "AAFP 2019: thử thai đầu tiên; FSH, LH, prolactin, TSH; nguyên nhân hay gặp: vô kinh dưới đồi chức năng, PCOS, tăng prolactin. Chu kỳ > 35 ngày là thưa. (rủi ro cao)",
+     "status": "mot_phan"
+    },
+    {
+     "claim": "Mệt cuối ngày: gợi ý xem lại các số glutathion, CoQ10, creatin, NAC, NMN trước khi bàn hồng cầu nhỏ (2:58:52); nêu thalassemia, không gọi tên thiếu sắt (2:57:59)",
+     "evidence": "Phụ nữ trẻ, hồng cầu nhỏ, kinh nguyệt bất thường: thiếu sắt là nguyên nhân hàng đầu; cần ferritin, sắt, TIBC, điện di Hb trước.",
+     "status": "mot_phan"
+    },
+    {
+     "claim": "\"Mất kinh dưới 40 tuổi… thì chúng ta bị mãn kinh sớm\"; chu kỳ bình thường 21–35 ngày (3:07:09) (3:13:27)",
+     "evidence": "Dưới 40 tuổi mất kinh phải loại trừ thai, PCOS, dưới đồi, prolactin, giáp; suy buồng trứng sớm cần FSH. FIGO 2018 (Munro): 24–38 ngày.",
+     "status": "mot_phan"
+    },
+    {
+     "claim": "Trẻ xem phim: \"não trước không thể nào phát triển được nữa\", \"luôn luôn tăng động giảm chú ý, luôn luôn học dốt\" (6:34:45)",
+     "evidence": "Phim ngắn: 71 nghiên cứu, 98.299 người; nhận thức r = −0,34 (chú ý −0,38; ức chế −0,41), sức khoẻ tâm thần r = −0,21 (Nguyen, Psychol Bull 2025). Là tương quan.",
+     "status": "mot_phan"
+    },
+    {
+     "claim": "Kết quả tốt trong thực tế chính là khoa học; \"nghiên cứu bỏ túi\" (2:46:59)",
+     "evidence": "Quan sát không đối chứng sinh giả thuyết, không chứng minh hiệu quả. Phần đòi học viên nêu tài liệu, độ tin cậy (2:48:31) rất tốt.",
+     "status": "mot_phan"
+    },
+    {
+     "claim": "\"Dopamine chính là hormone\" động lực; ba hormone hạnh phúc serotonin, endorphin, oxytocin (6:11:01)",
+     "evidence": "Ý chính đúng và tốt: dopamin gắn với dự đoán phần thưởng (Schultz, Science 1997). Trong não là chất dẫn truyền, không phải hormone.",
+     "status": "mot_phan"
+    },
+    {
+     "claim": "Zeigarnik 1927: bà quan sát bồi bàn; việc dang dở nhớ, xong thì quên (6:25:00)",
+     "evidence": "Phân tích gộp 2025: xu hướng làm nốt việc dở (Ovsiankina) vững, hiệu ứng nhớ Zeigarnik không phổ quát (Ghibellini và Meier 2025). Chuyện quán ăn là giai thoại, thường gắn Kurt Lewin.",
+     "status": "mot_phan"
+    },
+    {
+     "claim": "Ánh sáng xanh làm \"trên não không tiết ra melatonin… không tiết được GABA\" (6:37:39)",
+     "evidence": "Đọc sách điện tử phát sáng: melatonin giảm, ngủ muộn, sáng kém tỉnh (Chang, PNAS 2015). Là giảm và chậm, không phải \"không tiết\". GABA: không có căn cứ.",
+     "status": "mot_phan"
+    },
+    {
+     "claim": "\"Anh vệ sĩ\" carbidopa [?] bảo vệ và \"dẫn dắt L-dopa đi vào trong\"; L-dopa qua được vì COOH \"trung hoà điện\", nguỵ trang (3:34:42)",
+     "evidence": "L-dopa đi qua nhờ chất vận chuyển axit amin LAT1; carbidopa ức chế enzym ở ngoại biên, không dẫn đường, không vào não.",
+     "status": "mot_phan"
+    },
+    {
+     "claim": "Hồ sơ một người trẻ hiến máu: quy tóc yếu, mụn da đầu từ nhỏ hết cho thiếu sắt",
+     "evidence": "Triệu chứng có trước khi hiến máu thì không thể quy hết cho thiếu sắt. Gốc trắng là gốc tóc rụng tự nhiên (telogen).",
+     "status": "mot_phan"
+    },
+    {
+     "claim": "Người hiến máu nhiều lần: nghỉ 6–12 tháng, gặp bác sĩ để bổ sung sắt",
+     "evidence": "Phù hợp. HEIRS (JAMA 2015): không uống sắt, 67% chưa phục hồi kho sau 168 ngày. Riêng nghỉ mà không bổ sung có thể vẫn chưa đủ.",
+     "status": "mot_phan"
+    },
+    {
+     "claim": "Mỡ máu, axit uric, huyết áp sát ngưỡng ở một người trẻ được coi là “hồi chuông báo động”",
+     "evidence": "Lệch sát ngưỡng. HDL nam coi là thấp khi dưới khoảng 1,0 mmol/L. Huyết áp phải đo nhiều lần.",
+     "status": "mot_phan"
+    },
+    {
+     "claim": "\"Rất nhiều các bạn trẻ, chỉ 7, 8 tuổi trở lên đến 20 tuổi thôi, đã bị mỡ máu tăng… đường huyết tăng… béo phì\" được giải thích bằng việc AI cô lập con người (3:58:56)",
+     "evidence": "Nguyên nhân chính: khẩu phần, ít vận động, thiếu ngủ, di truyền; màn hình góp phần qua ngồi lâu và ăn vặt.",
+     "status": "mot_phan"
+    },
+    {
+     "claim": "Thư một khán giả đau dây thần kinh số V tự dừng thuốc rồi dùng vi chất; phần trả lời không nhắc việc tự dừng thuốc",
+     "evidence": "EAN 2019: thuốc đầu tay là carbamazepin/oxcarbazepin; không chịu được thuốc thì đổi thuốc hoặc bàn phẫu thuật; cần cộng hưởng từ để loại nguyên nhân thứ phát (Bendtsen, Eur J Neurol 2019). Bệnh có quãng tự lui. (rủi ro cao)",
+     "status": "chua_du_bang_chung"
+    },
+    {
+     "claim": "Lời kể một gia đình: con thay đổi hành vi, học tốt lên sau khi dùng vi chất và đổi lối sống (3:59:42)",
+     "evidence": "Chưa có vi chất nào được chứng minh chữa tự kỷ/ADHD. Trẻ tự kỷ kén ăn, sửa thiếu chất có thể giúp hành vi. Can thiệp hành vi – ngôn ngữ sớm là chính. (rủi ro cao)",
+     "status": "chua_du_bang_chung"
+    },
+    {
+     "claim": "Người chồng yếu sinh lý: \"tôi nói rất chính xác: đấy chính là nguyên nhân từ xem phim trí tuệ nhân tạo\"; 39:51 ca tương tự; 6:38:02 nhắc lại (5:44:43)",
+     "evidence": "Một ca kể lại, không khám, không chứng minh nhân quả. Rối loạn cương có thể là dấu hiệu sớm của bệnh mạch máu, đái tháo đường, thiếu testosteron, trầm cảm, tác dụng phụ thuốc. (rủi ro cao)",
+     "status": "chua_du_bang_chung"
+    },
+    {
+     "claim": "Xem phim một đêm thì sáng hôm sau mỡ máu, đường huyết chắc chắn tăng dù nhịn đói",
+     "evidence": "Thiếu ngủ có thể giảm nhạy insulin ngắn hạn, nhưng không \"đảm bảo\" ở mọi người; không có dữ liệu cho phim AI. (rủi ro cao)",
+     "status": "chua_du_bang_chung"
+    },
+    {
+     "claim": "Khán giả 3 vận động đồng nghiệp sau mổ tuyến giáp, bạn có vấn đề về phổi dùng vi chất, dẫn chuyện một người ung thư phổi; bác sĩ không nhắc giới hạn (2:22:33)",
+     "evidence": "Sau mổ giáp: canxi, sắt, magie cản hấp thu levothyroxin; canxi – D sau mổ phải theo phác đồ. Nốt phổi chưa chẩn đoán: nguy cơ trì hoãn. (rủi ro cao)",
+     "status": "chua_du_bang_chung"
+    },
+    {
+     "claim": "Nói rằng nghiện thì không có lối thoát",
+     "evidence": "Trái với lời khuyên ngay sau đó và với thực tế trị liệu; dễ làm người đang cần giúp bỏ cuộc. ICD-11 có rối loạn chơi game, chưa có \"nghiện phim AI\". (rủi ro cao)",
+     "status": "chua_du_bang_chung"
+    },
+    {
+     "claim": "Khán giả 4: nhân giáp trên 10 mm, TIRADS 3; tự tính đỡ 2/3 bệnh; bác sĩ khen (2:46:26; 3:55:13), không nhắc theo dõi (2:24:23)",
+     "evidence": "TIRADS 3 nguy cơ thấp nhưng vẫn cần siêu âm định kỳ, chọc hút theo kích thước.",
+     "status": "chua_du_bang_chung"
+    },
+    {
+     "claim": "AI làm dopamin tụt nên \"rối loạn kinh nguyệt, thậm chí là mất kinh luôn\"; 6:19:47 dopamin thấp sau xem phim gây \"run tay chân\", \"kéo dài kinh nguyệt\" (3:38:43)",
+     "evidence": "Dopamin ức chế prolactin là đúng. Chuỗi phim thành tụt dopamin thành tăng prolactin thành mất kinh chưa có nghiên cứu. Bốn đường dopamin tách biệt.",
+     "status": "chua_du_bang_chung"
+    },
+    {
+     "claim": "Trẻ bị hút vào quảng cáo thì vỏ não trước, chất trung gian \"lập tức\" bị huỷ hoại; tên số \"huỷ hoại não bộ\" (26:05)",
+     "evidence": "Theo dõi 2.441 trẻ: xem nhiều lúc 24, 36 tháng đi kèm điểm phát triển thấp hơn sau đó, mức nhỏ (β −0,06; −0,08; Madigan, JAMA Pediatr 2019). Không phải bằng chứng \"huỷ hoại\".",
+     "status": "chua_du_bang_chung"
+    },
+    {
+     "claim": "Ghi chép đều như một bác lớn tuổi, \"những người đang bị sa sút trí tuệ, chúng ta sẽ lấy lại được trí tuệ\" (3:55:39)",
+     "evidence": "Hoạt động trí tuệ có thể giúp chậm suy giảm, chưa có bằng chứng đảo ngược sa sút trí tuệ.",
+     "status": "chua_du_bang_chung"
+    },
+    {
+     "claim": "Lời động viên một người trẻ: sau một năm xét nghiệm sẽ rất đẹp",
+     "evidence": "Lời động viên nhưng là cam kết kết quả; van tim không thay đổi theo lối sống.",
+     "status": "chua_du_bang_chung"
+    },
+    {
+     "claim": "Hồ sơ một người trẻ: quy một nang lành tính cho việc ngồi lâu",
+     "evidence": "Nang loại này thường bẩm sinh hoặc do tắc; không có bằng chứng do ngồi lâu. Nên khám chuyên khoa.",
+     "status": "chua_du_bang_chung"
+    },
+    {
+     "claim": "Người có LDL nhích cao: vẫn nên thêm mỡ động vật như mỡ lợn; gạo lứt rang đã loại lectin",
+     "evidence": "AHA khuyên thay chất béo bão hoà bằng không bão hoà; nấu kỹ làm mất hoạt tính lectin, WHO khuyến khích ngũ cốc nguyên hạt.",
+     "status": "chua_du_bang_chung"
+    },
+    {
+     "claim": "Sốt, viêm xoang, răng sạm từ nhỏ là do thiếu vi chất từ trong bụng mẹ và kháng sinh; vi chất làm hết dịch xoang",
+     "evidence": "Suy đoán hồi cứu. Kháng sinh gây răng sạm màu chỉ đúng với nhóm tetracyclin. Hết chảy mũi sau 4 tháng: chưa chứng minh nhân quả.",
+     "status": "chua_du_bang_chung"
+    },
+    {
+     "claim": "Dopamin vượt đỉnh trong 3 giây, bám đỉnh, dừng thì \"đâm xuống dưới vô cùng thấp\"; đồ thị 3:47:00 (6:17:08)",
+     "evidence": "PET ở người thấy tăng giải phóng dopamin khi chơi game (Koepp, Nature 1998); chưa có phép đo với phim AI, chưa có đường cong 3 giây.",
+     "status": "chua_du_bang_chung"
+    },
+    {
+     "claim": "\"Chỉ cần xem mỗi một ngày trên 40 phút thôi thì cái giá phải trả rất đắt\" (6:40:48)",
+     "evidence": "Không tìm thấy căn cứ cho ngưỡng 40 phút.",
+     "status": "chua_du_bang_chung"
+    },
+    {
+     "claim": "Phim AI gây trào ngược, đau dạ dày, ruột kích thích, \"rò rỉ ruột\" (6:40:21)",
+     "evidence": "Căng thẳng làm nặng triệu chứng chức năng; \"rò rỉ ruột\" do xem phim không có dữ liệu.",
+     "status": "chua_du_bang_chung"
+    },
+    {
+     "claim": "Ý kiến lâm sàng: Công thức chung 18 vi chất trong bảy nhóm, bốn sản phẩm magie, cho mọi khán giả (5:39:25)",
+     "evidence": "Không cá thể hoá: nguy cơ trùng D, B6, kẽm, A; tương tác thuốc giáp, kháng sinh, chống đông; bệnh thận tích magie, D; thai kỳ và vitamin A. Mỗi ngày 18 sản phẩm khó tuân thủ. (rủi ro cao)",
+     "status": "y_kien_lieu"
+    },
+    {
+     "claim": "Ý kiến lâm sàng: Khán giả tự dùng vitamin D dài ngày vì nghĩ mình thiếu, 6 tháng sau mới xét nghiệm (2:21:32)",
+     "evidence": "Liều này dưới ngưỡng trên 4.000 IU/ngày của NIH, nhưng tự dùng dài không xét nghiệm, cộng nhiều lọ có D là cách làm nên chỉnh; D tích luỹ, nguy cơ ở người sỏi thận, tăng canxi máu.",
+     "status": "y_kien_lieu"
+    },
+    {
+     "claim": "Ý kiến lâm sàng: Đọc nguyên liều omega-3 trong thư; magie threonat “đi thẳng” vào tế bào não",
+     "evidence": "Mức omega-3 thường dùng an toàn ở người khoẻ; magie L-threonat dữ liệu ở người còn ít, “đi thẳng” là nói quá.",
+     "status": "y_kien_lieu"
+    }
+   ]
   }
  ],
  "corrections": [
@@ -21204,6 +21572,78 @@
    "groupKey": "dinh_chinh",
    "claim": "\"Vi khuẩn bắt buộc phải có B12 để tổng hợp ADN\"; (3:42:10) \"chỉ vi khuẩn cổ sản xuất B12; vi khuẩn đường ruột thuộc nhóm khuẩn cổ\" (3:32:22)",
    "evidence": "Nhiều vi khuẩn dùng ribonucleotid reductase không cần B12; B12 do một số vi khuẩn (bacteria) và vi khuẩn cổ (archaea) tổng hợp; vi khuẩn ruột phần lớn là bacteria. Ý \"người không tự tổng hợp B12\" đúng.",
+   "risk": null
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "A",
+   "groupKey": "dinh_chinh",
+   "claim": "Phần động kinh ở trẻ: nói thuốc một mình không giúp hết bệnh, kỳ vọng nhiều vào vi chất",
+   "evidence": "WHO: tới 70% người bệnh có thể hết cơn khi dùng thuốc đúng; có thể cân nhắc ngừng thuốc sau 2 năm không cơn. Không tuân thủ thuốc liên quan nguy cơ tử vong cao gấp 3,32 lần (Faught, Neurology 2008, RANSOM, 33.658 người). Chưa có bằng chứng vi chất làm hết động kinh nói chung. (rủi ro cao)",
+   "risk": "cao"
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "A",
+   "groupKey": "dinh_chinh",
+   "claim": "Tự kỷ, tăng động, động kinh: xếp trí tuệ nhân tạo là một trong những nguyên nhân (2:53:25)",
+   "evidence": "Phân tích gộp 46 nghiên cứu, 562.131 người: mối liên hệ màn hình – tự kỷ chưa đủ chứng cứ, mất ý nghĩa sau hiệu chỉnh sai lệch công bố (Ophir, JAMA Netw Open 2023). Trẻ tự kỷ có thể tìm đến màn hình nhiều hơn (chiều ngược). (rủi ro cao)",
+   "risk": "cao"
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "A",
+   "groupKey": "dinh_chinh",
+   "claim": "Cảnh kích thích trong phim làm tim nhanh rồi về sau hở van tim; cortisol làm suy tuyến thượng thận (6:36:35)",
+   "evidence": "Hở van là tổn thương cấu trúc, không do xem phim. \"Suy (mệt) thượng thận\" do căng thẳng không phải chẩn đoán được công nhận; suy thượng thận thật có nguyên nhân tự miễn, tuyến yên, ngừng corticoid. (rủi ro cao)",
+   "risk": "cao"
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "A",
+   "groupKey": "dinh_chinh",
+   "claim": "\"Progesterone nó tăng lên tới đỉnh cao, tức là quản gia bắt đầu dọn sạch… niêm mạc tử cung nó bong ra\"; 3:04:21 hoàng thể là \"đào thải\" (3:09:10)",
+   "evidence": "Ngược: progesteron giữ niêm mạc; kinh ra khi progesteron TỤT.",
+   "risk": null
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "A",
+   "groupKey": "dinh_chinh",
+   "claim": "Dopamin não thiếu rồi ruột thiếu máu rồi không tiết serotonin rồi não buồn, đói (3:42:34)",
+   "evidence": "Serotonin ruột 90–95% là đúng, nhưng không qua hàng rào máu não; não tự tổng hợp. Chuỗi là suy diễn.",
+   "risk": null
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "A",
+   "groupKey": "dinh_chinh",
+   "claim": "Thiếu dopamin thì \"dần dần chúng ta sẽ bị Alzheimer\" (mạch 3:39:43 – 3:41:08) (3:41:08)",
+   "evidence": "Alzheimer gắn với amyloid, tau; thiếu dopamin là cơ chế của Parkinson và một phần suy giảm điều hành.",
+   "risk": null
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "A",
+   "groupKey": "dinh_chinh",
+   "claim": "\"Khi chúng ta nằm trong bụng mẹ… vào cỡ độ 300.000 quả trứng\"; 3:05:05 mỗi tháng lấy 10 hạt, 120 hạt/năm (3:00:43)",
+   "evidence": "Đỉnh 6–7 triệu ở thai khoảng 20 tuần; 1–2 triệu lúc sinh; 300.000–400.000 lúc dậy thì. Mỗi tháng hàng trăm nang thoái hoá, kể cả khi không có kinh.",
+   "risk": null
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "A",
+   "groupKey": "dinh_chinh",
+   "claim": "Màng tế bào: \"đầu kỵ nước hướng ra ngoài, đầu ưa nước chui vào trong\"; dopamin cần xâm nhập tế bào (3:29:11) (3:25:02)",
+   "evidence": "Ngược: đầu ưa nước ở hai mặt, đuôi kỵ nước ở giữa. Dopamin gắn thụ thể ở mặt ngoài.",
    "risk": null
   },
   {
@@ -22728,6 +23168,150 @@
    "risk": null
   },
   {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "B",
+   "groupKey": "dung_mot_phan",
+   "claim": "Phần cuồng ăn có liệt kê hành vi bù trừ, chưa kèm cảnh báo về tim và điện giải",
+   "evidence": "Hành vi bù trừ có thể gây hạ kali, loạn nhịp; cần đánh giá dịch, điện giải và trị liệu chuyên khoa (NICE NG69). (rủi ro cao)",
+   "risk": "cao"
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "B",
+   "groupKey": "dung_mot_phan",
+   "claim": "Cuồng ăn: có khuyên khám tâm lý – tâm thần (đúng), nhưng phần dài sau đó là bớt màn hình, vi chất, xem kênh; \"bạn đừng quá lo lắng\" (3:53:25)",
+   "evidence": "NICE NG69: trẻ vị thành niên ưu tiên liệu pháp gia đình; người lớn: tự trợ giúp có hướng dẫn rồi CBT-ED; thuốc không dùng đơn độc; chuyển chuyên khoa ngay. (rủi ro cao)",
+   "risk": "cao"
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "B",
+   "groupKey": "dung_mot_phan",
+   "claim": "Hồ sơ một người trẻ có nhịp nhanh, ngoại tâm thu, hở van nhẹ: quy cho lo âu và màn hình, chưa khuyên khám tim",
+   "evidence": "Cần loại trừ thiếu sắt, cường giáp, thiếu ngủ, caffein, rối loạn nhịp; sa van kèm ngoại tâm thu nên được bác sĩ tim mạch theo dõi, có thể Holter. (rủi ro cao)",
+   "risk": "cao"
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "B",
+   "groupKey": "dung_mot_phan",
+   "claim": "Nguyên nhân kinh 42 ngày: vi chất, tâm lý/AI, bệnh lý (suy giáp, tuyến yên, prolactin). Không nhắc thai, buồng trứng đa nang, thiếu năng lượng do kiêng khem (3:10:25)",
+   "evidence": "AAFP 2019: thử thai đầu tiên; FSH, LH, prolactin, TSH; nguyên nhân hay gặp: vô kinh dưới đồi chức năng, PCOS, tăng prolactin. Chu kỳ > 35 ngày là thưa. (rủi ro cao)",
+   "risk": "cao"
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "B",
+   "groupKey": "dung_mot_phan",
+   "claim": "Mệt cuối ngày: gợi ý xem lại các số glutathion, CoQ10, creatin, NAC, NMN trước khi bàn hồng cầu nhỏ (2:58:52); nêu thalassemia, không gọi tên thiếu sắt (2:57:59)",
+   "evidence": "Phụ nữ trẻ, hồng cầu nhỏ, kinh nguyệt bất thường: thiếu sắt là nguyên nhân hàng đầu; cần ferritin, sắt, TIBC, điện di Hb trước.",
+   "risk": null
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "B",
+   "groupKey": "dung_mot_phan",
+   "claim": "\"Mất kinh dưới 40 tuổi… thì chúng ta bị mãn kinh sớm\"; chu kỳ bình thường 21–35 ngày (3:07:09) (3:13:27)",
+   "evidence": "Dưới 40 tuổi mất kinh phải loại trừ thai, PCOS, dưới đồi, prolactin, giáp; suy buồng trứng sớm cần FSH. FIGO 2018 (Munro): 24–38 ngày.",
+   "risk": null
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "B",
+   "groupKey": "dung_mot_phan",
+   "claim": "Trẻ xem phim: \"não trước không thể nào phát triển được nữa\", \"luôn luôn tăng động giảm chú ý, luôn luôn học dốt\" (6:34:45)",
+   "evidence": "Phim ngắn: 71 nghiên cứu, 98.299 người; nhận thức r = −0,34 (chú ý −0,38; ức chế −0,41), sức khoẻ tâm thần r = −0,21 (Nguyen, Psychol Bull 2025). Là tương quan.",
+   "risk": null
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "B",
+   "groupKey": "dung_mot_phan",
+   "claim": "Kết quả tốt trong thực tế chính là khoa học; \"nghiên cứu bỏ túi\" (2:46:59)",
+   "evidence": "Quan sát không đối chứng sinh giả thuyết, không chứng minh hiệu quả. Phần đòi học viên nêu tài liệu, độ tin cậy (2:48:31) rất tốt.",
+   "risk": null
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "B",
+   "groupKey": "dung_mot_phan",
+   "claim": "\"Dopamine chính là hormone\" động lực; ba hormone hạnh phúc serotonin, endorphin, oxytocin (6:11:01)",
+   "evidence": "Ý chính đúng và tốt: dopamin gắn với dự đoán phần thưởng (Schultz, Science 1997). Trong não là chất dẫn truyền, không phải hormone.",
+   "risk": null
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "B",
+   "groupKey": "dung_mot_phan",
+   "claim": "Zeigarnik 1927: bà quan sát bồi bàn; việc dang dở nhớ, xong thì quên (6:25:00)",
+   "evidence": "Phân tích gộp 2025: xu hướng làm nốt việc dở (Ovsiankina) vững, hiệu ứng nhớ Zeigarnik không phổ quát (Ghibellini và Meier 2025). Chuyện quán ăn là giai thoại, thường gắn Kurt Lewin.",
+   "risk": null
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "B",
+   "groupKey": "dung_mot_phan",
+   "claim": "Ánh sáng xanh làm \"trên não không tiết ra melatonin… không tiết được GABA\" (6:37:39)",
+   "evidence": "Đọc sách điện tử phát sáng: melatonin giảm, ngủ muộn, sáng kém tỉnh (Chang, PNAS 2015). Là giảm và chậm, không phải \"không tiết\". GABA: không có căn cứ.",
+   "risk": null
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "B",
+   "groupKey": "dung_mot_phan",
+   "claim": "\"Anh vệ sĩ\" carbidopa [?] bảo vệ và \"dẫn dắt L-dopa đi vào trong\"; L-dopa qua được vì COOH \"trung hoà điện\", nguỵ trang (3:34:42)",
+   "evidence": "L-dopa đi qua nhờ chất vận chuyển axit amin LAT1; carbidopa ức chế enzym ở ngoại biên, không dẫn đường, không vào não.",
+   "risk": null
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "B",
+   "groupKey": "dung_mot_phan",
+   "claim": "Hồ sơ một người trẻ hiến máu: quy tóc yếu, mụn da đầu từ nhỏ hết cho thiếu sắt",
+   "evidence": "Triệu chứng có trước khi hiến máu thì không thể quy hết cho thiếu sắt. Gốc trắng là gốc tóc rụng tự nhiên (telogen).",
+   "risk": null
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "B",
+   "groupKey": "dung_mot_phan",
+   "claim": "Người hiến máu nhiều lần: nghỉ 6–12 tháng, gặp bác sĩ để bổ sung sắt",
+   "evidence": "Phù hợp. HEIRS (JAMA 2015): không uống sắt, 67% chưa phục hồi kho sau 168 ngày. Riêng nghỉ mà không bổ sung có thể vẫn chưa đủ.",
+   "risk": null
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "B",
+   "groupKey": "dung_mot_phan",
+   "claim": "Mỡ máu, axit uric, huyết áp sát ngưỡng ở một người trẻ được coi là “hồi chuông báo động”",
+   "evidence": "Lệch sát ngưỡng. HDL nam coi là thấp khi dưới khoảng 1,0 mmol/L. Huyết áp phải đo nhiều lần.",
+   "risk": null
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "B",
+   "groupKey": "dung_mot_phan",
+   "claim": "\"Rất nhiều các bạn trẻ, chỉ 7, 8 tuổi trở lên đến 20 tuổi thôi, đã bị mỡ máu tăng… đường huyết tăng… béo phì\" được giải thích bằng việc AI cô lập con người (3:58:56)",
+   "evidence": "Nguyên nhân chính: khẩu phần, ít vận động, thiếu ngủ, di truyền; màn hình góp phần qua ngồi lâu và ăn vặt.",
+   "risk": null
+  },
+  {
    "episode": "0002",
    "episodeTitle": "Thiếu canxi và cách bổ sung đúng",
    "group": "C",
@@ -24024,6 +24608,159 @@
    "risk": null
   },
   {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "C",
+   "groupKey": "chua_du_bang_chung",
+   "claim": "Thư một khán giả đau dây thần kinh số V tự dừng thuốc rồi dùng vi chất; phần trả lời không nhắc việc tự dừng thuốc",
+   "evidence": "EAN 2019: thuốc đầu tay là carbamazepin/oxcarbazepin; không chịu được thuốc thì đổi thuốc hoặc bàn phẫu thuật; cần cộng hưởng từ để loại nguyên nhân thứ phát (Bendtsen, Eur J Neurol 2019). Bệnh có quãng tự lui. (rủi ro cao)",
+   "risk": "cao"
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "C",
+   "groupKey": "chua_du_bang_chung",
+   "claim": "Lời kể một gia đình: con thay đổi hành vi, học tốt lên sau khi dùng vi chất và đổi lối sống (3:59:42)",
+   "evidence": "Chưa có vi chất nào được chứng minh chữa tự kỷ/ADHD. Trẻ tự kỷ kén ăn, sửa thiếu chất có thể giúp hành vi. Can thiệp hành vi – ngôn ngữ sớm là chính. (rủi ro cao)",
+   "risk": "cao"
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "C",
+   "groupKey": "chua_du_bang_chung",
+   "claim": "Người chồng yếu sinh lý: \"tôi nói rất chính xác: đấy chính là nguyên nhân từ xem phim trí tuệ nhân tạo\"; 39:51 ca tương tự; 6:38:02 nhắc lại (5:44:43)",
+   "evidence": "Một ca kể lại, không khám, không chứng minh nhân quả. Rối loạn cương có thể là dấu hiệu sớm của bệnh mạch máu, đái tháo đường, thiếu testosteron, trầm cảm, tác dụng phụ thuốc. (rủi ro cao)",
+   "risk": "cao"
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "C",
+   "groupKey": "chua_du_bang_chung",
+   "claim": "Xem phim một đêm thì sáng hôm sau mỡ máu, đường huyết chắc chắn tăng dù nhịn đói",
+   "evidence": "Thiếu ngủ có thể giảm nhạy insulin ngắn hạn, nhưng không \"đảm bảo\" ở mọi người; không có dữ liệu cho phim AI. (rủi ro cao)",
+   "risk": "cao"
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "C",
+   "groupKey": "chua_du_bang_chung",
+   "claim": "Khán giả 3 vận động đồng nghiệp sau mổ tuyến giáp, bạn có vấn đề về phổi dùng vi chất, dẫn chuyện một người ung thư phổi; bác sĩ không nhắc giới hạn (2:22:33)",
+   "evidence": "Sau mổ giáp: canxi, sắt, magie cản hấp thu levothyroxin; canxi – D sau mổ phải theo phác đồ. Nốt phổi chưa chẩn đoán: nguy cơ trì hoãn. (rủi ro cao)",
+   "risk": "cao"
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "C",
+   "groupKey": "chua_du_bang_chung",
+   "claim": "Nói rằng nghiện thì không có lối thoát",
+   "evidence": "Trái với lời khuyên ngay sau đó và với thực tế trị liệu; dễ làm người đang cần giúp bỏ cuộc. ICD-11 có rối loạn chơi game, chưa có \"nghiện phim AI\". (rủi ro cao)",
+   "risk": "cao"
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "C",
+   "groupKey": "chua_du_bang_chung",
+   "claim": "Khán giả 4: nhân giáp trên 10 mm, TIRADS 3; tự tính đỡ 2/3 bệnh; bác sĩ khen (2:46:26; 3:55:13), không nhắc theo dõi (2:24:23)",
+   "evidence": "TIRADS 3 nguy cơ thấp nhưng vẫn cần siêu âm định kỳ, chọc hút theo kích thước.",
+   "risk": null
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "C",
+   "groupKey": "chua_du_bang_chung",
+   "claim": "AI làm dopamin tụt nên \"rối loạn kinh nguyệt, thậm chí là mất kinh luôn\"; 6:19:47 dopamin thấp sau xem phim gây \"run tay chân\", \"kéo dài kinh nguyệt\" (3:38:43)",
+   "evidence": "Dopamin ức chế prolactin là đúng. Chuỗi phim thành tụt dopamin thành tăng prolactin thành mất kinh chưa có nghiên cứu. Bốn đường dopamin tách biệt.",
+   "risk": null
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "C",
+   "groupKey": "chua_du_bang_chung",
+   "claim": "Trẻ bị hút vào quảng cáo thì vỏ não trước, chất trung gian \"lập tức\" bị huỷ hoại; tên số \"huỷ hoại não bộ\" (26:05)",
+   "evidence": "Theo dõi 2.441 trẻ: xem nhiều lúc 24, 36 tháng đi kèm điểm phát triển thấp hơn sau đó, mức nhỏ (β −0,06; −0,08; Madigan, JAMA Pediatr 2019). Không phải bằng chứng \"huỷ hoại\".",
+   "risk": null
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "C",
+   "groupKey": "chua_du_bang_chung",
+   "claim": "Ghi chép đều như một bác lớn tuổi, \"những người đang bị sa sút trí tuệ, chúng ta sẽ lấy lại được trí tuệ\" (3:55:39)",
+   "evidence": "Hoạt động trí tuệ có thể giúp chậm suy giảm, chưa có bằng chứng đảo ngược sa sút trí tuệ.",
+   "risk": null
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "C",
+   "groupKey": "chua_du_bang_chung",
+   "claim": "Lời động viên một người trẻ: sau một năm xét nghiệm sẽ rất đẹp",
+   "evidence": "Lời động viên nhưng là cam kết kết quả; van tim không thay đổi theo lối sống.",
+   "risk": null
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "C",
+   "groupKey": "chua_du_bang_chung",
+   "claim": "Hồ sơ một người trẻ: quy một nang lành tính cho việc ngồi lâu",
+   "evidence": "Nang loại này thường bẩm sinh hoặc do tắc; không có bằng chứng do ngồi lâu. Nên khám chuyên khoa.",
+   "risk": null
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "C",
+   "groupKey": "chua_du_bang_chung",
+   "claim": "Người có LDL nhích cao: vẫn nên thêm mỡ động vật như mỡ lợn; gạo lứt rang đã loại lectin",
+   "evidence": "AHA khuyên thay chất béo bão hoà bằng không bão hoà; nấu kỹ làm mất hoạt tính lectin, WHO khuyến khích ngũ cốc nguyên hạt.",
+   "risk": null
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "C",
+   "groupKey": "chua_du_bang_chung",
+   "claim": "Sốt, viêm xoang, răng sạm từ nhỏ là do thiếu vi chất từ trong bụng mẹ và kháng sinh; vi chất làm hết dịch xoang",
+   "evidence": "Suy đoán hồi cứu. Kháng sinh gây răng sạm màu chỉ đúng với nhóm tetracyclin. Hết chảy mũi sau 4 tháng: chưa chứng minh nhân quả.",
+   "risk": null
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "C",
+   "groupKey": "chua_du_bang_chung",
+   "claim": "Dopamin vượt đỉnh trong 3 giây, bám đỉnh, dừng thì \"đâm xuống dưới vô cùng thấp\"; đồ thị 3:47:00 (6:17:08)",
+   "evidence": "PET ở người thấy tăng giải phóng dopamin khi chơi game (Koepp, Nature 1998); chưa có phép đo với phim AI, chưa có đường cong 3 giây.",
+   "risk": null
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "C",
+   "groupKey": "chua_du_bang_chung",
+   "claim": "\"Chỉ cần xem mỗi một ngày trên 40 phút thôi thì cái giá phải trả rất đắt\" (6:40:48)",
+   "evidence": "Không tìm thấy căn cứ cho ngưỡng 40 phút.",
+   "risk": null
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "C",
+   "groupKey": "chua_du_bang_chung",
+   "claim": "Phim AI gây trào ngược, đau dạ dày, ruột kích thích, \"rò rỉ ruột\" (6:40:21)",
+   "evidence": "Căng thẳng làm nặng triệu chứng chức năng; \"rò rỉ ruột\" do xem phim không có dữ liệu.",
+   "risk": null
+  },
+  {
    "episode": "0043",
    "episodeTitle": "Vợ magie, chồng canxi: cặp đôi vi chất",
    "group": "D",
@@ -24202,6 +24939,33 @@
    "claim": "[ODA B12] mức B12 \"tối ưu\" theo ODA, tăng dần kết hợp ngậm dưới lưỡi (5:25:04) → Ghi chú: ODA không phải chuẩn của cơ quan dinh dưỡng nào; RDA người lớn 2,4 µg; B12 độc tính thấp, không có UL (NIH ODS). Ghép với 0112, 0144.",
    "evidence": "",
    "risk": null
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "D",
+   "groupKey": "y_kien_lieu",
+   "claim": "Ý kiến lâm sàng: Công thức chung 18 vi chất trong bảy nhóm, bốn sản phẩm magie, cho mọi khán giả (5:39:25)",
+   "evidence": "Không cá thể hoá: nguy cơ trùng D, B6, kẽm, A; tương tác thuốc giáp, kháng sinh, chống đông; bệnh thận tích magie, D; thai kỳ và vitamin A. Mỗi ngày 18 sản phẩm khó tuân thủ. (rủi ro cao)",
+   "risk": "cao"
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "D",
+   "groupKey": "y_kien_lieu",
+   "claim": "Ý kiến lâm sàng: Khán giả tự dùng vitamin D dài ngày vì nghĩ mình thiếu, 6 tháng sau mới xét nghiệm (2:21:32)",
+   "evidence": "Liều này dưới ngưỡng trên 4.000 IU/ngày của NIH, nhưng tự dùng dài không xét nghiệm, cộng nhiều lọ có D là cách làm nên chỉnh; D tích luỹ, nguy cơ ở người sỏi thận, tăng canxi máu.",
+   "risk": null
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "D",
+   "groupKey": "y_kien_lieu",
+   "claim": "Ý kiến lâm sàng: Đọc nguyên liều omega-3 trong thư; magie threonat “đi thẳng” vào tế bào não",
+   "evidence": "Mức omega-3 thường dùng an toàn ở người khoẻ; magie L-threonat dữ liệu ở người còn ít, “đi thẳng” là nói quá.",
+   "risk": null
   }
  ],
  "topicIndex": {
@@ -24249,7 +25013,8 @@
    "0143"
   ],
   "Thân – Tâm – Trí": [
-   "0145"
+   "0145",
+   "0146"
   ],
   "alzheimer": [
    "0015"
@@ -24375,6 +25140,9 @@
    "0052",
    "0057",
    "0063"
+  ],
+  "chu kỳ kinh nguyệt": [
+   "0146"
   ],
   "chu trình krebs": [
    "0067"
@@ -24547,7 +25315,8 @@
    "0039"
   ],
   "dopamin": [
-   "0018"
+   "0018",
+   "0146"
   ],
   "dây thần kinh phế vị": [
    "0053"
@@ -24579,7 +25348,8 @@
    "0125"
   ],
   "ferritin": [
-   "0145"
+   "0145",
+   "0146"
   ],
   "folate": [
    "0144"
@@ -24633,7 +25403,8 @@
    "0104",
    "0108",
    "0118",
-   "0121"
+   "0121",
+   "0146"
   ],
   "glutamat": [
    "0029"
@@ -24663,7 +25434,8 @@
    "0145"
   ],
   "hiến máu": [
-   "0004"
+   "0004",
+   "0146"
   ],
   "holoTC": [
    "0145"
@@ -24715,6 +25487,9 @@
   ],
   "hạt nêm": [
    "0029"
+  ],
+  "hệ thưởng": [
+   "0146"
   ],
   "hệ thần kinh tự chủ": [
    "0053"
@@ -24913,6 +25688,12 @@
   "natri": [
    "0029"
   ],
+  "neuron nhân tạo": [
+   "0146"
+  ],
+  "nghiện màn hình": [
+   "0146"
+  ],
   "ngoại tâm thu": [
    "0141"
   ],
@@ -25010,6 +25791,12 @@
   "phan tả diệp": [
    "0142"
   ],
+  "phim AI": [
+   "0146"
+  ],
+  "phim ngắn": [
+   "0146"
+  ],
   "phình mạch não": [
    "0027"
   ],
@@ -25058,6 +25845,9 @@
   ],
   "rối loạn nhịp tim": [
    "0054"
+  ],
+  "rối loạn ăn uống": [
+   "0146"
   ],
   "rửa rau": [
    "0040"
@@ -25303,6 +26093,9 @@
   "trí nhớ": [
    "0060"
   ],
+  "trí tuệ nhân tạo": [
+   "0146"
+  ],
   "trầm cảm": [
    "0078"
   ],
@@ -25311,6 +26104,9 @@
    "0024",
    "0026",
    "0129"
+  ],
+  "trẻ em và màn hình": [
+   "0146"
   ],
   "trục não ruột": [
    "0142"
@@ -25541,6 +26337,9 @@
   "vệ sinh cá nhân": [
    "0131"
   ],
+  "vỏ não trước trán": [
+   "0146"
+  ],
   "xyanua": [
    "0019"
   ],
@@ -25661,6 +26460,9 @@
   "đồng phân": [
    "0144"
   ],
+  "động kinh": [
+   "0146"
+  ],
   "đột quỵ": [
    "0005",
    "0027"
@@ -25672,6 +26474,8 @@
  "apps": {
   "soSucKhoe": "https://claude.ai/artifact/HiSEGgeJ2hdAcB679LHq3M",
   "ungDung1": "https://claude.ai/artifact/4paygRcoha8SPXe6oQ2SLp",
-  "hanhTrinhCoThe": "https://claude.ai/artifact/L1qbCRynJm8g49uqbiFiyv"
+  "hanhTrinhCoThe": "https://claude.ai/artifact/L1qbCRynJm8g49uqbiFiyv",
+  "mamHieu": "https://gieomamsuckhoe.com/mam-hieu/",
+  "phuongTrinh": "https://gieomamsuckhoe.com/mam-hieu/#phuong-trinh"
  }
 }
