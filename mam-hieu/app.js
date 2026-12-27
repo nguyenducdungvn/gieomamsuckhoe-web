@@ -18,7 +18,7 @@ const NUT = {
     forms: [[/oxide|oxit/i, 'bad', 'Magie oxit: chương trình xếp là nhuận tràng, không dùng để bổ sung'], [/citrate|citrat/i, 'mid', 'Citrat: hợp người táo bón, chương trình khuyên ≤ 6 tuần'], [/glycinate|bisglycinate|threonate|threonat|lactate|lactat|malate|taurate|chelate/i, 'good', 'Dạng hữu cơ/chelate: phù hợp tiêu chí']] },
   canxi: { n: 'Canxi', re: /canxi|calcium/i, ul: 2000, u: 'mg', ulNote: 'UL 2.000–2.500 mg mọi nguồn; mỗi lần ≤ 500 mg.', slot: 'canxi', group: 2,
     forms: [[/carbonate|cacbonat/i, 'mid', 'Cacbonat: uống cùng bữa ăn'], [/citrate|citrat/i, 'good', 'Citrat: uống lúc nào cũng được'], [/coral|san hô|oyster|vỏ sò/i, 'mid', 'Nguồn san hô/vỏ sò: hỏi kiểm định kim loại nặng']] },
-  d3: { n: 'Vitamin D', re: /vitamin\s*d|cholecalciferol|ergocalciferol|\bd3\b/i, ul: 4000, u: 'IU', ulNote: 'UL 4.000 UI. Mục tiêu 50–70 ng/mL là quan điểm chương trình (nhóm C); y văn: 20–30 ng/mL là đủ.', slot: 'dau', group: 3,
+  d3: { n: 'Vitamin D', re: /vitamin\s*d|cholecalciferol|ergocalciferol|\bd3\b/i, ul: 4000, u: 'IU', ulNote: 'UL 4.000 UI. Mục tiêu 50–70 ng/mL là quan điểm lâm sàng có cơ sở (nhóm E); hướng dẫn chung: 20–30 ng/mL là đủ.', slot: 'dau', group: 3,
     forms: [[/cholecalciferol|\bd3\b/i, 'good', 'D3 cholecalciferol'], [/ergocalciferol|\bd2\b/i, 'mid', 'D2: kém bền hơn D3']] },
   k2: { n: 'Vitamin K2', re: /vitamin\s*k|menaquinone|mk-?7|\bk2\b/i, ul: null, u: 'mcg', ulNote: 'Người dùng thuốc chống đông (warfarin) phải hỏi bác sĩ.', slot: 'dau', group: 9,
     forms: [[/mk-?7|menaquinone-7/i, 'good', 'MK-7'], [/mk-?4/i, 'mid', 'MK-4']] },
@@ -70,7 +70,7 @@ const MEDS = [
   { re: /alendronat|risedronat|ibandronat|bisphosphonat|fosamax/i, n: 'Thuốc loãng xương nhóm bisphosphonat', gap: 120, hit: ['canxi', 'sat', 'magie', 'kem'], note: 'Uống lúc đói theo hướng dẫn; khoáng chất cách xa.' },
   { re: /levodopa|madopar|sinemet/i, n: 'Levodopa (Parkinson)', hi: true, note: 'Rủi ro cao: đạm, sắt, B6 liều cao có thể giảm tác dụng levodopa. Hỏi bác sĩ thần kinh trước khi dùng vi chất (Góp ý 0141, 0142).' },
   { re: /warfarin|sintrom|acenocoumarol/i, n: 'Thuốc chống đông kháng vitamin K', hi: true, note: 'Rủi ro cao: vitamin K/K2 làm thay đổi tác dụng thuốc. Chỉ dùng khi bác sĩ đồng ý.' },
-  { re: /statin|atorvastatin|rosuvastatin|simvastatin/i, n: 'Statin', note: 'Không tự bỏ thuốc mỡ máu: statin giảm rõ biến cố tim mạch, vi chất chỉ hỗ trợ (Sổ đính chính 0031, nhóm A).' },
+  { re: /statin|atorvastatin|rosuvastatin|simvastatin/i, n: 'Statin', note: 'Không tự bỏ thuốc mỡ máu: statin giảm rõ biến cố tim mạch, vi chất chỉ hỗ trợ (Sổ đính chính 0031, nhóm B).' },
   { re: /metformin/i, n: 'Metformin', note: 'Dùng lâu có thể giảm B12: hỏi bác sĩ về xét nghiệm B12 định kỳ.' }
 ];
 
@@ -633,7 +633,7 @@ Nếu không tìm được thông tin, hãy nói rõ là không tìm được, k
     <li><b>Total Fat được làm tròn</b> (Mỹ theo bậc 0,5 g; châu Âu một số thập phân) nên phép chia cho Total Fat chỉ là tương đối. Total Fat nhỏ hơn hẳn Total Fish Oil là nhãn có vấn đề.</li>
     <li><b>Thang của chương trình:</b> ≥ 0,3 tối thiểu · 0,5 · 0,6 cải thiện nhiều bệnh · 0,7 mục tiêu cho người Việt · 0,9 rất tốt.</li>
    </ul>
-   <div class="corr"><b>Đối chiếu:</b> tỉ lệ cho biết độ cô đặc. Hiệu quả còn phụ thuộc tổng EPA + DHA bạn uống mỗi ngày (số viên × EPA + DHA mỗi viên) và độ tươi của dầu. Các ngưỡng là quy ước riêng của chương trình (Sổ đính chính 0091, nhóm C). Quy định ghi nhãn thực tế mềm hơn lời bác sĩ: Mỹ ghi Total Fat khi có lượng đáng kể, EU không bắt buộc ghi Total Fish Oil (0142, nhóm B).</div>
+   <div class="corr"><b>Đối chiếu:</b> tỉ lệ cho biết độ cô đặc. Hiệu quả còn phụ thuộc tổng EPA + DHA bạn uống mỗi ngày (số viên × EPA + DHA mỗi viên) và độ tươi của dầu. Các ngưỡng là quy ước riêng của chương trình (Sổ đính chính 0091, nhóm E). Quy định ghi nhãn thực tế mềm hơn lời bác sĩ: Mỹ ghi Total Fat khi có lượng đáng kể, EU không bắt buộc ghi Total Fish Oil (0142, nhóm B).</div>
    ${SN_SRC(['0091-TD02', '0142-MH02', '0142-MH03', '0142-TD06', '0142-TD03', '0093-TD03'])}
   </details>
 
@@ -846,7 +846,7 @@ const saveFile = async (filename, data, st) => {
 
 /* ================= XÉT NGHIỆM ================= */
 const LAB = {
-  vitd: { n: 'Vitamin D 25-OH', u: 'ng/mL', re: /25.?oh|vitamin\s*d|25\(oh\)|calcidiol/i, lo: 20, hi: 100, every: 90, ref: 'Y văn: 20–30 là đủ, < 20 thiếu. Chương trình: 50–70 “lý tưởng” (quan điểm riêng, nhóm C).', prep: 'Không cần nhịn ăn. Uống vitamin D đều như mọi ngày, mang theo lọ đang dùng.' },
+  vitd: { n: 'Vitamin D 25-OH', u: 'ng/mL', re: /25.?oh|vitamin\s*d|25\(oh\)|calcidiol/i, lo: 20, hi: 100, every: 90, ref: 'Y văn: 20–30 là đủ, < 20 thiếu. Chương trình: 50–70 “lý tưởng” (quan điểm lâm sàng có cơ sở, nhóm E).', prep: 'Không cần nhịn ăn. Uống vitamin D đều như mọi ngày, mang theo lọ đang dùng.' },
   b12: { n: 'Vitamin B12', u: 'pg/mL', re: /b\s?12|cobalamin/i, lo: 200, hi: 900, every: 180, ref: '200–900 thường gặp; 200–300 vùng giáp ranh.', prep: 'Báo bác sĩ nếu đang uống B12 hoặc biotin; biotin liều cao làm sai nhiều xét nghiệm, hỏi bác sĩ về việc ngưng vài ngày trước.' },
   ferritin: { n: 'Ferritin', u: 'ng/mL', re: /ferritin/i, lo: 30, hi: 300, every: 90, ref: 'Đọc theo “bộ tứ sắt + CRP” (0105): ferritin tăng khi viêm.', prep: 'Lấy máu buổi sáng, nhịn ăn; hỏi bác sĩ có ngưng viên sắt 24 giờ trước không; làm kèm CRP.' },
   hba1c: { n: 'HbA1c', u: '%', re: /hba1c|a1c/i, lo: 4, hi: 5.6, every: 90, ref: '< 5,7 bình thường; 5,7–6,4 tiền đái tháo đường; ≥ 6,5 ngưỡng chẩn đoán.', prep: 'Không cần nhịn ăn.' },
@@ -1159,7 +1159,7 @@ const vLabs = v => {
       <label for="vgoal">Mức mục tiêu (ng/mL)</label>
       <div class="row"><input id="vgoal" type="number" value="${esc(goal)}" style="width:110px"><button class="chip ${goal === 30 ? 'on' : ''}" data-goal="30">30 · y văn</button><button class="chip ${goal === 50 ? 'on' : ''}" data-goal="50">50 · chương trình</button></div>
       ${dLast ? `<div class="alert ${delta > 0 ? 'o' : 'g'}">${delta > 0 ? `Cần tăng khoảng <b>${fmt(delta)} ng/mL</b>. Theo công thức kinh nghiệm (mỗi 100 IU/ngày nâng khoảng 0,7–1 ng/mL sau 8–12 tuần), tổng lượng tham khảo khoảng <b>${fmt(cap)} IU/ngày</b>${est > 4000 ? ' (đã chặn ở mức trần 4.000 IU; muốn cao hơn phải có bác sĩ)' : ''}.` : 'Đã đạt mục tiêu: giữ ổn định liều hiện tại, không tăng thêm.'}</div>
-      <p class="note">Ước tính để mang đi hỏi bác sĩ, không phải chỉ định liều. Chương trình dặn giữ ổn định, dò liều nhỏ; mục tiêu 50–70 là quan điểm riêng (sổ đính chính nhóm C). Xét nghiệm lại sau khoảng 3 tháng.</p>
+      <p class="note">Ước tính để mang đi hỏi bác sĩ, không phải chỉ định liều. Chương trình dặn giữ ổn định, dò liều nhỏ; mục tiêu 50–70 là quan điểm lâm sàng có cơ sở (sổ đính chính nhóm E). Xét nghiệm lại sau khoảng 3 tháng.</p>
       ${delta > 0 ? `<button class="btn ghost sm" id="vset">Đặt lượng cần vitamin D = ${fmt(cap)} IU trong Tủ vi chất</button>` : ''}` : ''}
     </div>
     <details class="card" style="margin-top:14px"><summary>Nhập tay hoặc thử kết quả giả định</summary>
@@ -1254,12 +1254,12 @@ const localReport = (o, p) => {
   if (neck) P1.push(`Vòng cổ ${neck} cm: ${neck >= (male ? 37 : 34) ? 'khá lớn, nghiên cứu gắn với kháng insulin, ngưng thở khi ngủ (bản nhận xét 0138 cũng lưu ý vòng cổ)' : 'trong ngưỡng'}.`);
   if (o.bp) { const [s, d] = o.bp.split('/').map(Number); if (s) P1.push(`Huyết áp ${o.bp}: ${s >= 140 || d >= 90 ? 'ở mức tăng huyết áp, cần bác sĩ theo dõi' : s >= 130 || d >= 85 ? 'bình thường cao' : 'trong ngưỡng'}.`); }
   const P2 = [], L = (k) => num(o[k]);
-  if (L('vitd') != null) P2.push(`Vitamin D ${L('vitd')} ng/mL: y văn coi 20–30 là đủ, dưới 20 là thiếu. Chương trình đặt “vùng lý tưởng” 50–70 ng/mL, đây là quan điểm riêng (Sổ đính chính nhóm C).`);
+  if (L('vitd') != null) P2.push(`Vitamin D ${L('vitd')} ng/mL: y văn coi 20–30 là đủ, dưới 20 là thiếu. Chương trình đặt “vùng lý tưởng” 50–70 ng/mL, đây là quan điểm lâm sàng có cơ sở (Sổ đính chính nhóm E).`);
   if (L('b12') != null) P2.push(`B12 ${L('b12')} pg/mL: ${L('b12') < 200 ? 'thấp, nên hỏi bác sĩ' : L('b12') < 300 ? 'vùng giáp ranh, đặc biệt nếu dùng metformin' : 'ổn'}.`);
   if (L('ferritin') != null) P2.push(`Ferritin ${L('ferritin')}: ${L('ferritin') < 30 ? 'dự trữ sắt thấp' : L('ferritin') > 300 ? 'cao, cần đọc cùng CRP (ferritin tăng khi viêm)' : 'trong khoảng thường gặp'}. Chương trình dặn đọc theo “bộ tứ sắt + CRP”.`);
   if (L('hba1c') != null) P2.push(`HbA1c ${L('hba1c')}%: ${L('hba1c') >= 6.5 ? 'ở ngưỡng chẩn đoán đái tháo đường, cần bác sĩ' : L('hba1c') >= 5.7 ? 'vùng tiền đái tháo đường (5,7–6,4%)' : 'bình thường'}.`);
   if (L('glu') != null) P2.push(`Đường huyết đói ${L('glu')} mmol/L: ${L('glu') >= 7 ? 'cao, cần bác sĩ' : L('glu') >= 5.6 ? 'rối loạn đường huyết lúc đói' : 'bình thường'}.`);
-  if (L('ldl') != null) P2.push(`LDL-C ${L('ldl')} mmol/L${L('ldl') >= 3.4 ? ': cao' : ''}. Không tự bỏ thuốc mỡ máu nếu đang dùng (Sổ đính chính 0031, nhóm A).`);
+  if (L('ldl') != null) P2.push(`LDL-C ${L('ldl')} mmol/L${L('ldl') >= 3.4 ? ': cao' : ''}. Không tự bỏ thuốc mỡ máu nếu đang dùng (Sổ đính chính 0031, nhóm B).`);
   if (L('tg') != null && L('tg') >= 1.7) P2.push(`Triglycerid ${L('tg')} mmol/L: cao (≥ 1,7), thường đi cùng đường, rượu, tinh bột tinh chế.`);
   if (L('alt') != null && L('alt') > (male ? 40 : 35)) P2.push(`ALT ${L('alt')} U/L: tăng nhẹ, hay gặp ở gan nhiễm mỡ; cần bác sĩ đánh giá.`);
   if (L('egfr') != null) P2.push(`eGFR ${L('egfr')}: ${L('egfr') < 60 ? 'chức năng thận giảm. Rủi ro cao: không tự dùng magie và khoáng chất, phải hỏi bác sĩ thận (Góp ý 0141)' : 'chức năng lọc thận ổn'}.`);
