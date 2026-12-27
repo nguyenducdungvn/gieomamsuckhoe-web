@@ -1,7 +1,7 @@
 {
  "schema": "bs-phuc-kb/2.0",
- "version": "2.6.0",
- "updated": "2026-12-26",
+ "version": "2.6.1",
+ "updated": "2026-12-27",
  "title": "Bộ tri thức Bác sĩ Trần Văn Phúc (số 0001–0146)",
  "owner": "anh Dũng (chủ kho)",
  "disclaimer": "Tài liệu tổng hợp để học và tra cứu, không thay chẩn đoán hay đơn thuốc. Không ghi liều như chỉ định, không khuyên bỏ hay đổi thuốc. Nhận định đối chiếu y văn là của người biên tập/Claude, không phải lời Bs. Phúc.",
@@ -15,7 +15,8 @@
   "A": "Đính chính (bài giảng chưa đúng)",
   "B": "Đúng một phần",
   "C": "Chưa đủ bằng chứng",
-  "D": "Ý kiến lâm sàng về liều"
+  "D": "Ý kiến lâm sàng về liều",
+  "E": "Quan điểm lâm sàng có cơ sở (y văn ủng hộ một phần, đang tranh luận hoặc chưa nghiên cứu tới)"
  },
  "excerptCodes": {
   "VC": "Vi chất",
@@ -44,12 +45,14 @@
   "episodes": 146,
   "withCard": 146,
   "corrections": {
-   "A": 126,
+   "A": 121,
    "B": 185,
-   "C": 161,
-   "D": 23
+   "C": 147,
+   "D": 23,
+   "E": 19
   },
-  "topics": 382
+  "topics": 382,
+  "formulas": 43
  },
  "episodes": [
   {
@@ -20220,7 +20223,7 @@
     "rối loạn ăn uống",
     "Thân – Tâm – Trí"
    ],
-   "summary": "Số 146 bàn về việc xem phim AI, phim ngắn không dứt ra được, điều Bs. Phúc gọi bằng hình ảnh 'ma tuý số'. Phim truyền thống như bữa cơm có chờ đợi, có nhai; phim AI như viên kẹo đường hoá học, ngọt bùng lên rồi trống rỗng. Dopamin là chất của động lực săn thưởng chứ không phải hormone hạnh phúc; năm chiếc móc (dopamin rẻ tiền, sảng văn, tò mò, dang dở, phần thưởng bất ngờ) giữ chân người xem. Trẻ em và người trẻ dễ bị cuốn hơn vì vỏ não trước trán hoàn thiện muộn. Bác sĩ kể lịch sử AI bằng chuyện ngôi làng, giải thích neuron nhân tạo bằng bể nước nhiều ống để người nghe hiểu mà không sợ, dùng mà không lệ thuộc. Lối ra: xem như người đạo diễn, thay bằng việc làm tay, đọc chậm, viết, gặp người thật, ăn đủ, ngủ đủ, đủ vi chất. Giao lưu: chu kỳ kinh 42 ngày, hiến máu và kho sắt, cuồng ăn, động kinh. Đối chiếu y văn: xem nhiều phim ngắn đi kèm chú ý và tự kiểm soát kém hơn (tương quan); chưa có bằng chứng màn hình gây tự kỷ hay động kinh; thuốc động kinh không được tự ngừng.",
+   "summary": "Số 146 bàn về việc xem phim AI, phim ngắn không dứt ra được, điều Bs. Phúc gọi bằng hình ảnh 'ma tuý số'. Phim truyền thống như bữa cơm có chờ đợi, có nhai; phim AI như viên kẹo đường hoá học, ngọt bùng lên rồi trống rỗng. Dopamin là chất của động lực săn thưởng chứ không phải hormone hạnh phúc; năm chiếc móc (dopamin rẻ tiền, sảng văn, tò mò, dang dở, phần thưởng bất ngờ) giữ chân người xem. Trẻ em và người trẻ dễ bị cuốn hơn vì vỏ não trước trán hoàn thiện muộn. Bác sĩ kể lịch sử AI bằng chuyện ngôi làng, giải thích neuron nhân tạo bằng bể nước nhiều ống để người nghe hiểu mà không sợ, dùng mà không lệ thuộc. Lối ra: xem như người đạo diễn, thay bằng việc làm tay, đọc chậm, viết, gặp người thật, ăn đủ, ngủ đủ, đủ vi chất. Giao lưu: chu kỳ kinh 42 ngày, hiến máu và kho sắt, cuồng ăn, động kinh. Đối chiếu y văn: xem nhiều phim ngắn đi kèm chú ý và tự kiểm soát kém hơn (tương quan); màn hình là một trong những yếu tố được bàn tới với tự kỷ, y văn còn tranh luận; vi chất đi cùng điều trị ở trẻ tự kỷ, ADHD có vài thử nghiệm ủng hộ; thuốc động kinh không được tự ngừng.",
    "labs": [
     "ferritin",
     "cbc",
@@ -20261,7 +20264,8 @@
     "Nguyen và cs., Psychol Bull 2025 (phim ngắn, nhận thức, sức khoẻ tâm thần)",
     "Pieh và cs., BMC Med 2025 (giảm thời gian dùng điện thoại)",
     "Madigan và cs., JAMA Pediatr 2019",
-    "Ophir và cs., JAMA Netw Open 2023 (màn hình và tự kỷ)",
+    "Ophir và cs., JAMA Netw Open 2023; Kushima và cs., JAMA Pediatr 2022 (màn hình và tự kỷ)",
+    "Adams và cs., BMC Pediatr 2011; Johnstone và cs., J Am Acad Child Adolesc Psychiatry 2022 (vi chất ở tự kỷ, ADHD)",
     "Chang và cs., PNAS 2015 (sách điện tử và giấc ngủ)",
     "Kiss và cs., JAMA 2015 – HEIRS (hiến máu, sắt)",
     "Faught và cs., Neurology 2008",
@@ -20289,33 +20293,8 @@
    ],
    "corrections": [
     {
-     "claim": "Phần động kinh ở trẻ: nói thuốc một mình không giúp hết bệnh, kỳ vọng nhiều vào vi chất",
-     "evidence": "WHO: tới 70% người bệnh có thể hết cơn khi dùng thuốc đúng; có thể cân nhắc ngừng thuốc sau 2 năm không cơn. Không tuân thủ thuốc liên quan nguy cơ tử vong cao gấp 3,32 lần (Faught, Neurology 2008, RANSOM, 33.658 người). Chưa có bằng chứng vi chất làm hết động kinh nói chung. (rủi ro cao)",
-     "status": "dinh_chinh"
-    },
-    {
-     "claim": "Tự kỷ, tăng động, động kinh: xếp trí tuệ nhân tạo là một trong những nguyên nhân (2:53:25)",
-     "evidence": "Phân tích gộp 46 nghiên cứu, 562.131 người: mối liên hệ màn hình – tự kỷ chưa đủ chứng cứ, mất ý nghĩa sau hiệu chỉnh sai lệch công bố (Ophir, JAMA Netw Open 2023). Trẻ tự kỷ có thể tìm đến màn hình nhiều hơn (chiều ngược). (rủi ro cao)",
-     "status": "dinh_chinh"
-    },
-    {
-     "claim": "Cảnh kích thích trong phim làm tim nhanh rồi về sau hở van tim; cortisol làm suy tuyến thượng thận (6:36:35)",
-     "evidence": "Hở van là tổn thương cấu trúc, không do xem phim. \"Suy (mệt) thượng thận\" do căng thẳng không phải chẩn đoán được công nhận; suy thượng thận thật có nguyên nhân tự miễn, tuyến yên, ngừng corticoid. (rủi ro cao)",
-     "status": "dinh_chinh"
-    },
-    {
      "claim": "\"Progesterone nó tăng lên tới đỉnh cao, tức là quản gia bắt đầu dọn sạch… niêm mạc tử cung nó bong ra\"; 3:04:21 hoàng thể là \"đào thải\" (3:09:10)",
      "evidence": "Ngược: progesteron giữ niêm mạc; kinh ra khi progesteron TỤT.",
-     "status": "dinh_chinh"
-    },
-    {
-     "claim": "Dopamin não thiếu rồi ruột thiếu máu rồi không tiết serotonin rồi não buồn, đói (3:42:34)",
-     "evidence": "Serotonin ruột 90–95% là đúng, nhưng không qua hàng rào máu não; não tự tổng hợp. Chuỗi là suy diễn.",
-     "status": "dinh_chinh"
-    },
-    {
-     "claim": "Thiếu dopamin thì \"dần dần chúng ta sẽ bị Alzheimer\" (mạch 3:39:43 – 3:41:08) (3:41:08)",
-     "evidence": "Alzheimer gắn với amyloid, tau; thiếu dopamin là cơ chế của Parkinson và một phần suy giảm điều hành.",
      "status": "dinh_chinh"
     },
     {
@@ -20329,13 +20308,18 @@
      "status": "dinh_chinh"
     },
     {
+     "claim": "Động kinh ở trẻ: khám thần kinh trước, rồi bàn với bác sĩ điều trị để bổ sung vi chất đi cùng phác đồ; nhấn rằng chỉ có thuốc mà thiếu chăm sóc toàn diện thì chưa đủ",
+     "evidence": "Thứ tự và tinh thần chăm sóc toàn diện là đúng. Có cơ sở cho vai trò vi chất: có thể động kinh phụ thuộc vitamin B6 (đồng thuận quốc tế, Coughlin 2021); phân tích gộp 2026 thấy vitamin D giảm khoảng 8 cơn mỗi tháng ở động kinh kháng thuốc. Còn chưa thống nhất: thử nghiệm 200 người năm 2025 không thấy khác giả dược. Cần nói đủ: tới 70% người bệnh hết cơn nhờ dùng thuốc đúng (WHO); tự ngừng thuốc nguy hiểm (Faught 2008). (rủi ro cao)",
+     "status": "mot_phan"
+    },
+    {
      "claim": "Phần cuồng ăn có liệt kê hành vi bù trừ, chưa kèm cảnh báo về tim và điện giải",
      "evidence": "Hành vi bù trừ có thể gây hạ kali, loạn nhịp; cần đánh giá dịch, điện giải và trị liệu chuyên khoa (NICE NG69). (rủi ro cao)",
      "status": "mot_phan"
     },
     {
-     "claim": "Cuồng ăn: có khuyên khám tâm lý – tâm thần (đúng), nhưng phần dài sau đó là bớt màn hình, vi chất, xem kênh; \"bạn đừng quá lo lắng\" (3:53:25)",
-     "evidence": "NICE NG69: trẻ vị thành niên ưu tiên liệu pháp gia đình; người lớn: tự trợ giúp có hướng dẫn rồi CBT-ED; thuốc không dùng đơn độc; chuyển chuyên khoa ngay. (rủi ro cao)",
+     "claim": "Cuồng ăn: khuyên khám tâm lý, tâm thần; kèm bớt màn hình, bổ sung vi chất, sinh hoạt lành",
+     "evidence": "Lời khuyên đi khám là đúng và quan trọng nhất. NICE NG69 nói rõ thêm: trẻ vị thành niên ưu tiên trị liệu gia đình, người lớn trị liệu nhận thức hành vi chuyên biệt; lối sống và dinh dưỡng đi cùng. (rủi ro cao)",
      "status": "mot_phan"
     },
     {
@@ -20344,33 +20328,43 @@
      "status": "mot_phan"
     },
     {
-     "claim": "Nguyên nhân kinh 42 ngày: vi chất, tâm lý/AI, bệnh lý (suy giáp, tuyến yên, prolactin). Không nhắc thai, buồng trứng đa nang, thiếu năng lượng do kiêng khem (3:10:25)",
-     "evidence": "AAFP 2019: thử thai đầu tiên; FSH, LH, prolactin, TSH; nguyên nhân hay gặp: vô kinh dưới đồi chức năng, PCOS, tăng prolactin. Chu kỳ > 35 ngày là thưa. (rủi ro cao)",
+     "claim": "Phim kích thích làm tăng adrenalin, tim nhanh, ngoại tâm thu, về sau hở van; cortisol kéo dài hại tuyến thượng thận",
+     "evidence": "Vế đầu có cơ sở: cảm xúc mạnh và căng thẳng làm tim nhanh, dễ khởi phát ngoại tâm thu. Hai vế sau chưa có nghiên cứu ủng hộ: hở van là tổn thương cấu trúc; suy thượng thận có nguyên nhân tự miễn, tuyến yên, ngừng corticoid.",
+     "status": "mot_phan"
+    },
+    {
+     "claim": "Thức đêm xem phim, sáng hôm sau mỡ máu và đường huyết tăng dù nhịn đói",
+     "evidence": "Hướng nói có cơ sở: một đêm ngủ 4 giờ làm giảm khả năng đáp ứng insulin khoảng 25% và tăng acid béo tự do ở người khoẻ (Donga 2010, 9 người). Cũng nghiên cứu ấy: đường huyết đói nền không đổi, nên con số xét nghiệm sáng hôm sau chưa chắc tăng ở mọi người.",
+     "status": "mot_phan"
+    },
+    {
+     "claim": "Kinh 42 ngày: tìm ở vi chất, tâm lý và lối sống, bệnh lý (suy giáp, tuyến yên, prolactin)",
+     "evidence": "Ba nhóm bác sĩ nêu đều đúng. Y văn bổ sung ba nguyên nhân hay gặp: có thai, buồng trứng đa nang, thiếu năng lượng do ăn quá ít (AAFP 2019). (rủi ro cao)",
+     "status": "mot_phan"
+    },
+    {
+     "claim": "Cảnh báo rằng nghiện thì không có lối thoát, ngay sau đó chỉ các cách thoát ra",
+     "evidence": "Là lời cảnh báo mạnh. Phần cuối chương trình chính bác sĩ chỉ lối ra, và khán giả đã bỏ được sau 3 tuần. Nghiên cứu cũng thấy giảm dùng điện thoại giúp tâm trạng khá lên.",
      "status": "mot_phan"
     },
     {
      "claim": "Mệt cuối ngày: gợi ý xem lại các số glutathion, CoQ10, creatin, NAC, NMN trước khi bàn hồng cầu nhỏ (2:58:52); nêu thalassemia, không gọi tên thiếu sắt (2:57:59)",
-     "evidence": "Phụ nữ trẻ, hồng cầu nhỏ, kinh nguyệt bất thường: thiếu sắt là nguyên nhân hàng đầu; cần ferritin, sắt, TIBC, điện di Hb trước.",
+     "evidence": "Bác sĩ có nhắc hồng cầu nhỏ và thalassemia. Bổ sung: ở phụ nữ trẻ, hồng cầu nhỏ, thiếu sắt là nguyên nhân hay gặp nhất; nên có ferritin, sắt, TIBC, điện di huyết sắc tố.",
      "status": "mot_phan"
     },
     {
      "claim": "\"Mất kinh dưới 40 tuổi… thì chúng ta bị mãn kinh sớm\"; chu kỳ bình thường 21–35 ngày (3:07:09) (3:13:27)",
-     "evidence": "Dưới 40 tuổi mất kinh phải loại trừ thai, PCOS, dưới đồi, prolactin, giáp; suy buồng trứng sớm cần FSH. FIGO 2018 (Munro): 24–38 ngày.",
+     "evidence": "Bác sĩ nêu đúng dấu hiệu cần chú ý. Bổ sung: dưới 40 tuổi mất kinh thì loại trừ thai, buồng trứng đa nang, prolactin, giáp; mãn kinh sớm cần xét nghiệm FSH mới kết luận. Chu kỳ 24–38 ngày theo FIGO 2018; sách cũ ghi 21–35 ngày.",
      "status": "mot_phan"
     },
     {
      "claim": "Trẻ xem phim: \"não trước không thể nào phát triển được nữa\", \"luôn luôn tăng động giảm chú ý, luôn luôn học dốt\" (6:34:45)",
-     "evidence": "Phim ngắn: 71 nghiên cứu, 98.299 người; nhận thức r = −0,34 (chú ý −0,38; ức chế −0,41), sức khoẻ tâm thần r = −0,21 (Nguyen, Psychol Bull 2025). Là tương quan.",
+     "evidence": "Cùng hướng với y văn: 71 nghiên cứu, 98.299 người, xem phim ngắn nhiều đi kèm chú ý kém hơn (r = −0,38), kiềm chế kém hơn (r = −0,41) (Nguyen 2025). Đây là tương quan, không phải trẻ nào cũng vậy.",
      "status": "mot_phan"
     },
     {
-     "claim": "Kết quả tốt trong thực tế chính là khoa học; \"nghiên cứu bỏ túi\" (2:46:59)",
-     "evidence": "Quan sát không đối chứng sinh giả thuyết, không chứng minh hiệu quả. Phần đòi học viên nêu tài liệu, độ tin cậy (2:48:31) rất tốt.",
-     "status": "mot_phan"
-    },
-    {
-     "claim": "\"Dopamine chính là hormone\" động lực; ba hormone hạnh phúc serotonin, endorphin, oxytocin (6:11:01)",
-     "evidence": "Ý chính đúng và tốt: dopamin gắn với dự đoán phần thưởng (Schultz, Science 1997). Trong não là chất dẫn truyền, không phải hormone.",
+     "claim": "Dopamin thiếu, ruột thiếu máu, giảm serotonin, não buồn và đói",
+     "evidence": "Trục ruột – não là có thật: 90–95% serotonin ở ruột, và ruột báo tin lên não qua dây thần kinh phế vị (trên chuột, cắt dây này thì thuốc serotonin uống mất tác dụng chống trầm cảm, McVey Neufeld 2019). Cần nói rõ: serotonin ruột không tự đi vào não, não tự làm phần của mình.",
      "status": "mot_phan"
     },
     {
@@ -20390,77 +20384,12 @@
     },
     {
      "claim": "Hồ sơ một người trẻ hiến máu: quy tóc yếu, mụn da đầu từ nhỏ hết cho thiếu sắt",
-     "evidence": "Triệu chứng có trước khi hiến máu thì không thể quy hết cho thiếu sắt. Gốc trắng là gốc tóc rụng tự nhiên (telogen).",
+     "evidence": "Thiếu sắt gây rụng tóc, tóc yếu là đúng. Phần triệu chứng có trước khi hiến máu thì còn nguyên nhân khác. Gốc trắng là gốc tóc rụng tự nhiên.",
      "status": "mot_phan"
     },
     {
-     "claim": "Người hiến máu nhiều lần: nghỉ 6–12 tháng, gặp bác sĩ để bổ sung sắt",
-     "evidence": "Phù hợp. HEIRS (JAMA 2015): không uống sắt, 67% chưa phục hồi kho sau 168 ngày. Riêng nghỉ mà không bổ sung có thể vẫn chưa đủ.",
-     "status": "mot_phan"
-    },
-    {
-     "claim": "Mỡ máu, axit uric, huyết áp sát ngưỡng ở một người trẻ được coi là “hồi chuông báo động”",
-     "evidence": "Lệch sát ngưỡng. HDL nam coi là thấp khi dưới khoảng 1,0 mmol/L. Huyết áp phải đo nhiều lần.",
-     "status": "mot_phan"
-    },
-    {
-     "claim": "\"Rất nhiều các bạn trẻ, chỉ 7, 8 tuổi trở lên đến 20 tuổi thôi, đã bị mỡ máu tăng… đường huyết tăng… béo phì\" được giải thích bằng việc AI cô lập con người (3:58:56)",
-     "evidence": "Nguyên nhân chính: khẩu phần, ít vận động, thiếu ngủ, di truyền; màn hình góp phần qua ngồi lâu và ăn vặt.",
-     "status": "mot_phan"
-    },
-    {
-     "claim": "Thư một khán giả đau dây thần kinh số V tự dừng thuốc rồi dùng vi chất; phần trả lời không nhắc việc tự dừng thuốc",
-     "evidence": "EAN 2019: thuốc đầu tay là carbamazepin/oxcarbazepin; không chịu được thuốc thì đổi thuốc hoặc bàn phẫu thuật; cần cộng hưởng từ để loại nguyên nhân thứ phát (Bendtsen, Eur J Neurol 2019). Bệnh có quãng tự lui. (rủi ro cao)",
-     "status": "chua_du_bang_chung"
-    },
-    {
-     "claim": "Lời kể một gia đình: con thay đổi hành vi, học tốt lên sau khi dùng vi chất và đổi lối sống (3:59:42)",
-     "evidence": "Chưa có vi chất nào được chứng minh chữa tự kỷ/ADHD. Trẻ tự kỷ kén ăn, sửa thiếu chất có thể giúp hành vi. Can thiệp hành vi – ngôn ngữ sớm là chính. (rủi ro cao)",
-     "status": "chua_du_bang_chung"
-    },
-    {
-     "claim": "Người chồng yếu sinh lý: \"tôi nói rất chính xác: đấy chính là nguyên nhân từ xem phim trí tuệ nhân tạo\"; 39:51 ca tương tự; 6:38:02 nhắc lại (5:44:43)",
-     "evidence": "Một ca kể lại, không khám, không chứng minh nhân quả. Rối loạn cương có thể là dấu hiệu sớm của bệnh mạch máu, đái tháo đường, thiếu testosteron, trầm cảm, tác dụng phụ thuốc. (rủi ro cao)",
-     "status": "chua_du_bang_chung"
-    },
-    {
-     "claim": "Xem phim một đêm thì sáng hôm sau mỡ máu, đường huyết chắc chắn tăng dù nhịn đói",
-     "evidence": "Thiếu ngủ có thể giảm nhạy insulin ngắn hạn, nhưng không \"đảm bảo\" ở mọi người; không có dữ liệu cho phim AI. (rủi ro cao)",
-     "status": "chua_du_bang_chung"
-    },
-    {
-     "claim": "Khán giả 3 vận động đồng nghiệp sau mổ tuyến giáp, bạn có vấn đề về phổi dùng vi chất, dẫn chuyện một người ung thư phổi; bác sĩ không nhắc giới hạn (2:22:33)",
-     "evidence": "Sau mổ giáp: canxi, sắt, magie cản hấp thu levothyroxin; canxi – D sau mổ phải theo phác đồ. Nốt phổi chưa chẩn đoán: nguy cơ trì hoãn. (rủi ro cao)",
-     "status": "chua_du_bang_chung"
-    },
-    {
-     "claim": "Nói rằng nghiện thì không có lối thoát",
-     "evidence": "Trái với lời khuyên ngay sau đó và với thực tế trị liệu; dễ làm người đang cần giúp bỏ cuộc. ICD-11 có rối loạn chơi game, chưa có \"nghiện phim AI\". (rủi ro cao)",
-     "status": "chua_du_bang_chung"
-    },
-    {
-     "claim": "Khán giả 4: nhân giáp trên 10 mm, TIRADS 3; tự tính đỡ 2/3 bệnh; bác sĩ khen (2:46:26; 3:55:13), không nhắc theo dõi (2:24:23)",
-     "evidence": "TIRADS 3 nguy cơ thấp nhưng vẫn cần siêu âm định kỳ, chọc hút theo kích thước.",
-     "status": "chua_du_bang_chung"
-    },
-    {
-     "claim": "AI làm dopamin tụt nên \"rối loạn kinh nguyệt, thậm chí là mất kinh luôn\"; 6:19:47 dopamin thấp sau xem phim gây \"run tay chân\", \"kéo dài kinh nguyệt\" (3:38:43)",
-     "evidence": "Dopamin ức chế prolactin là đúng. Chuỗi phim thành tụt dopamin thành tăng prolactin thành mất kinh chưa có nghiên cứu. Bốn đường dopamin tách biệt.",
-     "status": "chua_du_bang_chung"
-    },
-    {
-     "claim": "Trẻ bị hút vào quảng cáo thì vỏ não trước, chất trung gian \"lập tức\" bị huỷ hoại; tên số \"huỷ hoại não bộ\" (26:05)",
-     "evidence": "Theo dõi 2.441 trẻ: xem nhiều lúc 24, 36 tháng đi kèm điểm phát triển thấp hơn sau đó, mức nhỏ (β −0,06; −0,08; Madigan, JAMA Pediatr 2019). Không phải bằng chứng \"huỷ hoại\".",
-     "status": "chua_du_bang_chung"
-    },
-    {
-     "claim": "Ghi chép đều như một bác lớn tuổi, \"những người đang bị sa sút trí tuệ, chúng ta sẽ lấy lại được trí tuệ\" (3:55:39)",
-     "evidence": "Hoạt động trí tuệ có thể giúp chậm suy giảm, chưa có bằng chứng đảo ngược sa sút trí tuệ.",
-     "status": "chua_du_bang_chung"
-    },
-    {
-     "claim": "Lời động viên một người trẻ: sau một năm xét nghiệm sẽ rất đẹp",
-     "evidence": "Lời động viên nhưng là cam kết kết quả; van tim không thay đổi theo lối sống.",
+     "claim": "Khán giả chia sẻ vi chất cho người sau mổ tuyến giáp, người có vấn đề ở phổi",
+     "evidence": "Tinh thần chia sẻ là quý. Chưa có bằng chứng vi chất thay được theo dõi nốt phổi; sau mổ giáp thì canxi, sắt, magie cản hấp thu levothyroxin nếu uống gần nhau. (rủi ro cao)",
      "status": "chua_du_bang_chung"
     },
     {
@@ -20470,27 +20399,7 @@
     },
     {
      "claim": "Người có LDL nhích cao: vẫn nên thêm mỡ động vật như mỡ lợn; gạo lứt rang đã loại lectin",
-     "evidence": "AHA khuyên thay chất béo bão hoà bằng không bão hoà; nấu kỹ làm mất hoạt tính lectin, WHO khuyến khích ngũ cốc nguyên hạt.",
-     "status": "chua_du_bang_chung"
-    },
-    {
-     "claim": "Sốt, viêm xoang, răng sạm từ nhỏ là do thiếu vi chất từ trong bụng mẹ và kháng sinh; vi chất làm hết dịch xoang",
-     "evidence": "Suy đoán hồi cứu. Kháng sinh gây răng sạm màu chỉ đúng với nhóm tetracyclin. Hết chảy mũi sau 4 tháng: chưa chứng minh nhân quả.",
-     "status": "chua_du_bang_chung"
-    },
-    {
-     "claim": "Dopamin vượt đỉnh trong 3 giây, bám đỉnh, dừng thì \"đâm xuống dưới vô cùng thấp\"; đồ thị 3:47:00 (6:17:08)",
-     "evidence": "PET ở người thấy tăng giải phóng dopamin khi chơi game (Koepp, Nature 1998); chưa có phép đo với phim AI, chưa có đường cong 3 giây.",
-     "status": "chua_du_bang_chung"
-    },
-    {
-     "claim": "\"Chỉ cần xem mỗi một ngày trên 40 phút thôi thì cái giá phải trả rất đắt\" (6:40:48)",
-     "evidence": "Không tìm thấy căn cứ cho ngưỡng 40 phút.",
-     "status": "chua_du_bang_chung"
-    },
-    {
-     "claim": "Phim AI gây trào ngược, đau dạ dày, ruột kích thích, \"rò rỉ ruột\" (6:40:21)",
-     "evidence": "Căng thẳng làm nặng triệu chứng chức năng; \"rò rỉ ruột\" do xem phim không có dữ liệu.",
+     "evidence": "Khác khuyến nghị hiện hành: AHA khuyên thay bớt chất béo bão hoà bằng chất béo không bão hoà ở người LDL cao. Về lectin: nấu kỹ làm mất hoạt tính, WHO khuyến khích ngũ cốc nguyên hạt.",
      "status": "chua_du_bang_chung"
     },
     {
@@ -20499,14 +20408,109 @@
      "status": "y_kien_lieu"
     },
     {
-     "claim": "Ý kiến lâm sàng: Khán giả tự dùng vitamin D dài ngày vì nghĩ mình thiếu, 6 tháng sau mới xét nghiệm (2:21:32)",
-     "evidence": "Liều này dưới ngưỡng trên 4.000 IU/ngày của NIH, nhưng tự dùng dài không xét nghiệm, cộng nhiều lọ có D là cách làm nên chỉnh; D tích luỹ, nguy cơ ở người sỏi thận, tăng canxi máu.",
+     "claim": "Ý kiến lâm sàng: Khán giả dùng vitamin D dài ngày vì thấy mình thiếu, 6 tháng sau xét nghiệm lại",
+     "evidence": "Mức khán giả dùng nằm trong ngưỡng an toàn cho người lớn khoẻ (NIH ODS) và cách thử lại sau vài tháng là hợp lý. Người sỏi thận, tăng canxi máu hỏi bác sĩ trước.",
      "status": "y_kien_lieu"
     },
     {
      "claim": "Ý kiến lâm sàng: Đọc nguyên liều omega-3 trong thư; magie threonat “đi thẳng” vào tế bào não",
      "evidence": "Mức omega-3 thường dùng an toàn ở người khoẻ; magie L-threonat dữ liệu ở người còn ít, “đi thẳng” là nói quá.",
      "status": "y_kien_lieu"
+    },
+    {
+     "claim": "Một khán giả đau dây thần kinh số V kể hết đau sau khi dùng vi chất; bác sĩ ghi nhận kết quả",
+     "evidence": "Có tín hiệu cùng hướng: nhóm bệnh nhân đau dây V có B12 thấp hơn (Dhole 2022, 40 người); magie truyền tĩnh mạch kèm thuốc giãn cơ giảm đau từ một nửa trở lên ở 86,9% đợt điều trị (Ong 2026). Chưa có thử nghiệm riêng cho vi chất đường uống. Bệnh có quãng tự lui, và cần cộng hưởng từ tìm nguyên nhân (EAN 2019). Kèm lời nhắc: không tự ngừng thuốc. (rủi ro cao)",
+     "status": "quan_diem_lam_sang"
+    },
+    {
+     "claim": "Tự kỷ, tăng động, động kinh: thiếu vi chất là một nguyên nhân, trí tuệ nhân tạo và màn hình là một trong những yếu tố tác động",
+     "evidence": "Bác sĩ nói \"một trong những\", không nói duy nhất. Y văn đang tranh luận: 84.030 cặp mẹ con ở Nhật, bé trai xem màn hình 2 đến 4 giờ mỗi ngày lúc 1 tuổi có khả năng được chẩn đoán tự kỷ lúc 3 tuổi cao gấp khoảng 3,5 lần, bé gái không thấy liên quan (Kushima 2022); phân tích gộp 46 nghiên cứu thì cho rằng chưa đủ chứng cứ (Ophir 2023). Chưa phân định được nhân quả, trẻ tự kỷ có thể tìm đến màn hình nhiều hơn.",
+     "status": "quan_diem_lam_sang"
+    },
+    {
+     "claim": "Lời kể một gia đình: con bớt đánh, học tốt lên sau khi dùng vi chất và đổi lối sống; bác sĩ tin nhiều trẻ sẽ thay đổi",
+     "evidence": "Có thử nghiệm ngẫu nhiên ủng hộ. Tự kỷ: vi chất tổng hợp ở 141 người giúp giảm tăng động và cơn bùng nổ, tăng hiểu ngôn ngữ, ba thang đo khác không đổi (Adams 2011). Tăng động giảm chú ý: 54% đáp ứng so với 18% giả dược (Johnstone 2022); giảm hung hăng (Rucklidge 2018). Mức giúp là hỗ trợ, chưa phải chữa khỏi. Can thiệp sớm vẫn đi cùng.",
+     "status": "quan_diem_lam_sang"
+    },
+    {
+     "claim": "Người chồng yếu sinh lý, đã khám mà chưa đỡ: bác sĩ quy cho việc mê phim trí tuệ nhân tạo",
+     "evidence": "Quan điểm từ ca thực tế, có dữ liệu cùng hướng: phân tích di truyền thấy dùng máy tính giải trí nhiều liên quan rối loạn cương, OR 3,57 (Huangfu 2024). Riêng phim trí tuệ nhân tạo chưa ai nghiên cứu. Rối loạn cương cũng có thể là dấu hiệu sớm của bệnh mạch máu, đái tháo đường, nội tiết. Nên khám trước.",
+     "status": "quan_diem_lam_sang"
+    },
+    {
+     "claim": "Khán giả kể đỡ khoảng hai phần ba số bệnh sau khi bổ sung vi chất; có kèm nhân giáp nhóm nguy cơ thấp",
+     "evidence": "Kết quả thực tế về đau nửa đầu, bàng quang, vai gáy, gối là đáng ghi nhận; người kể tự chấm điểm nên chưa so sánh được. Nhân giáp nhóm TIRADS 3 vẫn siêu âm theo hẹn.",
+     "status": "quan_diem_lam_sang"
+    },
+    {
+     "claim": "Mê phim trí tuệ nhân tạo làm rối loạn dopamin, kéo theo rối loạn kinh nguyệt, run tay chân",
+     "evidence": "Quan điểm lâm sàng dựa trên sinh lý đúng: dopamin kìm prolactin, prolactin tăng thì kinh rối loạn. Cả chuỗi từ phim đến mất kinh chưa ai nghiên cứu, nên chưa khẳng định cũng chưa bác bỏ được.",
+     "status": "quan_diem_lam_sang"
+    },
+    {
+     "claim": "Video cuốn hút làm hại vỏ não trước trán của trẻ; tên số \"huỷ hoại não bộ\"",
+     "evidence": "Hình ảnh cảnh báo, hướng nói có cơ sở: theo dõi 2.441 trẻ, xem nhiều lúc 24 và 36 tháng đi kèm điểm phát triển thấp hơn về sau, mức nhỏ (Madigan 2019). Ảnh hưởng trực tiếp lên mô não do phim trí tuệ nhân tạo thì y văn chưa nghiên cứu tới.",
+     "status": "quan_diem_lam_sang"
+    },
+    {
+     "claim": "Thiếu dopamin kéo dài thì dần dần có thể đến Alzheimer",
+     "evidence": "Có liên quan thật: phân tích gộp trên 512 bệnh nhân Alzheimer thấy dopamin và thụ thể dopamin giảm (Pan 2019). Cái nào có trước thì chưa rõ; amyloid và tau vẫn là cơ chế được biết nhiều nhất.",
+     "status": "quan_diem_lam_sang"
+    },
+    {
+     "claim": "Ghi chép, dùng trí não đều đặn thì người sa sút trí tuệ lấy lại được phần nào trí tuệ",
+     "evidence": "Có cơ sở: tổng quan Cochrane 2023, 37 thử nghiệm, kích thích trí não giúp người sa sút trí tuệ nhẹ và vừa khá hơn khoảng 2 điểm MMSE, giao tiếp tốt hơn. Lợi ích nhỏ, ngắn hạn, chưa phải hồi phục hoàn toàn (Woods 2023).",
+     "status": "quan_diem_lam_sang"
+    },
+    {
+     "claim": "Lời động viên một người trẻ: giữ nếp sống lành một năm, xét nghiệm sẽ đẹp",
+     "evidence": "Lời động viên hợp lý với mỡ máu, axit uric, huyết áp sát ngưỡng, là những chỉ số đổi được nhờ lối sống. Riêng van tim không thay đổi theo lối sống.",
+     "status": "quan_diem_lam_sang"
+    },
+    {
+     "claim": "Sốt, viêm xoang từ nhỏ liên quan thiếu vi chất từ trong bụng mẹ; bổ sung vi chất thì hết chảy mũi",
+     "evidence": "Có cơ sở một phần: người viêm xoang mạn có vitamin D thấp hơn người khoẻ (phân tích gộp 8 nghiên cứu, Li 2021). Chữa bằng vi chất thì cần thêm thử nghiệm. Răng sạm do kháng sinh chỉ gặp với nhóm tetracyclin.",
+     "status": "quan_diem_lam_sang"
+    },
+    {
+     "claim": "Kết quả tốt lặp lại trong thực tế cũng là khoa học; \"nghiên cứu bỏ túi\" của bác sĩ thực hành",
+     "evidence": "Quan sát lâm sàng là một bậc của bằng chứng và là nơi nhiều phát hiện bắt đầu. Bước tiếp theo là có nhóm so sánh. Chính bác sĩ cũng yêu cầu nêu tài liệu và độ tin cậy.",
+     "status": "quan_diem_lam_sang"
+    },
+    {
+     "claim": "Dopamin là hormone của động lực đi săn phần thưởng, không phải hormone hạnh phúc",
+     "evidence": "Đúng: tín hiệu dopamin gắn với dự đoán phần thưởng (Schultz 1997). Dopamin vừa là chất dẫn truyền trong não, vừa là hormone vùng dưới đồi kìm prolactin, nên gọi là hormone không sai.",
+     "status": "quan_diem_lam_sang"
+    },
+    {
+     "claim": "Phim trí tuệ nhân tạo đẩy dopamin vọt đỉnh trong vài giây, dừng thì rơi sâu; vẽ đồ thị trên bảng",
+     "evidence": "Hình minh hoạ hợp lý: chụp PET thấy dopamin tăng khi chơi trò chơi điện tử (Koepp 1998). Đường cong với phim trí tuệ nhân tạo thì chưa ai đo.",
+     "status": "quan_diem_lam_sang"
+    },
+    {
+     "claim": "Mỗi ngày không nên xem quá khoảng 40 phút",
+     "evidence": "Ngưỡng theo kinh nghiệm của bác sĩ; y văn chưa đặt con số nào cho phim trí tuệ nhân tạo. Xem ít hơn thì có lợi là hướng đúng.",
+     "status": "quan_diem_lam_sang"
+    },
+    {
+     "claim": "Mê phim gây trào ngược, đau dạ dày, ruột kích thích, \"rò rỉ ruột\"",
+     "evidence": "Có cơ sở qua đường căng thẳng: thử nghiệm ở người khoẻ thấy căng thẳng tâm lý cấp làm tăng tính thấm ruột non ở người có cortisol tăng (Vanuytsel 2014). Riêng việc xem phim thì y văn chưa nghiên cứu.",
+     "status": "quan_diem_lam_sang"
+    },
+    {
+     "claim": "Người hiến máu nhiều lần: nghỉ 6–12 tháng, gặp bác sĩ để bổ sung sắt",
+     "evidence": "Khớp y văn: không bổ sung sắt thì 67% chưa phục hồi kho sau 168 ngày (HEIRS, Kiss 2015).",
+     "status": "quan_diem_lam_sang"
+    },
+    {
+     "claim": "Mỡ máu, axit uric, huyết áp sát ngưỡng ở một người trẻ là \"hồi chuông báo động\"",
+     "evidence": "Có cơ sở: theo hướng dẫn Hoa Kỳ 2017, huyết áp từ 130/80 đã xếp tăng huyết áp giai đoạn 1, nên ở người trẻ là đáng chú ý. Cần đo nhiều lần mới kết luận.",
+     "status": "quan_diem_lam_sang"
+    },
+    {
+     "claim": "Trẻ em, thanh niên tăng mỡ máu, đường huyết, béo phì liên quan lối sống cô lập với màn hình",
+     "evidence": "Đúng hướng: màn hình góp phần qua ngồi lâu, ăn vặt, thiếu ngủ; cùng với khẩu phần và di truyền.",
+     "status": "quan_diem_lam_sang"
     }
    ]
   }
@@ -21579,53 +21583,8 @@
    "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
    "group": "A",
    "groupKey": "dinh_chinh",
-   "claim": "Phần động kinh ở trẻ: nói thuốc một mình không giúp hết bệnh, kỳ vọng nhiều vào vi chất",
-   "evidence": "WHO: tới 70% người bệnh có thể hết cơn khi dùng thuốc đúng; có thể cân nhắc ngừng thuốc sau 2 năm không cơn. Không tuân thủ thuốc liên quan nguy cơ tử vong cao gấp 3,32 lần (Faught, Neurology 2008, RANSOM, 33.658 người). Chưa có bằng chứng vi chất làm hết động kinh nói chung. (rủi ro cao)",
-   "risk": "cao"
-  },
-  {
-   "episode": "0146",
-   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
-   "group": "A",
-   "groupKey": "dinh_chinh",
-   "claim": "Tự kỷ, tăng động, động kinh: xếp trí tuệ nhân tạo là một trong những nguyên nhân (2:53:25)",
-   "evidence": "Phân tích gộp 46 nghiên cứu, 562.131 người: mối liên hệ màn hình – tự kỷ chưa đủ chứng cứ, mất ý nghĩa sau hiệu chỉnh sai lệch công bố (Ophir, JAMA Netw Open 2023). Trẻ tự kỷ có thể tìm đến màn hình nhiều hơn (chiều ngược). (rủi ro cao)",
-   "risk": "cao"
-  },
-  {
-   "episode": "0146",
-   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
-   "group": "A",
-   "groupKey": "dinh_chinh",
-   "claim": "Cảnh kích thích trong phim làm tim nhanh rồi về sau hở van tim; cortisol làm suy tuyến thượng thận (6:36:35)",
-   "evidence": "Hở van là tổn thương cấu trúc, không do xem phim. \"Suy (mệt) thượng thận\" do căng thẳng không phải chẩn đoán được công nhận; suy thượng thận thật có nguyên nhân tự miễn, tuyến yên, ngừng corticoid. (rủi ro cao)",
-   "risk": "cao"
-  },
-  {
-   "episode": "0146",
-   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
-   "group": "A",
-   "groupKey": "dinh_chinh",
    "claim": "\"Progesterone nó tăng lên tới đỉnh cao, tức là quản gia bắt đầu dọn sạch… niêm mạc tử cung nó bong ra\"; 3:04:21 hoàng thể là \"đào thải\" (3:09:10)",
    "evidence": "Ngược: progesteron giữ niêm mạc; kinh ra khi progesteron TỤT.",
-   "risk": null
-  },
-  {
-   "episode": "0146",
-   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
-   "group": "A",
-   "groupKey": "dinh_chinh",
-   "claim": "Dopamin não thiếu rồi ruột thiếu máu rồi không tiết serotonin rồi não buồn, đói (3:42:34)",
-   "evidence": "Serotonin ruột 90–95% là đúng, nhưng không qua hàng rào máu não; não tự tổng hợp. Chuỗi là suy diễn.",
-   "risk": null
-  },
-  {
-   "episode": "0146",
-   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
-   "group": "A",
-   "groupKey": "dinh_chinh",
-   "claim": "Thiếu dopamin thì \"dần dần chúng ta sẽ bị Alzheimer\" (mạch 3:39:43 – 3:41:08) (3:41:08)",
-   "evidence": "Alzheimer gắn với amyloid, tau; thiếu dopamin là cơ chế của Parkinson và một phần suy giảm điều hành.",
    "risk": null
   },
   {
@@ -23172,6 +23131,15 @@
    "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
    "group": "B",
    "groupKey": "dung_mot_phan",
+   "claim": "Động kinh ở trẻ: khám thần kinh trước, rồi bàn với bác sĩ điều trị để bổ sung vi chất đi cùng phác đồ; nhấn rằng chỉ có thuốc mà thiếu chăm sóc toàn diện thì chưa đủ",
+   "evidence": "Thứ tự và tinh thần chăm sóc toàn diện là đúng. Có cơ sở cho vai trò vi chất: có thể động kinh phụ thuộc vitamin B6 (đồng thuận quốc tế, Coughlin 2021); phân tích gộp 2026 thấy vitamin D giảm khoảng 8 cơn mỗi tháng ở động kinh kháng thuốc. Còn chưa thống nhất: thử nghiệm 200 người năm 2025 không thấy khác giả dược. Cần nói đủ: tới 70% người bệnh hết cơn nhờ dùng thuốc đúng (WHO); tự ngừng thuốc nguy hiểm (Faught 2008). (rủi ro cao)",
+   "risk": "cao"
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "B",
+   "groupKey": "dung_mot_phan",
    "claim": "Phần cuồng ăn có liệt kê hành vi bù trừ, chưa kèm cảnh báo về tim và điện giải",
    "evidence": "Hành vi bù trừ có thể gây hạ kali, loạn nhịp; cần đánh giá dịch, điện giải và trị liệu chuyên khoa (NICE NG69). (rủi ro cao)",
    "risk": "cao"
@@ -23181,8 +23149,8 @@
    "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
    "group": "B",
    "groupKey": "dung_mot_phan",
-   "claim": "Cuồng ăn: có khuyên khám tâm lý – tâm thần (đúng), nhưng phần dài sau đó là bớt màn hình, vi chất, xem kênh; \"bạn đừng quá lo lắng\" (3:53:25)",
-   "evidence": "NICE NG69: trẻ vị thành niên ưu tiên liệu pháp gia đình; người lớn: tự trợ giúp có hướng dẫn rồi CBT-ED; thuốc không dùng đơn độc; chuyển chuyên khoa ngay. (rủi ro cao)",
+   "claim": "Cuồng ăn: khuyên khám tâm lý, tâm thần; kèm bớt màn hình, bổ sung vi chất, sinh hoạt lành",
+   "evidence": "Lời khuyên đi khám là đúng và quan trọng nhất. NICE NG69 nói rõ thêm: trẻ vị thành niên ưu tiên trị liệu gia đình, người lớn trị liệu nhận thức hành vi chuyên biệt; lối sống và dinh dưỡng đi cùng. (rủi ro cao)",
    "risk": "cao"
   },
   {
@@ -23199,8 +23167,26 @@
    "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
    "group": "B",
    "groupKey": "dung_mot_phan",
-   "claim": "Nguyên nhân kinh 42 ngày: vi chất, tâm lý/AI, bệnh lý (suy giáp, tuyến yên, prolactin). Không nhắc thai, buồng trứng đa nang, thiếu năng lượng do kiêng khem (3:10:25)",
-   "evidence": "AAFP 2019: thử thai đầu tiên; FSH, LH, prolactin, TSH; nguyên nhân hay gặp: vô kinh dưới đồi chức năng, PCOS, tăng prolactin. Chu kỳ > 35 ngày là thưa. (rủi ro cao)",
+   "claim": "Phim kích thích làm tăng adrenalin, tim nhanh, ngoại tâm thu, về sau hở van; cortisol kéo dài hại tuyến thượng thận",
+   "evidence": "Vế đầu có cơ sở: cảm xúc mạnh và căng thẳng làm tim nhanh, dễ khởi phát ngoại tâm thu. Hai vế sau chưa có nghiên cứu ủng hộ: hở van là tổn thương cấu trúc; suy thượng thận có nguyên nhân tự miễn, tuyến yên, ngừng corticoid.",
+   "risk": null
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "B",
+   "groupKey": "dung_mot_phan",
+   "claim": "Thức đêm xem phim, sáng hôm sau mỡ máu và đường huyết tăng dù nhịn đói",
+   "evidence": "Hướng nói có cơ sở: một đêm ngủ 4 giờ làm giảm khả năng đáp ứng insulin khoảng 25% và tăng acid béo tự do ở người khoẻ (Donga 2010, 9 người). Cũng nghiên cứu ấy: đường huyết đói nền không đổi, nên con số xét nghiệm sáng hôm sau chưa chắc tăng ở mọi người.",
+   "risk": null
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "B",
+   "groupKey": "dung_mot_phan",
+   "claim": "Kinh 42 ngày: tìm ở vi chất, tâm lý và lối sống, bệnh lý (suy giáp, tuyến yên, prolactin)",
+   "evidence": "Ba nhóm bác sĩ nêu đều đúng. Y văn bổ sung ba nguyên nhân hay gặp: có thai, buồng trứng đa nang, thiếu năng lượng do ăn quá ít (AAFP 2019). (rủi ro cao)",
    "risk": "cao"
   },
   {
@@ -23208,8 +23194,17 @@
    "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
    "group": "B",
    "groupKey": "dung_mot_phan",
+   "claim": "Cảnh báo rằng nghiện thì không có lối thoát, ngay sau đó chỉ các cách thoát ra",
+   "evidence": "Là lời cảnh báo mạnh. Phần cuối chương trình chính bác sĩ chỉ lối ra, và khán giả đã bỏ được sau 3 tuần. Nghiên cứu cũng thấy giảm dùng điện thoại giúp tâm trạng khá lên.",
+   "risk": null
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "B",
+   "groupKey": "dung_mot_phan",
    "claim": "Mệt cuối ngày: gợi ý xem lại các số glutathion, CoQ10, creatin, NAC, NMN trước khi bàn hồng cầu nhỏ (2:58:52); nêu thalassemia, không gọi tên thiếu sắt (2:57:59)",
-   "evidence": "Phụ nữ trẻ, hồng cầu nhỏ, kinh nguyệt bất thường: thiếu sắt là nguyên nhân hàng đầu; cần ferritin, sắt, TIBC, điện di Hb trước.",
+   "evidence": "Bác sĩ có nhắc hồng cầu nhỏ và thalassemia. Bổ sung: ở phụ nữ trẻ, hồng cầu nhỏ, thiếu sắt là nguyên nhân hay gặp nhất; nên có ferritin, sắt, TIBC, điện di huyết sắc tố.",
    "risk": null
   },
   {
@@ -23218,7 +23213,7 @@
    "group": "B",
    "groupKey": "dung_mot_phan",
    "claim": "\"Mất kinh dưới 40 tuổi… thì chúng ta bị mãn kinh sớm\"; chu kỳ bình thường 21–35 ngày (3:07:09) (3:13:27)",
-   "evidence": "Dưới 40 tuổi mất kinh phải loại trừ thai, PCOS, dưới đồi, prolactin, giáp; suy buồng trứng sớm cần FSH. FIGO 2018 (Munro): 24–38 ngày.",
+   "evidence": "Bác sĩ nêu đúng dấu hiệu cần chú ý. Bổ sung: dưới 40 tuổi mất kinh thì loại trừ thai, buồng trứng đa nang, prolactin, giáp; mãn kinh sớm cần xét nghiệm FSH mới kết luận. Chu kỳ 24–38 ngày theo FIGO 2018; sách cũ ghi 21–35 ngày.",
    "risk": null
   },
   {
@@ -23227,7 +23222,7 @@
    "group": "B",
    "groupKey": "dung_mot_phan",
    "claim": "Trẻ xem phim: \"não trước không thể nào phát triển được nữa\", \"luôn luôn tăng động giảm chú ý, luôn luôn học dốt\" (6:34:45)",
-   "evidence": "Phim ngắn: 71 nghiên cứu, 98.299 người; nhận thức r = −0,34 (chú ý −0,38; ức chế −0,41), sức khoẻ tâm thần r = −0,21 (Nguyen, Psychol Bull 2025). Là tương quan.",
+   "evidence": "Cùng hướng với y văn: 71 nghiên cứu, 98.299 người, xem phim ngắn nhiều đi kèm chú ý kém hơn (r = −0,38), kiềm chế kém hơn (r = −0,41) (Nguyen 2025). Đây là tương quan, không phải trẻ nào cũng vậy.",
    "risk": null
   },
   {
@@ -23235,17 +23230,8 @@
    "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
    "group": "B",
    "groupKey": "dung_mot_phan",
-   "claim": "Kết quả tốt trong thực tế chính là khoa học; \"nghiên cứu bỏ túi\" (2:46:59)",
-   "evidence": "Quan sát không đối chứng sinh giả thuyết, không chứng minh hiệu quả. Phần đòi học viên nêu tài liệu, độ tin cậy (2:48:31) rất tốt.",
-   "risk": null
-  },
-  {
-   "episode": "0146",
-   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
-   "group": "B",
-   "groupKey": "dung_mot_phan",
-   "claim": "\"Dopamine chính là hormone\" động lực; ba hormone hạnh phúc serotonin, endorphin, oxytocin (6:11:01)",
-   "evidence": "Ý chính đúng và tốt: dopamin gắn với dự đoán phần thưởng (Schultz, Science 1997). Trong não là chất dẫn truyền, không phải hormone.",
+   "claim": "Dopamin thiếu, ruột thiếu máu, giảm serotonin, não buồn và đói",
+   "evidence": "Trục ruột – não là có thật: 90–95% serotonin ở ruột, và ruột báo tin lên não qua dây thần kinh phế vị (trên chuột, cắt dây này thì thuốc serotonin uống mất tác dụng chống trầm cảm, McVey Neufeld 2019). Cần nói rõ: serotonin ruột không tự đi vào não, não tự làm phần của mình.",
    "risk": null
   },
   {
@@ -23281,34 +23267,7 @@
    "group": "B",
    "groupKey": "dung_mot_phan",
    "claim": "Hồ sơ một người trẻ hiến máu: quy tóc yếu, mụn da đầu từ nhỏ hết cho thiếu sắt",
-   "evidence": "Triệu chứng có trước khi hiến máu thì không thể quy hết cho thiếu sắt. Gốc trắng là gốc tóc rụng tự nhiên (telogen).",
-   "risk": null
-  },
-  {
-   "episode": "0146",
-   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
-   "group": "B",
-   "groupKey": "dung_mot_phan",
-   "claim": "Người hiến máu nhiều lần: nghỉ 6–12 tháng, gặp bác sĩ để bổ sung sắt",
-   "evidence": "Phù hợp. HEIRS (JAMA 2015): không uống sắt, 67% chưa phục hồi kho sau 168 ngày. Riêng nghỉ mà không bổ sung có thể vẫn chưa đủ.",
-   "risk": null
-  },
-  {
-   "episode": "0146",
-   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
-   "group": "B",
-   "groupKey": "dung_mot_phan",
-   "claim": "Mỡ máu, axit uric, huyết áp sát ngưỡng ở một người trẻ được coi là “hồi chuông báo động”",
-   "evidence": "Lệch sát ngưỡng. HDL nam coi là thấp khi dưới khoảng 1,0 mmol/L. Huyết áp phải đo nhiều lần.",
-   "risk": null
-  },
-  {
-   "episode": "0146",
-   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
-   "group": "B",
-   "groupKey": "dung_mot_phan",
-   "claim": "\"Rất nhiều các bạn trẻ, chỉ 7, 8 tuổi trở lên đến 20 tuổi thôi, đã bị mỡ máu tăng… đường huyết tăng… béo phì\" được giải thích bằng việc AI cô lập con người (3:58:56)",
-   "evidence": "Nguyên nhân chính: khẩu phần, ít vận động, thiếu ngủ, di truyền; màn hình góp phần qua ngồi lâu và ăn vặt.",
+   "evidence": "Thiếu sắt gây rụng tóc, tóc yếu là đúng. Phần triệu chứng có trước khi hiến máu thì còn nguyên nhân khác. Gốc trắng là gốc tóc rụng tự nhiên.",
    "risk": null
   },
   {
@@ -24612,99 +24571,9 @@
    "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
    "group": "C",
    "groupKey": "chua_du_bang_chung",
-   "claim": "Thư một khán giả đau dây thần kinh số V tự dừng thuốc rồi dùng vi chất; phần trả lời không nhắc việc tự dừng thuốc",
-   "evidence": "EAN 2019: thuốc đầu tay là carbamazepin/oxcarbazepin; không chịu được thuốc thì đổi thuốc hoặc bàn phẫu thuật; cần cộng hưởng từ để loại nguyên nhân thứ phát (Bendtsen, Eur J Neurol 2019). Bệnh có quãng tự lui. (rủi ro cao)",
+   "claim": "Khán giả chia sẻ vi chất cho người sau mổ tuyến giáp, người có vấn đề ở phổi",
+   "evidence": "Tinh thần chia sẻ là quý. Chưa có bằng chứng vi chất thay được theo dõi nốt phổi; sau mổ giáp thì canxi, sắt, magie cản hấp thu levothyroxin nếu uống gần nhau. (rủi ro cao)",
    "risk": "cao"
-  },
-  {
-   "episode": "0146",
-   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
-   "group": "C",
-   "groupKey": "chua_du_bang_chung",
-   "claim": "Lời kể một gia đình: con thay đổi hành vi, học tốt lên sau khi dùng vi chất và đổi lối sống (3:59:42)",
-   "evidence": "Chưa có vi chất nào được chứng minh chữa tự kỷ/ADHD. Trẻ tự kỷ kén ăn, sửa thiếu chất có thể giúp hành vi. Can thiệp hành vi – ngôn ngữ sớm là chính. (rủi ro cao)",
-   "risk": "cao"
-  },
-  {
-   "episode": "0146",
-   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
-   "group": "C",
-   "groupKey": "chua_du_bang_chung",
-   "claim": "Người chồng yếu sinh lý: \"tôi nói rất chính xác: đấy chính là nguyên nhân từ xem phim trí tuệ nhân tạo\"; 39:51 ca tương tự; 6:38:02 nhắc lại (5:44:43)",
-   "evidence": "Một ca kể lại, không khám, không chứng minh nhân quả. Rối loạn cương có thể là dấu hiệu sớm của bệnh mạch máu, đái tháo đường, thiếu testosteron, trầm cảm, tác dụng phụ thuốc. (rủi ro cao)",
-   "risk": "cao"
-  },
-  {
-   "episode": "0146",
-   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
-   "group": "C",
-   "groupKey": "chua_du_bang_chung",
-   "claim": "Xem phim một đêm thì sáng hôm sau mỡ máu, đường huyết chắc chắn tăng dù nhịn đói",
-   "evidence": "Thiếu ngủ có thể giảm nhạy insulin ngắn hạn, nhưng không \"đảm bảo\" ở mọi người; không có dữ liệu cho phim AI. (rủi ro cao)",
-   "risk": "cao"
-  },
-  {
-   "episode": "0146",
-   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
-   "group": "C",
-   "groupKey": "chua_du_bang_chung",
-   "claim": "Khán giả 3 vận động đồng nghiệp sau mổ tuyến giáp, bạn có vấn đề về phổi dùng vi chất, dẫn chuyện một người ung thư phổi; bác sĩ không nhắc giới hạn (2:22:33)",
-   "evidence": "Sau mổ giáp: canxi, sắt, magie cản hấp thu levothyroxin; canxi – D sau mổ phải theo phác đồ. Nốt phổi chưa chẩn đoán: nguy cơ trì hoãn. (rủi ro cao)",
-   "risk": "cao"
-  },
-  {
-   "episode": "0146",
-   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
-   "group": "C",
-   "groupKey": "chua_du_bang_chung",
-   "claim": "Nói rằng nghiện thì không có lối thoát",
-   "evidence": "Trái với lời khuyên ngay sau đó và với thực tế trị liệu; dễ làm người đang cần giúp bỏ cuộc. ICD-11 có rối loạn chơi game, chưa có \"nghiện phim AI\". (rủi ro cao)",
-   "risk": "cao"
-  },
-  {
-   "episode": "0146",
-   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
-   "group": "C",
-   "groupKey": "chua_du_bang_chung",
-   "claim": "Khán giả 4: nhân giáp trên 10 mm, TIRADS 3; tự tính đỡ 2/3 bệnh; bác sĩ khen (2:46:26; 3:55:13), không nhắc theo dõi (2:24:23)",
-   "evidence": "TIRADS 3 nguy cơ thấp nhưng vẫn cần siêu âm định kỳ, chọc hút theo kích thước.",
-   "risk": null
-  },
-  {
-   "episode": "0146",
-   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
-   "group": "C",
-   "groupKey": "chua_du_bang_chung",
-   "claim": "AI làm dopamin tụt nên \"rối loạn kinh nguyệt, thậm chí là mất kinh luôn\"; 6:19:47 dopamin thấp sau xem phim gây \"run tay chân\", \"kéo dài kinh nguyệt\" (3:38:43)",
-   "evidence": "Dopamin ức chế prolactin là đúng. Chuỗi phim thành tụt dopamin thành tăng prolactin thành mất kinh chưa có nghiên cứu. Bốn đường dopamin tách biệt.",
-   "risk": null
-  },
-  {
-   "episode": "0146",
-   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
-   "group": "C",
-   "groupKey": "chua_du_bang_chung",
-   "claim": "Trẻ bị hút vào quảng cáo thì vỏ não trước, chất trung gian \"lập tức\" bị huỷ hoại; tên số \"huỷ hoại não bộ\" (26:05)",
-   "evidence": "Theo dõi 2.441 trẻ: xem nhiều lúc 24, 36 tháng đi kèm điểm phát triển thấp hơn sau đó, mức nhỏ (β −0,06; −0,08; Madigan, JAMA Pediatr 2019). Không phải bằng chứng \"huỷ hoại\".",
-   "risk": null
-  },
-  {
-   "episode": "0146",
-   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
-   "group": "C",
-   "groupKey": "chua_du_bang_chung",
-   "claim": "Ghi chép đều như một bác lớn tuổi, \"những người đang bị sa sút trí tuệ, chúng ta sẽ lấy lại được trí tuệ\" (3:55:39)",
-   "evidence": "Hoạt động trí tuệ có thể giúp chậm suy giảm, chưa có bằng chứng đảo ngược sa sút trí tuệ.",
-   "risk": null
-  },
-  {
-   "episode": "0146",
-   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
-   "group": "C",
-   "groupKey": "chua_du_bang_chung",
-   "claim": "Lời động viên một người trẻ: sau một năm xét nghiệm sẽ rất đẹp",
-   "evidence": "Lời động viên nhưng là cam kết kết quả; van tim không thay đổi theo lối sống.",
-   "risk": null
   },
   {
    "episode": "0146",
@@ -24721,43 +24590,7 @@
    "group": "C",
    "groupKey": "chua_du_bang_chung",
    "claim": "Người có LDL nhích cao: vẫn nên thêm mỡ động vật như mỡ lợn; gạo lứt rang đã loại lectin",
-   "evidence": "AHA khuyên thay chất béo bão hoà bằng không bão hoà; nấu kỹ làm mất hoạt tính lectin, WHO khuyến khích ngũ cốc nguyên hạt.",
-   "risk": null
-  },
-  {
-   "episode": "0146",
-   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
-   "group": "C",
-   "groupKey": "chua_du_bang_chung",
-   "claim": "Sốt, viêm xoang, răng sạm từ nhỏ là do thiếu vi chất từ trong bụng mẹ và kháng sinh; vi chất làm hết dịch xoang",
-   "evidence": "Suy đoán hồi cứu. Kháng sinh gây răng sạm màu chỉ đúng với nhóm tetracyclin. Hết chảy mũi sau 4 tháng: chưa chứng minh nhân quả.",
-   "risk": null
-  },
-  {
-   "episode": "0146",
-   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
-   "group": "C",
-   "groupKey": "chua_du_bang_chung",
-   "claim": "Dopamin vượt đỉnh trong 3 giây, bám đỉnh, dừng thì \"đâm xuống dưới vô cùng thấp\"; đồ thị 3:47:00 (6:17:08)",
-   "evidence": "PET ở người thấy tăng giải phóng dopamin khi chơi game (Koepp, Nature 1998); chưa có phép đo với phim AI, chưa có đường cong 3 giây.",
-   "risk": null
-  },
-  {
-   "episode": "0146",
-   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
-   "group": "C",
-   "groupKey": "chua_du_bang_chung",
-   "claim": "\"Chỉ cần xem mỗi một ngày trên 40 phút thôi thì cái giá phải trả rất đắt\" (6:40:48)",
-   "evidence": "Không tìm thấy căn cứ cho ngưỡng 40 phút.",
-   "risk": null
-  },
-  {
-   "episode": "0146",
-   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
-   "group": "C",
-   "groupKey": "chua_du_bang_chung",
-   "claim": "Phim AI gây trào ngược, đau dạ dày, ruột kích thích, \"rò rỉ ruột\" (6:40:21)",
-   "evidence": "Căng thẳng làm nặng triệu chứng chức năng; \"rò rỉ ruột\" do xem phim không có dữ liệu.",
+   "evidence": "Khác khuyến nghị hiện hành: AHA khuyên thay bớt chất béo bão hoà bằng chất béo không bão hoà ở người LDL cao. Về lectin: nấu kỹ làm mất hoạt tính, WHO khuyến khích ngũ cốc nguyên hạt.",
    "risk": null
   },
   {
@@ -24954,8 +24787,8 @@
    "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
    "group": "D",
    "groupKey": "y_kien_lieu",
-   "claim": "Ý kiến lâm sàng: Khán giả tự dùng vitamin D dài ngày vì nghĩ mình thiếu, 6 tháng sau mới xét nghiệm (2:21:32)",
-   "evidence": "Liều này dưới ngưỡng trên 4.000 IU/ngày của NIH, nhưng tự dùng dài không xét nghiệm, cộng nhiều lọ có D là cách làm nên chỉnh; D tích luỹ, nguy cơ ở người sỏi thận, tăng canxi máu.",
+   "claim": "Ý kiến lâm sàng: Khán giả dùng vitamin D dài ngày vì thấy mình thiếu, 6 tháng sau xét nghiệm lại",
+   "evidence": "Mức khán giả dùng nằm trong ngưỡng an toàn cho người lớn khoẻ (NIH ODS) và cách thử lại sau vài tháng là hợp lý. Người sỏi thận, tăng canxi máu hỏi bác sĩ trước.",
    "risk": null
   },
   {
@@ -24965,6 +24798,177 @@
    "groupKey": "y_kien_lieu",
    "claim": "Ý kiến lâm sàng: Đọc nguyên liều omega-3 trong thư; magie threonat “đi thẳng” vào tế bào não",
    "evidence": "Mức omega-3 thường dùng an toàn ở người khoẻ; magie L-threonat dữ liệu ở người còn ít, “đi thẳng” là nói quá.",
+   "risk": null
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "E",
+   "groupKey": "quan_diem_lam_sang",
+   "claim": "Một khán giả đau dây thần kinh số V kể hết đau sau khi dùng vi chất; bác sĩ ghi nhận kết quả",
+   "evidence": "Có tín hiệu cùng hướng: nhóm bệnh nhân đau dây V có B12 thấp hơn (Dhole 2022, 40 người); magie truyền tĩnh mạch kèm thuốc giãn cơ giảm đau từ một nửa trở lên ở 86,9% đợt điều trị (Ong 2026). Chưa có thử nghiệm riêng cho vi chất đường uống. Bệnh có quãng tự lui, và cần cộng hưởng từ tìm nguyên nhân (EAN 2019). Kèm lời nhắc: không tự ngừng thuốc. (rủi ro cao)",
+   "risk": "cao"
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "E",
+   "groupKey": "quan_diem_lam_sang",
+   "claim": "Tự kỷ, tăng động, động kinh: thiếu vi chất là một nguyên nhân, trí tuệ nhân tạo và màn hình là một trong những yếu tố tác động",
+   "evidence": "Bác sĩ nói \"một trong những\", không nói duy nhất. Y văn đang tranh luận: 84.030 cặp mẹ con ở Nhật, bé trai xem màn hình 2 đến 4 giờ mỗi ngày lúc 1 tuổi có khả năng được chẩn đoán tự kỷ lúc 3 tuổi cao gấp khoảng 3,5 lần, bé gái không thấy liên quan (Kushima 2022); phân tích gộp 46 nghiên cứu thì cho rằng chưa đủ chứng cứ (Ophir 2023). Chưa phân định được nhân quả, trẻ tự kỷ có thể tìm đến màn hình nhiều hơn.",
+   "risk": null
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "E",
+   "groupKey": "quan_diem_lam_sang",
+   "claim": "Lời kể một gia đình: con bớt đánh, học tốt lên sau khi dùng vi chất và đổi lối sống; bác sĩ tin nhiều trẻ sẽ thay đổi",
+   "evidence": "Có thử nghiệm ngẫu nhiên ủng hộ. Tự kỷ: vi chất tổng hợp ở 141 người giúp giảm tăng động và cơn bùng nổ, tăng hiểu ngôn ngữ, ba thang đo khác không đổi (Adams 2011). Tăng động giảm chú ý: 54% đáp ứng so với 18% giả dược (Johnstone 2022); giảm hung hăng (Rucklidge 2018). Mức giúp là hỗ trợ, chưa phải chữa khỏi. Can thiệp sớm vẫn đi cùng.",
+   "risk": null
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "E",
+   "groupKey": "quan_diem_lam_sang",
+   "claim": "Người chồng yếu sinh lý, đã khám mà chưa đỡ: bác sĩ quy cho việc mê phim trí tuệ nhân tạo",
+   "evidence": "Quan điểm từ ca thực tế, có dữ liệu cùng hướng: phân tích di truyền thấy dùng máy tính giải trí nhiều liên quan rối loạn cương, OR 3,57 (Huangfu 2024). Riêng phim trí tuệ nhân tạo chưa ai nghiên cứu. Rối loạn cương cũng có thể là dấu hiệu sớm của bệnh mạch máu, đái tháo đường, nội tiết. Nên khám trước.",
+   "risk": null
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "E",
+   "groupKey": "quan_diem_lam_sang",
+   "claim": "Khán giả kể đỡ khoảng hai phần ba số bệnh sau khi bổ sung vi chất; có kèm nhân giáp nhóm nguy cơ thấp",
+   "evidence": "Kết quả thực tế về đau nửa đầu, bàng quang, vai gáy, gối là đáng ghi nhận; người kể tự chấm điểm nên chưa so sánh được. Nhân giáp nhóm TIRADS 3 vẫn siêu âm theo hẹn.",
+   "risk": null
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "E",
+   "groupKey": "quan_diem_lam_sang",
+   "claim": "Mê phim trí tuệ nhân tạo làm rối loạn dopamin, kéo theo rối loạn kinh nguyệt, run tay chân",
+   "evidence": "Quan điểm lâm sàng dựa trên sinh lý đúng: dopamin kìm prolactin, prolactin tăng thì kinh rối loạn. Cả chuỗi từ phim đến mất kinh chưa ai nghiên cứu, nên chưa khẳng định cũng chưa bác bỏ được.",
+   "risk": null
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "E",
+   "groupKey": "quan_diem_lam_sang",
+   "claim": "Video cuốn hút làm hại vỏ não trước trán của trẻ; tên số \"huỷ hoại não bộ\"",
+   "evidence": "Hình ảnh cảnh báo, hướng nói có cơ sở: theo dõi 2.441 trẻ, xem nhiều lúc 24 và 36 tháng đi kèm điểm phát triển thấp hơn về sau, mức nhỏ (Madigan 2019). Ảnh hưởng trực tiếp lên mô não do phim trí tuệ nhân tạo thì y văn chưa nghiên cứu tới.",
+   "risk": null
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "E",
+   "groupKey": "quan_diem_lam_sang",
+   "claim": "Thiếu dopamin kéo dài thì dần dần có thể đến Alzheimer",
+   "evidence": "Có liên quan thật: phân tích gộp trên 512 bệnh nhân Alzheimer thấy dopamin và thụ thể dopamin giảm (Pan 2019). Cái nào có trước thì chưa rõ; amyloid và tau vẫn là cơ chế được biết nhiều nhất.",
+   "risk": null
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "E",
+   "groupKey": "quan_diem_lam_sang",
+   "claim": "Ghi chép, dùng trí não đều đặn thì người sa sút trí tuệ lấy lại được phần nào trí tuệ",
+   "evidence": "Có cơ sở: tổng quan Cochrane 2023, 37 thử nghiệm, kích thích trí não giúp người sa sút trí tuệ nhẹ và vừa khá hơn khoảng 2 điểm MMSE, giao tiếp tốt hơn. Lợi ích nhỏ, ngắn hạn, chưa phải hồi phục hoàn toàn (Woods 2023).",
+   "risk": null
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "E",
+   "groupKey": "quan_diem_lam_sang",
+   "claim": "Lời động viên một người trẻ: giữ nếp sống lành một năm, xét nghiệm sẽ đẹp",
+   "evidence": "Lời động viên hợp lý với mỡ máu, axit uric, huyết áp sát ngưỡng, là những chỉ số đổi được nhờ lối sống. Riêng van tim không thay đổi theo lối sống.",
+   "risk": null
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "E",
+   "groupKey": "quan_diem_lam_sang",
+   "claim": "Sốt, viêm xoang từ nhỏ liên quan thiếu vi chất từ trong bụng mẹ; bổ sung vi chất thì hết chảy mũi",
+   "evidence": "Có cơ sở một phần: người viêm xoang mạn có vitamin D thấp hơn người khoẻ (phân tích gộp 8 nghiên cứu, Li 2021). Chữa bằng vi chất thì cần thêm thử nghiệm. Răng sạm do kháng sinh chỉ gặp với nhóm tetracyclin.",
+   "risk": null
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "E",
+   "groupKey": "quan_diem_lam_sang",
+   "claim": "Kết quả tốt lặp lại trong thực tế cũng là khoa học; \"nghiên cứu bỏ túi\" của bác sĩ thực hành",
+   "evidence": "Quan sát lâm sàng là một bậc của bằng chứng và là nơi nhiều phát hiện bắt đầu. Bước tiếp theo là có nhóm so sánh. Chính bác sĩ cũng yêu cầu nêu tài liệu và độ tin cậy.",
+   "risk": null
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "E",
+   "groupKey": "quan_diem_lam_sang",
+   "claim": "Dopamin là hormone của động lực đi săn phần thưởng, không phải hormone hạnh phúc",
+   "evidence": "Đúng: tín hiệu dopamin gắn với dự đoán phần thưởng (Schultz 1997). Dopamin vừa là chất dẫn truyền trong não, vừa là hormone vùng dưới đồi kìm prolactin, nên gọi là hormone không sai.",
+   "risk": null
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "E",
+   "groupKey": "quan_diem_lam_sang",
+   "claim": "Phim trí tuệ nhân tạo đẩy dopamin vọt đỉnh trong vài giây, dừng thì rơi sâu; vẽ đồ thị trên bảng",
+   "evidence": "Hình minh hoạ hợp lý: chụp PET thấy dopamin tăng khi chơi trò chơi điện tử (Koepp 1998). Đường cong với phim trí tuệ nhân tạo thì chưa ai đo.",
+   "risk": null
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "E",
+   "groupKey": "quan_diem_lam_sang",
+   "claim": "Mỗi ngày không nên xem quá khoảng 40 phút",
+   "evidence": "Ngưỡng theo kinh nghiệm của bác sĩ; y văn chưa đặt con số nào cho phim trí tuệ nhân tạo. Xem ít hơn thì có lợi là hướng đúng.",
+   "risk": null
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "E",
+   "groupKey": "quan_diem_lam_sang",
+   "claim": "Mê phim gây trào ngược, đau dạ dày, ruột kích thích, \"rò rỉ ruột\"",
+   "evidence": "Có cơ sở qua đường căng thẳng: thử nghiệm ở người khoẻ thấy căng thẳng tâm lý cấp làm tăng tính thấm ruột non ở người có cortisol tăng (Vanuytsel 2014). Riêng việc xem phim thì y văn chưa nghiên cứu.",
+   "risk": null
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "E",
+   "groupKey": "quan_diem_lam_sang",
+   "claim": "Người hiến máu nhiều lần: nghỉ 6–12 tháng, gặp bác sĩ để bổ sung sắt",
+   "evidence": "Khớp y văn: không bổ sung sắt thì 67% chưa phục hồi kho sau 168 ngày (HEIRS, Kiss 2015).",
+   "risk": null
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "E",
+   "groupKey": "quan_diem_lam_sang",
+   "claim": "Mỡ máu, axit uric, huyết áp sát ngưỡng ở một người trẻ là \"hồi chuông báo động\"",
+   "evidence": "Có cơ sở: theo hướng dẫn Hoa Kỳ 2017, huyết áp từ 130/80 đã xếp tăng huyết áp giai đoạn 1, nên ở người trẻ là đáng chú ý. Cần đo nhiều lần mới kết luận.",
+   "risk": null
+  },
+  {
+   "episode": "0146",
+   "episodeTitle": "Nghiện phim AI - Ma tuý số huỷ hoại não bộ",
+   "group": "E",
+   "groupKey": "quan_diem_lam_sang",
+   "claim": "Trẻ em, thanh niên tăng mỡ máu, đường huyết, béo phì liên quan lối sống cô lập với màn hình",
+   "evidence": "Đúng hướng: màn hình góp phần qua ngồi lâu, ăn vặt, thiếu ngủ; cùng với khẩu phần và di truyền.",
    "risk": null
   }
  ],
@@ -26471,6 +26475,1418 @@
    "0077"
   ]
  },
+ "formulas": [
+  {
+   "id": "mm",
+   "group": "Sinh hoá",
+   "name": "Michaelis – Menten",
+   "formula": "v = V_max·[S] / (K_m + [S])",
+   "sources": [
+    "0113-TO01"
+   ],
+   "phucUses": "Tốc độ phản ứng enzyme tăng theo cơ chất rồi chững lại ở V_max. Bác sĩ dùng để nói: thêm mãi một thứ đến một mức thì không tăng nữa, cần hài hoà thân, tâm, trí.",
+   "editorNote": "K_m là nồng độ cơ chất cho tốc độ bằng nửa V_max. Phương trình công bố năm 1913.",
+   "params": [
+    {
+     "id": "vm",
+     "label": "V_max",
+     "min": 10,
+     "max": 100,
+     "step": 1,
+     "default": 60
+    },
+    {
+     "id": "km",
+     "label": "K_m",
+     "min": 1,
+     "max": 50,
+     "step": 1,
+     "default": 10
+    }
+   ],
+   "interactive": "https://gieomamsuckhoe.com/mam-hieu/#phuong-trinh/mm",
+   "added": "2026-12-05"
+  },
+  {
+   "id": "logi",
+   "group": "Vi chất",
+   "name": "Hàm logistic: điểm rơi axit folic",
+   "formula": "P(t) = K / (1 + A·e^−rt)",
+   "sources": [
+    "0111-TO02"
+   ],
+   "phucUses": "Mức folat tăng hình chữ S, cần khoảng ba tháng mới “bão hoà”, nên phải bắt đầu trước khi định có thai.",
+   "editorNote": "WHO, CDC khuyên bắt đầu ít nhất một tháng trước khi thụ thai; sớm hơn là hợp lý. Điểm uốn của đường logistic ở K/2.",
+   "params": [
+    {
+     "id": "r",
+     "label": "Tốc độ r (mỗi tháng)",
+     "min": 0.5,
+     "max": 4,
+     "step": 0.1,
+     "default": 1.8
+    },
+    {
+     "id": "a",
+     "label": "Hệ số A",
+     "min": 2,
+     "max": 60,
+     "step": 1,
+     "default": 20
+    }
+   ],
+   "interactive": "https://gieomamsuckhoe.com/mam-hieu/#phuong-trinh/logi",
+   "added": "2026-12-05"
+  },
+  {
+   "id": "decay",
+   "group": "Vi chất",
+   "name": "Phân huỷ hàm mũ (vitamin B2 dưới ánh sáng)",
+   "formula": "C(t) = C_0·e^−kt",
+   "sources": [
+    "0113-TO02",
+    "0116-TO03"
+   ],
+   "phucUses": "Vitamin B2 để ngoài sáng mất rất nhanh lúc đầu rồi chậm dần, khác hẳn đường thẳng đi xuống. Ở số 116 cùng dạng hàm dùng cho lectin khi nấu bằng nồi áp suất.",
+   "editorNote": "Thời gian bán huỷ t½ = ln2 / k. Đường thẳng nét đứt để so sánh.",
+   "params": [
+    {
+     "id": "k",
+     "label": "Hằng số k (mỗi giờ)",
+     "min": 0.05,
+     "max": 2,
+     "step": 0.05,
+     "default": 0.5
+    }
+   ],
+   "interactive": "https://gieomamsuckhoe.com/mam-hieu/#phuong-trinh/decay",
+   "added": "2026-12-05"
+  },
+  {
+   "id": "nad",
+   "group": "Tuổi tác",
+   "name": "NAD⁺ và CoQ10 giảm theo tuổi",
+   "formula": "C(t) = C_min + C_0·e^−k(t−20), t ≥ 20",
+   "sources": [
+    "0138-TO01",
+    "0137-TO01"
+   ],
+   "phucUses": "Đỉnh quanh tuổi 20 rồi giảm dần, tiệm cận mức tối thiểu. Các chấm là số liệu CoQ10 bác sĩ đưa ở số 137 (20 tuổi 100%, 40 tuổi 75%, 45 tuổi 65%, 80 tuổi 42%).",
+   "editorNote": "Mô hình minh hoạ; mức giảm khác nhau theo người, theo cơ quan. Số liệu CoQ10 gần nghiên cứu Kalén 1989 trên cơ tim. Chưa tổ chức y khoa nào khuyến cáo bổ sung CoQ10 đại trà từ 40 tuổi.",
+   "params": [
+    {
+     "id": "k",
+     "label": "Tốc độ giảm k",
+     "min": 0.005,
+     "max": 0.06,
+     "step": 0.001,
+     "default": 0.0144
+    },
+    {
+     "id": "m",
+     "label": "Mức tối thiểu Cmin (%)",
+     "min": 0,
+     "max": 40,
+     "step": 1,
+     "default": 0
+    }
+   ],
+   "interactive": "https://gieomamsuckhoe.com/mam-hieu/#phuong-trinh/nad",
+   "added": "2026-12-05"
+  },
+  {
+   "id": "dog",
+   "group": "Tuổi tác",
+   "name": "Tuổi chó quy ra tuổi người",
+   "formula": "Tuổi người = 16·ln(tuổi chó) + 31",
+   "sources": [
+    "0139-TO01",
+    "0139-TO02"
+   ],
+   "phucUses": "Thay cho mẹo “nhân 7”, công thức theo đồng hồ methyl hoá ADN. Bác sĩ tự tính lại chó 16 tuổi: 16·ln16 + 31 ≈ 75.",
+   "editorNote": "Công thức của nhóm Đại học California San Diego (2020), làm trên chó Labrador. Đường nét đứt là “nhân 7”.",
+   "params": [
+    {
+     "id": "d",
+     "label": "Tuổi chó",
+     "min": 1,
+     "max": 18,
+     "step": 1,
+     "default": 16
+    }
+   ],
+   "interactive": "https://gieomamsuckhoe.com/mam-hieu/#phuong-trinh/dog",
+   "added": "2026-12-05"
+  },
+  {
+   "id": "wf",
+   "group": "Thần kinh, cảm nhận",
+   "name": "Định luật Weber – Fechner",
+   "formula": "S = k·ln(I / I_0)",
+   "sources": [
+    "0120-TO01"
+   ],
+   "phucUses": "Cảm nhận tăng theo logarit của kích thích: lúc đầu thêm một chút đã thấy rõ, càng về sau thêm nhiều mới thấy khác. Bác sĩ gán các đoạn đồ thị cho các mức thiền như một ẩn dụ.",
+   "editorNote": "Weber 1834, Fechner 1860. Đạo hàm 1/I nên đồ thị dốc nhất khi I nhỏ.",
+   "params": [
+    {
+     "id": "k",
+     "label": "Hệ số k",
+     "min": 0.5,
+     "max": 3,
+     "step": 0.1,
+     "default": 1
+    }
+   ],
+   "interactive": "https://gieomamsuckhoe.com/mam-hieu/#phuong-trinh/wf",
+   "added": "2026-12-05"
+  },
+  {
+   "id": "ou",
+   "group": "Cân bằng nội môi",
+   "name": "Ornstein – Uhlenbeck: “dắt chó đi dạo”",
+   "formula": "dX = θ(μ − X)dt + σ·dW",
+   "sources": [
+    "0114-TO03",
+    "0114-TO04"
+   ],
+   "phucUses": "Cơ thể luôn kéo một chỉ số về điểm cân bằng μ như người dắt chó: chó chạy lung tung (nhiễu σ) nhưng dây kéo về (θ). Thiếu chất kéo dài làm chính điểm μ tụt xuống.",
+   "editorNote": "θ là hằng số; lực kéo tỉ lệ với khoảng cách tới μ, không có lực đẩy ra khi lại gần. Đường đi được mô phỏng ngẫu nhiên, mỗi lần mỗi khác.",
+   "params": [
+    {
+     "id": "th",
+     "label": "Lực kéo θ",
+     "min": 0.1,
+     "max": 3,
+     "step": 0.1,
+     "default": 1
+    },
+    {
+     "id": "sg",
+     "label": "Nhiễu σ",
+     "min": 0,
+     "max": 2,
+     "step": 0.1,
+     "default": 0.6
+    },
+    {
+     "id": "mu",
+     "label": "Điểm cân bằng μ",
+     "min": -2,
+     "max": 2,
+     "step": 0.1,
+     "default": 0
+    }
+   ],
+   "interactive": "https://gieomamsuckhoe.com/mam-hieu/#phuong-trinh/ou",
+   "added": "2026-12-05"
+  },
+  {
+   "id": "sig",
+   "group": "Ăn uống",
+   "name": "Ngưỡng chịu lectin (hàm sigma)",
+   "formula": "P(L) = 1 / (1 + e^−k(L − L₀))",
+   "sources": [
+    "0116-TO02"
+   ],
+   "phucUses": "Mỗi người có một ngưỡng L₀: dưới ngưỡng là vùng an toàn, quanh ngưỡng là vùng phơi nhiễm, vượt xa là vùng “bùng nổ” triệu chứng.",
+   "editorNote": "Mô hình minh hoạ, chưa có số liệu L₀, k thật. Khi L = 0, P không bằng 0 mà bằng 1/(1 + e^(kL₀)).",
+   "params": [
+    {
+     "id": "l0",
+     "label": "Ngưỡng L₀",
+     "min": 1,
+     "max": 9,
+     "step": 0.1,
+     "default": 5
+    },
+    {
+     "id": "k",
+     "label": "Độ dốc k",
+     "min": 0.3,
+     "max": 4,
+     "step": 0.1,
+     "default": 1.5
+    }
+   ],
+   "interactive": "https://gieomamsuckhoe.com/mam-hieu/#phuong-trinh/sig",
+   "added": "2026-12-05"
+  },
+  {
+   "id": "vent",
+   "group": "Hơi thở",
+   "name": "Thông khí phế nang: thở chậm, sâu",
+   "formula": "V_A = f·(V_T − V_D), với f·V_T = 6 lít/phút",
+   "sources": [
+    "0117-TO01"
+   ],
+   "phucUses": "Cùng 6 lít khí mỗi phút: thở 30 nhịp thì chỉ khoảng 25% tới phế nang, thở 10 nhịp thì khoảng 75%, vì mỗi nhịp mất 150 ml ở khoảng chết (khí quản, phế quản).",
+   "editorNote": "Phép tính đúng với V_D ≈ 0,15 lít. “Hiệu suất” là tỉ lệ thông khí phế nang trên thông khí phút, không có nghĩa mô nhận gấp ba oxy.",
+   "params": [
+    {
+     "id": "f",
+     "label": "Số nhịp thở mỗi phút",
+     "min": 4,
+     "max": 30,
+     "step": 1,
+     "default": 10
+    },
+    {
+     "id": "vd",
+     "label": "Khoảng chết V_D (ml)",
+     "min": 100,
+     "max": 250,
+     "step": 10,
+     "default": 150
+    }
+   ],
+   "interactive": "https://gieomamsuckhoe.com/mam-hieu/#phuong-trinh/vent",
+   "added": "2026-12-05"
+  },
+  {
+   "id": "heart",
+   "group": "Toán vui",
+   "name": "Phương trình trái tim",
+   "formula": "r = a(1 − sin θ) và x² − |x|y + y² = 3/2",
+   "sources": [
+    "0077-TO03",
+    "0092-TO01",
+    "0077-TO02"
+   ],
+   "phucUses": "Bác sĩ dùng toạ độ cực và một biến thể của elip để vẽ trái tim, kể chuyện học toán như một món quà.",
+   "editorNote": "Đường r = a(1 − sin θ) là đường cardioid (dựng ngược). Đường thứ hai là elip x² − xy + y² = 3/2 đối xứng qua trục tung.",
+   "params": [
+    {
+     "id": "a",
+     "label": "Bán kính a",
+     "min": 0.5,
+     "max": 2,
+     "step": 0.1,
+     "default": 1
+    }
+   ],
+   "interactive": "https://gieomamsuckhoe.com/mam-hieu/#phuong-trinh/heart",
+   "added": "2026-12-05"
+  },
+  {
+   "id": "taylor",
+   "group": "Toán vui",
+   "name": "Chuỗi Taylor: “xem bói” giá trị tương lai",
+   "formula": "e^x ≈ 1 + x + x²/2! + … + x^n/n!",
+   "sources": [
+    "0101-TO03",
+    "0103-TO01",
+    "0111-TO01"
+   ],
+   "phucUses": "Biết giá trị và các đạo hàm ở hiện tại thì xấp xỉ được tương lai gần; càng nhiều số hạng càng sát, càng xa hiện tại càng lệch (phần dư Lagrange). Bác sĩ dùng để nói về giá củ khoai, huyết áp tương lai và chuỗi phản ứng của vitamin nhóm B.",
+   "editorNote": "Đường liền là eˣ thật, đường nét đứt là đa thức Taylor bậc n quanh 0.",
+   "params": [
+    {
+     "id": "n",
+     "label": "Số bậc n",
+     "min": 0,
+     "max": 8,
+     "step": 1,
+     "default": 2
+    }
+   ],
+   "interactive": "https://gieomamsuckhoe.com/mam-hieu/#phuong-trinh/taylor",
+   "added": "2026-12-05"
+  },
+  {
+   "id": "fourier",
+   "group": "Toán vui",
+   "name": "Chuỗi Fourier: sóng vuông từ các sóng sin",
+   "formula": "f(t) = (4/π)·Σ sin((2k−1)t)/(2k−1)",
+   "sources": [
+    "0108-TO02",
+    "0114-TO02"
+   ],
+   "phucUses": "Một nhịp phức tạp (như nhịp cortisol, nhịp sinh học) ghép lại từ nhiều sóng đơn giản với các hệ số khác nhau.",
+   "editorNote": "Hiện tượng Gibbs: chỗ nhảy bậc luôn vọt khoảng 9% dù thêm bao nhiêu số hạng.",
+   "params": [
+    {
+     "id": "n",
+     "label": "Số sóng ghép",
+     "min": 1,
+     "max": 25,
+     "step": 1,
+     "default": 3
+    }
+   ],
+   "interactive": "https://gieomamsuckhoe.com/mam-hieu/#phuong-trinh/fourier",
+   "added": "2026-12-05"
+  },
+  {
+   "id": "hand",
+   "group": "Toán vui",
+   "name": "Bài toán bắt tay và quy mô nhóm",
+   "formula": "R(n) = n(n − 1) / 2",
+   "sources": [
+    "0126-TO01"
+   ],
+   "phucUses": "Số mối quan hệ trong nhóm tăng nhanh hơn số người nhiều; bác sĩ dùng để nói về quy mô nhóm làm việc, nhóm bạn.",
+   "editorNote": "Tăng theo bình phương: gấp đôi số người thì số cặp gần gấp bốn.",
+   "params": [
+    {
+     "id": "n",
+     "label": "Số người n",
+     "min": 2,
+     "max": 30,
+     "step": 1,
+     "default": 8
+    }
+   ],
+   "interactive": "https://gieomamsuckhoe.com/mam-hieu/#phuong-trinh/hand",
+   "added": "2026-12-05"
+  },
+  {
+   "id": "bmi",
+   "group": "Cơ thể",
+   "name": "BMI của Quetelet",
+   "formula": "BMI = cân nặng (kg) / chiều cao (m)²",
+   "sources": [
+    "0127-TO01"
+   ],
+   "phucUses": "Chỉ số khối cơ thể chia cho bình phương chiều cao. Bác sĩ giải thích vì sao lại là bình phương và giới hạn của chỉ số.",
+   "editorNote": "Ngưỡng châu Á: 18,5 – 22,9 bình thường, từ 23 thừa cân, từ 25 béo phì. BMI không phân biệt cơ với mỡ.",
+   "params": [
+    {
+     "id": "h",
+     "label": "Chiều cao (cm)",
+     "min": 140,
+     "max": 195,
+     "step": 1,
+     "default": 165
+    },
+    {
+     "id": "w",
+     "label": "Cân nặng (kg)",
+     "min": 35,
+     "max": 120,
+     "step": 1,
+     "default": 62
+    }
+   ],
+   "interactive": "https://gieomamsuckhoe.com/mam-hieu/#phuong-trinh/bmi",
+   "added": "2026-12-05"
+  },
+  {
+   "id": "ell",
+   "group": "Cơ thể",
+   "name": "Thể tích túi mật, tuyến tiền liệt (ellipsoid)",
+   "formula": "V = (π/6)·a·b·c",
+   "sources": [
+    "0052-TO01",
+    "0119-TO01"
+   ],
+   "phucUses": "Bác sĩ siêu âm đo ba chiều rồi dùng công thức khối elip để tính thể tích túi mật, tuyến tiền liệt.",
+   "editorNote": "Phương trình mặt ellipsoid là x²/a² + y²/b² + z²/c² = 1 (bậc hai). Ở đây a, b, c là ba đường kính. Túi mật bình thường y văn ghi khoảng 30 – 60 ml.",
+   "params": [
+    {
+     "id": "a",
+     "label": "Đường kính a (cm)",
+     "min": 1,
+     "max": 10,
+     "step": 0.1,
+     "default": 8
+    },
+    {
+     "id": "b",
+     "label": "Đường kính b (cm)",
+     "min": 1,
+     "max": 6,
+     "step": 0.1,
+     "default": 3.5
+    },
+    {
+     "id": "c",
+     "label": "Đường kính c (cm)",
+     "min": 1,
+     "max": 6,
+     "step": 0.1,
+     "default": 3.5
+    }
+   ],
+   "interactive": "https://gieomamsuckhoe.com/mam-hieu/#phuong-trinh/ell",
+   "added": "2026-12-05"
+  },
+  {
+   "id": "kelly",
+   "group": "Đời sống",
+   "name": "Công thức Kelly: đầu tư không bị lừa",
+   "formula": "f* = p − (1 − p) / b",
+   "sources": [
+    "0128-TO02"
+   ],
+   "phucUses": "Tỉ lệ vốn nên đặt khi biết xác suất thắng p và tỉ lệ ăn b; kỳ vọng âm thì không nên chơi. Bác sĩ dùng để cảnh báo các lời mời đầu tư “lãi chắc”.",
+   "editorNote": "Đường cong là tốc độ tăng vốn dài hạn theo tỉ lệ đặt; vượt quá f* thì tăng chậm lại rồi âm.",
+   "params": [
+    {
+     "id": "p",
+     "label": "Xác suất thắng p",
+     "min": 0.3,
+     "max": 0.8,
+     "step": 0.01,
+     "default": 0.55
+    },
+    {
+     "id": "b",
+     "label": "Tỉ lệ ăn b",
+     "min": 0.5,
+     "max": 3,
+     "step": 0.1,
+     "default": 1
+    }
+   ],
+   "interactive": "https://gieomamsuckhoe.com/mam-hieu/#phuong-trinh/kelly",
+   "added": "2026-12-05"
+  },
+  {
+   "id": "gi",
+   "group": "Ăn uống",
+   "name": "Chỉ số đường huyết GI là một tích phân",
+   "formula": "GI = ∫_0^120 G_món ăn(t) dt ÷ ∫_0^120 G_glucose(t) dt × 100",
+   "sources": [
+    "0032-TO01"
+   ],
+   "phucUses": "Bác sĩ vẽ đường đường huyết G(t) sau khi ăn, rồi nói GI chính là diện tích dưới đường cong từ 0 đến 120 phút, so với diện tích của glucose (quy ước bằng 100). Món nào có diện tích nhỏ hơn glucose thì GI dưới 100.",
+   "editorNote": "Theo chuẩn quốc tế, diện tích chỉ tính phần đường huyết tăng thêm so với lúc đói, đo trong 2 giờ sau khi ăn lượng thức ăn chứa 50 g bột đường. GI ≤ 55 là thấp, 56 – 69 trung bình, từ 70 là cao. Đường cong ở đây là mô hình minh hoạ.",
+   "params": [
+    {
+     "id": "a",
+     "label": "Đỉnh đường huyết tăng thêm (mmol/L)",
+     "min": 0.5,
+     "max": 4,
+     "step": 0.1,
+     "default": 1.8
+    },
+    {
+     "id": "tp",
+     "label": "Thời điểm đạt đỉnh (phút)",
+     "min": 15,
+     "max": 90,
+     "step": 5,
+     "default": 45
+    }
+   ],
+   "interactive": "https://gieomamsuckhoe.com/mam-hieu/#phuong-trinh/gi",
+   "added": "2026-12-20"
+  },
+  {
+   "id": "caf",
+   "group": "Ăn uống",
+   "name": "LD50 của cafein: bao nhiêu ly là quá nhiều",
+   "formula": "Số ly = LD50 × cân nặng ÷ cafein mỗi ly, với LD50 ≈ 200 mg/kg",
+   "sources": [
+    "0009-TO01"
+   ],
+   "phucUses": "Bác sĩ giải thích LD50 là liều làm một nửa số cá thể thử nghiệm tử vong, rồi tính ra phải uống khoảng 80 ly cà phê một lúc mới tới liều đó. Ý chính: lấy cà phê, trà thay nước lọc thì phải uống rất nhiều, mà uống nhiều cafein thì không an toàn; mức nên giữ khoảng 350 mg cafein mỗi ngày.",
+   "editorNote": "LD50 xác định trên động vật thí nghiệm, chỉ để hình dung độ lớn. Các cơ quan an toàn thực phẩm (FDA, EFSA) coi khoảng 400 mg cafein mỗi ngày là an toàn với người lớn khoẻ mạnh, phụ nữ mang thai khoảng 200 mg. Một ly cà phê phin thường có 80 – 150 mg.",
+   "params": [
+    {
+     "id": "w",
+     "label": "Cân nặng (kg)",
+     "min": 40,
+     "max": 100,
+     "step": 1,
+     "default": 60
+    },
+    {
+     "id": "c",
+     "label": "Cafein mỗi ly (mg)",
+     "min": 50,
+     "max": 200,
+     "step": 5,
+     "default": 100
+    }
+   ],
+   "interactive": "https://gieomamsuckhoe.com/mam-hieu/#phuong-trinh/caf",
+   "added": "2026-12-20"
+  },
+  {
+   "id": "tim",
+   "group": "Vận động",
+   "name": "Quỹ 900.000 nhịp tim mỗi tuần",
+   "formula": "Lãi (phút) = [900.000 − (r + q)·60·h − (168 − r − q)·60·n] ÷ n",
+   "sources": [
+    "0041-TO01"
+   ],
+   "phucUses": "Bác sĩ giả định mỗi người được “cấp” 900.000 nhịp tim mỗi tuần. Ba anh em sinh ba: anh A chạy 10 km (2 giờ, 130 nhịp/phút, nghỉ 1 giờ) lãi 413 phút; anh C chạy full marathon (6,5 giờ, 180 nhịp, nghỉ 1,5 giờ) lỗ 28 phút. Bí quyết của tập luyện và sống lâu nằm ở nhịp tim: tập vừa sức thì lãi, gắng sức quá thì lỗ.",
+   "editorNote": "“Quỹ nhịp tim cố định” là hình ảnh để dễ hình dung. Tính đúng theo giả thiết, anh B (4 giờ, 130 nhịp, nghỉ 1 giờ) lãi khoảng 349 phút. Kéo thanh “nhịp tim lúc nghỉ” để thấy: người tập đều đặn có nhịp tim nghỉ thấp hơn, đó là phần “lãi” lớn nhất.",
+   "params": [
+    {
+     "id": "r",
+     "label": "Giờ chạy mỗi tuần",
+     "min": 0.5,
+     "max": 8,
+     "step": 0.5,
+     "default": 2
+    },
+    {
+     "id": "h",
+     "label": "Nhịp tim khi chạy (lần/phút)",
+     "min": 100,
+     "max": 190,
+     "step": 5,
+     "default": 130
+    },
+    {
+     "id": "q",
+     "label": "Giờ để nhịp tim hồi lại",
+     "min": 0.5,
+     "max": 2,
+     "step": 0.5,
+     "default": 1
+    },
+    {
+     "id": "n",
+     "label": "Nhịp tim lúc nghỉ (lần/phút)",
+     "min": 55,
+     "max": 90,
+     "step": 1,
+     "default": 85
+    }
+   ],
+   "interactive": "https://gieomamsuckhoe.com/mam-hieu/#phuong-trinh/tim",
+   "added": "2026-12-20"
+  },
+  {
+   "id": "khop",
+   "group": "Vận động",
+   "name": "Lực nén và lực cắt ở khớp gối",
+   "formula": "F_cắt = F·sin θ,  F_nén = F·cos θ",
+   "sources": [
+    "0124-TO01"
+   ],
+   "phucUses": "Đứng, đi, leo cầu thang đúng tư thế thì lực dồn lên gối chủ yếu là lực nén. Sai tư thế (chân xoay vào, đứng quá rộng, quá hẹp) làm xương chày lệch với xương đùi một góc θ, sinh ra lực cắt theo quy tắc hình bình hành. Lực cắt mới là lực làm tổn thương khớp và gây tràn dịch; θ = 0 thì lực cắt bằng 0.",
+   "editorNote": "Mô hình hai thành phần lực trong mặt phẳng, để hiểu vì sao góc lệch nhỏ cũng quan trọng. Khi leo cầu thang, lực lên khớp gối có thể gấp 3 – 4 lần trọng lượng cơ thể.",
+   "params": [
+    {
+     "id": "f",
+     "label": "Tổng lực lên gối (× trọng lượng)",
+     "min": 1,
+     "max": 5,
+     "step": 0.5,
+     "default": 3
+    },
+    {
+     "id": "t",
+     "label": "Góc lệch θ (độ)",
+     "min": 0,
+     "max": 30,
+     "step": 1,
+     "default": 10
+    }
+   ],
+   "interactive": "https://gieomamsuckhoe.com/mam-hieu/#phuong-trinh/khop",
+   "added": "2026-12-20"
+  },
+  {
+   "id": "b12hop",
+   "group": "Vitamin B12",
+   "name": "Hấp thu B12 là hàm hợp: tích của bốn khâu",
+   "formula": "F = F_1 · F_2 · F_3 · F_4",
+   "sources": [
+    "0110-TO01",
+    "0145-VC04"
+   ],
+   "phucUses": "Bác sĩ chia đường đi của B12 thành bốn hàm: F1 B12 trong thức ăn, F2 “vệ sĩ” do dạ dày tiết ra, F3 “cửa khẩu” ở ruột, F4 vận chuyển và chuyển hoá trong cơ thể. Đó là phép nhân: chỉ cần một khâu bằng 0 thì cả hàm bằng 0, ăn nhiều B12 đến đâu cũng vô nghĩa. Thiếu B12 không phải cứ “thiếu gì uống nấy”, mà phải xem khâu nào hỏng.",
+   "editorNote": "“Vệ sĩ” F2 là yếu tố nội tại (IF) do tế bào thành ở thân và đáy dạ dày tiết ra; “cửa khẩu” F3 là thụ thể ở đoạn cuối ruột non (hồi tràng). Viêm teo dạ dày, dùng lâu thuốc giảm axit, metformin, cắt dạ dày, bệnh hồi tràng thường làm hỏng F2 hoặc F3.",
+   "params": [
+    {
+     "id": "a",
+     "label": "F1 – B12 trong bữa ăn (%)",
+     "min": 0,
+     "max": 100,
+     "step": 5,
+     "default": 100
+    },
+    {
+     "id": "b",
+     "label": "F2 – vệ sĩ dạ dày (%)",
+     "min": 0,
+     "max": 100,
+     "step": 5,
+     "default": 90
+    },
+    {
+     "id": "c",
+     "label": "F3 – cửa khẩu ruột (%)",
+     "min": 0,
+     "max": 100,
+     "step": 5,
+     "default": 80
+    },
+    {
+     "id": "d",
+     "label": "F4 – vận chuyển, chuyển hoá (%)",
+     "min": 0,
+     "max": 100,
+     "step": 5,
+     "default": 90
+    }
+   ],
+   "interactive": "https://gieomamsuckhoe.com/mam-hieu/#phuong-trinh/b12hop",
+   "added": "2026-12-20"
+  },
+  {
+   "id": "tre",
+   "group": "Vitamin B12",
+   "name": "Hệ có độ trễ: kho B12 cạn dần trong 5 năm",
+   "formula": "y(t) = f(t − τ),  τ ≈ kho ÷ (hao − vào) = 5.000 µg ÷ 2,4 µg/ngày ≈ 5,7 năm",
+   "sources": [
+    "0110-TO02"
+   ],
+   "phucUses": "Bác sĩ nói cơ thể sợ nhất “hệ có độ trễ”. Thiếu magie thì có triệu chứng ngay (hàm thời gian thực). Thiếu B12 thì khác: kho trong gan khoảng 5.000 microgam, mỗi ngày hao 2,4 microgam, nên người chuyển sang ăn chay cực đoan có thể 4 – 5 năm không thấy gì, rồi đồ thị “rơi gần như thẳng đứng” khi tổn thương thần kinh, máu đã âm thầm tích luỹ.",
+   "editorNote": "Con số kho 2 – 5 mg và nhu cầu 2,4 µg/ngày khớp y văn. Thực tế lượng mất mỗi ngày tỉ lệ với kho (khoảng 0,1% mỗi ngày) nên kho giảm chậm dần, thời gian có thể dài hơn, nhưng ý “im lặng nhiều năm rồi mới lộ” là đúng. Đường “biểu hiện” ở đây là mô hình minh hoạ.",
+   "params": [
+    {
+     "id": "s",
+     "label": "Kho B12 ban đầu (µg)",
+     "min": 1000,
+     "max": 5000,
+     "step": 100,
+     "default": 5000
+    },
+    {
+     "id": "l",
+     "label": "Hao mỗi ngày (µg)",
+     "min": 1,
+     "max": 5,
+     "step": 0.1,
+     "default": 2.4
+    },
+    {
+     "id": "i",
+     "label": "Hấp thu được mỗi ngày (µg)",
+     "min": 0,
+     "max": 3,
+     "step": 0.1,
+     "default": 0
+    }
+   ],
+   "interactive": "https://gieomamsuckhoe.com/mam-hieu/#phuong-trinh/tre",
+   "added": "2026-12-20"
+  },
+  {
+   "id": "b12hap",
+   "group": "Vitamin B12",
+   "name": "Vì sao có viên B12 hàm lượng “khổng lồ”",
+   "formula": "Hấp thu ≈ min(D; 1,5 µg)·k_IF + 1%·D",
+   "sources": [
+    "0145-VC07",
+    "0145-MH04"
+   ],
+   "phucUses": "Đường chính đưa B12 vào máu cần “người có visa” là yếu tố nội tại IF, mỗi bữa chỉ dẫn được một lượng rất nhỏ. Khi IF kém (người có tuổi, bệnh dạ dày) thì nhà sản xuất dựa vào đường thụ động: uống hàm lượng rất cao để khoảng 1% tự thấm qua niêm mạc. Vì vậy mới có viên 500, 1.000 µg dù nhu cầu chỉ 2,4 µg mỗi ngày.",
+   "editorNote": "Y văn: đường IF bão hoà ở khoảng 1,5 – 2 µg mỗi bữa; khoảng 1% liều lớn được hấp thu thụ động không cần IF. Bác sĩ khuyên bổ sung từ từ, theo dõi bằng xét nghiệm, không tự dùng liều rất cao kéo dài.",
+   "params": [
+    {
+     "id": "d",
+     "label": "Hàm lượng viên D (µg)",
+     "min": 1,
+     "max": 1000,
+     "step": 1,
+     "default": 500
+    },
+    {
+     "id": "k",
+     "label": "IF còn hoạt động (%)",
+     "min": 0,
+     "max": 100,
+     "step": 5,
+     "default": 100
+    }
+   ],
+   "interactive": "https://gieomamsuckhoe.com/mam-hieu/#phuong-trinh/b12hap",
+   "added": "2026-12-20"
+  },
+  {
+   "id": "b12xe",
+   "group": "Vitamin B12",
+   "name": "B12 trên hai loại xe: vì sao tăng cao mà vẫn thiếu",
+   "formula": "B12 toàn phần = B12 trên “vệ sĩ” haptocorrin + B12 trên “ô tô” transcobalamin (holoTC)",
+   "sources": [
+    "0145-XN05",
+    "0145-MH06",
+    "0145-XN06"
+   ],
+   "phucUses": "Máy xét nghiệm đếm mọi B12 đang nằm trên xe trong máu. Khoảng 70 – 90% nằm trên “vệ sĩ” haptocorrin, phần này không đưa vào tế bào được; chỉ 10 – 30% nằm trên “ô tô” transcobalamin (holoTC) chở vào tế bào. Khi vệ sĩ tăng (bệnh máu, viêm, bệnh gan, thận, một số ung thư), con số tổng vọt lên dù xe ô tô vẫn vơi: phiếu ghi B12 cao mà tế bào vẫn thiếu. Muốn biết, cần bộ ba holoTC, homocystein, MMA.",
+   "editorNote": "Số trên thanh là đơn vị quy ước để so sánh tỉ lệ, không phải ngưỡng xét nghiệm thật (holoTC thường đo bằng pmol/L). B12 cao kéo dài không rõ lý do nên đi khám để tìm nguyên nhân.",
+   "params": [
+    {
+     "id": "h",
+     "label": "Vệ sĩ haptocorrin tăng (lần)",
+     "min": 1,
+     "max": 6,
+     "step": 0.5,
+     "default": 1
+    },
+    {
+     "id": "t",
+     "label": "B12 trên ô tô holoTC (quy ước)",
+     "min": 20,
+     "max": 200,
+     "step": 5,
+     "default": 100
+    }
+   ],
+   "interactive": "https://gieomamsuckhoe.com/mam-hieu/#phuong-trinh/b12xe",
+   "added": "2026-12-20"
+  },
+  {
+   "id": "mo",
+   "group": "Cơ thể",
+   "name": "Tế bào mỡ phình to: đường kính ×8, thể tích ×512",
+   "formula": "V = (4/3)·π·r³  ⇒  V_mới / V_cũ = k³",
+   "sources": [
+    "0129-TO01"
+   ],
+   "phucUses": "Một tế bào mỡ chứa khoảng 30.000 tỷ phân tử triglycerid và có thể phình gấp 500 – 1.000 lần. Nghe vô lý, nhưng đó là tăng về thể tích: đường kính chỉ tăng 8 lần thì thể tích tăng 8³ = 512 lần. Người béo có những tế bào mỡ khổng lồ là vì vậy.",
+   "editorNote": "Phép tính đúng. Trong thực tế đường kính tế bào mỡ dao động khoảng 20 – 200 µm, tức thể tích có thể chênh hàng trăm lần giữa tế bào nhỏ và tế bào lớn.",
+   "params": [
+    {
+     "id": "k",
+     "label": "Đường kính tăng gấp k lần",
+     "min": 1,
+     "max": 12,
+     "step": 0.1,
+     "default": 8
+    }
+   ],
+   "interactive": "https://gieomamsuckhoe.com/mam-hieu/#phuong-trinh/mo",
+   "added": "2026-12-20"
+  },
+  {
+   "id": "tru",
+   "group": "Cơ thể",
+   "name": "Cân voi kiểu Tào Xung cho từng phần cơ thể",
+   "formula": "V = 0,7854 · d² · h  (= π/4 · d² · h)",
+   "sources": [
+    "0033-TO01"
+   ],
+   "phucUses": "Muốn biết chân, tay mình nặng bao nhiêu thì nhúng vào thùng nước hình trụ, đo mực nước dâng h và đường kính thùng d rồi tính thể tích nước tràn. Bác sĩ dùng để nói cột sống thắt lưng phải gánh phần lớn trọng lượng phía trên, chưa kể ứng suất khi cúi, vặn.",
+   "editorNote": "Công thức cho thể tích; nhân với khối lượng riêng của mô (khoảng 1,05 kg/lít) mới ra khối lượng. Theo bảng nhân trắc, hai chân chiếm khoảng 32% trọng lượng, nên phần trên cột sống thắt lưng chịu khoảng 60 – 65%.",
+   "params": [
+    {
+     "id": "d",
+     "label": "Đường kính thùng d (cm)",
+     "min": 10,
+     "max": 50,
+     "step": 1,
+     "default": 30
+    },
+    {
+     "id": "h",
+     "label": "Mực nước dâng h (cm)",
+     "min": 0.5,
+     "max": 20,
+     "step": 0.5,
+     "default": 8
+    }
+   ],
+   "interactive": "https://gieomamsuckhoe.com/mam-hieu/#phuong-trinh/tru",
+   "added": "2026-12-20"
+  },
+  {
+   "id": "thai",
+   "group": "Cơ thể",
+   "name": "Ước tính cân nặng thai nhi từ siêu âm",
+   "formula": "log_10(cân nặng) = 1,326 − 0,00326·AC·FL + 0,0107·HC + 0,0438·AC + 0,158·FL",
+   "sources": [
+    "0099-TO01"
+   ],
+   "phucUses": "Thời máy siêu âm chưa có phần mềm sản khoa, bác sĩ tự tính chu vi elip của vòng đầu, đo xương đùi, vòng bụng rồi dùng phương trình hồi quy để ước tính cân nặng thai. Nhờ vậy bác sĩ thấy thai đang nhẹ cân (2,5 – 2,6 kg) trong khi nơi khác dự đoán trên 3,5 kg. Toán học giúp nhìn ra điều mắt thường bỏ sót.",
+   "editorNote": "Đây là công thức Hadlock (1985) dùng vòng đầu HC, vòng bụng AC, chiều dài xương đùi FL (cm); bác sĩ không nêu công thức cụ thể nào. Sai số siêu âm thường ±10 – 15%. Chỉ để hiểu cách tính, không dùng để tự đánh giá thai. Nhẹ cân khi sinh là dưới 2.500 g.",
+   "params": [
+    {
+     "id": "bpd",
+     "label": "Đường kính lưỡng đỉnh BPD (cm)",
+     "min": 6,
+     "max": 10.5,
+     "step": 0.1,
+     "default": 9.2
+    },
+    {
+     "id": "ofd",
+     "label": "Đường kính trán chẩm OFD (cm)",
+     "min": 8,
+     "max": 12.5,
+     "step": 0.1,
+     "default": 11.4
+    },
+    {
+     "id": "ac",
+     "label": "Vòng bụng AC (cm)",
+     "min": 20,
+     "max": 40,
+     "step": 0.5,
+     "default": 33
+    },
+    {
+     "id": "fl",
+     "label": "Xương đùi FL (cm)",
+     "min": 4,
+     "max": 8,
+     "step": 0.1,
+     "default": 7.2
+    }
+   ],
+   "interactive": "https://gieomamsuckhoe.com/mam-hieu/#phuong-trinh/thai",
+   "added": "2026-12-20"
+  },
+  {
+   "id": "tuoi",
+   "group": "Đọc con số",
+   "name": "So số ca ung thư giữa các nước: phải tính theo tuổi",
+   "formula": "Tỉ lệ thô = (1 − a)·r_trẻ + a·r_già,  a = tỉ lệ người cao tuổi",
+   "sources": [
+    "0003-TO02",
+    "0003-TO01"
+   ],
+   "phucUses": "Mỹ, Nhật có số ca ung thư mới nhiều hơn Việt Nam nhiều lần, nhưng không có nghĩa sống ở Việt Nam an toàn hơn. Bác sĩ chỉ ra: hai nước đó có nhiều người già hơn hẳn, mà ung thư tăng mạnh theo tuổi. Đừng chỉ nhìn con số tuyệt đối, phải so cùng cơ cấu tuổi.",
+   "editorNote": "Đồ thị giả định hai nước có nguy cơ theo tuổi như nhau (100 ca/100.000 người dưới 65 tuổi, 1.500 ca/100.000 người từ 65 tuổi) để tách riêng ảnh hưởng của cơ cấu dân số. Đây là lý do thống kê dùng “tỉ lệ chuẩn hoá theo tuổi”.",
+   "params": [
+    {
+     "id": "a",
+     "label": "Nước A: % dân từ 65 tuổi",
+     "min": 3,
+     "max": 35,
+     "step": 1,
+     "default": 8
+    },
+    {
+     "id": "b",
+     "label": "Nước B: % dân từ 65 tuổi",
+     "min": 3,
+     "max": 35,
+     "step": 1,
+     "default": 29
+    }
+   ],
+   "interactive": "https://gieomamsuckhoe.com/mam-hieu/#phuong-trinh/tuoi",
+   "added": "2026-12-20"
+  },
+  {
+   "id": "agnesi",
+   "group": "Cân bằng nội môi",
+   "name": "Đường cong Agnesi – “quả chuông” của sự cân bằng",
+   "formula": "y = a³ / (a² + x²),  đường tròn x² + (y − a/2)² = a²/4",
+   "sources": [
+    "0114-TO01"
+   ],
+   "phucUses": "Nhân ngày sinh nhà toán học Maria Agnesi (16/5), bác sĩ dựng đường cong từ một đường tròn đường kính a tiếp xúc trục hoành: đồ thị đối xứng như quả chuông, tiệm cận y = 0, giống hàm phân phối chuẩn dùng nhiều trong y học. Bác sĩ ví nó với hằng số nội môi: đối xứng, ổn định, hài hoà.",
+   "editorNote": "Công thức đúng. Agnesi (1718 – 1799) là phụ nữ đầu tiên viết một giáo trình giải tích lớn và được bổ nhiệm giáo sư toán đại học. Đường đứt là đường cong chuẩn (Gauss) cùng đỉnh để so: đuôi Agnesi “dày” hơn nhiều.",
+   "params": [
+    {
+     "id": "a",
+     "label": "Đường kính a",
+     "min": 0.5,
+     "max": 2,
+     "step": 0.1,
+     "default": 1
+    }
+   ],
+   "interactive": "https://gieomamsuckhoe.com/mam-hieu/#phuong-trinh/agnesi",
+   "added": "2026-12-20"
+  },
+  {
+   "id": "khuu",
+   "group": "Thần kinh, cảm nhận",
+   "name": "350 thụ thể khứu giác: con người ngửi được bao nhiêu mùi",
+   "formula": "2^n = 10^n·log 2,  C(n, k) = n! / (k!(n − k)!)",
+   "sources": [
+    "0134-TO01"
+   ],
+   "phucUses": "Con người có khoảng 350 loại thụ thể khứu giác. Nếu mỗi thụ thể chỉ “bật – tắt” thì số tổ hợp là 2³⁵⁰ ≈ 10¹⁰⁵, lớn hơn cả số nguyên tử trong vũ trụ quan sát được (khoảng 10⁸⁰). Mỗi mùi là một “mã vạch” riêng nên không mùi nào giống mùi nào.",
+   "editorNote": "Số đúng: 2³⁵⁰ ≈ 2,29 × 10¹⁰⁵. C(350, 3) ≈ 7,08 triệu, C(350, 5) ≈ 42,5 tỷ. Thực nghiệm ước tính người phân biệt được ít nhất hàng nghìn tỷ mùi, nhỏ hơn con số lý thuyết vì não không dùng hết mọi tổ hợp.",
+   "params": [
+    {
+     "id": "n",
+     "label": "Số loại thụ thể n",
+     "min": 10,
+     "max": 400,
+     "step": 10,
+     "default": 350
+    },
+    {
+     "id": "k",
+     "label": "Số thụ thể kết hợp cho một mùi k",
+     "min": 1,
+     "max": 10,
+     "step": 1,
+     "default": 3
+    }
+   ],
+   "interactive": "https://gieomamsuckhoe.com/mam-hieu/#phuong-trinh/khuu",
+   "added": "2026-12-20"
+  },
+  {
+   "id": "xoay",
+   "group": "Thần kinh, cảm nhận",
+   "name": "Sóng não nhanh “tốn” gấp bội: tỉ lệ bình phương tần số",
+   "formula": "P = K_e·B_max²·f²·t²·V  ⇒  P_2 / P_1 = (f_2 / f_1)²",
+   "sources": [
+    "0121-TO01"
+   ],
+   "phucUses": "Bác sĩ mượn phương trình dòng điện xoáy: công suất tỉ lệ với bình phương tần số. Thiền sâu (sóng delta khoảng 1 Hz) so với căng thẳng cao (beta 30 Hz) thì 30² : 1² = 900 lần. Ý bác sĩ: để não căng thẳng liên tục là “đốt cháy” não, thiền và thở chậm giúp não nghỉ và mát lại.",
+   "editorNote": "Công thức gốc mô tả tổn hao dòng xoáy trong lõi thép của máy biến áp; ở đây bác sĩ dùng làm hình ảnh so sánh, không phải số đo năng lượng não. Đo thực tế, mức tiêu thụ năng lượng của não giữa nghỉ và tập trung chỉ chênh vài đến vài chục phần trăm.",
+   "params": [
+    {
+     "id": "a",
+     "label": "Trạng thái 1: tần số (Hz)",
+     "min": 0.5,
+     "max": 8,
+     "step": 0.5,
+     "default": 1
+    },
+    {
+     "id": "b",
+     "label": "Trạng thái 2: tần số (Hz)",
+     "min": 4,
+     "max": 40,
+     "step": 1,
+     "default": 30
+    }
+   ],
+   "interactive": "https://gieomamsuckhoe.com/mam-hieu/#phuong-trinh/xoay",
+   "added": "2026-12-20"
+  },
+  {
+   "id": "virus",
+   "group": "Vi sinh",
+   "name": "Vì sao virus chọn khối 20 mặt",
+   "formula": "Chỉ số đẳng chu Q = 36π·V² / S³ (hình cầu Q = 1)",
+   "sources": [
+    "0129-TO03",
+    "0129-TO02"
+   ],
+   "phucUses": "Trong năm khối đa diện đều, virus (như adenovirus) chọn vỏ khối 20 mặt vì đó là lời giải tối ưu: chứa được nhiều vật liệu di truyền nhất trong khi tốn ít “gạch” làm vỏ nhất, lại kín hoàn toàn và lắp từ các mảnh giống nhau.",
+   "editorNote": "Cách so đúng là cùng diện tích vỏ: khi đó khối 20 mặt chứa nhiều nhất (Q ≈ 0,83). Nếu so cùng độ dài cạnh thì khối 12 mặt có V/S lớn nhất – chỗ dễ nhầm. Kéo thanh để đổi lượng vỏ và xem thể tích từng khối.",
+   "params": [
+    {
+     "id": "s",
+     "label": "Diện tích vỏ S (đơn vị²)",
+     "min": 10,
+     "max": 100,
+     "step": 5,
+     "default": 60
+    }
+   ],
+   "interactive": "https://gieomamsuckhoe.com/mam-hieu/#phuong-trinh/virus",
+   "added": "2026-12-20"
+  },
+  {
+   "id": "dua",
+   "group": "Toán vui",
+   "name": "Xe dưa hấu qua sa mạc: 99% nước còn 98%",
+   "formula": "M_sau = M_trước · (1 − p_trước) / (1 − p_sau)",
+   "sources": [
+    "0081-TO01"
+   ],
+   "phucUses": "100 kg dưa hấu 99% nước, qua sa mạc còn 98% nước thì còn bao nhiêu? Trực giác bảo 99 kg, đáp án là 50 kg, vì phần “khô” 1 kg không đổi, giờ phải chiếm 2%. Bác sĩ dùng bài toán dễ này để nói trực giác rất hay đánh lừa, phải tính lại cho chắc, nhất là khi đọc con số sức khoẻ.",
+   "editorNote": "Bài toán “phần không đổi”. Cùng kiểu suy luận dùng khi tính cân nặng mất do mất nước, hay nồng độ một chất khi thể tích thay đổi.",
+   "params": [
+    {
+     "id": "p0",
+     "label": "Tỉ lệ nước lúc mua (%)",
+     "min": 90,
+     "max": 99.5,
+     "step": 0.5,
+     "default": 99
+    },
+    {
+     "id": "p1",
+     "label": "Tỉ lệ nước khi tới nơi (%)",
+     "min": 80,
+     "max": 99.5,
+     "step": 0.5,
+     "default": 98
+    }
+   ],
+   "interactive": "https://gieomamsuckhoe.com/mam-hieu/#phuong-trinh/dua",
+   "added": "2026-12-20"
+  },
+  {
+   "id": "npv",
+   "group": "Đời sống",
+   "name": "Đầu tư không bị lừa (1): giá trị hiện tại ròng NPV",
+   "formula": "NPV = Σ_t=1..n C_t / (1 + r)^t − C_0",
+   "sources": [
+    "0128-TO01"
+   ],
+   "phucUses": "Trả lời khán giả hỏi làm sao đầu tư mà không bị lừa, bác sĩ lấy ví dụ cùng biên tập viên góp 100 triệu mở quán trà đá, ba năm thu 115, 95, 110 triệu, lãi gửi ngân hàng 10%. Quy mọi khoản thu về giá trị hôm nay rồi trừ vốn: NPV dương thì đáng làm, âm thì gửi ngân hàng còn hơn. Điểm r làm NPV bằng 0 là tỉ suất hoàn vốn nội bộ IRR.",
+   "editorNote": "Hai công thức chuẩn của tài chính doanh nghiệp. Trên sóng bác sĩ gọi Cₜ là “doanh thu”; đúng ra là dòng tiền thuần (thu trừ chi) của năm t.",
+   "params": [
+    {
+     "id": "c0",
+     "label": "Vốn ban đầu C₀ (triệu)",
+     "min": 50,
+     "max": 300,
+     "step": 10,
+     "default": 100
+    },
+    {
+     "id": "c1",
+     "label": "Năm 1 thu về (triệu)",
+     "min": 0,
+     "max": 200,
+     "step": 5,
+     "default": 115
+    },
+    {
+     "id": "c2",
+     "label": "Năm 2 thu về (triệu)",
+     "min": 0,
+     "max": 200,
+     "step": 5,
+     "default": 95
+    },
+    {
+     "id": "c3",
+     "label": "Năm 3 thu về (triệu)",
+     "min": 0,
+     "max": 200,
+     "step": 5,
+     "default": 110
+    },
+    {
+     "id": "r",
+     "label": "Lãi suất so sánh r (%)",
+     "min": 0,
+     "max": 40,
+     "step": 1,
+     "default": 10
+    }
+   ],
+   "interactive": "https://gieomamsuckhoe.com/mam-hieu/#phuong-trinh/npv",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "anlac",
+   "group": "Tâm an",
+   "name": "Hàm số an lạc S(t)",
+   "formula": "S(t) = ∫_0^t C3H3(t) dt ÷ [1 + Σ δ_i·χ_i(t)]",
+   "sources": [
+    "0106-TO01"
+   ],
+   "phucUses": "Từ một bình luận của khán giả, bác sĩ dựng “hàm số an lạc”. Tử số là tích luỹ C3H3: cái đầu minh mẫn, bàn tay khéo léo, thói quen lành mạnh, cộng dồn từ lúc thụ thai tới cuối đời. Mẫu số là 1 (vốn trời cho) cộng các “hoá chất độc hại” χ: hoá chất thật (mỹ phẩm, bụi mịn, đồ ăn bẩn) và hoá chất tinh thần (tin tiêu cực, bức xúc trên mạng), mỗi thứ nhân hệ số mài mòn δ. Muốn an lạc: tăng tử số, giảm mẫu số.",
+   "editorNote": "Mô hình ẩn dụ của bác sĩ để dễ nhớ, không phải công thức khoa học đo được. Ở đây C3H3 coi như tích luỹ đều mỗi năm để vẽ.",
+   "params": [
+    {
+     "id": "c",
+     "label": "C3H3 mỗi năm (đầu – tay – thói quen)",
+     "min": 1,
+     "max": 10,
+     "step": 0.5,
+     "default": 6
+    },
+    {
+     "id": "x1",
+     "label": "Hoá chất thật δ·χ (mỹ phẩm, bụi, đồ ăn)",
+     "min": 0,
+     "max": 3,
+     "step": 0.1,
+     "default": 0.5
+    },
+    {
+     "id": "x2",
+     "label": "Hoá chất tinh thần δ·χ (tin tiêu cực)",
+     "min": 0,
+     "max": 3,
+     "step": 0.1,
+     "default": 1
+    }
+   ],
+   "interactive": "https://gieomamsuckhoe.com/mam-hieu/#phuong-trinh/anlac",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "b5mang",
+   "group": "Vi chất",
+   "name": "Lý thuyết đồ thị: B5 là “Ngã Tư Sở” của cơ thể",
+   "formula": "bậc của đỉnh = số đường nối; lưu lượng qua đỉnh CoA ∝ mức B5",
+   "sources": [
+    "0115-TO01"
+   ],
+   "phucUses": "Bác sĩ coi cơ thể như một thành phố: các chất là bến xe, ngã tư; phản ứng là đường nối. Vitamin B5 (thành phần của coenzyme A) là một “đỉnh có bậc cao” như Ngã Tư Sở, Bờ Hồ: rất nhiều tuyến đi qua. Tắc ở đó thì cả hệ thống ùn theo: năng lượng, mỡ, cholesterol, hormone, chất dẫn truyền thần kinh.",
+   "editorNote": "Ý “đỉnh bậc cao” (hub) phù hợp với vai trò của coenzyme A trong mạng chuyển hoá. Trong lý thuyết đồ thị, “đỉnh” là nút của mạng, không phải cực đại, cực tiểu của đồ thị hàm số. Thiếu B5 thật sự rất hiếm vì B5 có trong hầu hết thực phẩm.",
+   "params": [
+    {
+     "id": "b",
+     "label": "CoA (B5) hoạt động (%)",
+     "min": 0,
+     "max": 100,
+     "step": 5,
+     "default": 100
+    }
+   ],
+   "interactive": "https://gieomamsuckhoe.com/mam-hieu/#phuong-trinh/b5mang",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "snell",
+   "group": "Toán vui",
+   "name": "Bài toán cứu người đuối nước và định luật khúc xạ",
+   "formula": "t(x) = √(x² + a²) / v_1 + √((d − x)² + b²) / v_2  ⇒  sin φ_1 / sin φ_2 = v_1 / v_2",
+   "sources": [
+    "0074-TO01",
+    "0073-TO01"
+   ],
+   "phucUses": "Người cứu hộ chạy trên bờ nhanh, bơi dưới nước chậm. Lao thẳng tới người kêu cứu không phải đường nhanh nhất; phải chạy dọc bờ thêm một đoạn rồi mới bơi. Bác sĩ kể đàn kiến cũng đi đường gấp khúc qua hai loại nền như vậy, và từ quan sát đời sống mà ra bài toán thi đại học, rồi tới định luật khúc xạ ánh sáng. Bài học: đường thẳng chưa chắc là đường ngắn nhất.",
+   "editorNote": "Đạo hàm t′(x) = 0 cho đúng định luật Snell (nguyên lý Fermat). Số mặc định là ví dụ: chạy 5 m/s, bơi 1,5 m/s.",
+   "params": [
+    {
+     "id": "v1",
+     "label": "Tốc độ chạy trên bờ v₁ (m/s)",
+     "min": 2,
+     "max": 8,
+     "step": 0.5,
+     "default": 5
+    },
+    {
+     "id": "v2",
+     "label": "Tốc độ bơi v₂ (m/s)",
+     "min": 0.5,
+     "max": 3,
+     "step": 0.1,
+     "default": 1.5
+    },
+    {
+     "id": "a",
+     "label": "Người cứu cách mép nước a (m)",
+     "min": 5,
+     "max": 50,
+     "step": 1,
+     "default": 20
+    },
+    {
+     "id": "b",
+     "label": "Người đuối cách bờ b (m)",
+     "min": 5,
+     "max": 50,
+     "step": 1,
+     "default": 25
+    },
+    {
+     "id": "d",
+     "label": "Hai người cách nhau dọc bờ d (m)",
+     "min": 10,
+     "max": 100,
+     "step": 5,
+     "default": 60
+    }
+   ],
+   "interactive": "https://gieomamsuckhoe.com/mam-hieu/#phuong-trinh/snell",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "hoiquy",
+   "group": "Đọc con số",
+   "name": "Hồi quy tuyến tính: đoán giá siêu thị B từ giá chợ A",
+   "formula": "ŷ = a·x + b, chọn a, b để Σ(y_i − ŷ_i)² nhỏ nhất",
+   "sources": [
+    "0101-TO02",
+    "0101-MH01"
+   ],
+   "phucUses": "Siêu thị B lấy rau ở chợ đầu mối A: giá A lên thì B lên. Khảo sát 10 ngày, vẽ các điểm (giá A, giá B), tìm đường thẳng y = ax + b đi “sát” các điểm nhất bằng phương pháp bình phương tối thiểu, là đoán được giá B từ giá A. Bác sĩ nói cùng cách này dùng để ước tính cân nặng thai nhi từ số đo siêu âm.",
+   "editorNote": "Công thức a, b trên sóng là công thức bình phương tối thiểu thông thường. Sai số được đo theo phương thẳng đứng (yᵢ − ŷᵢ), không phải khoảng cách vuông góc tới đường thẳng. Mười điểm ở đây là số minh hoạ.",
+   "params": [
+    {
+     "id": "a",
+     "label": "Hệ số góc a",
+     "min": 0,
+     "max": 2.5,
+     "step": 0.05,
+     "default": 1
+    },
+    {
+     "id": "b",
+     "label": "Hệ số tự do b (nghìn đồng)",
+     "min": -2,
+     "max": 5,
+     "step": 0.1,
+     "default": 2
+    }
+   ],
+   "interactive": "https://gieomamsuckhoe.com/mam-hieu/#phuong-trinh/hoiquy",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "nball",
+   "group": "Toán vui",
+   "name": "Thể tích hình cầu n chiều: lớn nhất ở 5 chiều rồi về 0",
+   "formula": "V_n(R) = π^n/2 / Γ(n/2 + 1) · R^n,  V_n = V_n−2 · 2πR² / n",
+   "sources": [
+    "0123-TO02",
+    "0123-TO01"
+   ],
+   "phucUses": "Đi từ đường tròn, hình tròn, hình cầu, bác sĩ dẫn tới không gian n chiều và cách tính thể tích bằng “cắt quả chuối thành lát mỏng” (tích phân). Điều bất ngờ: với bán kính 1, thể tích tăng tới 5 chiều rồi giảm dần về 0 – trực giác ba chiều của mình không dùng được ở nhiều chiều.",
+   "editorNote": "Dãy với R = 1: 2; π ≈ 3,14; 4,19; 4,93; 5,26 (5 chiều); 5,17; 4,72… → 0. Đỉnh dời sang số chiều khác khi R thay đổi.",
+   "params": [
+    {
+     "id": "r",
+     "label": "Bán kính R",
+     "min": 0.6,
+     "max": 1.6,
+     "step": 0.05,
+     "default": 1
+    }
+   ],
+   "interactive": "https://gieomamsuckhoe.com/mam-hieu/#phuong-trinh/nball",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "sincos",
+   "group": "Toán vui",
+   "name": "Phương trình cảm xúc tháng Ba: a·sin t + b·cos t",
+   "formula": "PT = a·sin t + b·cos t = √(a² + b²)·sin(t + φ), cực đại tại tan t = a/b",
+   "sources": [
+    "0107-TO01",
+    "0108-TO01"
+   ],
+   "phucUses": "Tháng Ba vừa có nắng như hè (sin t) vừa có gió lạnh như đông (cos t). Bác sĩ nói hai thứ ấy thường không cảm nhận cùng lúc, nhưng có một khoảnh khắc chúng gặp nhau: PT = sin t + cos t đạt đỉnh √2 tại t = π/4. Ở số 108, bác sĩ thêm các hệ số a, b như cách tự điều chỉnh cảm xúc.",
+   "editorNote": "Toán học đúng; gắn với “giữa tháng Ba” là ẩn dụ. Hai sóng cùng chu kỳ cộng lại luôn ra một sóng sin, biên độ √(a² + b²).",
+   "params": [
+    {
+     "id": "a",
+     "label": "Hệ số nắng hè a",
+     "min": 0,
+     "max": 2,
+     "step": 0.1,
+     "default": 1
+    },
+    {
+     "id": "b",
+     "label": "Hệ số gió đông b",
+     "min": 0,
+     "max": 2,
+     "step": 0.1,
+     "default": 1
+    }
+   ],
+   "interactive": "https://gieomamsuckhoe.com/mam-hieu/#phuong-trinh/sincos",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "wc",
+   "group": "Cơ thể",
+   "name": "Bao nhiêu năm đời người trong nhà vệ sinh",
+   "formula": "Năm = (lần tiểu × phút + lần đi ngoài × phút) × 365 × số năm ÷ (60 × 24 × 365)",
+   "sources": [
+    "0024-TO01"
+   ],
+   "phucUses": "Bác sĩ tính con số tối thiểu: mỗi ngày tiểu 6 lần × 3 phút, đi ngoài 1 lần × 10 phút, trong 70 năm, ra khoảng một năm rưỡi đời người trong nhà vệ sinh. Thực tế còn lâu hơn: người có bệnh tiền liệt tuyến, tiểu không hết, người mang điện thoại vào lướt. Ý bác sĩ: đừng coi thường chuyện nhà vệ sinh – vệ sinh, tư thế và thói quen ở đó ảnh hưởng sức khoẻ cả đời.",
+   "editorNote": "Phép tính theo giả thiết ra khoảng 1,4 năm. Ngồi bệt lâu trên bồn cầu (nhất là lướt điện thoại) làm tăng áp lực lên tĩnh mạch hậu môn, một yếu tố liên quan bệnh trĩ.",
+   "params": [
+    {
+     "id": "nt",
+     "label": "Số lần tiểu mỗi ngày",
+     "min": 3,
+     "max": 12,
+     "step": 1,
+     "default": 6
+    },
+    {
+     "id": "mt",
+     "label": "Phút mỗi lần tiểu",
+     "min": 1,
+     "max": 10,
+     "step": 0.5,
+     "default": 3
+    },
+    {
+     "id": "nd",
+     "label": "Số lần đi ngoài mỗi ngày",
+     "min": 0,
+     "max": 3,
+     "step": 1,
+     "default": 1
+    },
+    {
+     "id": "md",
+     "label": "Phút mỗi lần đi ngoài",
+     "min": 3,
+     "max": 40,
+     "step": 1,
+     "default": 10
+    },
+    {
+     "id": "y",
+     "label": "Số năm",
+     "min": 30,
+     "max": 90,
+     "step": 1,
+     "default": 70
+    }
+   ],
+   "interactive": "https://gieomamsuckhoe.com/mam-hieu/#phuong-trinh/wc",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "gh",
+   "group": "Tuổi tác",
+   "name": "Hormone tăng trưởng GH theo tuổi: “vị giám đốc về hưu”",
+   "formula": "GH(t) = đỉnh ở dậy thì, giữ tới 30 tuổi, rồi giảm r% mỗi thập kỷ: GH = 100·(1 − r)^(t − 30)/10",
+   "sources": [
+    "0104-MH02",
+    "0104-NT01"
+   ],
+   "phucUses": "Bác sĩ ví GH là “giám đốc điều hành” của cơ thể: tăng tổng hợp tế bào, tăng protein, giữ cơ săn chắc. GH tăng từ lúc sinh, cao nhất ở tuổi dậy thì, từ 30 tuổi giảm dần; bác sĩ nói tới 60 tuổi chỉ còn khoảng 10%, “vị giám đốc phải về hưu”. Nhiệm vụ của mình là kéo dài đoạn đường ấy bằng ngủ sâu, vận động, ăn uống.",
+   "editorNote": "Y văn ghi lượng GH tiết ra giảm khoảng 14% mỗi thập kỷ sau tuổi trưởng thành (đường đứt); mức 10% ở tuổi 60 trên sóng tương ứng giảm khoảng 54% mỗi thập kỷ. GH tiết mạnh nhất trong giấc ngủ sâu đầu đêm; tập kháng lực, HIIT cũng kích thích tiết GH.",
+   "params": [
+    {
+     "id": "r",
+     "label": "Giảm mỗi thập kỷ sau 30 tuổi (%)",
+     "min": 5,
+     "max": 60,
+     "step": 1,
+     "default": 54
+    },
+    {
+     "id": "k",
+     "label": "Lối sống: ngủ sâu, vận động (% giảm bớt tốc độ)",
+     "min": 0,
+     "max": 60,
+     "step": 5,
+     "default": 0
+    }
+   ],
+   "interactive": "https://gieomamsuckhoe.com/mam-hieu/#phuong-trinh/gh",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "npt",
+   "group": "Đời sống",
+   "name": "Sáu lạng khoáng chất: chênh lệch nam – nữ",
+   "formula": "Chênh lệch = khối lượng tro × tỉ lệ chênh = 2 kg × 30% = 0,6 kg",
+   "sources": [
+    "0059-TO01"
+   ],
+   "phucUses": "Người 60 kg khi hoả táng chỉ còn khoảng 2 kg tro, phần lớn là khoáng chất của xương. Nam giới có vốn khoáng nhiều hơn nữ khoảng 30%, tức chênh tới 6 lạng – rất lớn. Vì vậy phụ nữ dễ có triệu chứng thiếu canxi, magie, loãng xương sớm hơn, và càng cần chăm vốn xương từ trẻ.",
+   "editorNote": "Phép tính đúng; tro hoả táng người lớn thường 2 – 3 kg, tỉ lệ với khối lượng xương.",
+   "params": [
+    {
+     "id": "w",
+     "label": "Cân nặng (kg)",
+     "min": 40,
+     "max": 90,
+     "step": 1,
+     "default": 60
+    },
+    {
+     "id": "p",
+     "label": "Nam hơn nữ (%)",
+     "min": 10,
+     "max": 40,
+     "step": 1,
+     "default": 30
+    }
+   ],
+   "interactive": "https://gieomamsuckhoe.com/mam-hieu/#phuong-trinh/npt",
+   "added": "2026-12-21"
+  }
+ ],
  "apps": {
   "soSucKhoe": "https://claude.ai/artifact/HiSEGgeJ2hdAcB679LHq3M",
   "ungDung1": "https://claude.ai/artifact/4paygRcoha8SPXe6oQ2SLp",
