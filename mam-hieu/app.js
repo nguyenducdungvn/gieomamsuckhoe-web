@@ -9,7 +9,7 @@ const todayKey = () => { const d = new Date(); return d.getFullYear() + '-' + pa
 const toMin = t => { const [h, m] = String(t || '0:0').split(':').map(Number); return (h || 0) * 60 + (m || 0); };
 const toHM = m => { m = ((Math.round(m) % 1440) + 1440) % 1440; return pad(Math.floor(m / 60)) + ':' + pad(m % 60); };
 const LABEL = { yvan: 'Y văn xác nhận', quandiem: 'Quan điểm của BS. Phúc', tranhluan: 'Đang tranh luận', khac: 'Khác' };
-const GROUP = { A: 'Đính chính', B: 'Đúng một phần', C: 'Chưa đủ bằng chứng', D: 'Ý kiến lâm sàng về liều' };
+const GROUP = { A: 'Đính chính', B: 'Đúng một phần', C: 'Chưa đủ bằng chứng', D: 'Ý kiến lâm sàng về liều', E: 'Quan điểm lâm sàng có cơ sở' };
 
 /* ---------- Tri thức vi chất (rút từ 03_Kien_thuc_cot_loi, mục 2) ---------- */
 // slot: sang (B, C) | dau (sau bữa có dầu) | canxi (9h-15h-21h) | ngu (40' trước ngủ) | toi | doi (lúc đói) | xo
@@ -1432,7 +1432,7 @@ const epCard = e => {
    <div class="row"><button class="btn ghost sm" data-ep="${esc(e.id)}">Xem ý cốt lõi, đính chính, các đoạn</button><button class="btn ghost sm" data-readep="${esc(e.id)}">Đọc Đối thoại, Cẩm nang</button>${vid && /^https:\/\//.test(vid.u) ? `<a class="play" href="${esc(vid.u)}" target="_blank" rel="noopener">▶ Cả số</a>` : ''}</div>
    <div class="more" hidden>
      <ul class="pts">${(e.corePoints || []).map(c => `<li>${(c.labels || []).map(l => `<span class="tag t-${esc(l)}">${esc(LABEL[l] || l)}</span>`).join('')} ${esc(c.text)}</li>`).join('')}</ul>
-     ${e._corr.length ? `<h3 style="margin-top:10px">Sổ đính chính của số này</h3>${e._corr.map(c => `<div class="corr ${c.risk ? 'hi' : ''}"><b>${esc(c.group)} · ${esc(GROUP[c.group] || '')}${c.risk ? ' · rủi ro cao' : ''}</b><br>Bài giảng: ${esc(c.claim)}<br>Y văn: ${esc(c.evidence)}</div>`).join('')}` : ''}
+     ${e._corr.length ? `<h3 style="margin-top:10px">Đối chiếu y văn của số này</h3>${e._corr.map(c => `<div class="corr ${c.risk ? 'hi' : ''}"><b>${esc(c.group)} · ${esc(GROUP[c.group] || '')}${c.risk ? ' · rủi ro cao' : ''}</b><br>Bài giảng: ${esc(c.claim)}<br>Y văn: ${esc(c.evidence)}</div>`).join('')}` : ''}
      ${(e.actionsToday || []).length ? `<h3 style="margin-top:10px">Ba việc làm ngay</h3><ul class="pts">${e.actionsToday.map(a => `<li>${esc(a)}</li>`).join('')}</ul>` : ''}
      ${(e.redFlags || []).length ? `<div class="alert r"><b>Dấu hiệu cần đi khám:</b> ${esc(e.redFlags.join('; '))}</div>` : ''}
      ${ec.length ? `<h3 style="margin-top:10px">${ec.length} trích đoạn của số này</h3>${ec.slice(0, 40).map(clipRow).join('')}` : ''}
