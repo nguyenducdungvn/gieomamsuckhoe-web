@@ -1,0 +1,14 @@
+/* Loạt bài các loại magie, canxi, vitamin D và bộ ba. Sinh bởi dung_bo_ba.py, đừng sửa tay. */
+.o.dai{font-size:1.35rem}
+.loai{margin:.9em 0 1.8em;border:1px solid var(--line);border-left:5px solid var(--mau2);border-radius:14px;background:var(--card);overflow:hidden}
+.loai div{display:grid;grid-template-columns:118px 1fr;gap:14px;padding:10px 16px;border-bottom:1px solid var(--line);font-size:.95rem;line-height:1.62}
+.loai div:last-child{border-bottom:0}.loai dt{font-weight:600;color:var(--forest);font-size:.86rem;padding-top:2px}.loai dd{margin:0}
+.thanh{margin:1.3em 0;display:grid;gap:8px}.thanh div{display:grid;grid-template-columns:150px 1fr;gap:12px;align-items:center;font-size:.9rem;line-height:1.4}
+.thanh .v{display:flex;align-items:center;gap:8px}.thanh i{display:block;height:14px;border-radius:0 5px 5px 0;background:var(--mau2);flex:none}.thanh small{color:var(--muted);font-size:.84rem}
+.may{background:var(--card);border:1.5px solid var(--forest);border-radius:18px;padding:18px;margin:1.4em 0}
+.may .r{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.may label{font-size:.86rem;color:var(--muted)}
+.may input[type=number],.may select{display:block;width:100%;margin-top:4px;font:500 1rem var(--body);padding:9px 10px;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink)}
+.may .c{display:flex;gap:9px;align-items:flex-start;margin-top:14px;font-size:.92rem;color:var(--ink)}.may .c input{margin-top:6px}
+.may output{display:block;margin-top:14px}.may output p{margin:0 0 .6em;padding:10px 14px;border-radius:12px;background:var(--wash);font-size:.95rem;line-height:1.6}.may output p.cao{background:color-mix(in srgb,#d9480f 14%,var(--card));border-left:4px solid #d9480f}
+.may>small{display:block;color:var(--muted);margin-top:8px}
+@media (max-width:560px){.loai div{grid-template-columns:1fr;gap:2px}.thanh div{grid-template-columns:104px 1fr}.thanh small{font-size:.78rem}.may .r{grid-template-columns:1fr}.o.dai{font-size:1.05rem}}
